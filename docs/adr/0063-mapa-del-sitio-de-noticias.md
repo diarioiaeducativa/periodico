@@ -61,6 +61,11 @@ directa de que un sitio publica noticias y de cuáles son las nuevas. Juanjo apr
   Googlebot descarga `sitemap-news.xml` y que las piezas se pueden indexar, así que el fallo no está en el
   sitio. Se volvieron a enviar los dos mapas y se pidió la indexación de dos piezas del 27-11 y de
   `archivo.html`. Queda por ver si Google los lee.
+- Comprobación de la tarde del 28-11-2026: las tres páginas pedidas ya estaban indexadas (la de EdWeek,
+  rastreada a las 7:11, con su canónica aceptada). Una pieza no pedida del 20-11 seguía sin rastrear
+  («Google no reconoce esta URL») y los mapas, aún sin leer («No se ha podido obtener»). Google indexa lo
+  que se le pide y no ve problema en el sitio: es prioridad de rastreo de un sitio nuevo en github.io, no
+  un juicio sobre el diario. No hace falta un dominio propio por esto; se espera a que lea los mapas.
 
 ## Validación
 
