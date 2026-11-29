@@ -99,7 +99,8 @@ def documentos():
     docs = []
     def pieza(fecha, p, donde):
         docs.append({"clave": f"pieza:{fecha}/{p['id']}", "fecha": fecha, "donde": donde,
-                     "seccion": p.get("seccion") or donde, "titular": p.get("titular", ""), "texto": textos(p)})
+                     "seccion": p.get("seccion") or donde, "titular": p.get("titular", ""),
+                     "entradilla": sin_marcas(p.get("entradilla") or ""), "texto": textos(p)})
     for f in sorted((RAIZ / "ediciones").glob("*.json")):
         d = json.loads(f.read_text())
         if not d.get("hay_edicion"):
@@ -109,7 +110,8 @@ def documentos():
         for b in d.get("breves", []):
             t = sin_marcas(b.get("texto", ""))
             docs.append({"clave": "breve (sin enlace propio)", "fecha": d["fecha"],
-                         "donde": "breve", "seccion": "breves", "titular": t[:110] + ("…" if len(t) > 110 else ""), "texto": t})
+                         "donde": "breve", "seccion": "breves", "titular": t[:110] + ("…" if len(t) > 110 else ""),
+                         "entradilla": "", "texto": t})
     for carpeta in ("biblioteca", "repositorio", "hace-un-ano"):
         for f in sorted((RAIZ / carpeta).glob("*.json")):
             d = json.loads(f.read_text())
@@ -171,8 +173,10 @@ def consulta(grupos, todas):
     return (" AND " if todas else " OR ").join(exp)
 
 
-def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15):
-    """La búsqueda entera, devuelta como texto: la usan la orden y la herramienta de los agentes."""
+def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, antes_de=None):
+    """La búsqueda entera, devuelta como texto: la usan la orden y la herramienta de los agentes. `antes_de`
+    deja fuera lo que tiene esa fecha de clave o una posterior (scripts/antecedentes.py: el número que se prepara
+    y «Hace un año», que se escribe por adelantado, aún no se han publicado)."""
     docs = documentos()
     db, vocab = indice(docs)
     avisos, out = [], []
@@ -206,6 +210,8 @@ def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15):
                                (consulta(grupos, False),)).fetchall()
     if desde:
         filas = [f for f in filas if docs[f[0]]["fecha"] >= desde]
+    if antes_de:
+        filas = [f for f in filas if docs[f[0]]["fecha"] < antes_de]
     out += [f"Aviso: {x}" for x in avisos]
     out.append(f"{len(filas)} resultados en {len(docs)} piezas y breves publicados"
                + (f" (se enseñan {maximo})" if len(filas) > maximo else "") + "\n")

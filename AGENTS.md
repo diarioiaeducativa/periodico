@@ -161,6 +161,12 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   vilela`, `--parecidas "texto"`, `buscar_mensajes.py --contexto vce:14875`). Los agentes los usan como herramientas
   `mcp__diario__*` por `scripts/buscar-mcp.py`. Un agente nuevo que escriba o revise lleva `--mcp-config
   scripts/buscar-mcp.json` y el permiso `mcp__diario`; `Bash` sigue prohibido.
+- **Lo ya contado y la comprobación del repaso** (ADR 0103): antes del revisor, `scripts/antecedentes.py reunir FECHA`
+  deja en `ediciones-borrador/FECHA-antecedentes.md` lo parecido ya publicado y los titulares de 60 días; el revisor
+  da un veredicto por artículo y breve en `FECHA-veredictos.json`. Después, `antecedentes.py comprobar FECHA SESIONES`
+  mira los veredictos y, en la conversación del revisor (cada `agente()` lleva `--session-id` y lo suma a `SESIONES`),
+  que abrió cada fuente y cada mensaje; si falta algo, `1-repaso-completar` con `FECHA-falta.md`. El programa solo
+  reúne: lo repetido lo juzga el revisor, porque los buscadores comparan palabras y no ideas.
 - **Enlaces en el texto** (ADR 0011 y 0031): lo ya publicado y cada fuente
   nombrada, en su primera mención (`encargos/enlaces.md`). Para enlazar las
   fuentes de piezas ya escritas, `scripts/enlazar-fuentes.py`, que no deja

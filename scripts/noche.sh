@@ -7,7 +7,8 @@
 #
 # Ocho agentes, en este orden (los que no dependen entre sí, a la vez):
 #   1. redactor (Sonnet) → ediciones-borrador/FECHA.json; revisor (Sonnet, otro agente que no ha
-#      escrito nada) → ediciones/FECHA.json
+#      escrito nada), con lo ya contado que reúne scripts/antecedentes.py → ediciones/FECHA.json; si su
+#      repaso queda incompleto, una segunda vuelta con lo que falta (ADR 0103)
 #   2. ilustrador (Sonnet)  ‖  guionista (Opus, cinco guiones); después, el revisor de dibujos
 #      (un programa que los mira en la página y Sonnet), con una vuelta al ilustrador (ADR 0005)
 #   3. juez de humor (Opus) → vinetas/FECHA.json
@@ -56,18 +57,22 @@ INICIO_REG=$(wc -l < "$REG" 2>/dev/null || echo 0)
 json_del_dia() { ls -1 */"$FECHA".json */*/"$FECHA".json */"$FECHA"-*.json "avisos/$PUBLICA.json" 2>/dev/null | sort -u; }
 
 # agente <modelo> <paso> <minutos>: lanza un agente con el encargo encargos/pasos/<paso>.md.
+# Cada agente lleva un número de sesión propio, que se suma a SESIONES: con él, scripts/antecedentes.py lee en su
+# conversación qué fuentes abrió de verdad (ADR 0103). Quien quiera las de un paso vacía SESIONES antes.
 # Antes, copia los JSON del número que son válidos; si al acabar alguno ha quedado roto, vuelve a la copia y
 # repite el agente una vez (ADR 0076: el 16-11-2026 el ilustrador rompió la edición al añadir las descripciones
 # de los dibujos y el número salió solo con la reserva).
 agente() {
-  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos=""
+  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos="" sesion
+  sesion=$(cat /proc/sys/kernel/random/uuid)
+  SESIONES="${SESIONES:-} $sesion"
   copia=$(mktemp -d)
   for f in $(json_del_dia); do
     json_ok "$f" && { mkdir -p "$copia/$(dirname "$f")"; cp -p "$f" "$copia/$f"; }
   done
   log "empieza $paso ($modelo)"
   salida=$(sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md" \
-    | timeout "$((minutos * 60))" claude -p --model "$modelo" \
+    | timeout "$((minutos * 60))" claude -p --model "$modelo" --session-id "$sesion" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
         --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" \
         --output-format text 2>>"$REG")
@@ -182,12 +187,24 @@ for intento in 1 2; do
 done
 json_ok "ediciones-borrador/$FECHA.json" || { log "ERROR: no hay borrador"; exit 1; }
 if python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if d.get("hay_edicion") and d.get("piezas") else 1)' "ediciones-borrador/$FECHA.json"; then
+  # Lo ya contado (ADR 0103): un programa reúne lo parecido ya publicado y el revisor juzga si es nuevo,
+  # continuación o repetido; después, otro comprueba que ha juzgado cada cosa y abierto cada fuente.
+  rm -f "ediciones-borrador/$FECHA-veredictos.json" "ediciones-borrador/$FECHA-falta.md"
+  python3 scripts/antecedentes.py reunir "$FECHA" >> "$REG" 2>&1 \
+    || log "AVISO: no se pudo reunir lo ya contado: el revisor busca solo con sus herramientas"
+  SESIONES=""
   for intento in 1 2; do
     agente "$SONNET" 1-repaso 40
     json_ok "ediciones/$FECHA.json" && break
     log "la edición repasada no está o no es JSON válido (intento $intento)"
   done
   json_ok "ediciones/$FECHA.json" || { log "ERROR: el revisor no dejó la edición: sin repaso no se publica"; exit 1; }
+  if ! python3 scripts/antecedentes.py comprobar "$FECHA" $SESIONES >> "$REG" 2>&1; then
+    agente "$SONNET" 1-repaso-completar 20
+    json_ok "ediciones/$FECHA.json" || { log "ERROR: la vuelta del revisor dejó la edición rota"; exit 1; }
+    python3 scripts/antecedentes.py comprobar "$FECHA" $SESIONES >> "$REG" 2>&1 \
+      || log "AVISO: el revisor ha dejado sin hacer parte de su repaso aun después de una segunda vuelta (ediciones-borrador/$FECHA-falta.md)"
+  fi
 else
   cp "ediciones-borrador/$FECHA.json" "ediciones/$FECHA.json"   # sin número: no hay nada que repasar
 fi
