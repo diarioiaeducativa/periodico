@@ -60,6 +60,9 @@ despliegue, que son secretas y se crean de nuevo. En una máquina con Docker:
    `nas/Dockerfile`. En `compose.yml`, ajustar las rutas de fuera de la carpeta (el token de
    Claude, los datos del Bot de IA Educativa, el avisador y las claves de Internet Archive del
    boletín, ADR 0037) si no están en el mismo sitio.
+   El diario entra además en la red de Docker del Bot de IA Educativa (`bot-chatgpt-ia-edu_default`),
+   donde está el buscador de significados que usa el revisor (ADR 0103): arrancar antes el bot, o
+   quitar de `compose.yml` la red `bots` (el revisor seguirá, solo con palabras).
 3. Generar las dos claves (`ssh-keygen -t ed25519 -N "" -f home/.ssh/periodico` y lo mismo con
    `sitio`) y darlas de alta con permiso de escritura, como *deploy keys*, en
    `diarioiaeducativa/periodico` y `diarioiaeducativa/diarioiaeducativa.github.io`. Quitar las
