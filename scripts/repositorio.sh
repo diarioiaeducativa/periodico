@@ -8,7 +8,8 @@
 #
 # Un programa (scripts/repositorio.py) decide qué toca: cada día, hasta dos recursos de la cola; el
 # viernes, la semana entera para el número del sábado; un día flojo con la cola vacía, uno del fondo. Abre
-# cada recurso y guarda su captura. Después, tres agentes:
+# cada recurso y guarda su captura (y, tras el documentalista, la de la web que haya encontrado en lugar
+# de un enlace a GitHub). Después, tres agentes:
 #  16. documentalista (Sonnet) → repositorio-borrador/FECHA.json
 #  17. revisor (Sonnet, no ha escrito nada) → repositorio/FECHA.json
 #  18. traductor (Sonnet, uno por idioma) → repositorio-XX/FECHA.json (ADR 0026)
@@ -88,6 +89,8 @@ if d.get("descartado"):
 ' "repositorio-borrador/$FECHA.json" "repositorio/$FECHA.json"
   exit 2
 fi
+# Si el documentalista ha cambiado el enlace de GitHub por la web del recurso, el programa la captura
+python3 scripts/repositorio.py --recapturar "$FECHA" >> "$REG" 2>&1 || log "AVISO: no se pudo capturar la web nueva del repositorio"
 for intento in 1 2; do
   agente "$SONNET" 17-repositorio-repaso 40
   json_ok "repositorio/$FECHA.json" && break

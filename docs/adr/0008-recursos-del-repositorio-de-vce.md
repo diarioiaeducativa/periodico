@@ -82,7 +82,9 @@ hizo así: las secciones del diario van por temas.
   sigue sin abrir sale de la cola como descartado. El documentalista mira la captura y abre la
   web; el revisor vuelve a abrirla y quita lo que no se ve en el recurso. En el artículo, la
   captura se amplía al pulsarla, sobre la propia página y con la X arriba a la derecha. Las
-  capturas que el revisor no usa se borran.
+  capturas que el revisor no usa se borran. Si la ficha enlaza un repositorio de código y el documentalista
+  encuentra la web del recurso, el programa captura esa web antes del repaso
+  (`repositorio.py --recapturar`) y el revisor escribe su `captura_alt`.
 - **El mensaje que lo compartió.** La entrada lleva también los mensajes de los grupos que
   enlazan el recurso, en el texto o en la vista previa (como mucho dos, los más antiguos): casi
   siempre, la presentación de su autor. El documentalista lo usa como fuente, citado en `fuentes`,
@@ -173,3 +175,7 @@ Lo que salió en las pruebas y se corrigió:
   enlace iba en la vista previa, que `preparar.py` no copiaba. Ahora la copia (línea
   `[enlace: …]`), la entrada del documentalista trae el mensaje y los encargos piden mirar
   idiomas y versiones antes de decir que algo está en una lengua o es solo para algo.
+- Forxa (28-11-2026) y Reloj EDUmind (12-11-2026) salieron sin imagen: la ficha enlazaba GitHub, la
+  captura era de GitHub y el documentalista la dejó vacía, como pedía el encargo, tras encontrar la web; nadie
+  capturaba esa web. Ahora la captura el programa después del documentalista. A los dos artículos se les
+  puso la captura de su web a mano el 29-11-2026.

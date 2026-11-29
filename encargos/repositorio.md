@@ -86,7 +86,8 @@ de `publicado.txt`.
   cifras.
 - El enlace es siempre el de la web que usará el lector. Si la ficha lleva a un repositorio
   de código (GitHub), busca si tiene web pública; si no la tiene, se dice que se descarga
-  desde su repositorio, y `captura` queda vacío.
+  desde su repositorio, y `captura` queda vacío. Si das una web pública, deja también `captura`
+  vacío: el programa captura esa web después y el revisor la describe.
 - Si el recurso se apoya en un servicio ajeno (un modelo de IA, una API), dilo, con lo que
   exige (cuenta, clave, pago).
 - En `comprobado`, qué abriste y qué viste.

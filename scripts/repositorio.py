@@ -425,5 +425,33 @@ def main():
     print(f"repositorio: {len(abren)} recurso(s) para el {fecha}, modo {modo} ({', '.join(r['id'] for r in abren)})")
 
 
+def recapturar(fecha):
+    """Cuando el enlace de la ficha es un repositorio de código, el documentalista busca la web que usará el
+    lector y deja `captura` vacío. Aquí se captura esa web, para que el artículo no se quede sin imagen
+    (Forxa, 28-11-2026); `captura_alt` lo escribe después el revisor, que la mira."""
+    bor = RAIZ / "repositorio-borrador" / f"{fecha}.json"
+    ent = RAIZ / "repositorio-entrada" / f"{fecha}.json"
+    if not bor.exists() or not ent.exists():
+        return
+    d = json.loads(bor.read_text())
+    antes = {r["id"]: r["url"] for r in json.loads(ent.read_text()).get("recursos", [])}
+    nuevos = [r for p in d.get("piezas", []) for r in p.get("recursos", [])
+              if not r.get("captura") and r.get("id") in antes and r.get("url") and norm(r["url"]) != norm(antes[r["id"]])
+              and not re.match(r"https?://(www\.)?(github|gitlab)\.com/", r["url"], re.I)]
+    if not nuevos:
+        return
+    hechos = capturar([{"id": r["id"], "url": r["url"]} for r in nuevos], fecha)
+    for r, h in zip(nuevos, hechos):
+        if h.get("abre") and h.get("captura"):
+            r["captura"], r["captura_alt"] = h["captura"], ""
+            print(f"repositorio: captura de la web que da el artículo, {r['url']} ({h['captura']})")
+        else:
+            print(f"repositorio: la web que da el artículo no se pudo capturar, {r['url']} ({h.get('error') or h.get('estado_http')})")
+    bor.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["--recapturar"]:
+        recapturar(sys.argv[2])
+    else:
+        main()
