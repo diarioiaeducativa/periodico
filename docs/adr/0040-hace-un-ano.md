@@ -24,12 +24,19 @@ mediana fue de 38 mensajes diarios entre los tres grupos; solo 2 días no tuvier
   **Sin repetir** tema ni producto de los últimos 30 días: la entrada lleva lo ya contado, porque en días
   seguidos se suele hablar de lo mismo (en la prueba, dos piezas seguidas salieron sobre Veo y Gemini Omni).
   Si el día justo no da para nada, el anterior o el siguiente, diciendo la fecha real; si tampoco, el número
-  sale sin la pieza: mejor nada que una nostalgia forzada.
+  sale sin la pieza: mejor nada que una nostalgia forzada. **Desde el 29-11-2026, el cambio de día se
+  justifica**: el redactor escribe en `otro_dia` qué había el día justo y por qué no valía, el verificador lo
+  contrasta con los mensajes de ese día y, si había algo que valiera, la pieza no sale; el programa no da por
+  buena una de otro día sin ese campo, y las escritas por adelantado sin él se escriben de nuevo. Ese día
+  había salido una del 30-11-2025 en el número del 29-11-2026; el motivo (el 29 solo se hablaba de Nano Banana
+  Pro, ya contado el 21-11) era bueno, pero solo estaba en el registro. Juanjo: «está bien que use con un
+  intervalo de un dia mas o menos si el dia que toca no hay realmente nada, lo que no debe hacer es coger un
+  dia que no es el que toca sin necesidad».
 - **Lo de hoy, comprobado**: el redactor (Opus) comprueba en internet cómo está hoy cada cosa que afirma, y
   el verificador (Sonnet, que no ha escrito nada) lo contrasta con los mensajes de entonces y con las fuentes;
   lo que no confirma se quita. Después, la traducción a los otros cuatro idiomas.
 - **Medida**: de 150 a 250 palabras con la entradilla. Un programa (`scripts/hace_un_ano.py comprobar`)
-  revisa la medida, los campos y que la fecha original sea de hace un año (±1 día).
+  revisa la medida, los campos y que la fecha original sea de hace un año (±1 día, con `otro_dia` si no es el justo).
 - **Sin entrada en el menú**: la sección tiene su página (`hace-un-ano.html`), pero el menú lleva las
   secciones de noticias y en los portátiles solo le quedaban unos 170 px libres. Se llega desde la pieza de
   cada número y desde el pie, junto a la hemeroteca y la semana, con lo que mira atrás. Si se lee mucho, se

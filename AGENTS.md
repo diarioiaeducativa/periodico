@@ -204,7 +204,7 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   `multimedia/AAAA-WW.json` (formato en su `LEEME.md`) y `reloj.sh` vuelve a publicar solo la web con
   `scripts/publicar-web.sh`, con el número del día ya publicado.
 - **Hace un año** (ADR 0040): `scripts/hace-un-ano.sh FECHA`, cada noche: los mensajes del mismo día
-  del año anterior al de publicación (±1 día), una pieza en `hace-un-ano/` de 150 a 250 palabras, sin
+  del año anterior al de publicación (±1 día solo si el justo no da para nada, con el motivo en `otro_dia`, que contrasta el verificador), una pieza en `hace-un-ano/` de 150 a 250 palabras, sin
   repetir tema del último mes, con un díptico «Entonces / Ahora»; en la portada, un recuadro a todo el
   ancho con lo de hoy; sección sin entrada en el menú (`SECCIONES_FUERA`), con enlace en el pie.
 - **La columna de opinión** (ADR 0092): los miércoles, `scripts/columna.sh FECHA` (la noche del martes, o con

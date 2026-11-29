@@ -2,7 +2,7 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 
 ## Entrada
 
-`hace-un-ano-entrada/{FECHA}.md`: los mensajes de los tres grupos del día que toca (hace un año justo desde el {PUBLICA}) y, aparte, los del día anterior y el siguiente. Usa el día justo; los otros dos, solo si el día justo no tiene nada que valga la pena.
+`hace-un-ano-entrada/{FECHA}.md`: los mensajes de los tres grupos del día que toca (hace un año justo desde el {PUBLICA}) y, aparte, los del día anterior y el siguiente. Usa el día justo; los otros dos, solo si el día justo no tiene nada que valga la pena. Si usas uno de ellos, explica en `otro_dia` qué había el día justo y por qué no valía (tema ya contado, solo saludos o avisos, nada con contraste): el verificador lo contrastará con los mensajes de ese día, y si allí había algo que valiera, la pieza no sale.
 
 ## Qué se elige
 
@@ -33,6 +33,7 @@ Lo que digas de hoy hay que comprobarlo: abre con WebFetch las páginas oficiale
              "antetitulo": "…", "titular": "…", "entradilla": "…", "cuerpo": ["…", "…"],
              "fuentes": [{"titulo": "…", "url": "…"}],
              "mensaje": {"grupo": "…", "id": 12345},
+             "otro_dia": "solo si fecha_original no es el día justo: qué había ese día y por qué no valía",
              "comprobado": "qué has comprobado y dónde"}]}
 ```
 

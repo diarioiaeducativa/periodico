@@ -50,7 +50,7 @@ def textos(x):
             yield from textos(y)
     elif isinstance(x, dict):
         for k, y in x.items():
-            if k not in ("comprobado", "repaso", "motivo", "descartado"):
+            if k not in ("comprobado", "repaso", "motivo", "descartado", "otro_dia"):
                 yield from textos(y)
 
 

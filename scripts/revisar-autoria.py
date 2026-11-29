@@ -37,7 +37,7 @@ SECCIONES = ("ediciones", "reportajes", "biblioteca", "hace-un-ano", "repositori
 IDIOMAS = ("", "-ca", "-gl", "-eu", "-en")
 # Lo que no se publica: notas de los agentes, la descripción para el ilustrador, la nota de corrección
 INTERNOS = {"repaso", "comprobado", "correccion", "motivo", "ilustracion", "mensaje", "idea", "fuentes",
-            "relacionadas", "url", "id", "fecha", "personas", "instagram", "descartado"}
+            "relacionadas", "url", "id", "fecha", "personas", "instagram", "descartado", "otro_dia"}
 MAX_CUENTAS = 5
 CORRIENTE = 10   # veces que una palabra sale en minúscula en los grupos para tenerla por corriente
 # Alojamientos donde cada subdominio es de alguien: la clave es el subdominio entero

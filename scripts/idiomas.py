@@ -80,7 +80,7 @@ def textos(x):
     if isinstance(x, list):
         return [t for y in x for t in textos(y)]
     if isinstance(x, dict):
-        return [t for k, y in x.items() if k not in ("comprobado", "repaso", "motivo", "descartado", "ilustracion") for t in textos(y)]
+        return [t for k, y in x.items() if k not in ("comprobado", "repaso", "motivo", "descartado", "ilustracion", "otro_dia") for t in textos(y)]
     return []
 
 

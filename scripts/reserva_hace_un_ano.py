@@ -18,6 +18,8 @@ import pathlib
 import shutil
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SECCION = "hace-un-ano"
 RESERVA = RAIZ / "reserva" / SECCION
@@ -74,10 +76,26 @@ def guardar(fecha):
     return 0
 
 
+def del_dia_o_justificada(archivo, fecha):
+    """Si no es del día justo, tiene que decir en otro_dia por qué no valía (ADR 0040): las escritas antes del
+    29-11-2026 no lo decían, y esas se escriben de nuevo con la regla de ahora."""
+    from hace_un_ano import objetivo
+    try:
+        p = json.loads(archivo.read_text())["piezas"][0]
+        justo = p.get("fecha_original") == objetivo(fecha).isoformat()
+    except (OSError, ValueError, KeyError, IndexError):
+        return False
+    return justo or bool((p.get("otro_dia") or "").strip())
+
+
 def usar(fecha):
     """Lo pone en su sitio si el número no lo tiene. Devuelve «Hace un año FECHA» o None."""
     d = RESERVA / fecha
     if tiene(fecha) or not (d / f"{SECCION}.json").exists():
+        return None
+    if not del_dia_o_justificada(d / f"{SECCION}.json", fecha):
+        shutil.rmtree(d)
+        print(f"«Hace un año» por adelantado: el del {fecha} no es del día justo y no dice por qué; se escribe de nuevo")
         return None
     for c in carpetas():
         g = d / f"{c}.json"

@@ -111,6 +111,8 @@ def comprobar(fecha):
         lejos = abs((datetime.date.fromisoformat(p.get("fecha_original", "")) - objetivo(fecha)).days)
         if lejos > 1:
             malos.append("la fecha original no es de hace un año (±1 día)")
+        elif lejos == 1 and not (p.get("otro_dia") or "").strip():   # otro día, solo si el justo no valía
+            malos.append("no es del día justo y falta otro_dia: qué había ese día y por qué no valía")
     except ValueError:
         malos.append("la fecha original no es una fecha")
     return malos
