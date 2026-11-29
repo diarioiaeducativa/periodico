@@ -173,6 +173,22 @@ def consulta(grupos, todas):
     return (" AND " if todas else " OR ").join(exp)
 
 
+def claves_parecidas(db, vocab, n, texto):
+    """Las palabras del texto que más distinguen (las menos frecuentes en lo publicado), hasta 30, como raíces."""
+    df = {r: db.execute("SELECT count(*) FROM t WHERE t MATCH ?", (f'"{r}"',)).fetchone()[0]
+          for r in {_raiz(p) for p in palabras(texto) if p not in VACIAS and len(p) > 2} if r in vocab}
+    return sorted((r for r, c in df.items() if 0 < c < n * 0.3), key=lambda r: df[r])[:30]
+
+
+def orden_parecidas(db, vocab, n, texto):
+    """Los documentos (sus rowid) que comparten más de esas palabras, del más parecido al menos."""
+    clave = claves_parecidas(db, vocab, n, texto)
+    if not clave:
+        return []
+    q = consulta([[r] for r in clave], False)
+    return [r for r, _ in db.execute("SELECT rowid, bm25(t) FROM t WHERE t MATCH ? ORDER BY bm25(t)", (q,)).fetchall()]
+
+
 def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, antes_de=None):
     """La búsqueda entera, devuelta como texto: la usan la orden y la herramienta de los agentes. `antes_de`
     deja fuera lo que tiene esa fecha de clave o una posterior (scripts/antecedentes.py: el número que se prepara
@@ -181,11 +197,7 @@ def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, an
     db, vocab = indice(docs)
     avisos, out = [], []
     if parecidas:
-        # Las palabras del texto que más distinguen (las menos frecuentes en lo publicado), hasta 30
-        n = len(docs)
-        df = {r: db.execute("SELECT count(*) FROM t WHERE t MATCH ?", (f'"{r}"',)).fetchone()[0]
-              for r in {_raiz(p) for p in palabras(parecidas) if p not in VACIAS and len(p) > 2} if r in vocab}
-        clave = sorted((r for r, c in df.items() if 0 < c < n * 0.3), key=lambda r: df[r])[:30]
+        clave = claves_parecidas(db, vocab, len(docs), parecidas)
         grupos, todas = [[r] for r in clave], False
         if not grupos:
             return "El texto no tiene palabras que aparezcan en lo publicado: no se parece a nada.\n"

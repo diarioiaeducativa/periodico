@@ -41,6 +41,11 @@ services:
       - ../boletin-semanal/home/.config/internetarchive:/home/jjdeharo/.config/internetarchive:ro
       # El estado del dominical (X, Bluesky, LinkedIn), que publica el boletín: solo para leer, para el informe del día (ADR 0069).
       - ../boletin-semanal/home/.local/state/diario-dominical:/dominical:ro
+    # La red de los bots, para pedir vectores al servicio de significado que ya comparten (ADR 0103 y ADR 0012 del
+    # Bot de IA Educativa): scripts/antecedentes.py ordena con él lo ya publicado. Si no responde, solo palabras.
+    networks:
+      - default
+      - bots
 
   # La vista previa del número (ADR 0025): el sitio que monta generar.py, solo para la red de casa.
   # reloj.sh lo rehace a las 5:00 y avisa a Juanjo con el enlace. Solo lectura; sin agentes.
@@ -55,3 +60,8 @@ services:
     mem_limit: 64m
     volumes:
       - ./repo:/proyecto:ro
+
+networks:
+  bots:
+    name: bot-chatgpt-ia-edu_default
+    external: true
