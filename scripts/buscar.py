@@ -238,8 +238,9 @@ def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, an
                 return "El texto no tiene palabras que aparezcan en lo publicado: no se parece a nada.\n"
     out += [f"Aviso: {x}" for x in avisos]
     if por_significado:
-        out.append(f"Las {min(maximo, len(orden))} más parecidas, por palabras y por significado, entre "
-                   f"{len(validos)} piezas y breves publicados\n")
+        n = min(maximo, len(orden))
+        out.append(("La más parecida" if n == 1 else f"Las {n} más parecidas")
+                   + f", por palabras y por significado, entre {len(validos)} piezas y breves publicados\n")
     else:
         out.append(f"{len(orden)} resultados en {len(docs)} piezas y breves publicados"
                    + (f" (se enseñan {maximo})" if len(orden) > maximo else "") + "\n")

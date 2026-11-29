@@ -217,8 +217,8 @@ def buscar_mensajes(palabras_=(), alguna=False, parecidas=None, grupo=None, desd
                 return "El texto no tiene palabras que aparezcan en los mensajes: no se parece a nada.\n"
     out += [f"Aviso: {x}" for x in avisos]
     if por_significado:
-        out.append(f"Los {len(filas)} más parecidos, por palabras y por significado, entre {total} mensajes de "
-                   "los tres grupos\n")
+        out.append(("El más parecido" if len(filas) == 1 else f"Los {len(filas)} más parecidos")
+                   + f", por palabras y por significado, entre {total} mensajes de los tres grupos\n")
     else:
         out.append(f"{len(filas)} mensajes encontrados entre {total} de los tres grupos"
                    + (f" (se enseñan {maximo})" if len(filas) > maximo else "") + "\n")
