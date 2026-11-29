@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-11-28",
+ "elegida": {
+  "n": 1,
+  "pieza": "skills-planes-gratuitos",
+  "idea": "Algoritmok skill-ak azken berrikuntza gisa aurkezten ditu (zeregin bat beti berdin errepikatzeko idatzitako jarraibideak) eta Klarionek erakusten dio hori lehendik ere bazegoela: guardiako irakaslearen orria (Klarionek egiten du amaiera, Algoritmori zaio kolpea).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Irakasleen gelan, skill-ei buruz hizketan.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Skill-ak! Testu-fitxategi bat, zeregin bat beti berdin errepikatzen irakasten didana.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Ikus dezagun: idatzitako jarraibideak, beste batek zeregina nik bezala egin dezan.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Hori da! Azkena.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hemen «guardiako irakaslearen orria» esaten diogu.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

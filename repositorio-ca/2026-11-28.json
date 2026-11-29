@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-11-28",
+  "piezas": [
+    {
+      "id": "forxa",
+      "seccion": "vibecoding",
+      "repositorio": "dia",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Nou al repositori",
+      "titular": "Forxa permet dissenyar peces en mil·límetres reals i fabricar-les amb impressora 3D o talladora làser",
+      "entradilla": "Luis Vilela Acuña ha creat una aplicació web per dissenyar a l'aula des de 3r de primària i exportar el resultat com a STL o SVG, que segons el seu autor funciona sense comptes ni servidor.",
+      "cuerpo": [
+        "Forxa és una aplicació web, creada per Luis Vilela Acuña, que serveix per dissenyar peces en mil·límetres reals i fabricar-les després amb una impressora 3D o amb una talladora làser. La idea és dibuixar una sola vegada i triar al final amb quina màquina es fabrica.",
+        "A l'editor es poden dibuixar figures bàsiques, afegir text, prendre formes d'una biblioteca, fer traços a mà alçada i importar siluetes en SVG. Per a les peces que se sostenen dretes, segons el seu autor, inclou encaixos de pestanya i ranura o de peu creuat, i les ranures es calculen a partir del gruix del material del projecte. És un detall útil quan es treballa amb cartró, fusta o metacrilat, perquè les peces han d'encaixar de debò.",
+        "Per fabricar, l'aplicació exporta un arxiu STL per a la impressora 3D o un SVG en mil·límetres per al làser, on el vermell marca el tall i el negre el gravat. Abans d'exportar, segons la seva documentació, fa una revisió automàtica de la mida respecte a la màquina, de les parts massa fines i de les peces soltes. Les mesures per defecte de les màquines (220 × 220 × 250 mm per a impressora i 500 × 390 mm per a làser) es poden canviar a l'apartat «Màquines».",
+        "Per a l'aula, el seu autor la planteja des de 3r de primària, amb reptes guiats que es comproven sols, de manera que l'alumnat pot avançar sense que el docent hagi de revisar cada pas. A la fitxa del repositori figuren primària, secundària, batxillerat i formació professional, amb àrees de ciència i tecnologia, pensament logicomatemàtic i arts i humanitats. Podria servir, per exemple, en un taller de tecnologia o en un projecte de fabricació digital que combini disseny i matemàtiques.",
+        "Segons el seu autor, funciona al navegador sense servidor d'aplicació, sense comptes, sense analítica i sense peticions a tercers: el càlcul passa al mateix dispositiu, i les fonts i les llibreries van incloses. La interfície està en castellà i en gallec. S'obre des de [forxa.edumind.es](https://forxa.edumind.es). Les funcions descrites són les que declaren la seva fitxa i la seva documentació a [GitHub](https://github.com/edumind-es/forxa), on el codi té llicència AGPL v3 o EUPL 1.2, a elecció de la persona que l'usi."
+      ],
+      "recursos": [
+        {
+          "id": "forxa",
+          "titulo": "Forxa",
+          "autoria": "Luis Vilela Acuña",
+          "url": "https://forxa.edumind.es",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://github.com/edumind-es/forxa",
+          "licencia": "AGPL v3",
+          "captura": "2026-11-28-forxa.jpg",
+          "captura_alt": "Editor de Forxa amb una quadrícula en mil·límetres, una barra de figures a l'esquerra (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), les pestanyes Impresora 3D i Cortadora láser a dalt i el plafó «Así quedará» amb una vista en 3D a la dreta.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Forxa, l'aplicació (en castellà)",
+          "url": "https://forxa.edumind.es"
+        },
+        {
+          "titulo": "Forxa a GitHub (documentació i codi) (en anglès)",
+          "url": "https://github.com/edumind-es/forxa"
+        },
+        {
+          "titulo": "Presentació a Vibe Coding Educativo (en castellà)",
+          "url": "https://t.me/vceduca/7674/15436"
+        }
+      ],
+      "comprobado": "Se abrió el README de GitHub (funciones, idiomas castellano y gallego, licencia AGPL-3.0-or-later o EUPL-1.2, autoría de Luis Vilela Acuña) y coincide con la ficha y el mensaje del autor. forxa.edumind.es, con WebFetch, solo devolvió el título «Forxa» (necesita JavaScript); la captura de la entrada es de GitHub y no se usa. Las funciones se atribuyen a su autor y su documentación; no se verificó el funcionamiento en un navegador. No hay enlaces a lo ya publicado."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitada la frase sobre la comprobación del diario (cómo trabaja el diario) y reformulado el origen de las funciones: ficha y documentación.",
+    "«a elección de quien lo use» cambiado por «a elección de la persona que lo use» (norma del «quien»).",
+    "Entradilla: «sin cuentas ni servidor» atribuido a su autor, porque la web no pudo verse.",
+    "Título, autoría (Luis Vilela Acuña), licencia, ficha, idiomas (castellano y gallego) y captura vacía comprobados con la entrada y el README: correctos."
+  ]
+}

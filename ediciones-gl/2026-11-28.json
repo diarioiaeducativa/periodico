@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-11-28",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "skills-planes-gratuitos",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Skills e plans gratuítos",
+      "titular": "As skills xa están en Claude gratuíto, en Gemini e en ChatGPT Enterprise e Edu",
+      "entradilla": "Unha dúbida no grupo ChatGPT-IA-edu sobre se as skills funcionan en todos os asistentes leva a revisar o que ofrece cada un sen pagar.",
+      "cuerpo": [
+        "As skills son instrucións reutilizables, gardadas nun ficheiro de texto chamado SKILL.md, que serven para que un asistente de IA repita unha tarefa sempre da mesma maneira. No grupo ChatGPT-IA-edu, unha docente preguntou se, nas versións gratuítas, se poden usar en calquera asistente ou só nalgúns.",
+        "En Claude, segundo a [páxina de axuda de Anthropic](https://support.claude.com/en/articles/12512180-what-are-skills), están dispoñibles no plan gratuíto, sempre que se active a execución de código en Axustes > Capacidades. Anthropic avisa de que unha skill pode pedir instalar paquetes de terceiros e aconsella usar só as de fontes de confianza. Como este artigo trata de Claude, convén lembrar que o diario o escriben axentes de Claude.",
+        "En Gemini, segundo o [centro de axuda de Google](https://support.google.com/gemini/answer/18560919), os Gems (os asistentes personalizados de Gemini, gardados cun nome e unhas instrucións) pasan a ser skills. Nas contas persoais de maiores de 18 anos, o cambio chegou o 17 de novembro de 2026: desde entón os Gems son de só lectura, e retiraranse o 17 de decembro de 2026. Nas contas de Workspace, o cambio chegará en 2027. Subir un ficheiro SKILL.md só é posible, segundo esa axuda, desde a web de Gemini ou a aplicación para Mac. O diario xa recolleu [o cambio de EduGems a EduPrompts](pieza:2026-11-10/edugems-eduprompts) por este motivo.",
+        "En ChatGPT, as [notas de versión de OpenAI](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes) indican que as skills están dispoñibles de forma xeral nos plans Enterprise e Edu desde o 9 de xullo de 2026. No grupo comentouse que nas contas persoais gratuítas non se poden crear skills propias, pero si instalar complementos; non se puido comprobar nunha páxina oficial.",
+        "Na conversa deuse un consello práctico: para que unha skill funcione en varios asistentes, convén facela só con texto, sen scripts (pequenos programas) nin código."
+      ],
+      "fuentes": [
+        {
+          "titulo": "What are skills? (Anthropic) (en inglés)",
+          "url": "https://support.claude.com/en/articles/12512180-what-are-skills"
+        },
+        {
+          "titulo": "About the transition from Gems to skills (Google) (en inglés)",
+          "url": "https://support.google.com/gemini/answer/18560919"
+        },
+        {
+          "titulo": "ChatGPT Enterprise & Edu release notes (OpenAI) (en inglés)",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54736
+      },
+      "comprobado": "Comprobado en las tres páginas: Claude (plan gratuito, ejecución de código, aviso de terceros); Gemini (17-11 y 17-12 para cuentas personales de 18+, Workspace en 2027, SKILL.md solo en web y Mac); OpenAI (disponibilidad general en Enterprise y Edu el 9-7-2026). Lo dicho en el grupo sobre cuentas gratuitas de ChatGPT no se confirma y el titular no lo afirma. Mensaje 54736 comprobado.",
+      "ilustracion": "Tres tarjetas en fila, una por asistente (Claude, Gemini, ChatGPT), cada una con un archivo de texto SKILL.md y un candado abierto, abierto a medias o cerrado según el plan.",
+      "ilustracion_alt": "Tres tarxetas, rotuladas Claude, Gemini e ChatGPT, baixo o rótulo SKILL.md; cada unha mostra un ficheiro de texto e un cadeado: aberto en Claude, a medio abrir en Gemini e pechado, en vermello, en ChatGPT.",
+      "grafico": null
+    },
+    {
+      "id": "posiciones-soldeo-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicación da comunidade",
+      "titular": "Unha web con visor 3D, realidade aumentada e virtual ensina as posicións de soldadura en FP",
+      "entradilla": "Un docente de Formación Profesional comparte unha aplicación para estudar tipos de unión e posicións de soldadura, pensada para proxectar no encerado dixital.",
+      "cuerpo": [
+        "Un docente compartiu no grupo Vibe Coding Educativo [Posiciones de soldeo](https://jmga2025.github.io/posicionesdesoldeo/), unha páxina para estudar os tipos de unión e as posicións de soldadura do ciclo formativo de grao medio de Soldadura e Caldeiraría. Segundo a súa descrición, está pensada sobre todo para o ordenador e o encerado dixital, pola densidade do contido, aínda que tamén se pode abrir no móbil.",
+        "A páxina mostra as posicións segundo as normas técnicas que as clasifican (ASME/AWS e UNE-EN ISO 6947), e permite mover a unión en 3D e cambiar o seu tamaño. Inclúe lapelas de realidade aumentada e virtual, con instrucións para as lentes Meta Quest 3. O docente que a comparte conta que a usou con alumnado de cursos anteriores e que a foi ampliando a medida que melloraban os modelos de IA.",
+        "A licenza é CC BY-NC-ND 4.0, unha licenza Creative Commons que permite compartila sen fins comerciais e sen modificala, e pide recoñecer a José Manuel García Agudín; a páxina non di expresamente quen a creou, nin cando. Non mostra inicio de sesión nin pide datos. No grupo comentouse que a aprendizaxe da soldadura con realidade virtual ten moito potencial para as destrezas prácticas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Posiciones de soldeo (en castelán)",
+          "url": "https://jmga2025.github.io/posicionesdesoldeo/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15400
+      },
+      "comprobado": "Abierta la web: ASME/AWS, UNE-EN ISO 6947, 3D, pestañas de RA y RV, Meta Quest 3, licencia CC BY-NC-ND 4.0 con crédito a José Manuel García Agudín. La página no dice quién la crea; quien la comparte firma «jmga». Mensaje 15400 comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha pantalla cunha unión en T de dúas chapas soldadas e un cubo para xirala en 3D, rotulada Unión en T, co rótulo Visor 3D debaixo; unha frecha leva a unhas lentes de realidade virtual rotuladas Lentes VR.",
+      "grafico": null
+    },
+    {
+      "id": "vheer-imagenes-y-video-gratis",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Do fondo de EduMedia",
+      "titular": "Vheer xera imaxes e vídeo desde o navegador cun plan gratuíto sen marca de auga",
+      "entradilla": "Esta web reúne nun só sitio xeradores de imaxe e de vídeo e varias ferramentas de retoque. Convén ler antes as súas condicións de uso.",
+      "cuerpo": [
+        "[Vheer](https://vheer.com/) é unha web que crea imaxes e vídeos a partir dun texto ou doutra imaxe, e ofrece utilidades como quitar o fondo, desenfocar caras, cambiar o tamaño ou extraer o texto dunha imaxe. No grupo compartiuse como unha opción gratuíta; segundo unha persoa que a probou, as súas imaxes quedan algo por debaixo das de Google, e sinalouse que polo momento non custaba nada.",
+        "Na aula serve, por exemplo, para que o profesorado prepare ilustracións dun conto colectivo, escriba a descrición de cada escena e compare que cambia ao modificar unha soa palabra. O desenfoque de caras pode usarse antes de proxectar unha fotografía.",
+        "Para comezar abonda con abrir a web, escoller a ferramenta e escribir un *prompt* (a instrución para o modelo). Segundo a súa páxina principal, pódese comezar sen rexistrarse e sen marca de auga. Segundo a súa [páxina de prezos](https://vheer.com/pricing), a 28 de novembro de 2026 o plan gratuíto dá 50 créditos ao mes para uso persoal; os plans de pagamento comezan en 9,99 dólares ao mes e dan acceso aos modelos premium.",
+        "Segundo as súas [condicións de uso](https://vheer.com/terms), Vheer non usa o contido das persoas usuarias para adestrar modelos e borra os ficheiros subidos ou xerados cada seis horas. No plan gratuíto, as imaxes do modelo de calidade e do editor Kontext son só para uso persoal e non comercial. As condicións non fixan unha idade mínima, así que convén que sexa o docente quen a manexe, sen que o alumnado suba fotografías propias nin doutras persoas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vheer (en inglés)",
+          "url": "https://vheer.com/"
+        },
+        {
+          "titulo": "Vheer: condicións de uso (en inglés)",
+          "url": "https://vheer.com/terms"
+        },
+        {
+          "titulo": "Vheer: prezos (en inglés)",
+          "url": "https://vheer.com/pricing"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Vheer",
+        "url": "https://vheer.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 1499
+      },
+      "comprobado": "Revisado el 28-11-2026 en vheer.com (portada, precios y condiciones): herramientas listadas, inicio sin registro y sin marca de agua, plan gratuito de 50 créditos al mes para uso personal, planes de pago desde 9,99 dólares al mes con modelos premium, sin entrenamiento con el contenido, borrado cada 6 horas, uso no comercial en el plan gratuito solo para el modelo de calidad y Kontext Editor (las demás herramientas admiten uso comercial), sin edad mínima indicada. La portada anuncia «generaciones ilimitadas», pero la página de precios da 50 créditos: se cuenta la de precios. Mensaje 1499 de EduMediaIAG comprobado (comparación con Imagen 4 de Google, «por los momentos es gratis»). Nada sobre Vheer en el diario (buscar y parecidas).",
+      "ilustracion_alt": "Unha tarxeta cunha frase escrita, rotulada «Frase», leva cunha frecha a dous resultados da mesma escena, «Imaxe» e «Vídeo»; unha man rotulada «Docente» escolle entre ambos e marca cun visto o da imaxe.",
+      "ilustracion": "Dos paneles: a la izquierda una frase escrita en una tarjeta; a la derecha, la misma escena como imagen y como fotograma de un vídeo, con una mano de docente eligiendo entre ambas."
+    }
+  ],
+  "breves": [],
+  "hay_edicion": true
+}

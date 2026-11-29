@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-11-28",
+ "elegida": {
+  "n": 1,
+  "pieza": "skills-planes-gratuitos",
+  "idea": "Algorisme presenta les skills com l'última novetat (instruccions escrites per repetir una tasca sempre igual) i Guix li ensenya que allò ja existia: el full per al professor de guàrdia (remata Guix, el xasco és d'Algorisme).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la sala de professorat, parlant de les skills.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Les skills! Un fitxer de text que m'ensenya a repetir una tasca sempre igual.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "A veure: instruccions escrites perquè un altre faci la tasca com jo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Això! L'última novetat.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Aquí en diem «el full per al professor de guàrdia».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

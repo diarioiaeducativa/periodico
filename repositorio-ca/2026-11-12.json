@@ -24,15 +24,24 @@
           "url": "https://reloj.edumind.es",
           "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://github.com/edumind-es/reloj.git",
           "licencia": "AGPL v3",
-          "captura": "",
-          "captura_alt": "",
+          "captura": "2026-11-12-reloj-edumind.jpg",
+          "captura_alt": "Portada de Reloj EDUmind amb el títol «Tiempos claros para aprender», botons per triar l'etapa (Infantil, Primaria, ESO, Bachillerato, FP) i tres targetes: Aula, Grupos i Autogestión.",
           "texto": []
         }
       ],
       "fuentes": [
-        {"titulo": "Reloj EDUmind (en castellà)", "url": "https://reloj.edumind.es"},
-        {"titulo": "Codi de Reloj EDUmind a GitHub (en castellà)", "url": "https://github.com/edumind-es/reloj"},
-        {"titulo": "Presentació a Vibe Coding Educativo (en castellà)", "url": "https://t.me/vceduca/7674/14863"}
+        {
+          "titulo": "Reloj EDUmind (en castellà)",
+          "url": "https://reloj.edumind.es"
+        },
+        {
+          "titulo": "Codi de Reloj EDUmind a GitHub (en castellà)",
+          "url": "https://github.com/edumind-es/reloj"
+        },
+        {
+          "titulo": "Presentació a Vibe Coding Educativo (en castellà)",
+          "url": "https://t.me/vceduca/7674/14863"
+        }
       ],
       "comprobado": "La captura de la entrada muestra la página de GitHub del repositorio (no se usa como captura); su README, visto en un navegador real, da la web reloj.edumind.es y describe modos, estilos, idiomas, licencia doble y funcionamiento local. WebFetch de reloj.edumind.es solo devolvió una cabecera de navegación (aplicación con JavaScript), así que no se pudo ver la aplicación funcionando; lo que se cuenta va atribuido a la ficha, al README y al mensaje del autor. Claves de pieza: las tres existen en publicado.txt y tratan de EDUmind. El titular ya no afirma «sin conexión ni cuentas»."
     },
@@ -65,9 +74,18 @@
         }
       ],
       "fuentes": [
-        {"titulo": "Prelación — Admisión Conservatorios CV (en castellà)", "url": "https://jlmirallesb.github.io/prelacion/"},
-        {"titulo": "Ordre 8/2026 (versió consultable, Legis CPMDEM) (en castellà)", "url": "https://jlmirallesb.github.io/legis_cpmdem/es/ley/orden-8-2026/"},
-        {"titulo": "Codi font de Prelación (en anglès)", "url": "https://github.com/JLMirallesB/prelacion"}
+        {
+          "titulo": "Prelación — Admisión Conservatorios CV (en castellà)",
+          "url": "https://jlmirallesb.github.io/prelacion/"
+        },
+        {
+          "titulo": "Ordre 8/2026 (versió consultable, Legis CPMDEM) (en castellà)",
+          "url": "https://jlmirallesb.github.io/legis_cpmdem/es/ley/orden-8-2026/"
+        },
+        {
+          "titulo": "Codi font de Prelación (en anglès)",
+          "url": "https://github.com/JLMirallesB/prelacion"
+        }
       ],
       "comprobado": "Captura vista con Read: cabecera, selector «Valencià», modo oscuro, pestañas y cuatro bloques desplegables, aviso de herramienta orientativa, autoría y licencias. Texto visible y WebFetch confirman los enlaces a la orden y los cuatro Excel, sin cuenta. No se abrieron las pestañas (Guía, Edad, Reorientación), por lo que su funcionamiento y el público al que se dirige se atribuyen a la ficha. La entrada no trae mensaje de presentación. Clave pieza:2026-11-10/tribunator en publicado.txt, mismo autor y tema afín."
     }

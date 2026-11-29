@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-11-28",
+ "elegida": {
+  "n": 1,
+  "pieza": "skills-planes-gratuitos",
+  "idea": "Algoritmo presenta as skills como o último (instrucións escritas para repetir unha tarefa sempre igual) e Xiz ensínalle que iso xa existía: a folla para o profesor de garda (remata Xiz, o chasco é de Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na sala do profesorado, falando das skills.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "As skills! Un ficheiro de texto que me ensina a repetir unha tarefa sempre igual.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "A ver: instrucións escritas para que outro faga a tarefa como eu.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Iso! O último.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Aquí chamámoslle «a folla para o profesor de garda».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

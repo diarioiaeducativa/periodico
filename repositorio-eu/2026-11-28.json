@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-11-28",
+  "piezas": [
+    {
+      "id": "forxa",
+      "seccion": "vibecoding",
+      "repositorio": "dia",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Berria biltegian",
+      "titular": "Forxak milimetro errealetan piezak diseinatzeko eta 3D inprimagailuz edo laser-ebakitzailez fabrikatzeko aukera ematen du",
+      "entradilla": "Luis Vilela Acuñak web-aplikazio bat sortu du gelan Lehen Hezkuntzako 3. mailatik diseinatzeko eta emaitza STL edo SVG formatuan esportatzeko; egilearen arabera, konturik eta zerbitzaririk gabe dabil.",
+      "cuerpo": [
+        "Forxa Luis Vilela Acuñak sortutako web-aplikazio bat da, piezak milimetro errealetan diseinatzeko eta gero 3D inprimagailu batekin edo laser-ebakitzaile batekin fabrikatzeko balio duena. Ideia da behin bakarrik marraztea eta, amaieran, zein makinarekin fabrikatu aukeratzea.",
+        "Editorean oinarrizko irudiak marraz daitezke, testua gehitu, liburutegi bateko formak hartu, eskuz trazuak egin eta SVG siluetak inportatu. Zutik egoten diren piezetarako, egilearen arabera, mihi-eta-zirrikitu edo zutik gurutzatuko juntura-sistemak ditu, eta zirrikituak proiektuko materialaren lodieratik kalkulatzen dira. Xehetasun baliagarria da kartoiarekin, egurrarekin edo metakrilatoarekin lan egitean, piezek benetan txertatu behar dutelako.",
+        "Fabrikatzeko, aplikazioak STL fitxategi bat esportatzen du 3D inprimagailurako, edo milimetrotan emandako SVG bat laserrerako; gorriak ebakitzea adierazten du eta beltzak grabatzea. Esportatu aurretik, dokumentazioaren arabera, berrikuspen automatikoa egiten du: tamaina makinarekin alderatzen du, eta zati lausoegiak eta pieza solteak bilatzen ditu. Makinen balio lehenetsiak (220 × 220 × 250 mm inprimagailuarentzat eta 500 × 390 mm laserrarentzat) «Makinak» atalean alda daitezke.",
+        "Gelarako, egileak Lehen Hezkuntzako 3. mailatik proposatzen du, bere kabuz egiaztatzen diren erronka gidatuekin, ikasleek aurrera egin ahal izan dezaten irakasleak urrats bakoitza berrikusi behar izan gabe. Biltegiko fitxan Lehen Hezkuntza, Bigarren Hezkuntza, Batxilergoa eta Lanbide Heziketa agertzen dira, zientzia eta teknologia, pentsamendu logiko-matematikoa eta arte eta giza zientzien arloekin. Baliagarria izan liteke, adibidez, teknologia-tailer batean edo diseinua eta matematika uztartzen dituen fabrikazio digitaleko proiektu batean.",
+        "Egilearen arabera, nabigatzailean dabil, aplikazio-zerbitzaririk gabe, konturik gabe, analitikarik gabe eta hirugarrenei eskaerarik egin gabe: kalkulua gailuan bertan egiten da, eta letra-tipoak eta liburutegiak barnean datoz. Interfazea gaztelaniaz eta galegoz dago. [forxa.edumind.es](https://forxa.edumind.es) helbidean irekitzen da. Deskribatutako funtzioak haren fitxak eta [GitHub](https://github.com/edumind-es/forxa)-eko dokumentazioak adierazten dituztenak dira; han, kodeak AGPL v3 edo EUPL 1.2 lizentzia du, erabiltzen duenak aukeratuta."
+      ],
+      "recursos": [
+        {
+          "id": "forxa",
+          "titulo": "Forxa",
+          "autoria": "Luis Vilela Acuña",
+          "url": "https://forxa.edumind.es",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://github.com/edumind-es/forxa",
+          "licencia": "AGPL v3",
+          "captura": "2026-11-28-forxa.jpg",
+          "captura_alt": "Forxaren editorea, milimetrotan zatitutako sareta batekin, ezkerrean irudien barra bat (Rectángulo, Círculo, Polígono, Estrella, Corazón, Texto, Más formas, Dibujar, Traer dibujo), goian Impresora 3D eta Cortadora láser fitxak eta eskuinean «Así quedará» panela, 3D ikuspegi batekin.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {
+          "titulo": "Forxa, aplikazioa (gaztelaniaz)",
+          "url": "https://forxa.edumind.es"
+        },
+        {
+          "titulo": "Forxa GitHub-en (dokumentazioa eta kodea) (gaztelaniaz)",
+          "url": "https://github.com/edumind-es/forxa"
+        },
+        {
+          "titulo": "Aurkezpena Vibe Coding Educativon (gaztelaniaz)",
+          "url": "https://t.me/vceduca/7674/15436"
+        }
+      ],
+      "comprobado": "Se abrió el README de GitHub (funciones, idiomas castellano y gallego, licencia AGPL-3.0-or-later o EUPL-1.2, autoría de Luis Vilela Acuña) y coincide con la ficha y el mensaje del autor. forxa.edumind.es, con WebFetch, solo devolvió el título «Forxa» (necesita JavaScript); la captura de la entrada es de GitHub y no se usa. Las funciones se atribuyen a su autor y su documentación; no se verificó el funcionamiento en un navegador. No hay enlaces a lo ya publicado."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitada la frase sobre la comprobación del diario (cómo trabaja el diario) y reformulado el origen de las funciones: ficha y documentación.",
+    "«a elección de quien lo use» cambiado por «a elección de la persona que lo use» (norma del «quien»).",
+    "Entradilla: «sin cuentas ni servidor» atribuido a su autor, porque la web no pudo verse.",
+    "Título, autoría (Luis Vilela Acuña), licencia, ficha, idiomas (castellano y gallego) y captura vacía comprobados con la entrada y el README: correctos."
+  ]
+}

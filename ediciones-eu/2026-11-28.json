@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-11-28",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "skills-planes-gratuitos",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Skill-ak eta doako planak",
+      "titular": "Skill-ak Claude doakoan, Geminin eta ChatGPT Enterprise eta Edu planetan daude jada",
+      "entradilla": "ChatGPT-IA-edu taldean, skill-ak laguntzaile guztietan funtzionatzen ote duten galdetu dute, eta horrek ordaindu gabe bakoitzak zer eskaintzen duen aztertzera eraman du.",
+      "cuerpo": [
+        "Skill-ak berrerabil daitezkeen jarraibideak dira, SKILL.md izeneko testu-fitxategi batean gordeak, eta AA laguntzaile batek zeregin bat beti modu berean errepika dezan balio dute. ChatGPT-IA-edu taldean, irakasle batek galdetu zuen doako bertsioetan edozein laguntzailetan erabil daitezkeen ala batzuetan soilik.",
+        "Clauden, [Anthropicen laguntza-orriaren](https://support.claude.com/en/articles/12512180-what-are-skills) arabera, plan doakoan daude eskuragarri, betiere Ezarpenak > Gaitasunak atalean kodearen exekuzioa aktibatzen bada. Anthropicek ohartarazten du skill batek hirugarrenen paketeak instalatzeko eskatu dezakeela, eta iturri fidagarrietakoak soilik erabiltzeko gomendatzen du. Artikulu hau Clauderi buruzkoa denez, gogoratu behar da egunkaria Claudeko agenteek idazten dutela.",
+        "Geminin, [Googleren laguntza-zentroaren](https://support.google.com/gemini/answer/18560919) arabera, Gem-ak (Geminiren laguntzaile pertsonalizatuak, izen eta jarraibide batzuekin gordeak) skill bihurtzen ari dira. 18 urtetik gorakoen kontu pertsonaletan, aldaketa 2026ko azaroaren 17an iritsi zen: ordutik Gem-ak irakurtzeko soilik dira, eta 2026ko abenduaren 17an kenduko dira. Workspace kontuetan, aldaketa 2027an iritsiko da. SKILL.md fitxategi bat igotzea, laguntza horren arabera, Geminiren webgunetik edo Mac-erako aplikaziotik soilik egin daiteke. Egunkariak [EduGems-etik EduPrompts-era izandako aldaketa](pieza:2026-11-10/edugems-eduprompts) jaso zuen jada arrazoi horregatik.",
+        "ChatGPTn, [OpenAIren bertsio-oharren](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes) arabera, skill-ak Enterprise eta Edu planetan erabilgarri daude orokorrean 2026ko uztailaren 9tik. Taldean komentatu zen doako kontu pertsonaletan ezin direla skill propioak sortu, baina osagarriak instalatu bai; ez da posible izan orrialde ofizial batean egiaztatzea.",
+        "Elkarrizketan aholku praktiko bat eman zen: skill batek hainbat laguntzailetan funtziona dezan, komeni da testuarekin soilik egitea, script-ik (programa txikirik) edo koderik gabe."
+      ],
+      "fuentes": [
+        {
+          "titulo": "What are skills? (Anthropic) (ingelesez)",
+          "url": "https://support.claude.com/en/articles/12512180-what-are-skills"
+        },
+        {
+          "titulo": "About the transition from Gems to skills (Google) (ingelesez)",
+          "url": "https://support.google.com/gemini/answer/18560919"
+        },
+        {
+          "titulo": "ChatGPT Enterprise & Edu release notes (OpenAI) (ingelesez)",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54736
+      },
+      "comprobado": "Comprobado en las tres páginas: Claude (plan gratuito, ejecución de código, aviso de terceros); Gemini (17-11 y 17-12 para cuentas personales de 18+, Workspace en 2027, SKILL.md solo en web y Mac); OpenAI (disponibilidad general en Enterprise y Edu el 9-7-2026). Lo dicho en el grupo sobre cuentas gratuitas de ChatGPT no se confirma y el titular no lo afirma. Mensaje 54736 comprobado.",
+      "ilustracion": "Tres tarjetas en fila, una por asistente (Claude, Gemini, ChatGPT), cada una con un archivo de texto SKILL.md y un candado abierto, abierto a medias o cerrado según el plan.",
+      "ilustracion_alt": "Hiru txartel, Claude, Gemini eta ChatGPT etiketadunak, SKILL.md etiketaren azpian; bakoitzak testu-fitxategi bat eta giltzarrapo bat erakusten ditu: irekia Claudeen, erdi irekia Geminin eta itxia, gorriz, ChatGPTn.",
+      "grafico": null
+    },
+    {
+      "id": "posiciones-soldeo-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen aplikazioa",
+      "titular": "3D ikuskatzailea, errealitate areagotua eta birtuala dituen webgune batek soldadura-posizioak irakasten ditu LHn",
+      "entradilla": "Lanbide Heziketako irakasle batek elkarbanatu du junta motak eta soldadura-posizioak aztertzeko aplikazio bat, arbel digitalean proiektatzeko pentsatua.",
+      "cuerpo": [
+        "Irakasle batek Vibe Coding Educativo taldean [Posiciones de soldeo](https://jmga2025.github.io/posicionesdesoldeo/) partekatu zuen, Soldadura eta Galdaragintza erdi-mailako heziketa-zikloko junta motak eta soldadura-posizioak aztertzeko orri bat. Haren azalpenaren arabera, batez ere ordenagailurako eta arbel digitalerako pentsatua dago, edukiaren dentsitateagatik, nahiz eta mugikorrean ere ireki daitekeen.",
+        "Orriak posizioak sailkatzen dituzten arau teknikoen arabera erakusten ditu (ASME/AWS eta UNE-EN ISO 6947), eta juntari 3Dn eragiteko eta haren tamaina aldatzeko aukera ematen du. Errealitate areagotuaren eta birtualaren fitxak ditu, Meta Quest 3 betaurrekoetarako jarraibideekin. Elkarbanatzen duen irakasleak kontatzen du aurreko ikasturteetako ikasleekin erabili duela, eta AA ereduak hobetu ahala zabaltzen joan dela.",
+        "Lizentzia CC BY-NC-ND 4.0 da, Creative Commons lizentzia bat, helburu komertzialik gabe eta aldatu gabe partekatzeko aukera ematen duena, eta José Manuel García Agudín aitortzea eskatzen duena; orriak ez du esplizituki esaten nork sortu zuen, ezta noiz ere. Ez du saio-hasierarik erakusten, ez daturik eskatzen. Taldean komentatu zen errealitate birtualarekin soldadura ikasteak potentzial handia duela trebetasun praktikoetarako."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Posiciones de soldeo (gaztelaniaz)",
+          "url": "https://jmga2025.github.io/posicionesdesoldeo/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15400
+      },
+      "comprobado": "Abierta la web: ASME/AWS, UNE-EN ISO 6947, 3D, pestañas de RA y RV, Meta Quest 3, licencia CC BY-NC-ND 4.0 con crédito a José Manuel García Agudín. La página no dice quién la crea; quien la comparte firma «jmga». Mensaje 15400 comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Pantaila batek bi xaflaz osatutako T-junta bat erakusten du, 3Dn biratzeko kubo batekin, T-junta etiketaduna, eta haren azpian 3D ikuskatzailea etiketa; gezi batek errealitate birtualeko betaurreko batzuetara garamatza, VR betaurrekoak etiketadunak.",
+      "grafico": null
+    },
+    {
+      "id": "vheer-imagenes-y-video-gratis",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "EduMediaren artxibotik",
+      "titular": "Vheer-ek irudiak eta bideoak sortzen ditu nabigatzailetik, ur-marka gabeko plan doako batekin",
+      "entradilla": "Webgune honek irudi- eta bideo-sorgailuak eta berriz ukitzeko hainbat tresna biltzen ditu leku bakar batean. Komeni da lehenago erabilera-baldintzak irakurtzea.",
+      "cuerpo": [
+        "[Vheer](https://vheer.com/) testu batetik edo beste irudi batetik abiatuta irudiak eta bideoak sortzen dituen webgunea da, eta baliabide osagarriak ere eskaintzen ditu: atzealdea kentzea, aurpegiak lausotzea, tamaina aldatzea edo irudi bateko testua ateratzea. Taldean aukera doako gisa partekatu zen; probatu zuen pertsona baten arabera, haren irudiak Googleren irudien azpitik gelditzen dira zertxobait, eta oraingoz ez zuela ezer balio adierazi zen.",
+        "Gelan, adibidez, irakasleek ipuin kolektibo baten ilustrazioak prestatzeko balio du: eszena bakoitzaren deskribapena idatzi eta hitz bakar bat aldatzean zer aldatzen den alderatu daiteke. Aurpegien lausotzea erabil daiteke argazki bat proiektatu aurretik.",
+        "Hasteko, nahikoa da webgunea irekitzea, tresna aukeratzea eta *prompt* bat (ereduari emandako jarraibidea) idaztea. Webgunearen orri nagusiaren arabera, izena eman gabe eta ur-markarik gabe has daiteke. Haren [prezioen orriaren](https://vheer.com/pricing) arabera, 2026ko azaroaren 28an plan doakoak 50 kreditu ematen ditu hilean erabilera pertsonalerako; ordainpeko planak 9,99 dolarretik hasten dira hilean, eta eredu premiumetarako sarbidea ematen dute.",
+        "Haren [erabilera-baldintzen](https://vheer.com/terms) arabera, Vheer-ek ez ditu erabiltzaileen edukiak ereduak entrenatzeko erabiltzen, eta igotako edo sortutako fitxategiak sei orduro ezabatzen ditu. Plan doakoan, kalitate handiko ereduaren eta Kontext editorearen irudiak erabilera pertsonal eta ez-komertzialerako soilik dira. Baldintzek ez dute gutxieneko adinik ezartzen; hortaz, komeni da irakaslea izatea tresna erabiltzen duena, ikasleek beren argazkirik edo beste inorenik igo gabe."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vheer (ingelesez)",
+          "url": "https://vheer.com/"
+        },
+        {
+          "titulo": "Vheer: erabilera-baldintzak (ingelesez)",
+          "url": "https://vheer.com/terms"
+        },
+        {
+          "titulo": "Vheer: prezioak (ingelesez)",
+          "url": "https://vheer.com/pricing"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Vheer",
+        "url": "https://vheer.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 1499
+      },
+      "comprobado": "Revisado el 28-11-2026 en vheer.com (portada, precios y condiciones): herramientas listadas, inicio sin registro y sin marca de agua, plan gratuito de 50 créditos al mes para uso personal, planes de pago desde 9,99 dólares al mes con modelos premium, sin entrenamiento con el contenido, borrado cada 6 horas, uso no comercial en el plan gratuito solo para el modelo de calidad y Kontext Editor (las demás herramientas admiten uso comercial), sin edad mínima indicada. La portada anuncia «generaciones ilimitadas», pero la página de precios da 50 créditos: se cuenta la de precios. Mensaje 1499 de EduMediaIAG comprobado (comparación con Imagen 4 de Google, «por los momentos es gratis»). Nada sobre Vheer en el diario (buscar y parecidas).",
+      "ilustracion_alt": "Esaldi bat idatzita daukan txartel batek, «Esaldia» etiketarekin, gezi batez eszena bereko bi emaitzetara garamatza, «Irudia» eta «Bideoa»; «Irakaslea» etiketadun esku batek bietatik bat hautatzen du eta irudiarena egiaztatzen du.",
+      "ilustracion": "Dos paneles: a la izquierda una frase escrita en una tarjeta; a la derecha, la misma escena como imagen y como fotograma de un vídeo, con una mano de docente eligiendo entre ambas."
+    }
+  ],
+  "breves": [],
+  "hay_edicion": true
+}

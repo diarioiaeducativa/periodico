@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-11-28",
+ "elegida": {
+  "n": 1,
+  "pieza": "skills-planes-gratuitos",
+  "idea": "Algoritmo presenta las skills como lo último (instrucciones escritas para repetir una tarea siempre igual) y Tiza le enseña que eso ya existía: la hoja para el profesor de guardia (remata Tiza, el chasco es de Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profesores, hablando de las skills.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¡Las skills! Un archivo de texto que me enseña a repetir una tarea siempre igual.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "A ver: instrucciones escritas para que otro haga la tarea como yo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¡Eso! Lo último.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Aquí lo llamamos «la hoja para el profesor de guardia».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (7,5): baja la novedad de las skills a algo que todo docente ha escrito, la hoja para quien hace la guardia, y el remate sorprende con una sola imagen concreta, sin explicar nada. Se entiende sin leer la noticia, porque la primera viñeta define la skill con las palabras del artículo (un archivo de texto para repetir una tarea siempre igual) y no inventa ningún dato. La ironía va a la tecnología que se presenta como nueva, no a personas ni a empresas. Además rompe el molde: los dos últimos remates hablados fueron de Algoritmo y el de ayer fue mudo; hoy remata Tiza y el chasco es de Algoritmo. La 3 (7) se queda cerca, pero su comparación con las siglas de las leyes es más previsible. Cabe.",
+ "retoques": "Texto: en la viñeta 2, el bocadillo de Tiza se acorta («para que otro haga la tarea como yo», en vez de «haga mi tarea igual que yo»); en la 3, el remate pasa a «Aquí lo llamamos «la hoja para el profesor de guardia».», más corto y con el nombre entre comillas, que es lo que cae al final. El primer bocadillo de cada viñeta no se alarga. Variedad: el escenario, sala_profes, es libre y se queda; el objeto, el folio, no repite la taza de ayer. Tiza empieza «harto» con los brazos cruzados (otra novedad más) en vez de «neutral», una de sus caras más repetidas; «pensativo» y «sostener» se quedan en las viñetas 2 y 3 porque el chiste las pide (repite la definición pensándola y enseña la hoja). Algoritmo, en la viñeta 2, pasa de «abajo» a «jarras» (plantado, seguro de sí), y acaba con las manos a la cabeza, postura que no había salido. El rótulo de la primera viñeta está, sitúa la escena sin adelantar el chiste y tiene 49 caracteres: no se toca. Ningún bocadillo pasa de 90 caracteres (el más largo, 81).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "skills-planes-gratuitos",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La novedad que resulta ser la hoja de guardia: reconocible, concreta y con el chasco para Algoritmo. La mejor."
+  },
+  {
+   "n": 2,
+   "pieza": "skills-planes-gratuitos",
+   "gracia": 6.5,
+   "claridad": 7.5,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "«Dicho así, pierde mucho» está bien, pero «escribir claro» es una traducción algo forzada de «solo texto, sin código», y el libro en la mano no hace nada."
+  },
+  {
+   "n": 3,
+   "pieza": "skills-planes-gratuitos",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El baile de nombres y las siglas de las leyes: todo docente lo reconoce, pero la comparación es previsible y pide saber qué son los Gems. El dato (cuentas personales ya pasadas a skills) es de la noticia."
+  },
+  {
+   "n": 4,
+   "pieza": "posiciones-soldeo-3d",
+   "gracia": 6.5,
+   "claridad": 7,
+   "remate": 6.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Simpático que Tiza se ría de su propio dibujo, pero el giro del folio no se ve en una tira estática y la cara final («harto») contradice la idea. No se ríe del autor de la web."
+  },
+  {
+   "n": 5,
+   "pieza": "skills-planes-gratuitos",
+   "gracia": 6.5,
+   "claridad": 6.5,
+   "remate": 6.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El lunes a primera hora funciona, pero el remate mudo depende de que se lea que Algoritmo está idéntico a la viñeta 1, y ayer el remate ya fue mudo."
+  }
+ ]
+}

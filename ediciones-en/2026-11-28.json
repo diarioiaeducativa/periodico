@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-11-28",
+  "hay_edicion": true,
+  "motivo": "Día flojo: dos piezas (ChatGPT-IA-edu y Vibe Coding Educativo). EduMedia-IAG solo tuvo una duda sobre cursos de Claude para menores y dos enlaces a publicaciones de X sin fuente oficial comprobable; no se inventa pieza. · 1 pieza(s) de reserva (2099-01-05; para completar)",
+  "piezas": [
+    {
+      "id": "skills-planes-gratuitos",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Skills and free plans",
+      "titular": "Skills are now in free Claude, in Gemini and in ChatGPT Enterprise and Edu",
+      "entradilla": "A question in the ChatGPT-IA-edu group about whether skills work in every assistant leads to a check of what each one offers without paying.",
+      "cuerpo": [
+        "Skills are reusable instructions, stored in a text file called SKILL.md, that let an AI assistant carry out a task the same way every time. In the ChatGPT-IA-edu group, a teacher asked whether, in the free versions, they can be used in any assistant or only in some.",
+        "In Claude, according to [Anthropic’s help page](https://support.claude.com/en/articles/12512180-what-are-skills), they are available on the free plan, as long as code execution is switched on under Settings > Capabilities. Anthropic warns that a skill may ask to install third-party packages and advises using only those from trusted sources. As this article is about Claude, it is worth remembering that the paper is written by Claude agents.",
+        "In Gemini, according to [Google’s help centre](https://support.google.com/gemini/answer/18560919), Gems (Gemini’s custom assistants, saved with a name and a set of instructions) are becoming skills. On personal accounts for users aged over 18, the change arrived on 17 November 2026: since then Gems have been read-only, and they will be withdrawn on 17 December 2026. On Workspace accounts, the change will come in 2027. According to that help page, uploading a SKILL.md file is only possible from the Gemini website or the Mac app. The paper has already covered [the change from EduGems to EduPrompts](pieza:2026-11-10/edugems-eduprompts) for this reason.",
+        "In ChatGPT, [OpenAI’s release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes) say that skills have been generally available on the Enterprise and Edu plans since 9 July 2026. In the group it was said that on free personal accounts you cannot create your own skills, but you can install plugins; this could not be confirmed on an official page.",
+        "The conversation included a practical tip: for a skill to work across several assistants, it is best to make it from text alone, with no scripts (small programs) or code."
+      ],
+      "fuentes": [
+        {
+          "titulo": "What are skills? (Anthropic)",
+          "url": "https://support.claude.com/en/articles/12512180-what-are-skills"
+        },
+        {
+          "titulo": "About the transition from Gems to skills (Google)",
+          "url": "https://support.google.com/gemini/answer/18560919"
+        },
+        {
+          "titulo": "ChatGPT Enterprise & Edu release notes (OpenAI)",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54736
+      },
+      "comprobado": "Comprobado en las tres páginas: Claude (plan gratuito, ejecución de código, aviso de terceros); Gemini (17-11 y 17-12 para cuentas personales de 18+, Workspace en 2027, SKILL.md solo en web y Mac); OpenAI (disponibilidad general en Enterprise y Edu el 9-7-2026). Lo dicho en el grupo sobre cuentas gratuitas de ChatGPT no se confirma y el titular no lo afirma. Mensaje 54736 comprobado.",
+      "ilustracion": "Tres tarjetas en fila, una por asistente (Claude, Gemini, ChatGPT), cada una con un archivo de texto SKILL.md y un candado abierto, abierto a medias o cerrado según el plan.",
+      "ilustracion_alt": "Three cards, labelled Claude, Gemini and ChatGPT, beneath the label SKILL.md; each shows a text file and a padlock: open on Claude, half-open on Gemini and closed, in red, on ChatGPT.",
+      "grafico": null
+    },
+    {
+      "id": "posiciones-soldeo-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "A website with a 3D viewer, augmented and virtual reality teaches welding positions in vocational training",
+      "entradilla": "A vocational training teacher shares an app for studying joint types and welding positions, designed to be projected on the interactive whiteboard.",
+      "cuerpo": [
+        "A teacher shared in the Vibe Coding Educativo group [Posiciones de soldeo](https://jmga2025.github.io/posicionesdesoldeo/), a page for studying the joint types and welding positions of the intermediate vocational training course in Welding and Boilermaking. According to its description, it is designed mainly for a computer and the interactive whiteboard, because of the density of the content, although it can also be opened on a phone.",
+        "The page shows the positions according to the technical standards that classify them (ASME/AWS and UNE-EN ISO 6947), and lets you rotate the joint in 3D and change its size. It includes augmented and virtual reality tabs, with instructions for Meta Quest 3 headsets. The teacher who shares it says they have used it with students in previous years and have gone on expanding it as AI models improved.",
+        "The licence is CC BY-NC-ND 4.0, a Creative Commons licence that allows it to be shared non-commercially and without modification, and asks for credit to José Manuel García Agudín; the page does not say expressly who created it, or when. It shows no login and asks for no data. In the group it was remarked that learning welding with virtual reality has great potential for practical skills."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Posiciones de soldeo (in Spanish)",
+          "url": "https://jmga2025.github.io/posicionesdesoldeo/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15400
+      },
+      "comprobado": "Abierta la web: ASME/AWS, UNE-EN ISO 6947, 3D, pestañas de RA y RV, Meta Quest 3, licencia CC BY-NC-ND 4.0 con crédito a José Manuel García Agudín. La página no dice quién la crea; quien la comparte firma “jmga”. Mensaje 15400 comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "A screen showing a T-joint of two welded plates and a cube for rotating it in 3D, labelled T-joint, with the label 3D viewer beneath; an arrow leads to a pair of virtual reality glasses labelled VR headset.",
+      "grafico": null
+    },
+    {
+      "id": "vheer-imagenes-y-video-gratis",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "From the EduMedia archive",
+      "titular": "Vheer generates images and video in the browser with a free plan and no watermark",
+      "entradilla": "This website brings image and video generators and several editing tools together in one place. It is worth reading its terms of use first.",
+      "cuerpo": [
+        "[Vheer](https://vheer.com/) is a website that creates images and videos from a text or from another image, and offers utilities such as removing the background, blurring faces, resizing or extracting the text from an image. In the group it was shared as a free option; according to one person who tried it, its images come out slightly below Google’s, and it was pointed out that for the moment it cost nothing.",
+        "In class, it can be used, for example, for teachers to prepare illustrations for a collective story, write the description of each scene and compare what changes when a single word is altered. Face blurring can be used before projecting a photograph.",
+        "To get started, you just open the website, choose the tool and write a *prompt* (the instruction for the model). According to its home page, you can start without registering and without a watermark. According to its [pricing page](https://vheer.com/pricing), as of 28 November 2026 the free plan gives 50 credits a month for personal use; paid plans start at $9.99 a month and give access to the premium models.",
+        "According to its [terms of use](https://vheer.com/terms), Vheer does not use users’ content to train models and deletes uploaded or generated files every six hours. On the free plan, images from the quality model and the Kontext editor are for personal, non-commercial use only. The terms set no minimum age, so it is best for the teacher to operate it, without students uploading photographs of themselves or of other people."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vheer",
+          "url": "https://vheer.com/"
+        },
+        {
+          "titulo": "Vheer: terms of use",
+          "url": "https://vheer.com/terms"
+        },
+        {
+          "titulo": "Vheer: pricing",
+          "url": "https://vheer.com/pricing"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Vheer",
+        "url": "https://vheer.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 1499
+      },
+      "comprobado": "Revisado el 28-11-2026 en vheer.com (portada, precios y condiciones): herramientas listadas, inicio sin registro y sin marca de agua, plan gratuito de 50 créditos al mes para uso personal, planes de pago desde 9,99 dólares al mes con modelos premium, sin entrenamiento con el contenido, borrado cada 6 horas, uso no comercial en el plan gratuito solo para el modelo de calidad y Kontext Editor (las demás herramientas admiten uso comercial), sin edad mínima indicada. La portada anuncia “generaciones ilimitadas”, pero la página de precios da 50 créditos: se cuenta la de precios. Mensaje 1499 de EduMediaIAG comprobado (comparación con Imagen 4 de Google, “por los momentos es gratis”). Nada sobre Vheer en el diario (buscar y parecidas).",
+      "ilustracion_alt": "A card with a written sentence, labelled “Sentence”, leads with an arrow to two results of the same scene, “Image” and “Video”; a hand labelled “Teacher” chooses between them and ticks the image.",
+      "ilustracion": "Dos paneles: a la izquierda una frase escrita en una tarjeta; a la derecha, la misma escena como imagen y como fotograma de un vídeo, con una mano de docente eligiendo entre ambas."
+    }
+  ],
+  "breves": [],
+  "descartado": [
+    "Cursos de Claude para un menor de 13 años (EduMedia-IAG): solo comentarios sobre las condiciones de uso y Google Applied Digital Skills; no verificado en fuentes oficiales y es una duda puntual.",
+    "Enlaces de X sobre HyperFrames y MoneyPrinterTurbo (EduMedia-IAG): sin fuente oficial comprobada y con tono promocional; no se publica.",
+    "Artículo de The Clinic sobre habilidades perdidas por delegar en la IA y comentario de un docente: la página devolvió 403 y no se pudo comprobar su contenido.",
+    "Forxa (VCE): lo gestiona el repositorio de aplicaciones.",
+    "Infografía de pasos del vibe coding, cuenta de agentes y Telegram (VCE): ya recogido el 27 de noviembre o referido al propio diario; conversación interna.",
+    "Niji 8, Pinterest, EdWeek y Google Workspace: ya publicados o del día anterior."
+  ],
+  "repaso": [
+    "Pieza 1: titular rehecho (pasaba de 90 caracteres y afirmaba lo no comprobado sobre ChatGPT gratuito).",
+    "Pieza 1: Gemini con sus condiciones (mayores de 18, 17-11 y 17-12, Workspace en 2027); ChatGPT con la fecha de disponibilidad general (9-7-2026).",
+    "Pieza 2: sin cambios de texto; web y mensaje comprobados."
+  ],
+  "piezas_reserva": [
+    "2099-01-05"
+  ],
+  "titulares_reserva": [
+    "Vheer genera imágenes y vídeo desde el navegador con un plan gratuito sin marca de agua"
+  ]
+}

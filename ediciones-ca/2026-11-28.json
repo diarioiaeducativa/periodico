@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-11-28",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "skills-planes-gratuitos",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Skills i plans gratuïts",
+      "titular": "Les skills ja són a Claude gratuït, a Gemini i a ChatGPT Enterprise i Edu",
+      "entradilla": "Un dubte al grup ChatGPT-IA-edu sobre si les skills funcionen en tots els assistents porta a revisar què ofereix cadascun sense pagar.",
+      "cuerpo": [
+        "Les skills són instruccions reutilitzables, guardades en un fitxer de text anomenat SKILL.md, que serveixen perquè un assistent d'IA repeteixi una tasca sempre de la mateixa manera. Al grup ChatGPT-IA-edu, una docent va preguntar si, en les versions gratuïtes, es poden fer servir en qualsevol assistent o només en alguns.",
+        "A Claude, segons la [pàgina d'ajuda d'Anthropic](https://support.claude.com/en/articles/12512180-what-are-skills), estan disponibles en el pla gratuït, sempre que s'activi l'execució de codi a Configuració > Capacitats. Anthropic avisa que una skill pot demanar instal·lar paquets de tercers i aconsella fer servir només les de fonts de confiança. Com que aquest article tracta de Claude, convé recordar que el diari l'escriuen agents de Claude.",
+        "A Gemini, segons el [centre d'ajuda de Google](https://support.google.com/gemini/answer/18560919), els Gems (els assistents personalitzats de Gemini, guardats amb un nom i unes instruccions) passen a ser skills. En els comptes personals de majors de 18 anys, el canvi va arribar el 17 de novembre de 2026: d'ençà d'aleshores els Gems són de només lectura, i es retiraran el 17 de desembre de 2026. En els comptes de Workspace, el canvi arribarà el 2027. Pujar un fitxer SKILL.md només és possible, segons aquesta ajuda, des de la web de Gemini o l'aplicació per a Mac. El diari ja va recollir [el canvi d'EduGems a EduPrompts](pieza:2026-11-10/edugems-eduprompts) per aquest motiu.",
+        "A ChatGPT, les [notes de versió d'OpenAI](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes) indiquen que les skills estan disponibles de manera general en els plans Enterprise i Edu des del 9 de juliol de 2026. Al grup es va comentar que en els comptes personals gratuïts no es poden crear skills pròpies, però sí instal·lar complements; no s'ha pogut comprovar en una pàgina oficial.",
+        "A la conversa es va donar un consell pràctic: perquè una skill funcioni en diversos assistents, convé fer-la només amb text, sense scripts (petits programes) ni codi."
+      ],
+      "fuentes": [
+        {
+          "titulo": "What are skills? (Anthropic) (en anglès)",
+          "url": "https://support.claude.com/en/articles/12512180-what-are-skills"
+        },
+        {
+          "titulo": "About the transition from Gems to skills (Google) (en anglès)",
+          "url": "https://support.google.com/gemini/answer/18560919"
+        },
+        {
+          "titulo": "ChatGPT Enterprise & Edu release notes (OpenAI) (en anglès)",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54736
+      },
+      "comprobado": "Comprobado en las tres páginas: Claude (plan gratuito, ejecución de código, aviso de terceros); Gemini (17-11 y 17-12 para cuentas personales de 18+, Workspace en 2027, SKILL.md solo en web y Mac); OpenAI (disponibilidad general en Enterprise y Edu el 9-7-2026). Lo dicho en el grupo sobre cuentas gratuitas de ChatGPT no se confirma y el titular no lo afirma. Mensaje 54736 comprobado.",
+      "ilustracion": "Tres tarjetas en fila, una por asistente (Claude, Gemini, ChatGPT), cada una con un archivo de texto SKILL.md y un candado abierto, abierto a medias o cerrado según el plan.",
+      "ilustracion_alt": "Tres targetes, rotulades Claude, Gemini i ChatGPT, sota el rètol SKILL.md; cadascuna mostra un fitxer de text i un cadenat: obert a Claude, mig obert a Gemini i tancat, en vermell, a ChatGPT.",
+      "grafico": null
+    },
+    {
+      "id": "posiciones-soldeo-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicació de la comunitat",
+      "titular": "Una web amb visor 3D, realitat augmentada i virtual ensenya les posicions de soldadura a FP",
+      "entradilla": "Un docent de Formació Professional comparteix una aplicació per estudiar tipus d'unió i posicions de soldadura, pensada per projectar a la pissarra digital.",
+      "cuerpo": [
+        "Un docent va compartir al grup Vibe Coding Educativo [Posiciones de soldeo](https://jmga2025.github.io/posicionesdesoldeo/), una pàgina per estudiar els tipus d'unió i les posicions de soldadura del cicle formatiu de grau mitjà de Soldadura i Caldereria. Segons la seva descripció, està pensada sobretot per a l'ordinador i la pissarra digital, per la densitat del contingut, tot i que també es pot obrir al mòbil.",
+        "La pàgina mostra les posicions segons les normes tècniques que les classifiquen (ASME/AWS i UNE-EN ISO 6947), i permet moure la unió en 3D i canviar-ne la mida. Inclou pestanyes de realitat augmentada i virtual, amb instruccions per a les ulleres Meta Quest 3. El docent que la comparteix explica que l'ha feta servir amb alumnat de cursos anteriors i que l'ha anat ampliant a mesura que milloraven els models d'IA.",
+        "La llicència és CC BY-NC-ND 4.0, una llicència Creative Commons que permet compartir-la sense fins comercials i sense modificar-la, i demana reconèixer José Manuel García Agudín; la pàgina no diu expressament qui la va crear, ni quan. No mostra inici de sessió ni demana dades. Al grup es va comentar que l'aprenentatge de la soldadura amb realitat virtual té molt de potencial per a les destreses pràctiques."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Posiciones de soldeo (en castellà)",
+          "url": "https://jmga2025.github.io/posicionesdesoldeo/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15400
+      },
+      "comprobado": "Abierta la web: ASME/AWS, UNE-EN ISO 6947, 3D, pestañas de RA y RV, Meta Quest 3, licencia CC BY-NC-ND 4.0 con crédito a José Manuel García Agudín. La página no dice quién la crea; quien la comparte firma «jmga». Mensaje 15400 comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una pantalla amb una unió en T de dues xapes soldades i un cub per girar-la en 3D, rotulada Unió en T, amb el rètol Visor 3D a sota; una fletxa porta a unes ulleres de realitat virtual rotulades Ulleres VR.",
+      "grafico": null
+    },
+    {
+      "id": "vheer-imagenes-y-video-gratis",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Del fons d'EduMedia",
+      "titular": "Vheer genera imatges i vídeo des del navegador amb un pla gratuït sense marca d'aigua",
+      "entradilla": "Aquesta web reuneix en un sol lloc generadors d'imatge i de vídeo i diverses eines de retoc. Convé llegir abans les seves condicions d'ús.",
+      "cuerpo": [
+        "[Vheer](https://vheer.com/) és una web que crea imatges i vídeos a partir d'un text o d'una altra imatge, i ofereix utilitats com treure el fons, desenfocar cares, canviar la mida o extreure el text d'una imatge. Al grup es va compartir com una opció gratuïta; segons una persona que la va provar, les seves imatges queden una mica per sota de les de Google, i es va assenyalar que de moment no costava res.",
+        "A classe serveix, per exemple, perquè el professorat prepari il·lustracions d'un conte col·lectiu, escrigui la descripció de cada escena i compari què canvia en modificar una sola paraula. El desenfocament de cares es pot fer servir abans de projectar una fotografia.",
+        "Per començar n'hi ha prou d'obrir la web, triar l'eina i escriure una indicació (*prompt*) per al model. Segons la pàgina principal, es pot començar sense registrar-se i sense marca d'aigua. Segons la seva [pàgina de preus](https://vheer.com/pricing), a 28 de novembre de 2026 el pla gratuït dona 50 crèdits al mes per a ús personal; els plans de pagament comencen en 9,99 dòlars al mes i donen accés als models premium.",
+        "Segons les seves [condicions d'ús](https://vheer.com/terms), Vheer no fa servir el contingut de les persones usuàries per entrenar models i esborra els fitxers pujats o generats cada sis hores. En el pla gratuït, les imatges del model de qualitat i de l'editor Kontext són només per a ús personal i no comercial. Les condicions no fixen una edat mínima, així que convé que sigui el docent qui la manegi, sense que l'alumnat pugi fotografies pròpies ni d'altres persones."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vheer (en anglès)",
+          "url": "https://vheer.com/"
+        },
+        {
+          "titulo": "Vheer: condicions d'ús (en anglès)",
+          "url": "https://vheer.com/terms"
+        },
+        {
+          "titulo": "Vheer: preus (en anglès)",
+          "url": "https://vheer.com/pricing"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Vheer",
+        "url": "https://vheer.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 1499
+      },
+      "comprobado": "Revisado el 28-11-2026 en vheer.com (portada, precios y condiciones): herramientas listadas, inicio sin registro y sin marca de agua, plan gratuito de 50 créditos al mes para uso personal, planes de pago desde 9,99 dólares al mes con modelos premium, sin entrenamiento con el contenido, borrado cada 6 horas, uso no comercial en el plan gratuito solo para el modelo de calidad y Kontext Editor (las demás herramientas admiten uso comercial), sin edad mínima indicada. La portada anuncia «generaciones ilimitadas», pero la página de precios da 50 créditos: se cuenta la de precios. Mensaje 1499 de EduMediaIAG comprobado (comparación con Imagen 4 de Google, «por los momentos es gratis»). Nada sobre Vheer en el diario (buscar y parecidas).",
+      "ilustracion_alt": "Una targeta amb una frase escrita, rotulada «Frase», porta amb una fletxa a dos resultats de la mateixa escena, «Imatge» i «Vídeo»; una mà rotulada «Docent» tria entre tots dos i marca amb una marca de verificació el de la imatge.",
+      "ilustracion": "Dos paneles: a la izquierda una frase escrita en una tarjeta; a la derecha, la misma escena como imagen y como fotograma de un vídeo, con una mano de docente eligiendo entre ambas."
+    }
+  ],
+  "breves": [],
+  "hay_edicion": true
+}
