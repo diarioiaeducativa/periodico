@@ -1,6 +1,6 @@
 # 61. Buscadores de lo publicado y de los mensajes para los agentes
 
-Fecha: 2026-11-14 · Estado: aceptado
+Fecha: 2026-11-14 · Estado: aceptado; el modo `parecidas`, ampliado por el [ADR 0104](0104-los-buscadores-de-los-agentes-tambien-por-significado.md)
 
 > El [ADR 0094](0094-la-terminologia-del-termcat-para-los-agentes.md) añade al servidor la herramienta
 > `buscar_termcat`.
@@ -54,8 +54,9 @@ cualquiera.
   ejecutó, porque el modo `acceptEdits` deja pasar sin preguntar las órdenes de archivos. Con mensajes de
   Telegram como entrada, no.
 - **Un archivo con todo el texto para buscar con Grep**: sin variantes ni parecidos, y distingue tildes.
-- **Búsqueda por significado (embeddings)**: necesita un modelo y su mantenimiento; las raíces, los
-  parecidos y BM25 cubren nombres y temas sin coste.
+- **Búsqueda por significado (embeddings)**: se descartó porque necesitaba un modelo y su mantenimiento. Desde el
+  29-11-2026 el modo `parecidas` la usa junto con la de palabras, con el servicio y el índice que ya mantienen los
+  bots (ADR 0104).
 
 ## Consecuencias
 

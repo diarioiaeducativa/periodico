@@ -4,7 +4,8 @@
 
     python3 scripts/buscar.py PALABRAS…                 piezas que tienen todas las palabras
     python3 scripts/buscar.py --alguna PALABRAS…        piezas con alguna, las que más tienen primero
-    python3 scripts/buscar.py --parecidas "TEXTO"       piezas que tratan de lo mismo que un texto
+    python3 scripts/buscar.py --parecidas "TEXTO"       piezas que tratan de lo mismo que un texto (por palabras y
+                                                        por significado, ADR 0104; sin el servicio, solo palabras)
     python3 scripts/buscar.py --desde AAAA-MM-DD …      solo lo publicado desde esa fecha de clave
     python3 scripts/buscar.py --max N …                 cuántos resultados (15 por omisión)
 
@@ -199,8 +200,6 @@ def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, an
     if parecidas:
         clave = claves_parecidas(db, vocab, len(docs), parecidas)
         grupos, todas = [[r] for r in clave], False
-        if not grupos:
-            return "El texto no tiene palabras que aparezcan en lo publicado: no se parece a nada.\n"
     else:
         grupos = []
         for t in palabras_:
@@ -224,15 +223,33 @@ def buscar(palabras_=(), alguna=False, parecidas=None, desde=None, maximo=15, an
         filas = [f for f in filas if docs[f[0]]["fecha"] >= desde]
     if antes_de:
         filas = [f for f in filas if docs[f[0]]["fecha"] < antes_de]
+    orden, por_significado = [r for r, _ in filas], False
+    if parecidas:
+        # Lo parecido, con el de palabras y el de significados juntos (ADR 0104); sin el servicio, solo palabras
+        validos = [i for i, d in enumerate(docs)
+                   if (not desde or d["fecha"] >= desde) and (not antes_de or d["fecha"] < antes_de)]
+        try:
+            import significado
+            orden = significado.fundir(orden, significado.orden_publicado(docs, parecidas, validos))
+            por_significado = True
+        except Exception as e:
+            avisos.append(f"el buscador de significados no responde ({type(e).__name__}): van solo las que comparten palabras")
+            if not grupos:
+                return "El texto no tiene palabras que aparezcan en lo publicado: no se parece a nada.\n"
     out += [f"Aviso: {x}" for x in avisos]
-    out.append(f"{len(filas)} resultados en {len(docs)} piezas y breves publicados"
-               + (f" (se enseñan {maximo})" if len(filas) > maximo else "") + "\n")
+    if por_significado:
+        out.append(f"Las {min(maximo, len(orden))} más parecidas, por palabras y por significado, entre "
+                   f"{len(validos)} piezas y breves publicados\n")
+    else:
+        out.append(f"{len(orden)} resultados en {len(docs)} piezas y breves publicados"
+                   + (f" (se enseñan {maximo})" if len(orden) > maximo else "") + "\n")
     buscadas = {r for g in grupos for r in g}
-    for rowid, _ in filas[:maximo]:
+    for rowid in orden[:maximo]:
         d = docs[rowid]
         out.append(f"{d['clave']} · publicado el {publicada(d['fecha'])} · {d['seccion']}")
         out.append(f"  {d['titular']}")
-        out += [f"    {t}" for t in trozos(d, buscadas)]
+        tr = trozos(d, buscadas)
+        out += [f"    {t}" for t in tr] or ([f"    {d['entradilla']}"] if d.get("entradilla") else [])
         out.append("")
     return "\n".join(out) + "\n"
 

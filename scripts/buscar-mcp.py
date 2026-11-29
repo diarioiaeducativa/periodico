@@ -30,7 +30,7 @@ HERRAMIENTA = {
         "properties": {
             "palabras": {"type": "string", "description": "Lo que se busca: un nombre, una herramienta, unas palabras. Por omisión, piezas que tienen todas."},
             "alguna": {"type": "boolean", "description": "Si es true, basta con una de las palabras; van primero las que tienen más."},
-            "parecidas": {"type": "string", "description": "En lugar de palabras, un texto (un titular y su entradilla, un párrafo): devuelve las piezas que tratan de lo mismo, la más parecida primero."},
+            "parecidas": {"type": "string", "description": "En lugar de palabras, un texto (un titular y su entradilla, un párrafo): devuelve las piezas que tratan de lo mismo, la más parecida primero. Compara palabras y también significados, así que encuentra el mismo asunto contado con otras palabras; aun así, no es seguro: ante la duda, busca también por los nombres."},
             "desde": {"type": "string", "description": "Solo lo publicado desde esta fecha de clave (AAAA-MM-DD)."},
             "maximo": {"type": "integer", "description": "Cuántos resultados, 15 por omisión."},
         },
@@ -53,7 +53,7 @@ MENSAJES = {
         "properties": {
             "palabras": {"type": "string", "description": "Lo que se busca. Por omisión, mensajes que tienen todas las palabras."},
             "alguna": {"type": "boolean", "description": "Si es true, basta con una de las palabras."},
-            "parecidas": {"type": "string", "description": "En lugar de palabras, un texto: devuelve los mensajes que tratan de lo mismo."},
+            "parecidas": {"type": "string", "description": "En lugar de palabras, un texto: devuelve los mensajes que tratan de lo mismo, el más parecido primero. Compara palabras y también significados, así que encuentra el mismo asunto dicho de otra manera."},
             "grupo": {"type": "string", "enum": ["chatgpt", "vce", "edumedia"], "description": "Solo un grupo."},
             "desde": {"type": "string", "description": "Desde esta fecha (AAAA-MM-DD)."},
             "hasta": {"type": "string", "description": "Hasta esta fecha, incluida (AAAA-MM-DD)."},

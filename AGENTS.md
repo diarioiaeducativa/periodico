@@ -161,9 +161,12 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   vilela`, `--parecidas "texto"`, `buscar_mensajes.py --contexto vce:14875`). Los agentes los usan como herramientas
   `mcp__diario__*` por `scripts/buscar-mcp.py`. Un agente nuevo que escriba o revise lleva `--mcp-config
   scripts/buscar-mcp.json` y el permiso `mcp__diario`; `Bash` sigue prohibido.
+  Su modo `parecidas` usa también el buscador de significados (ADR 0104, `scripts/significado.py`): los vectores de
+  los mensajes son los del índice del bot (`/bot-datos/<grupo>/indice/`), los de lo publicado se guardan en
+  `cache/significado-publicado.npz`, y los de la consulta los da el servicio `bot-significado`. Sin él, solo palabras.
 - **Lo ya contado y la comprobación del repaso** (ADR 0103): antes del revisor, `scripts/antecedentes.py reunir FECHA`
-  deja en `ediciones-borrador/FECHA-antecedentes.md` lo parecido ya publicado (palabras y significados juntos; los
-  vectores, del servicio `bot-significado` de los bots, por su red, y guardados en `cache/`) y los titulares de 60 días; el revisor
+  deja en `ediciones-borrador/FECHA-antecedentes.md` lo parecido ya publicado y los mensajes anteriores (palabras y
+  significados juntos, ADR 0104) y los titulares de 60 días; el revisor
   da un veredicto por artículo y breve en `FECHA-veredictos.json`. Después, `antecedentes.py comprobar FECHA SESIONES`
   mira los veredictos y, en la conversación del revisor (cada `agente()` lleva `--session-id` y lo suma a `SESIONES`),
   que abrió cada fuente y cada mensaje; si falta algo, `1-repaso-completar` con `FECHA-falta.md`. El programa solo

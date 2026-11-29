@@ -5,7 +5,8 @@ Vibe Coding Educativo y EduMedia-IAG, con el mismo motor que el de lo publicado 
 
     python3 scripts/buscar_mensajes.py PALABRAS…              mensajes que tienen todas las palabras
     python3 scripts/buscar_mensajes.py --alguna PALABRAS…     con alguna, los que más tienen primero
-    python3 scripts/buscar_mensajes.py --parecidas "TEXTO"    mensajes que tratan de lo mismo que un texto
+    python3 scripts/buscar_mensajes.py --parecidas "TEXTO"    mensajes que tratan de lo mismo que un texto (por palabras
+                                                              y por significado, ADR 0104; sin el servicio, solo palabras)
     python3 scripts/buscar_mensajes.py --grupo vce …          solo un grupo (chatgpt, vce, edumedia)
     python3 scripts/buscar_mensajes.py --desde AAAA-MM-DD --hasta AAAA-MM-DD …
     python3 scripts/buscar_mensajes.py --orden fecha …        los más recientes primero, no los más pertinentes
@@ -159,8 +160,6 @@ def buscar_mensajes(palabras_=(), alguna=False, parecidas=None, grupo=None, desd
         df = {r: db.execute("SELECT count(*) FROM t WHERE t MATCH ?", (f'"{r}"',)).fetchone()[0] for r in cands}
         clave = sorted((r for r, c in df.items() if 0 < c < total * 0.05), key=lambda r: df[r])[:30]
         grupos, todas = [[r] for r in clave], False
-        if not grupos:
-            return "El texto no tiene palabras que aparezcan en los mensajes: no se parece a nada.\n"
     else:
         grupos = []
         for t in palabras_:
@@ -190,9 +189,39 @@ def buscar_mensajes(palabras_=(), alguna=False, parecidas=None, grupo=None, desd
         if not filas and todas and len(grupos) > 1:
             avisos.append("Ningún mensaje tiene todas las palabras; van los que tienen alguna")
             filas = db.execute(sql, [consulta(grupos, False)] + params).fetchall()
+    por_significado = False
+    if parecidas and orden != "fecha":
+        # Lo parecido, con el de palabras y el de significados juntos, con los vectores del índice del bot
+        # (ADR 0104); sin el servicio o sin el índice, solo palabras
+        try:
+            import significado
+            gs = [grupo] if grupo else list(GRUPOS)
+            fechas = dict(((g, i), f) for g, i, f in db.execute(
+                "SELECT grupo, id, fecha FROM m" + (" WHERE grupo = ?" if grupo else ""), [grupo] if grupo else []))
+
+            def vale(g, i):
+                f = fechas.get((g, i))
+                return f is not None and (not desde or f >= desde) and (not hasta or f < hasta + "T99")
+            sem = significado.orden_mensajes(parecidas, gs, vale, maximo=300)
+            por = {(f[1], f[2]): f for f in filas}
+            elegidos = significado.fundir([(f[1], f[2]) for f in filas[:300]], sem)[:maximo]
+            for g, i in elegidos:
+                if (g, i) not in por:
+                    por[(g, i)] = db.execute("SELECT m.n, m.grupo, m.id, m.fecha, m.tema, m.tema_nombre, m.autor, "
+                                             "m.responde_a, m.texto FROM m WHERE grupo = ? AND id = ?", (g, i)).fetchone()
+            filas = [por[x] for x in elegidos if por.get(x)]
+            por_significado = True
+        except Exception as e:
+            avisos.append(f"el buscador de significados no responde ({type(e).__name__}): van solo los que comparten palabras")
+            if not grupos:
+                return "El texto no tiene palabras que aparezcan en los mensajes: no se parece a nada.\n"
     out += [f"Aviso: {x}" for x in avisos]
-    out.append(f"{len(filas)} mensajes encontrados entre {total} de los tres grupos"
-               + (f" (se enseñan {maximo})" if len(filas) > maximo else "") + "\n")
+    if por_significado:
+        out.append(f"Los {len(filas)} más parecidos, por palabras y por significado, entre {total} mensajes de "
+                   "los tres grupos\n")
+    else:
+        out.append(f"{len(filas)} mensajes encontrados entre {total} de los tres grupos"
+                   + (f" (se enseñan {maximo})" if len(filas) > maximo else "") + "\n")
     buscadas = {r for g in grupos for r in g}
     for f in filas[:maximo]:
         out += [formato(f, buscadas), ""]

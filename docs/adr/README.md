@@ -105,5 +105,6 @@
 | [0101](0101-resumenes-del-video-y-del-podcast-plegados.md) | Los resúmenes del vídeo y del pódcast, plegados en su entradilla |
 | [0102](0102-fechas-con-el-dia-de-la-semana.md) | Las fechas, con el día de la semana |
 | [0103](0103-lo-ya-contado-lo-reune-un-programa-y-lo-juzga-el-revisor.md) | Lo ya contado lo reúne un programa y lo juzga el revisor, y un programa comprueba su repaso |
+| [0104](0104-los-buscadores-de-los-agentes-tambien-por-significado.md) | Los buscadores de los agentes, también por significado |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.
