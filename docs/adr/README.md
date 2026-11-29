@@ -106,5 +106,6 @@
 | [0102](0102-fechas-con-el-dia-de-la-semana.md) | Las fechas, con el día de la semana |
 | [0103](0103-lo-ya-contado-lo-reune-un-programa-y-lo-juzga-el-revisor.md) | Lo ya contado lo reúne un programa y lo juzga el revisor, y un programa comprueba su repaso |
 | [0104](0104-los-buscadores-de-los-agentes-tambien-por-significado.md) | Los buscadores de los agentes, también por significado |
+| [0105](0105-las-reservas-se-repasan-cada-manana-contra-lo-publicado.md) | Las reservas se repasan cada mañana contra lo publicado |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

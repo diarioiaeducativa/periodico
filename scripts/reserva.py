@@ -40,6 +40,7 @@ import shutil
 import sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "scripts"))
 RESERVA = RAIZ / "reserva"
 OBJETIVO = 6          # piezas de reserva: dos números enteros (Juanjo, 15-11-2026; antes 3)
 MINIMO = 3            # piezas que lleva como mínimo cada número: lo que falte, de la reserva (Juanjo, 15-11-2026)
@@ -99,11 +100,85 @@ def retirar(d, motivo):
     print(f"reserva: {d.name} retirada ({motivo})")
 
 
+def lo_que_presenta(d):
+    """Las direcciones de lo que presenta cada pieza de una reserva: el recurso, el documento o la herramienta (las
+    mismas que comprueba vigente()). Las fuentes que solo respaldan un dato no cuentan: una licencia o una página
+    de ayuda salen en muchas piezas."""
+    urls = set()
+    for p in json.loads(principal(d).read_text()).get("piezas", []):
+        urls |= {r.get("url") for r in p.get("recursos", [])}
+        urls |= {(p.get("documento") or {}).get("url"), (p.get("herramienta") or {}).get("url")}
+    return {u for u in urls if u}
+
+
+def mensajes_de(p):
+    """Los mensajes de los grupos de los que sale una pieza, como (grupo, id)."""
+    m = p.get("mensaje")
+    return {(x["grupo"], int(x["id"])) for x in (m if isinstance(m, list) else [m] if m else [])
+            if isinstance(x, dict) and x.get("grupo") and str(x.get("id", "")).isdigit()}
+
+
+def mensajes_publicados():
+    """De cada mensaje de los grupos del que ha salido una pieza publicada, la clave y el titular de la pieza."""
+    out = {}
+    for carpeta in ("ediciones", "biblioteca", "repositorio", "hace-un-ano"):
+        for f in sorted((RAIZ / carpeta).glob("*.json")):
+            if f.stem >= PREFIJO[:4]:
+                continue
+            try:
+                piezas = json.loads(f.read_text()).get("piezas", [])
+            except ValueError:
+                continue
+            for p in piezas:
+                for m in mensajes_de(p):
+                    out.setdefault(m, {"clave": f"pieza:{f.stem}/{p.get('id')}", "titular": p.get("titular", "")})
+    return out
+
+
+def ya_publicada(d, docs=None, mensajes=None):
+    """Si el diario ya ha publicado lo que presenta la reserva, con otra pieza (ADR 0105): la pieza que lo hace
+    ({"clave", "titular"}), o None. Dos señales seguras, sin IA: la dirección de lo que presenta (normalizada como
+    en scripts/antecedentes.py) o el mismo mensaje de los grupos del que sale."""
+    from antecedentes import URL, norma_url
+    from buscar import documentos
+    mensajes = mensajes if mensajes is not None else mensajes_publicados()
+    for p in json.loads(principal(d).read_text()).get("piezas", []):
+        for m in mensajes_de(p):
+            if m in mensajes:
+                return mensajes[m]
+    mias = {norma_url(u) for u in lo_que_presenta(d)}
+    if not mias:
+        return None
+    for x in docs if docs is not None else documentos():
+        if x["fecha"] >= PREFIJO[:4]:   # las claves provisionales y lo que aún no ha salido
+            continue
+        if mias & {norma_url(u) for u in URL.findall(x["texto"])}:
+            return x
+    return None
+
+
 def caducar():
+    """Retira lo que ha caducado y, desde el 29-11-2026, lo que el diario ya ha publicado por otro lado mientras
+    esperaba (ADR 0105): lo lanza reserva.sh cada mañana, con el número ya publicado, antes de escribir lo que
+    falte, así que lo retirado se repone ese mismo día. También antes de usar una (poner_una)."""
     hoy = datetime.date.today()
+    docs = mensajes = None
     for d in sorted(RESERVA.glob(PREFIJO + "*")):
-        if principal(d).exists() and (hoy - escrita(d)).days > caduca(d):
+        if not principal(d).exists():
+            continue
+        if (hoy - escrita(d)).days > caduca(d):
             retirar(d, f"escrita el {escrita(d)}, pasa de {caduca(d)} días")
+            continue
+        try:
+            if docs is None:
+                from buscar import documentos
+                docs, mensajes = documentos(), mensajes_publicados()
+            x = ya_publicada(d, docs, mensajes)
+        except Exception as e:   # sin esta comprobación, la reserva sigue como antes
+            print(f"reserva: no se ha podido comprobar si {d.name} ya está publicada ({type(e).__name__}: {e})")
+            continue
+        if x:
+            retirar(d, f"lo que presenta ya está publicado o preparado en {x['clave']} («{x['titular'][:80]}»)")
 
 
 def vigente(d):
