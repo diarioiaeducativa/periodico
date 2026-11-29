@@ -155,6 +155,10 @@ def main():
         partes.append("\n## Artículos ya publicados en la sección Biblioteca del diario\n")
         for (f, pid, tit) in hechos.values():
             partes.append(f"- {tit} → fecha {f}, id {pid}")
+    # Lo ya publicado más parecido a cada documento, para enlazarlo (ADR 0106): sus agentes casi nunca buscaban
+    from antecedentes import seccion_parecidas
+    partes += seccion_parecidas([(f"Documento del mensaje {e['id']}: {e['titulo']}", f"{e['titulo']}\n{e['texto'][:800]}")
+                                 for e in nuevas], fecha)
     previas = recientes(fecha)
     if previas:
         partes.append(f"\n## Piezas publicadas en el diario en los últimos {DIAS_RECIENTES} días "

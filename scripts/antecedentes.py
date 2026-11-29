@@ -116,14 +116,54 @@ def cercanas(docs, db, vocab, con_significado, texto):
     return [(x, puestos[x]) for x in significado.fundir(lx, sm)[:MAX_PARECIDAS]]
 
 
+class Parecidas:
+    """Lo publicado antes de una fecha, listo para dar lo más parecido a varios textos (ADR 0103 y 0106): lo usan
+    reunir() y, para los documentos y recursos que reciben sus agentes, biblioteca.py y repositorio.py."""
+
+    def __init__(self, antes_de):
+        self.docs = publicados(antes_de)
+        self.db, self.vocab = B.indice(self.docs)
+        try:
+            self.calculados, self.aviso = significado.publicado(self.docs)[1], None
+        except Exception as e:   # sin el servicio, solo palabras
+            self.calculados, self.aviso = 0, f"{type(e).__name__}: {e}"
+
+    def lineas(self, texto, n=MAX_PARECIDAS):
+        out = []
+        for x, ps in cercanas(self.docs, self.db, self.vocab, self.aviso is None, texto)[:n]:
+            d = self.docs[x]
+            donde = ", ".join(f"{k}: {v}.º" for k, v in sorted(ps.items()))
+            resumen = d["titular"] + (f" — {d['entradilla']}" if d.get("entradilla") else "")
+            out.append(f"- {d['clave']} · publicado el {B.publicada(d['fecha'])} · {d['seccion']} · {resumen} ({donde})")
+        return out
+
+
+def seccion_parecidas(textos, antes_de, n=6):
+    """Para la entrada de un agente: de cada (título, texto), lo publicado más parecido, como apartados de Markdown.
+    Si algo falla, una línea que lo dice: la entrada sale igual."""
+    try:
+        par = Parecidas(antes_de)
+    except Exception as e:
+        return [f"\n(No se ha podido reunir lo ya publicado más parecido: {type(e).__name__}. Busca con mcp__diario__buscar.)\n"]
+    out = ["\n## Lo ya publicado más parecido a cada uno\n",
+           "Lo reúne un programa con dos buscadores, uno de palabras y otro de significados, y no es seguro: sirve para "
+           "enlazar lo anterior que trate lo mismo (encargos/enlaces.md) y para no presentar como nuevo lo ya contado. "
+           "Que algo salga aquí no quiere decir que trate lo mismo: compruébalo antes de enlazarlo, y ante la duda busca "
+           "con mcp__diario__buscar." + ("" if par.aviso is None else " Hoy el de significados no ha respondido: solo palabras.") + "\n"]
+    for titulo, texto in textos:
+        out.append(f"### {titulo}\n")
+        try:
+            out += par.lineas(texto, n) or ["Nada parecido."]
+        except Exception as e:
+            out.append(f"(No se ha podido buscar: {type(e).__name__}.)")
+        out.append("")
+    return out
+
+
 def reunir(fecha):
     borrador = json.loads((RAIZ / "ediciones-borrador" / f"{fecha}.json").read_text())
-    docs = publicados(fecha)
-    db, vocab = B.indice(docs)
-    try:
-        calculados, aviso_sig = significado.publicado(docs)[1], None
-    except Exception as e:   # sin el servicio, solo palabras
-        calculados, aviso_sig = 0, f"{type(e).__name__}: {e}"
+    par = Parecidas(fecha)
+    docs, calculados, aviso_sig = par.docs, par.calculados, par.aviso
     ayer = (datetime.date.fromisoformat(fecha) - datetime.timedelta(days=1)).isoformat()
     try:
         from buscar_mensajes import buscar_mensajes
@@ -141,12 +181,7 @@ def reunir(fecha):
         out += ["(Hoy el buscador de significados no ha respondido: lo más parecido sale solo por palabras.)", ""]
     for tipo, ident, titulo, art in arts:
         out += [f"## {tipo} {ident}: {titulo}", "", "### Lo publicado más parecido", ""]
-        for x, ps in cercanas(docs, db, vocab, aviso_sig is None, texto_de(art)):
-            d = docs[x]
-            donde = ", ".join(f"{k}: {v}.º" for k, v in sorted(ps.items()))
-            resumen = d["titular"] + (f" — {d['entradilla']}" if d.get("entradilla") else "")
-            out.append(f"- {d['clave']} · publicado el {B.publicada(d['fecha'])} · {d['seccion']} · {resumen} ({donde})")
-        out.append("")
+        out += par.lineas(texto_de(art)) + [""]
         mias = {norma_url(u) for u in urls_de(art) if not norma_mensaje(u)}
         iguales = [(d, sorted(mias & d["urls"])) for d in docs if mias & d["urls"]]
         out += ["### Lo publicado con las mismas fuentes", ""]

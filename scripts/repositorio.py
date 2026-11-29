@@ -421,6 +421,10 @@ def main():
         for m in grupos.get(r["id"], []):
             partes.append(f"### Mensaje que lo compartió en {m['grupo_nombre']} ({m['fecha'][:10]}, {m.get('quien', m['autor'])}; {m['enlace']})\n\n"
                           f"{(m.get('texto') or '').strip()[:4000]}\n")
+    # Lo ya publicado más parecido a cada recurso, para enlazarlo (ADR 0106): sus agentes casi nunca buscaban
+    from antecedentes import seccion_parecidas
+    partes += seccion_parecidas([(f"Recurso «{r['titulo']}»", f"{r['titulo']}\n{r.get('autor') or ''}\n{r['descripcion'][:800]}")
+                                 for r in abren], fecha)
     (out / f"{fecha}.md").write_text("\n".join(partes) + "\n")
     print(f"repositorio: {len(abren)} recurso(s) para el {fecha}, modo {modo} ({', '.join(r['id'] for r in abren)})")
 

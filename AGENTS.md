@@ -140,7 +140,8 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   sigue mal va a `revision/FECHA/retirados/` y avisa.
   Los rótulos con número (ADR 0089): el revisor dice de cada uno de qué frase sale y cuántos objetos lo
   representan, y `scripts/recuentos.py comprobar FECHA` lo comprueba; `recuentos.py inventario` lista los dibujos con cifras.
-- **Biblioteca** (ADR 0006): `scripts/biblioteca.sh FECHA [ids]`.
+- **Biblioteca** (ADR 0006): `scripts/biblioteca.sh FECHA [ids]`. Su entrada, y la del Repositorio, lleva al final lo ya publicado más parecido a cada
+  documento o recurso, para enlazarlo (ADR 0106, `antecedentes.seccion_parecidas()`).
 - **Repositorio de VCE** (ADR 0008 y 0018): `scripts/repositorio.sh FECHA
   [urls]`; la cola se calcula cada noche; los viernes, «La semana del
   repositorio», con la lista de lo ya contado en la semana; cada día, hasta dos de la cola (`MAX_DIA`); un día flojo con la cola vacía, el fondo. El umbral de día flojo (`UMBRAL=4`) es

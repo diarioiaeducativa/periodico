@@ -107,5 +107,6 @@
 | [0103](0103-lo-ya-contado-lo-reune-un-programa-y-lo-juzga-el-revisor.md) | Lo ya contado lo reúne un programa y lo juzga el revisor, y un programa comprueba su repaso |
 | [0104](0104-los-buscadores-de-los-agentes-tambien-por-significado.md) | Los buscadores de los agentes, también por significado |
 | [0105](0105-las-reservas-se-repasan-cada-manana-contra-lo-publicado.md) | Las reservas se repasan cada mañana contra lo publicado |
+| [0106](0106-biblioteca-y-repositorio-reciben-lo-ya-publicado-mas-parecido.md) | Los agentes de la Biblioteca y del Repositorio reciben lo ya publicado más parecido |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

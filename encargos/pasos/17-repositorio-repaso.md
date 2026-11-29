@@ -14,6 +14,7 @@ El documentalista ha dejado los artículos sobre recursos del Repositorio de Vib
 
 - Las fuentes nombradas en el texto (encargos/enlaces.md): que cada una esté enlazada en su primera mención, con su nombre como texto del enlace; si falta, enlázala.
 - Los enlaces a lo ya publicado (`pieza:AAAA-MM-DD/id`, encargos/enlaces.md): que la clave esté en publicado.txt y que la pieza enlazada trate de verdad lo mismo; si no, quita el enlace y deja el texto.
+- Lo ya publicado más parecido, al final de la entrada (lo reúne un programa): que lo que trata de verdad lo mismo esté enlazado y que el artículo no presente como nuevo lo que el diario ya contó.
 
 Corrige lo justo, sin reescribir lo que está bien, y escribe la versión final en repositorio/{FECHA}.json, con la misma forma y un campo "repaso": la lista de cambios (o «sin cambios»). Actualiza `comprobado`.
 

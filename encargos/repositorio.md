@@ -66,7 +66,11 @@ que con uno dudoso. En modo **semana**, los descartados se quedan fuera de la pi
 
 Enlaza en el texto lo que el diario ya ha publicado y está claramente relacionado (la misma
 herramienta, el mismo documento, el mismo debate), como dice `encargos/enlaces.md`, con las claves
-de `publicado.txt`.
+de `publicado.txt`. La entrada trae, al final, «Lo ya publicado más parecido a
+cada uno»: lo que un programa encuentra en el diario por palabras y por significado para cada
+documento o recurso. Léelo antes de escribir: enlaza lo que trate de verdad lo mismo y, si ya se
+contó, di lo que hay de nuevo. No es seguro: compruébalo antes de enlazar y, ante la duda, busca con
+`mcp__diario__buscar`.
 
 ## Personas
 
