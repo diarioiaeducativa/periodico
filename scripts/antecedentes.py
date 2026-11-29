@@ -44,6 +44,7 @@ DIAS_LISTA = 60          # los días de titulares y entradillas que lee el revis
 MAX_PARECIDAS = 8        # lo publicado más parecido, por artículo
 SIGNIFICADO = os.environ.get("SIGNIFICADO_URL", "http://significado:8000")
 VECTORES = RAIZ / "cache" / "significado-publicado.npz"
+SONDA = "Diario de IA Educativa: lo que se habla en los grupos de docentes, explicado cada mañana."
 MAX_MENSAJES = 5         # los mensajes anteriores de los grupos, por artículo
 VEREDICTOS = ("nuevo", "continuación", "repetido")
 ALIAS = {"chatgpt": "ChatGPTedu", "vce": "vceduca", "edumedia": "EduMediaIAG"}
@@ -127,19 +128,22 @@ def pasaje(d):
 
 
 def vectores_publicado(docs):
-    """Los vectores de lo publicado, con los ya calculados guardados por la huella de su texto."""
+    """Los vectores de lo publicado, con los ya calculados guardados por la huella de su texto. Junto a ellos va el
+    de un texto fijo (la sonda): si el servicio ya no lo calcula igual, ha cambiado el modelo y se rehacen todos."""
     import numpy as np
     huellas = [hashlib.sha1(pasaje(d).encode()).hexdigest() for d in docs]
+    sonda = vectores("/pasajes", [SONDA])[0]
     guardados = {}
     if VECTORES.exists():
         z = np.load(VECTORES)
-        guardados = dict(zip(z["huellas"].tolist(), z["V"]))
+        if "sonda" in z.files and z["sonda"].shape == sonda.shape and float(z["sonda"] @ sonda) > 0.999:
+            guardados = dict(zip(z["huellas"].tolist(), z["V"]))
     nuevos = [i for i, h in enumerate(huellas) if h not in guardados]
     if nuevos:
         for i, v in zip(nuevos, vectores("/pasajes", [pasaje(docs[i]) for i in nuevos])):
             guardados[huellas[i]] = v
         VECTORES.parent.mkdir(exist_ok=True)
-        np.savez(VECTORES, huellas=np.array(list(guardados)), V=np.array(list(guardados.values())))
+        np.savez(VECTORES, huellas=np.array(list(guardados)), V=np.array(list(guardados.values())), sonda=sonda)
     return np.array([guardados[h] for h in huellas]), len(nuevos)
 
 
