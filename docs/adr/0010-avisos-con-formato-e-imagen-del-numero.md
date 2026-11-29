@@ -18,7 +18,9 @@ Recomendado y aceptado por Juanjo el 04-11-2026:
 - **El agente de los avisos escribe solo el saludo y de dos a tres puntos** por grupo
   (`encargos/avisos.md`), y el bot monta el mensaje (`diario_grupos.py`, ADR 0029 del bot): el
   nombre del diario con el número en negrita, la fecha, el saludo, los puntos con su marca y el
-  enlace con el 👉 de siempre. Así el formato no depende de que el agente escriba bien el HTML.
+  enlace con el 👉 de siempre. Desde el 29-11-2026 sale como mensaje enriquecido de Telegram: la
+  primera línea resaltada, una línea en blanco tras la fecha y los puntos en una lista de verdad
+  (ADR 0055 del bot). Así el formato no depende de que el agente escriba bien el HTML.
   `noche.sh` comprueba la forma (saludo y de dos a tres puntos) y repite el paso una vez si falla.
 - **Cada número tiene su imagen de vista previa** (`scripts/og-numero.py`): la mancheta, el
   número, la fecha, la sección y el titular de la pieza que abre la portada, con su dibujo. Se
