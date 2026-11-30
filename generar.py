@@ -2118,7 +2118,7 @@ def miniaturas_semana(prof, eds, sem, p0):
             if x.get("id") == p0.get("id") or not con_traduccion("ilustraciones", f'{x["fecha"]}-{x["id"]}.svg').exists():
                 continue
             items.append(f'<a class="sec-{e(x.get("seccion") or "reportaje")}" href="{href(prof, x)}" title="{e(x["titular"])}">{ilustracion(x["fecha"], x, prof)}</a>')
-    return f'<div class="semana-ilus">{"".join(items[:6])}</div>' if items else ""
+    return f'<div class="semana-ilus"><div>{"".join(items[:6])}</div></div>' if items else ""
 
 
 def anuncio_semana(prof, fecha, eds=(), p0=None):
