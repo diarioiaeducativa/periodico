@@ -1,0 +1,47 @@
+{
+  "fecha": "2099-01-09",
+  "piezas": [
+    {
+      "id": "algoritmica-recursos-para-el-pensamiento",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fons del repositori",
+      "titular": "Un web en català uneix pensament computacional i matemàtiques amb jocs interactius",
+      "entradilla": "Algoríthmica, creat per Marc Gúdel Téllez, reuneix jocs i guies sobre geometria, càlcul, mesura, atzar i els reptes Bebras; segons la seva fitxa, per a primària, secundària i batxillerat.",
+      "cuerpo": [
+        "Algoríthmica és un lloc web creat per Marc Gúdel Téllez que planteja el pensament computacional a través de les matemàtiques i del joc. Es presenta com un «laboratori» per pensar, jugar i aprendre, i el contingut és íntegrament en català.",
+        "El menú lateral organitza el material per blocs de contingut: «Geometria i espai», «Numeració i càlcul», «Magnituds i mesura», «Tractament de la informació i atzar» i «Bebras», a més de la portada. Segons els títols dels apartats, hi ha activitats sobre simetries, transformacions geomètriques, coordenades cartesianes, perímetres i àrees, ossos de Napier, operacions amb enters i fraccions, les hores, conversió de magnituds, probabilitat o un generador de gràfics. L'apartat Bebras remet als reptes de pensament computacional d'aquest nom.",
+        "La pàgina d'inici explica què es treballa: descomposició d'un problema en parts, abstracció, disseny i seguiment d'instruccions pas a pas, i lògica matemàtica aplicada. Entre les propostes que destaca hi ha els jocs de patrons, en què es completen i es creen sèries numèriques, geomètriques i lògiques, i els trencaclosques d'instruccions, en què una seqüència de passos mou un objecte virtual fins a una solució.",
+        "Segons la fitxa, està pensat per a primària, secundària i batxillerat. Pot servir com a col·lecció d'activitats per a l'aula de matemàtiques o de tecnologia, sobretot a Catalunya o amb alumnat que treballi en català, sense necessitat de programar res. S'obre al navegador, sense descarregar res.",
+        "L'autoria és de Marc Gúdel Téllez i la llicència declarada és Creative Commons Reconeixement-NoComercial 4.0 (CC BY-NC 4.0): es pot compartir i adaptar citant l'autoria i sense ús comercial."
+      ],
+      "recursos": [
+        {
+          "id": "algoritmica-recursos-para-el-pensamiento",
+          "titulo": "Algorítmica: Recursos para el Pensamiento Computacional",
+          "autoria": "Marc Gúdel Téllez",
+          "url": "https://sites.google.com/xtec.cat/algorithmica/inici",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://sites.google.com/xtec.cat/algorithmica/inici",
+          "licencia": "CC BY-NC 4.0",
+          "captura": "2099-01-09-algoritmica-recursos-para-el-pensamiento.jpg",
+          "captura_alt": "Portada d'Algoríthmica amb un menú lateral de seccions, una capçalera amb un cervell i la frase «Descodificant el món» i el text de benvinguda en català.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Algoríthmica", "url": "https://sites.google.com/xtec.cat/algorithmica/inici"}
+      ],
+      "comprobado": "Se miró la captura de la portada y el texto visible, y se abrió la web con WebFetch, que devolvió el menú completo con sus submenús (Catalán; autoría y licencia CC BY-NC 4.0 coinciden con la ficha). No se abrió cada actividad una a una: lo que se dice de ellas sale de los títulos del menú y de la descripción de la portada. Los niveles salen de la ficha. Idioma de la web: catalán; la ficha no indica otro. Sin enlaces a lo ya publicado: ninguna pieza parecida trata el mismo recurso."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado a menos de 90 caracteres («juegos interactivos»).",
+    "Niveles atribuidos a la ficha (entradilla y cuerpo), porque la web no los indica.",
+    "Quitado el aviso de cookies de Google, detalle sin utilidad para el docente.",
+    "«Giros y traslaciones» sustituido por «transformaciones geométricas», que es lo que dice el menú.",
+    "Actualizado `comprobado`."
+  ]
+}
