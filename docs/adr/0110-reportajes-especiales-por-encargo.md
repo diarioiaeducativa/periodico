@@ -31,6 +31,7 @@ añadió: «otras veces te pediré más cosas como esta, por lo que el diario de
   documento va a `ya_contado` con el id del reportaje. `generar.py` admite un reportaje en `ya_contado`: aparece en
   la sección Biblioteca, los enlaces a ese documento llevan a él y su pie enlaza el documento en la Biblioteca.
 - **Los avisos de los grupos** lo anuncian como reportaje especial (`encargos/pasos/6-avisos.md`).
+- **Las páginas que explican el diario** (la sección Reportajes y «Cómo se hace») dicen, en las cinco lenguas, que a veces sale un reportaje especial por encargo expreso (Juanjo, 30-11-2026: «sí, cambia»).
 
 ## Cómo se validó
 
