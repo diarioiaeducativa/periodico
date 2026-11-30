@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-11-29",
+ "elegida": {
+  "n": 1,
+  "pieza": "traces-proceso-escritura",
+  "idea": "Guix presenta l'extensió que ensenya quan es va escriure cada treball; Algorisme proposa provar-la amb la programació didàctica de Guix i resulta escrita en una nit, la d'abans d'entregar-la (el xasco és de Guix, remata Algorisme).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De nit, a casa, revisant treballs de classe.",
+     "escenario": "casa_noche",
+     "tiza": {"expresion": "sorprendido", "postura": "senalar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "neutral", "postura": "abajo", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Aquesta extensió ensenya quan es va escriure cada treball i què s'hi va enganxar.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {"expresion": "preocupado", "postura": "abajo", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "pensativo", "postura": "pensar", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Ho provem amb la teva programació didàctica?", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {"expresion": "avergonzado", "postura": "cabeza", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "sorprendido", "postura": "senalar", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Tota en una nit: la d'abans d'entregar-la.", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

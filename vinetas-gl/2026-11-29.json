@@ -1,0 +1,83 @@
+{
+ "fecha": "2026-11-29",
+ "elegida": {
+  "n": 1,
+  "pieza": "traces-proceso-escritura",
+  "idea": "Xiz presenta a extensión que amosa cando se escribiu cada traballo; Algoritmo propón probala coa programación didáctica de Xiz e sae escrita nunha noite, a de antes de entregala (o chasco é de Xiz, remata Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, revisando traballos de clase.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Esta extensión amosa cando se escribiu cada traballo e que se pegou.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Probamos coa túa programación didáctica?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Toda nunha noite: a de antes de entregala.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

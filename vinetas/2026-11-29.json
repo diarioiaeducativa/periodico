@@ -1,0 +1,136 @@
+{
+ "fecha": "2026-11-29",
+ "elegida": {
+  "n": 1,
+  "pieza": "traces-proceso-escritura",
+  "idea": "Tiza presenta la extensión que enseña cuándo se escribió cada trabajo; Algoritmo propone probarla con la programación didáctica de Tiza y sale escrita en una noche, la de antes de entregarla (el chasco es de Tiza, remata Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, revisando trabajos de clase.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Esta extensión enseña cuándo se escribió cada trabajo y qué se pegó.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Probamos con tu programación didáctica?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Toda en una noche: la de antes de entregarla.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la que más gracia tiene (7,5): el giro vuelve la herramienta contra quien la enseña, con algo que todo docente reconoce (la programación hecha la víspera), se entiende sin leer la noticia y el remate es corto. No inventa nada: la extensión enseña cuánto tiempo y en qué días se trabajó un documento y qué se pegó. El chasco es de Tiza, sin crueldad, y no trata la extensión como detector de IA. La 3 (7) queda cerca, pero repite el remate mudo con Algoritmo «cargando» del día 27; la 4 (6,5) escenifica la noticia más que darle un giro y acaba como el 28 (última frase de Tiza, Algoritmo avergonzado); la 5 (6) se apoya en una fórmula que hay que descifrar y su remate la explica; la 2 (4) remata explicando para qué sirve la extensión.",
+ "retoques": "Texto: el primer bocadillo se acorta («qué trozos se pegaron» pasa a «qué se pegó»), el segundo pasa a propuesta («¿Probamos con tu programación didáctica?») para que la tercera viñeta sea el resultado, y el remate concuerda con «programación» («Toda en una noche»). Caras: en la tercera viñeta Algoritmo pasa de «riendo» a «sorprendido»: lee el resultado con inocencia en vez de burlarse de Tiza, y no repite el final del día 26 (Algoritmo riendo). Se mantiene su postura «senalar», aunque es de las repetidas, porque el chiste necesita que señale la pantalla. Variedad: casa_noche está libre y sitúa bien la escena (corregir de noche); el portátil no ha salido en los tres números anteriores; remata Algoritmo, y los dos últimos remates fueron de Tiza y mudo; Tiza usa «senalar» y «cabeza», sin usar, y «preocupado», que no había salido. El rótulo se queda como estaba: sitúa la escena sin adelantar el chiste, 47 caracteres. Ningún bocadillo pasa de 90.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "traces-proceso-escritura",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La herramienta se vuelve contra Tiza: reconocible y con remate corto. Molde poco gastado (el chasco es de Tiza por algo suyo, no por celo de Algoritmo)."
+  },
+  {
+   "n": 2,
+   "pieza": "traces-proceso-escritura",
+   "gracia": 4,
+   "claridad": 5,
+   "remate": 3,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "«Dos segundos» tenía chiste, pero la segunda frase del remate lo explica y lo apaga; «el resumen que te hice yo» no queda claro. Además repite el aula sin objeto propio y Algoritmo orgulloso."
+  },
+  {
+   "n": 3,
+   "pieza": "mitjos-grups-desdoble",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena idea (las incompatibilidades del claustro, sin señalar a nadie), pero el remate mudo con Algoritmo «cargando» es el mismo del día 27, y el claustro como escenario confunde en la primera viñeta, donde se reparte una clase."
+  },
+  {
+   "n": 4,
+   "pieza": "familias-me-lo-paso-una-amiga",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Fiel a la noticia y con buen golpe en «tú me dijiste que parecía real», pero repite el caso con Tiza en lugar de darle un giro, y acaba igual que el 28: última frase de Tiza y Algoritmo avergonzado."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 6,
+   "claridad": 5,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La fórmula «preparar clases + (actas × informes)» es ingeniosa, pero hay que descifrarla en un bocadillo y la tercera viñeta la explica. Queja de burocracia ya vista."
+  }
+ ]
+}

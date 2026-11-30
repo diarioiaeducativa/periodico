@@ -1,0 +1,83 @@
+{
+ "fecha": "2026-11-29",
+ "elegida": {
+  "n": 1,
+  "pieza": "traces-proceso-escritura",
+  "idea": "Klarionek lan bakoitza noiz idatzi zen erakusten duen luzapena aurkezten du; Algoritmok Klarionen programazio didaktikoarekin probatzea proposatzen du, eta gau batean idatzia dela ageri da, entregatu aurreko gauean (poza Klarionek hartzen du, dio Algoritmok).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gauez, etxean, ikasgelako lanak zuzentzen.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Luzapen honek lan bakoitza noiz idatzi zen eta zer itsatsi zen erakusten du.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Zure programazio didaktikoarekin probatuko dugu?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Guztia gau batean: entregatu aurrekoan.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

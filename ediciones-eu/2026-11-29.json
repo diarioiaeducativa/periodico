@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-11-29",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "traces-proceso-escritura",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen luzapena",
+      "titular": "Traces-ek Google dokumentu bat nola idatzi den erakusten du, ikasleekin komentatzeko",
+      "entradilla": "Felip Sarrocaren Chrome luzapenak dokumentu batean zenbat denbora eta zein egunetan lan egin den erakusten du, eta zein zati idatzi edo itsatsi diren. Haren orriak argitzen du ez dela AA detektagailu bat.",
+      "cuerpo": [
+        "Felip Sarrocak [Traces](https://felipsarroca.github.io/util-apps/Traces/) sortu du, Google Chrome nabigatzailearen luzapen bat, Google Dokumentuetarako, Aurkezpenetarako eta Kalkulu-orrietarako. Lan bat irekitzean, zenbat denbora eman zaion, zein egunetan eta zein zati idatzi diren pausoz pauso eta zeintzuk itsatsi diren erakusten du.",
+        "Google Classroomeko ataza batetik, gela osoaren lanak batera berrikus daitezke, eta luzapenak orrialde bateko txostena sortzen du. Haren orriaren arabera, dena nabigatzailean bertan prozesatzen da: ikasleen inongo testurik edo daturik ez da handik ateratzen.",
+        "Egileak ikasleekin haien lan-prozesuaz hitz egiteko laguntza gisa aurkezten du, eta garbi uzten du «no és un detector d'IA» (ez da AA detektagailu bat). Hau da, dokumentua nola egin den erakusten du, ez pertsona batek idatzi duen.",
+        "Ikastetxeak luzapena blokeatuta badu, orriak dio Google Workspaceko administratzaileak haren identifikatzailea baimendu behar duela. Orriak ez du prezioaren berririk ematen; kodea librea da (AGPLv3 lizentzia) eta edukiak CC BY-NC-SA 4.0 lizentzia du, helburu komertzialik gabe berrerabiltzea baimentzen duena, egilea aipatuz eta lizentzia berarekin partekatuz."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Traces, Felip Sarrocarena (katalanez)",
+          "url": "https://felipsarroca.github.io/util-apps/Traces/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15458
+      },
+      "comprobado": "Abierta la página de Traces y el mensaje #15458: autor (Felip Sarroca, sin segundo apellido en la página), funciones, procesamiento local, «no és un detector d'IA», Classroom, informe de una página, administrador de Workspace, licencias; no consta precio. Quitada la mención a la tienda de Chrome, que no se pudo confirmar.",
+      "ilustracion": "Esquema de una línea de tiempo de un documento: tramos de escritura paso a paso en un color y bloques pegados en otro, con una lupa que acompaña una conversación entre docente y alumno.",
+      "ilustracion_alt": "Dokumentua irudikatzen duen barra bat, pausoz pauso idatzitako trazuekin eta erdian itsatsitako bloke batekin, lupa baten azpian, eta azpian bi pertsona hizketan. Etiketak: «Pausoz pauso idatzia», «Itsatsia», «Prozesuari buruz hitz egin».",
+      "grafico": null
+    },
+    {
+      "id": "mitjos-grups-desdoble",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen aplikazioa",
+      "titular": "Generador de Mitjos Grups-ek ikasgela bi talde orekatutan banatzen du, daturik bidali gabe",
+      "entradilla": "David Cordonesek katalanezko tresna bat proposatzen du Lehen Hezkuntzako ikasgela bi erdi banatzeko, ikasle bakoitzaren autonomia, aurreko hiruhilekoetako taldeak eta bereizi komeni diren bikoteak kontuan hartuta.",
+      "cuerpo": [
+        "David Cordonesek [Generador de Mitjos Grups](https://elcordones.github.io/generador-mitjos-grups/) sortu du, katalanezko interfazea duen web-aplikazio bat, Lehen Hezkuntzako ikasgela bi erdi-taldetan banatzeko, ikasgela bitan zatitzen den bikoizketa-saioetarako. Taldeak orekatzen ditu sexuaren eta ikasle bakoitzaren autonomiaren arabera, aurreko hiruhilekoetako kideak errepikatzea saihesten du, eta elkarrekin edo bereizita joan behar diren bikoteak errespetatzen du.",
+        "Irakasleek zerrenda kalkulu-orri batetik itsats dezakete, proposamen bat sortu, beste bat eskatu eta eskuz doitu, izenak talde batetik bestera arrastatuz. Emaitza Google Sheetsera kopiatzen da edo CSV (kalkulu-orriek irekitzen duten taula-formatu bat) edo PDF formatuan esportatzen da.",
+        "Haren orriaren arabera, dena nabigatzailean bertan funtzionatzen du: datuak han gordetzen dira eta ez zaizkio inongo zerbitzariri bidaltzen. Beste ordenagailu batera pasatzeko, babeskopia bat deskargatu behar da. Adingabeen datuak erabiltzen dituenez, komeni da ikastetxeko ordenagailuan erabiltzea, jakinik datuak nabigatzaile horretan gordeta geratzen direla."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Generador de Mitjos Grups, David Cordonesena (katalanez)",
+          "url": "https://elcordones.github.io/generador-mitjos-grups/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15464
+      },
+      "comprobado": "Abierta la página de la aplicación y el mensaje #15464: autor David Cordones, catalán, Primaria, criterios, exportaciones, «100% Local» y datos en localStorage del navegador, copia JSON.",
+      "ilustracion": null,
+      "ilustracion_alt": "Ikasgela bat, pertsona-talde gisa marraztuta, gezien bidez banatzen da lau pertsonako bi laukitan, eta kandado batek dena nabigatzailean geratzen dela adierazten du. Etiketak: «Ikasgela bat», «A taldea», «B taldea», «Nabigatzailean».",
+      "grafico": null
+    },
+    {
+      "id": "familias-me-lo-paso-una-amiga",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Tutoretzarako baliabidea",
+      "titular": "Tutoretzarako kasu batek erakusten du gezurra birbidaltzea ere haren hedapenean parte hartzea dela",
+      "entradilla": "Chema Falcók, 14 urteko ikasle baten kasuarekin, azaltzen du zergatik ez duten biralitateak, konfiantzak eta txatbot baten erantzunak ziurtatzen zerbait egia denik.",
+      "cuerpo": [
+        "Chema Falcók bere buletinean «Familias con inteligencia» sailaren entrega berri bat argitaratu du: [«Me lo ha pasado una amiga»](https://profechef.substack.com/p/me-lo-ha-pasado-una-amiga). Nora 14 urteko neskaren kasua kontatzen du, presa bat hautsi dela dioen bideo bat birbidaltzen duena. Bidali ziona fidagarri jotzen du, eta baita benetakoa zirudiela esan zion txatbot bat ere. Irudiak AAz sortuak ziren.",
+        "Planteamenduak gezurrak detektatzen ikastetik harago doa: ikasleek ez dute informazioa kontsumitzen soilik, banatu ere egiten dute. Tutoretzan lantzeko, hiru helburu proposatzen ditu. Lehenengoa, nahita eginiko desinformazioa eta engainatzeko asmorik gabe partekatzen den informazio okerra bereiztea. Bigarrena, ez biralitateak, ez pertsona batengan jarritako konfiantzak, ez AAren erantzunek ez dutela ziurtatzen zerbait egia denik ulertzea. Eta hirugarrena, jatorrizko iturria bilatzeko eta birbidali aurretik kontrastatzeko ohitura hartzea.",
+        "Falcók taldean galdetzen du nola lantzen duten ikastetxeek partekatu aurretik egiaztatzeko erantzukizun hori."
+      ],
+      "fuentes": [
+        {
+          "titulo": "«Me lo ha pasado una amiga», Chema Falcóren (Profechef) (gaztelaniaz)",
+          "url": "https://profechef.substack.com/p/me-lo-ha-pasado-una-amiga"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54787
+      },
+      "comprobado": "Abierta la entrada de Substack y el mensaje #54787 (Chema Falcó): caso de Nora, 14 años, vídeo de una presa generado con IA, confianza en quien lo envió y en el chatbot; los tres ejes de tutoría y la pregunta a los centros son los del mensaje. Quitados «tras unas lluvias intensas», «a su clase y a su familia» y la relación con el marco OCDE-UE, que no constan ni en la entrada ni en el mensaje.",
+      "ilustracion": null,
+      "ilustracion_alt": "Lau pausoko katea geziekin: bideo bat, hura kontrastatzen duen lupa bat, birbidaltzeko keinua eta hura jasotzen duen pertsona-talde bat. Etiketak: «AA bideoa», «Egiaztatu», «Birbidali», «Beste pertsona batzuk», «Birbidali aurretik».",
+      "grafico": null
+    },
+    {
+      "id": "ttsfree-texto-a-voz",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "EduMediaren funtsetik",
+      "titular": "TTSFree-k testua ahots bihurtzen du 140 hizkuntza baino gehiagotan, konturik gabe eta MP3 deskargarekin",
+      "entradilla": "Lerro bidezko zerbitzu honek audioa sortzen du testu labur batetik, bideoetarako, irakurketa-materialetarako edo laguntza-jardueretarako. Komeni da haren mugak eta gutxieneko adina ezagutzea.",
+      "cuerpo": [
+        "[TTSFree](https://ttsfree.com/) idatzitako testua ahots sintetiko bihurtzen duen web-orri bat da, eta emaitza MP3 formatuan deskargatzeko aukera ematen du. Haren webgunearen arabera, 140 hizkuntza baino gehiagotan eskaintzen ditu ahotsak. EduMedia-IAG taldean aukera erraz gisa partekatu zen azalpen-bideoei ahotsa emateko eta dislexia duten ikasleentzako irakurketa-materialak prestatzeko.",
+        "Jarduera posible bat: irakasleak azalpen labur baten gidoia idazten du, narrazioa sortzen du, deskargatzen du eta diapositiba batzuen gainean jartzen du, ikasleek behar adina aldiz entzun dezaten. Beste hizkuntza batean ahozko ulermen-jarduerak prestatzeko ere balio du, azentu desberdinetako ahotsekin.",
+        "Hasteko, nahikoa da testua itsastea, hizkuntza eta ahotsa aukeratzea, audioa sortzea eta deskargatzea. Izena eman gabe, testu-koadroak 500 karaktere onartzen ditu aldiko; doako kontu batekin, haren webgunearen arabera, hilean 500 000 karaktere arte. Ordainpeko planek, hilean 5 eta 20 dolarrekoek, mugak zabaltzen dituzte. Maiz egiten diren galderen arabera, audioa helburu pertsonaletarako eta komertzialetarako erabil daiteke, testua ez da betiko gordetzen eta audioa 24 orduan ezabatzen da.",
+        "Haren baldintzek gutxienez 16 urte izatea eskatzen dute (eta familiaren baimena 18 urtetik beherakoentzat), beraz irakasleentzako tresna da, ez ikasleentzat. Ez dute argitzen zenbat denbora gordetzen duten testua, ezta ereduak entrenatzeko erabiltzen duten ere, eta horregatik komeni da ikasleen datu pertsonalik ez sartzea."
+      ],
+      "fuentes": [
+        {
+          "titulo": "TTSFree (ingelesez)",
+          "url": "https://ttsfree.com/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "TTSFree",
+        "url": "https://ttsfree.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 146
+      },
+      "comprobado": "Web oficial https://ttsfree.com/ (abierta en el repaso): más de 140 idiomas, descarga MP3, sin registro para las funciones gratuitas, 500 caracteres sin cuenta, cuenta gratuita con 500.000 caracteres al mes, planes de 5 y 20 dólares al mes, uso comercial permitido, texto no guardado de forma permanente y audio borrado a las 24 horas según la FAQ. Términos (https://ttsfree.com/terms): edad mínima de 16 años, permiso de la familia por debajo de 18, el usuario conserva la propiedad de texto y audio, sin mención a entrenamiento de modelos ni al tiempo de conservación del texto. Mensaje 146 comprobado en t.me/EduMediaIAG/146: enlace a TTSFree; la mención a la dislexia es del mensaje 147 del mismo autor del recurso. El diario no ha publicado nada sobre TTSFree.",
+      "ilustracion": "Un texto escrito en una hoja que pasa por una ventana de ajustes (idioma y voz) y sale como una onda de sonido que se coloca bajo unas diapositivas, con un altavoz al final.",
+      "ilustracion_alt": "Lau pausoko eskema, gezien bidez lotuta: «Testua» etiketa duen dokumentu bat, «Hizkuntza eta ahotsa» duten kontrolak, «MP3 audioa» duen soinu-uhin bat eta «Diapositibak» duen aurkezpen-arbela. Behean, gorriz: «Datu pertsonalik gabe»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "David Cordonesek Operacions Combinades sortu du, katalanezko aplikazio bat, Lehen Hezkuntzako 5. eta 6. mailetan eragiketen ordena pausoz pauso praktikatzeko, parentesiak jartzeko eta akatsak aurkitzeko erronkekin eta inprimatzeko moduko txosten batekin.",
+      "url": "https://elcordones.github.io/operacions-combinades/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15463
+      }
+    }
+  ],
+  "hay_edicion": true
+}

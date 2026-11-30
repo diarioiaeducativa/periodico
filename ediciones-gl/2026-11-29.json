@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-11-29",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "traces-proceso-escritura",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Extensión da comunidade",
+      "titular": "Traces amosa como se escribiu un documento de Google para comentalo co alumnado",
+      "entradilla": "A extensión de Chrome de Felip Sarroca ensina canto tempo e en que días se traballou un documento e que partes se escribiron ou se pegaron. A súa páxina aclara que non é un detector de IA.",
+      "cuerpo": [
+        "Felip Sarroca creou [Traces](https://felipsarroca.github.io/util-apps/Traces/), unha extensión do navegador Google Chrome para Documentos, Presentacións e Follas de cálculo de Google. Ao abrir un traballo, amosa canto tempo se lle dedicou, en que días e que partes se escribiron paso a paso e cales se pegaron.",
+        "Desde unha tarefa de Google Classroom pódense revisar os traballos de toda a clase á vez, e a extensión xera un informe dunha páxina. Segundo a súa páxina, todo se procesa no propio navegador: ningún texto nin dato do alumnado sae del.",
+        "O seu autor preséntaa como unha axuda para conversar co alumnado sobre o seu proceso de traballo e deixa claro que «no és un detector d'IA» (non é un detector de IA). É dicir, ensina como se fixo o documento, non se o escribiu unha persoa.",
+        "Se o centro ve a extensión bloqueada, a páxina indica que o administrador de Google Workspace debe permitir o seu identificador. A páxina non menciona ningún prezo; o código é libre (licenza AGPLv3) e o contido ten licenza CC BY-NC-SA 4.0, que permite reutilizalo sen fins comerciais, citando o autor e compartíndoo coa mesma licenza."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Traces, de Felip Sarroca (en catalán)",
+          "url": "https://felipsarroca.github.io/util-apps/Traces/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15458
+      },
+      "comprobado": "Abierta la página de Traces y el mensaje #15458: autor (Felip Sarroca, sin segundo apellido en la página), funciones, procesamiento local, «no és un detector d'IA», Classroom, informe de una página, administrador de Workspace, licencias; no consta precio. Quitada la mención a la tienda de Chrome, que no se pudo confirmar.",
+      "ilustracion": "Esquema de una línea de tiempo de un documento: tramos de escritura paso a paso en un color y bloques pegados en otro, con una lupa que acompaña una conversación entre docente y alumno.",
+      "ilustracion_alt": "Unha barra que representa o documento, con trazos de escritura paso a paso e un bloque pegado no medio, baixo unha lupa, e debaixo dúas persoas conversando. Rótulos: «Escrito paso a paso», «Pegado», «Conversar sobre o proceso».",
+      "grafico": null
+    },
+    {
+      "id": "mitjos-grups-desdoble",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicación da comunidade",
+      "titular": "O Generador de Mitjos Grups reparte unha clase en dous grupos equilibrados sen enviar datos",
+      "entradilla": "David Cordones propón unha ferramenta en catalán para dividir unha clase de primaria en dúas metades tendo en conta a autonomía de cada estudante, os grupos de trimestres anteriores e as parellas que convén separar.",
+      "cuerpo": [
+        "David Cordones creou o [Generador de Mitjos Grups](https://elcordones.github.io/generador-mitjos-grups/), unha aplicación web, con interface en catalán, para repartir unha clase de primaria en dous medios grupos para as sesións de desdobre, nas que a clase se divide en dous. Equilibra os grupos segundo o sexo e a autonomía de cada estudante, evita repetir compañeiros de trimestres anteriores e respecta as parellas que deben ir xuntas ou separadas.",
+        "O profesorado pode pegar o listado desde unha folla de cálculo, xerar unha proposta, pedir outra e axustar a man arrastrando nomes dun grupo a outro. O resultado cópiase a Google Sheets ou expórtase a CSV (un formato de táboa que abren as follas de cálculo) ou a PDF.",
+        "Segundo a súa páxina, todo funciona no propio navegador: os datos gárdanse alí e non se envían a ningún servidor. Para pasalos a outro ordenador hai que descargar unha copia de seguranza. Como manexa datos de menores, convén usala no ordenador do centro, sabendo que os datos quedan gardados nese navegador."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Generador de Mitjos Grups, de David Cordones (en catalán)",
+          "url": "https://elcordones.github.io/generador-mitjos-grups/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15464
+      },
+      "comprobado": "Abierta la página de la aplicación y el mensaje #15464: autor David Cordones, catalán, Primaria, criterios, exportaciones, «100% Local» y datos en localStorage del navegador, copia JSON.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha clase, debuxada como un grupo de persoas, repártese con frechas en dous recadros de catro persoas cada un, cun cadeado que indica que todo queda no navegador. Rótulos: «Unha clase», «Grupo A», «Grupo B», «No navegador».",
+      "grafico": null
+    },
+    {
+      "id": "familias-me-lo-paso-una-amiga",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Recurso para titoría",
+      "titular": "Un caso para titoría amosa que reenviar un bulo tamén é participar na súa difusión",
+      "entradilla": "Chema Falcó plantexa, co caso dunha alumna de 14 anos, por que a viralidade, a confianza e a resposta dun chatbot non garanten que algo sexa certo.",
+      "cuerpo": [
+        "Chema Falcó publica no seu boletín unha nova entrega de «Familias con inteligencia»: [«Me lo ha pasado una amiga»](https://profechef.substack.com/p/me-lo-ha-pasado-una-amiga). Conta o caso de Nora, de 14 anos, que reenvía un vídeo que asegura que se rompeu unha presa. Fíase da persoa que llo enviou e dun chatbot que lle dixo que parecía real. As imaxes estaban xeradas con IA.",
+        "O plantexamento vai máis aló de aprender a detectar bulos: o alumnado non só consome información, tamén a distribúe. Para traballalo en titoría propón tres obxectivos. O primeiro, diferenciar a desinformación deliberada da información errónea que se comparte sen intención de enganar. O segundo, entender que nin a viralidade nin a confianza nunha persoa nin as respostas da IA garanten que algo sexa certo. E o terceiro, adquirir o hábito de localizar a fonte orixinal e contrastar antes de reenviar.",
+        "Falcó pregunta no grupo como traballan os centros esa responsabilidade de verificar antes de compartir."
+      ],
+      "fuentes": [
+        {
+          "titulo": "«Me lo ha pasado una amiga», de Chema Falcó (Profechef) (en castelán)",
+          "url": "https://profechef.substack.com/p/me-lo-ha-pasado-una-amiga"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54787
+      },
+      "comprobado": "Abierta la entrada de Substack y el mensaje #54787 (Chema Falcó): caso de Nora, 14 años, vídeo de una presa generado con IA, confianza en quien lo envió y en el chatbot; los tres ejes de tutoría y la pregunta a los centros son los del mensaje. Quitados «tras unas lluvias intensas», «a su clase y a su familia» y la relación con el marco OCDE-UE, que no constan ni en la entrada ni en el mensaje.",
+      "ilustracion": null,
+      "ilustracion_alt": "Cadea de catro pasos con frechas: un vídeo, unha lupa que o contrasta, o xesto de reenviar e un grupo de persoas que o recibe. Rótulos: «Vídeo con IA», «Contrastar», «Reenviar», «Outras persoas», «Antes de reenviar».",
+      "grafico": null
+    },
+    {
+      "id": "ttsfree-texto-a-voz",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Do fondo de EduMedia",
+      "titular": "TTSFree converte texto en voz en máis de 140 idiomas, sen conta e con descarga en MP3",
+      "entradilla": "Este servizo en liña xera audio a partir dun texto breve para vídeos, materiais de lectura ou actividades de apoio. Convén coñecer os seus límites e a idade mínima.",
+      "cuerpo": [
+        "[TTSFree](https://ttsfree.com/) é unha páxina web que transforma un texto escrito en voz sintética e permite descargar o resultado en MP3. Segundo a súa web, ofrece voces en máis de 140 idiomas. No grupo EduMedia-IAG compartiuse como opción sinxela para dar voz a vídeos explicativos e para preparar materiais de lectura para alumnado con dislexia.",
+        "Unha actividade posible: o profesorado escribe o guión dunha explicación breve, xera a narración, descárgaa e colócaa sobre unhas diapositivas, para que o alumnado a escoite as veces que precise. Tamén serve para preparar actividades de comprensión oral noutra lingua con voces de distintos acentos.",
+        "Para comezar abonda con pegar o texto, escoller idioma e voz, xerar o audio e descargalo. Sen rexistrarse, o cadro de texto admite 500 caracteres cada vez; cunha conta gratuíta, segundo a súa web, ata 500 000 caracteres ao mes. Os plans de pagamento, de 5 e 20 dólares ao mes, amplían os límites. Segundo as súas preguntas frecuentes, o audio pode usarse con fins persoais e comerciais, o texto non se garda de forma permanente e o audio bórrase en 24 horas.",
+        "As súas condicións piden ter polo menos 16 anos (e permiso da familia por debaixo dos 18), así que é unha ferramenta para o profesorado, non para o alumnado. Non aclaran canto tempo conservan o texto nin se o usan para adestrar modelos, polo que convén non introducir datos persoais do alumnado."
+      ],
+      "fuentes": [
+        {
+          "titulo": "TTSFree (en inglés)",
+          "url": "https://ttsfree.com/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "TTSFree",
+        "url": "https://ttsfree.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 146
+      },
+      "comprobado": "Web oficial https://ttsfree.com/ (abierta en el repaso): más de 140 idiomas, descarga MP3, sin registro para las funciones gratuitas, 500 caracteres sin cuenta, cuenta gratuita con 500.000 caracteres al mes, planes de 5 y 20 dólares al mes, uso comercial permitido, texto no guardado de forma permanente y audio borrado a las 24 horas según la FAQ. Términos (https://ttsfree.com/terms): edad mínima de 16 años, permiso de la familia por debajo de 18, el usuario conserva la propiedad de texto y audio, sin mención a entrenamiento de modelos ni al tiempo de conservación del texto. Mensaje 146 comprobado en t.me/EduMediaIAG/146: enlace a TTSFree; la mención a la dislexia es del mensaje 147 del mismo autor del recurso. El diario no ha publicado nada sobre TTSFree.",
+      "ilustracion": "Un texto escrito en una hoja que pasa por una ventana de ajustes (idioma y voz) y sale como una onda de sonido que se coloca bajo unas diapositivas, con un altavoz al final.",
+      "ilustracion_alt": "Esquema de catro pasos unidos por frechas: un documento co rótulo «Texto», uns controis con «Idioma e voz», unha onda de son con «Audio MP3» e un encerado de presentación con «Diapositivas». Abaixo, en vermello: «Sen datos persoais»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "David Cordones creou Operacions Combinades, unha aplicación en catalán para practicar en 5.º e 6.º de primaria a orde das operacións paso a paso, con retos de colocar parénteses e de atopar erros, e un informe imprimible.",
+      "url": "https://elcordones.github.io/operacions-combinades/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15463
+      }
+    }
+  ],
+  "hay_edicion": true
+}
