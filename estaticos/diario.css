@@ -558,6 +558,12 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* Los lunes, el mismo hueco anuncia el resumen de la semana (ADR 0100), con los colores del comentario de la semana */
 .semana-anuncio { background: var(--papel-2); border-left-color: var(--azul); }
 .semana-anuncio .seccion a { color: var(--azul); }
+/* Su texto es corto y fijo: junto a una apertura alta, el rótulo, el titular y la línea arriba y «Leer el resumen» al
+   pie del recuadro, para que su texto acabe a la altura de la apertura (ADR 0041) */
+@media (min-width: 64rem) {
+  .semana-anuncio { justify-content: flex-start; }
+  .semana-anuncio .leer { margin-top: auto; padding-top: 0.9rem; }
+}
 .apertura.con-opinion { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
 @media (min-width: 64rem) {
   .apertura.con-opinion { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.4rem; align-items: stretch; }
