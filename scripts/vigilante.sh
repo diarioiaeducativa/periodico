@@ -25,11 +25,18 @@ F=$(date -d yesterday +%F)
 [ "$SIMULAR" = 1 ] && [ -n "${FECHA:-}" ] && F=$FECHA
 m=$(( 10#$(date +%H) * 60 + 10#$(date +%M) ))
 
+# avisar "texto" [revisar]: con la misma cabecera que avisar-juanjo (origen y tipo en la primera línea, la que se ve
+# en la notificación; ADR 0109). Por omisión, fallo.
 avisar() {
   echo "AVISO: $1"
   [ "$SIMULAR" = 1 ] && return 0
+  local rotulo="🔴 FALLO"; [ "${2:-}" = revisar ] && rotulo="👀 PARA VER"
   [ -n "${TELEGRAM_TOKEN:-}" ] && curl -s -o /dev/null --max-time 30 "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage" \
-    --data-urlencode "chat_id=$TELEGRAM_CHAT" --data-urlencode "text=Diario de IA Educativa · vigilante de GitHub: $1"
+    --data-urlencode "chat_id=$TELEGRAM_CHAT" \
+    --data-urlencode "text=📰 #diario · $rotulo
+⚙️ Diario de IA Educativa · vigilante de GitHub · $(TZ=Europe/Madrid date +%H:%M)
+
+$1"
 }
 
 # Desde las 9:10, cuando el NAS ya ha dejado de reintentar, y hasta el final del día: GitHub retrasa
@@ -95,4 +102,4 @@ unset GIT_SSH_COMMAND
 git add -A ediciones repositorio reserva avisos publicado.txt $(ls -d repositorio-?? biblioteca biblioteca-?? vinetas vinetas-?? hace-un-ano hace-un-ano-?? columnas columnas-?? reportajes reportajes-?? ilustraciones ilustraciones-?? 2>/dev/null)   # ADR 0026, 0028 y 0068
 git commit -qm "Número del $HOY, con el número de reserva (vigilante, ADR 0021 y 0068)" && git push -q ||
   echo "vigilante: AVISO: no se pudo subir la redacción"
-avisar "A las $(date +%H:%M) el número de hoy ($HOY) no estaba en la web: lo he publicado con el número de reserva. Los grupos no reciben aviso, porque el bot está en el NAS. Mira si el NAS está encendido o por qué no publicó."
+avisar "A las $(date +%H:%M) el número de hoy ($HOY) no estaba en la web: lo he publicado con el número de reserva. Los grupos no reciben aviso, porque el bot está en el NAS. Mira si el NAS está encendido o por qué no publicó." revisar

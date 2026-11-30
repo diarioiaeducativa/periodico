@@ -20,7 +20,8 @@ SAB="${SABADO:-$(date -d yesterday +%F)}"
 F="$DIARIO/dominical/$SAB.json"
 REG="$ESTADO/$SAB.log"
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
-avisar() { avisar-juanjo --de "Diario de IA Educativa" "$1" >/dev/null 2>&1 || true; }
+# avisar "texto" [tipo]: el rótulo del aviso (avisar-juanjo --tipo); por omisión, fallo (ADR 0109).
+avisar() { avisar-juanjo --de "Diario de IA Educativa" --tipo "${2:-fallo}" "$1" >/dev/null 2>&1 || true; }
 
 if [ "$COMPROBAR" = 0 ]; then
   [ "$(date +%u)" = 7 ] || exit 0

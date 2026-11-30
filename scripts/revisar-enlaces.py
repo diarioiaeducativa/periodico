@@ -151,7 +151,7 @@ def main():
                  + (" · y más, en el registro" if len(nuevos) > 6 else "")
                  + ". A cada pieza le falta una nota de actualización en los cinco idiomas. Registro: registro/enlaces.log")
         try:
-            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", texto], check=True, timeout=60,
+            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", "--tipo", "revisar", texto], check=True, timeout=60,
                            stdout=subprocess.DEVNULL)
             for u in nuevos:
                 caidos[u]["avisado"] = True

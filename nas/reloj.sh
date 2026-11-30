@@ -27,7 +27,8 @@
 set -u
 cd /proyecto
 
-avisar() { avisar-juanjo --de "Diario de IA Educativa" "$1" >/dev/null 2>&1 || true; }
+# avisar "texto" [tipo]: el rótulo del aviso (avisar-juanjo --tipo); por omisión, fallo (ADR 0109).
+avisar() { avisar-juanjo --de "Diario de IA Educativa" --tipo "${2:-fallo}" "$1" >/dev/null 2>&1 || true; }
 # incidencia [--sin-aviso] [--bloqueo] "qué ha fallado": al reparador; si el reparador no responde, el aviso de siempre
 incidencia() { python3 scripts/reparador.py incidencia "$@" >/dev/null 2>&1 || avisar "${!#}"; }
 minutos() { echo $(( 10#$(date +%H) * 60 + 10#$(date +%M) )); }
@@ -90,7 +91,7 @@ while true; do
         [ -f "dominical/$F.json" ] && dom=" · Redes del dominical, a las 9:00: $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["corto"])' "dominical/$F.json" 2>/dev/null)"
         # Y qué reportaje eligió el juez entre el nuevo y los de reserva (ADR 0028)
         [ -f "reportajes-borrador/$F-eleccion.json" ] && dom="$dom · Reportaje: $(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); n=len(d.get("puntuaciones") or {}); print(("uno de los de reserva" if d.get("elegido") not in ("nuevo", "", None) else "el nuevo") + (f", entre {n}" if n > 2 else "") + ", porque " + d.get("motivo", "").rstrip(".") + ".")' "reportajes-borrador/$F-eleccion.json" 2>/dev/null)"
-        avisar "El número de hoy ya se puede revisar, tal como saldrá a las 6:50 (desde la red de casa): ${VISTA_PREVIA:-http://192.168.1.113:8770/} · en catalán: ${VISTA_PREVIA:-http://192.168.1.113:8770/}ca/ · Si hay que cambiar algo, dímelo antes desde el portátil.$dom"
+        avisar "El número de hoy ya se puede revisar, tal como saldrá a las 6:50 (desde la red de casa): ${VISTA_PREVIA:-http://192.168.1.113:8770/} · en catalán: ${VISTA_PREVIA:-http://192.168.1.113:8770/}ca/ · Si hay que cambiar algo, dímelo antes desde el portátil.$dom" revisar
         # Y la maqueta (ADR 0041): la portada de cada idioma y la página del número a nueve anchuras; si queda un
         # hueco, otro aviso con la captura, a tiempo de arreglarlo antes de las 6:50
         python3 scripts/revisar-maqueta.py "$F" >> "registro/$F.log" 2>&1 || true
@@ -103,7 +104,7 @@ while true; do
       fi
     elif [ ! -e "$E.vista-previa-espera" ] && [ ! -e "$E.sin-numero" ]; then
       touch "$E.vista-previa-espera"
-      avisar "El número de hoy aún no está listo para revisar: la redacción sigue trabajando. Te mando el enlace en cuanto esté; si a las 6:30 no ha acabado, sale con lo que haya o con el número de reserva."
+      avisar "El número de hoy aún no está listo para revisar: la redacción sigue trabajando. Te mando el enlace en cuanto esté; si a las 6:30 no ha acabado, sale con lo que haya o con el número de reserva." info
     fi
   fi
   # Publicar: a las 6:50 y, si falla, cada 10 minutos hasta las 9:00 (ADR 0021)
@@ -111,7 +112,7 @@ while true; do
      && [ "$m" -ge $(( $(cat "$E.publicar-fallo" 2>/dev/null || echo -100) + 10 )) ]; then
     touch "$E.publicando"
     if scripts/publicar-nas.sh "$F"; then
-      [ -e "$E.publicar-fallo" ] && avisar "Ya está: el número de hoy se ha publicado, con retraso."
+      [ -e "$E.publicar-fallo" ] && avisar "Ya está: el número de hoy se ha publicado, con retraso." resuelto
     elif [ "$m" -ge 540 ]; then
       incidencia "No se ha podido publicar el número de hoy: lo he intentado desde las 6:50 hasta las 9:00. Queda a mano. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$F.log"
       touch "$E.publicado"

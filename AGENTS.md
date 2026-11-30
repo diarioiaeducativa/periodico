@@ -31,7 +31,9 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   siempre con el diagnóstico. `reparador.py estado` dice qué ha hecho (`registro/reparador.jsonl` y
   `registro/reparador-<id>.log`); `touch estado/reparador/apagado` lo desconecta. Un aviso de fallo
   nuevo se manda con `incidencia`, no con `avisar-juanjo`; `--sin-aviso` para lo que antes solo iba al
-  registro y `--bloqueo` si el número no ha llegado a prepararse.
+  registro, `--bloqueo` si el número no ha llegado a prepararse y `--tipo revisar` si es algo que mirar.
+- **Todo aviso a Juanjo lleva su tipo** (ADR 0109): `avisar-juanjo --tipo fallo|resuelto|revisar|hecho|info…`, y
+  `avisar "texto" tipo` en los scripts que tienen esa función (sin tipo, fallo). Si no, se le mezclan los mensajes.
 
 ## Lo que no se puede olvidar
 

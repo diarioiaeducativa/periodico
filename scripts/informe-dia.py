@@ -333,7 +333,7 @@ def main():
         try:
             (AVISOS_BOT / f"{publica}.informe.txt").write_text(texto + "\n")
         except OSError:
-            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", texto], check=False)
+            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", "--tipo", "hecho", texto], check=False)
 
 
 if __name__ == "__main__":

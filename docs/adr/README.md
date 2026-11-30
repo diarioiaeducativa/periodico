@@ -110,5 +110,6 @@
 | [0106](0106-biblioteca-y-repositorio-reciben-lo-ya-publicado-mas-parecido.md) | Los agentes de la Biblioteca y del Repositorio reciben lo ya publicado más parecido |
 | [0107](0107-el-anuncio-del-resumen-semanal-lleva-los-dibujos-de-la-semana.md) | El anuncio del resumen semanal lleva los dibujos de la semana |
 | [0108](0108-balances-del-ano-y-cifras-sin-ia.md) | Los balances del año de cada grupo, con cifras calculadas sin IA |
+| [0109](0109-los-avisos-a-juanjo-llevan-su-tipo.md) | Los avisos a Juanjo llevan su tipo en la primera línea |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

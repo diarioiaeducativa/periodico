@@ -47,9 +47,11 @@ log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
 # Lo que falla va al reparador (scripts/reparador.py, ADR 0087), que lanza un agente que lo arregla y avisa después;
 # si el reparador no responde, el aviso de siempre. Al acabar se le pasan también los AVISO y ERROR que esta noche
 # deje en el registro, desde la línea en que empieza.
+# `incidencia --tipo revisar "…"` para lo que es algo que mirar y no un fallo (el rótulo del aviso, ADR 0109).
 incidencia() {
+  local tipo=fallo; [ "${1:-}" = --tipo ] && tipo=$2
   python3 scripts/reparador.py incidencia --fecha "$FECHA" "$@" >/dev/null 2>&1 \
-    || avisar-juanjo --de "Diario de IA Educativa" "${!#}" >/dev/null 2>&1 || true
+    || avisar-juanjo --de "Diario de IA Educativa" --tipo "$tipo" "${!#}" >/dev/null 2>&1 || true
 }
 INICIO_REG=$(wc -l < "$REG" 2>/dev/null || echo 0)
 
@@ -275,7 +277,7 @@ if [ "$(date -d "$FECHA" +%u)" = 6 ] || [ "${REPORTAJE:-0}" = 1 ]; then
         log "la infografía del reportaje de reserva falla la revisión: sale sin ella"
       fi
       if [ -e "estado/$FECHA.reportaje-reserva" ]; then
-        avisar-juanjo --de "Diario de IA Educativa" "Como pediste, el domingo sale con el reportaje de reserva, y mañana se escribe otro de reserva. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log" >/dev/null 2>&1 || true
+        avisar-juanjo --de "Diario de IA Educativa" --tipo info "Como pediste, el domingo sale con el reportaje de reserva, y mañana se escribe otro de reserva. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log" >/dev/null 2>&1 || true
       else
         incidencia "El reportaje de esta semana no ha podido salir (${porque:-fallo inesperado}): el domingo sale con el reportaje de reserva, y mañana se escribe otro de reserva. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log"
       fi
@@ -334,7 +336,7 @@ revisar_autoria() {   # revisar_autoria [corrige]
     python3 scripts/revisar-autoria.py --dia "$FECHA" > "$f" 2>>"$REG"
     [ $? = 4 ] || { log "autoría: corregido"; rm -f "$f"; return 0; }
   fi
-  incidencia "Puede que el número atribuya a un autor del diario algo que es de otra persona; míralo en la vista previa. Casos: /volume1/docker/diario-ia-educativa/repo/$f"
+  incidencia --tipo revisar "Puede que el número atribuya a un autor del diario algo que es de otra persona; míralo en la vista previa. Casos: /volume1/docker/diario-ia-educativa/repo/$f"
 }
 revisar_autoria corrige
 

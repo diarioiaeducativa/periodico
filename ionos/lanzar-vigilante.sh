@@ -41,12 +41,18 @@ ahora() { date '+%F %T'; }
 leer() {   # leer <clave>: mismo formato que avisar-juanjo y latido.sh
   sed -n 's/.*"'"$1"'"[[:space:]]*:[[:space:]]*"\{0,1\}\([^",}]*\)"\{0,1\}.*/\1/p' "$CONFIG" 2>/dev/null | head -1
 }
+# avisar "texto" [recordatorio]: con la misma cabecera que avisar-juanjo (origen y tipo en la primera línea, la que
+# se ve en la notificación; ADR 0109 del diario). Por omisión, fallo.
 avisar() {
   echo "$(ahora) AVISO: $1"
   [ "$MODO" = --probar ] && return 0
+  local rotulo="🔴 FALLO"; [ "${2:-}" = recordatorio ] && rotulo="🔔 RECORDATORIO"
   curl -s -o /dev/null --max-time 30 "https://api.telegram.org/bot$(leer token)/sendMessage" \
     --data-urlencode "chat_id=$(leer chat_id)" \
-    --data-urlencode "text=Diario de IA Educativa · lanzador del vigilante (IONOS): $1"
+    --data-urlencode "text=📰 #diario · $rotulo
+⚙️ Diario de IA Educativa · lanzador del vigilante (IONOS) · $(date +%H:%M)
+
+$1"
 }
 
 if [ "$MODO" = --comprobar ]; then
@@ -64,7 +70,7 @@ if [ "$MODO" = --comprobar ]; then
     dias=$(( ($(date -d "$cad" +%s) - $(date +%s)) / 86400 ))
     echo "$(ahora) token válido; caduca el $cad (quedan $dias días)"
     case $dias in 30|14|7|3|1|0)
-      avisar "El token de GitHub del lanzador del vigilante caduca el $(date -d "$cad" +%d-%m-%Y) (quedan $dias días). Hay que crear otro y dejarlo en ~/.diario-vigilante/token del hosting." ;;
+      avisar "El token de GitHub del lanzador del vigilante caduca el $(date -d "$cad" +%d-%m-%Y) (quedan $dias días). Hay que crear otro y dejarlo en ~/.diario-vigilante/token del hosting." recordatorio ;;
     esac
   else
     echo "$(ahora) token válido, sin caducidad"

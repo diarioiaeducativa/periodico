@@ -3,7 +3,7 @@
 """El reparador del diario (ADR 0087): cuando algo falla, un agente con terminal lo diagnostica y lo arregla
 en una copia, y este programa, sin IA, comprueba el resultado antes de ponerlo en el número.
 
-    scripts/reparador.py incidencia [--sin-aviso] [--bloqueo] [--fecha AAAA-MM-DD] "qué ha fallado"
+    scripts/reparador.py incidencia [--sin-aviso] [--bloqueo] [--tipo revisar] [--fecha AAAA-MM-DD] "qué ha fallado"
     scripts/reparador.py incidencia --sin-aviso --registro registro/F.log --desde LÍNEA   (los AVISO y ERROR del registro)
     scripts/reparador.py atender        atiende la cola (lo lanza solo `incidencia`, aparte)
     scripts/reparador.py estado         la cola y las últimas reparaciones
@@ -85,11 +85,13 @@ def apagado():
     return os.environ.get("REPARADOR") == "0" or (ESTADO / "apagado").exists()
 
 
-def avisar(texto):
+def avisar(texto, tipo="fallo"):
+    """El rótulo de la primera línea (avisar-juanjo --tipo): fallo si sigue roto, resuelto si se ha arreglado,
+    revisar si es algo que mirar. Juanjo, 30-11-2026: «se me mezclan los mensajes si todo va con el mismo formato»."""
     if os.environ.get("REPARADOR_SIN_AVISOS") == "1":   # en las pruebas
-        print(f"[aviso a Juanjo] {texto}")
+        print(f"[aviso a Juanjo] [{tipo}] {texto}")
         return
-    subprocess.run(["avisar-juanjo", "--de", DESTINATARIO, texto[:3500]], check=False,
+    subprocess.run(["avisar-juanjo", "--de", DESTINATARIO, "--tipo", tipo, texto[:3500]], check=False,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
@@ -102,7 +104,7 @@ def apuntar(**datos):
 # --- la cola -------------------------------------------------------------------------------------------------
 
 def incidencia(args):
-    aviso, bloqueo, fecha, registro, desde, resto = True, False, None, None, 0, []
+    aviso, bloqueo, fecha, registro, desde, tipo, resto = True, False, None, None, 0, "fallo", []
     it = iter(args)
     for a in it:
         if a == "--sin-aviso":
@@ -111,6 +113,8 @@ def incidencia(args):
             bloqueo = True
         elif a == "--fecha":
             fecha = next(it)
+        elif a == "--tipo":   # el del aviso que le llegue si no se arregla; por omisión, fallo
+            tipo = next(it)
         elif a == "--registro":
             registro = next(it)
         elif a == "--desde":
@@ -131,12 +135,12 @@ def incidencia(args):
         return 0
     if apagado():
         if aviso:
-            avisar(mensaje)
+            avisar(mensaje, tipo)
         return 0
     COLA.mkdir(parents=True, exist_ok=True)
     nombre = f"{ahora():%Y%m%d-%H%M%S}-{os.getpid()}.json"
     (COLA / nombre).write_text(json.dumps({"hora": ahora().isoformat(timespec="seconds"), "mensaje": mensaje,
-                                           "aviso": aviso, "bloqueo": bloqueo, "fecha": fecha or dia_del_numero()},
+                                           "aviso": aviso, "tipo": tipo, "bloqueo": bloqueo, "fecha": fecha or dia_del_numero()},
                                           ensure_ascii=False))
     if bloqueo:
         (ESTADO / "bloqueo").write_text(nombre)
@@ -452,7 +456,7 @@ def reenviar(incs, diagnostico="", siempre=False):
     registro no se le dice, salvo que el agente haya visto un problema de verdad (`siempre`)."""
     for i in incs:
         if i.get("aviso"):
-            avisar(i["mensaje"])
+            avisar(i["mensaje"], i.get("tipo") or "fallo")
     if diagnostico and (siempre or any(i.get("aviso") for i in incs)):
         avisar("El reparador del diario no lo ha arreglado: " + diagnostico)
 
@@ -472,7 +476,7 @@ def una_reparacion(incs):
                 (ESTADO / "bloqueo").unlink(missing_ok=True)
             for i in incs:   # y lo que había que decirle no espera a la reparación
                 if i.get("aviso"):
-                    avisar(i["mensaje"])
+                    avisar(i["mensaje"], i.get("tipo") or "fallo")
                     i["aviso"] = False
             esperar(lambda: estado("publicado"), 9 * 60 + 10, cada=60)
             fase, minutos, bloqueo = "despues", MINUTOS, False
@@ -541,7 +545,7 @@ def una_reparacion(incs):
         if informe.get("pendiente"):
             partes.append("Queda pendiente: " + " ".join(str(informe["pendiente"]).split())[:500])
         partes.append(despues_txt)
-        avisar("\n".join(p for p in partes if p))
+        avisar("\n".join(p for p in partes if p), "resuelto")
     except Exception as ex:   # noqa: BLE001 — pase lo que pase, el aviso original llega
         apuntar(**resultado, resultado="no_arreglado", motivo=f"el reparador falló: {ex!r}")
         reenviar(incs, f"el propio reparador falló ({ex!r}).")

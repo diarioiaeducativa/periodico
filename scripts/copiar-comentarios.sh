@@ -16,7 +16,8 @@ FALLO="$RAIZ/estado/comentarios.fallo"
 LOG="$RAIZ/registro/comentarios.log"
 SSH="$RAIZ/scripts/ssh-reintenta.sh -i $HOME/.ssh/sitio -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts"
 
-avisar() { avisar-juanjo --de "Diario de IA Educativa" "$1" >/dev/null 2>&1 || true; }
+# avisar "texto" [tipo]: el rótulo del aviso (avisar-juanjo --tipo); por omisión, fallo (ADR 0109).
+avisar() { avisar-juanjo --de "Diario de IA Educativa" --tipo "${2:-fallo}" "$1" >/dev/null 2>&1 || true; }
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" >> "$LOG"; }
 fallar() {
   log "ERROR: $1"
@@ -48,13 +49,13 @@ for intento in 1 2 3 4 5; do
   rm -rf comentarios && { [ ! -d "$TMP/comentarios" ] || cp -r "$TMP/comentarios" comentarios; }
   git add -A --sparse comentarios 2>/dev/null || git add -A --sparse .
   if git diff --cached --quiet; then
-    [ -e "$FALLO" ] && { rm -f "$FALLO"; log "vuelve a funcionar"; avisar "Los comentarios del diario vuelven a copiarse a la web."; }
+    [ -e "$FALLO" ] && { rm -f "$FALLO"; log "vuelve a funcionar"; avisar "Los comentarios del diario vuelven a copiarse a la web." resuelto; }
     exit 0
   fi
   git commit -qm "Copia de los comentarios ($(cat "$TMP/salida"))"
   if git push -q origin HEAD:main 2>> "$LOG"; then
     log "subida: $(cat "$TMP/salida")"
-    [ -e "$FALLO" ] && { rm -f "$FALLO"; avisar "Los comentarios del diario vuelven a copiarse a la web."; }
+    [ -e "$FALLO" ] && { rm -f "$FALLO"; avisar "Los comentarios del diario vuelven a copiarse a la web." resuelto; }
     exit 0
   fi
   sleep $((intento * 10))

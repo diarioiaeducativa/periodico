@@ -30,7 +30,7 @@ if git fetch -q origin 2>>"$REG" && git cat-file -e "@{u}:ediciones/$FECHA.json"
     $(ls -d ediciones* repositorio* biblioteca* vinetas* hace-un-ano* reportajes* ilustraciones* avisos reserva publicado.txt 2>/dev/null) >> "$REG" 2>&1
   git pull -q --rebase >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo que publicó el vigilante"
   touch "estado/$FECHA.publicado"
-  avisar-juanjo --de "Diario de IA Educativa" "El NAS ha vuelto, pero el vigilante de GitHub ya había publicado el número de hoy con la reserva: no lo piso. Las conversaciones de ayer salen mañana. Lo que preparó la redacción queda guardado (git stash). Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 || true
+  avisar-juanjo --de "Diario de IA Educativa" --tipo info "El NAS ha vuelto, pero el vigilante de GitHub ya había publicado el número de hoy con la reserva: no lo piso. Las conversaciones de ayer salen mañana. Lo que preparó la redacción queda guardado (git stash). Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 || true
   exit 0
 fi
 

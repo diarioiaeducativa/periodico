@@ -60,6 +60,8 @@ def foto(ruta, pie):
         bot = json.loads(CONFIG.read_text())
         limite = "----" + uuid.uuid4().hex
         partes = []
+        # la misma primera línea que avisar-juanjo --tipo revisar: origen y tipo, lo que se ve en la notificación (ADR 0109)
+        pie = f"📰 #diario · 👀 PARA VER\n⚙️ Diario de IA Educativa · {datetime.datetime.now():%H:%M}\n\n{pie}"
         for k, v in (("chat_id", str(bot["chat_id"])), ("caption", pie[:1000])):
             partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
         partes.append(f'--{limite}\r\nContent-Disposition: form-data; name="photo"; filename="{ruta.name}"\r\n'
@@ -139,7 +141,7 @@ def main():
                f"Sale igual a las 6:50; vista previa: {VISTA}{f['ruta']}")
         if not (f["captura"] and foto(pathlib.Path(f["captura"]), pie)):
             import subprocess
-            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", pie], check=False)
+            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", "--tipo", "revisar", pie], check=False)
 
 
 if __name__ == "__main__":
