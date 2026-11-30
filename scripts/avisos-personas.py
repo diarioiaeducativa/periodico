@@ -12,7 +12,8 @@ Quién ha aportado cada pieza, sin IA y con los datos del bot (DATOS_BOT, /bot-d
   antiguos de la hoja), quien compartió su enlace en los grupos con un nombre que coincide con la autoría, o la cuenta
   del usuario de la web (usuario.github.io), siempre que sea una sola.
 - Piezas del redactor: quien escribió el mensaje de la pieza, solo si la pieza lo nombra (es el
-  autor del recurso que se cuenta; a quien opina o pregunta no se le nombra, encargos/estilo.md).
+  autor del recurso que se cuenta; a quien opina o pregunta no se le nombra, encargos/estilo.md). Si el mensaje es
+  el anuncio del bot de un recurso nuevo, la cuenta que lo abre («Nombre (@usuario) ha creado…»).
 El bot decide si puede escribirle (solo a quien ha hablado alguna vez con él) y respeta a quien ha
 pedido no recibirlos. Si algo falla, los avisos quedan como estaban."""
 import json
@@ -98,15 +99,67 @@ def de_la_biblioteca(m, por_usuario, por_nombre):
     return next(iter(ids)) if len(ids) == 1 else None   # un nombre repetido no basta para saber quién es
 
 
+def _clave(u):
+    """La dirección comparable: sin esquema, sin «www.», sin la barra final ni «index.html», en minúsculas."""
+    u = re.sub(r"^https?://(www\.)?", "", str(u or "").strip().lower())
+    return re.sub(r"(/index\.html?)?/*$", "", u)
+
+
+CACHE_ENLACES = RAIZ / "cache" / "enlaces-catalogo.json"
+
+
+def _destino(u):
+    """Adónde lleva una dirección del catálogo, siguiendo las redirecciones (un enlace corto como ja.cat/app-traces
+    lleva a la web del recurso, que es la que enlaza la pieza). None si no responde."""
+    import urllib.request
+    for metodo in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(u, method=metodo, headers={"User-Agent": "Mozilla/5.0 (diario)"})
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                return resp.geturl()
+        except Exception:  # noqa: BLE001 — sin respuesta, se queda solo la dirección del catálogo
+            continue
+    return None
+
+
+def con_destinos(recursos):
+    """El catálogo ({dirección: id de Telegram de quien lo dio de alta}) con las direcciones comparables, también
+    las de destino de cada una (30-11-2026: Traces, dado de alta con su enlace corto, no se reconocía por la dirección
+    de su web). Los destinos se guardan en cache/ y solo se piden los de las direcciones nuevas."""
+    try:
+        cache = json.loads(CACHE_ENLACES.read_text())
+    except (OSError, ValueError):
+        cache = {}
+    nuevos = False
+    salida = {}
+    for u, uid in recursos.items():
+        if not str(u).startswith("http"):
+            salida[_clave(u)] = uid
+            continue
+        if u not in cache:
+            cache[u] = _destino(u)
+            nuevos = True
+        for x in (u, cache[u]):
+            if x:
+                salida.setdefault(_clave(x), uid)
+    if nuevos:
+        try:
+            CACHE_ENLACES.parent.mkdir(exist_ok=True)
+            CACHE_ENLACES.write_text(json.dumps(cache, ensure_ascii=False, indent=0))
+        except OSError:
+            pass
+    return salida
+
+
 def dueno_recurso(r, recursos):
-    """Quien dio de alta el recurso con el bot: el catálogo guarda la dirección tal como está en la hoja,
-    que es la de la ficha (?ids=…); si no, la del recurso."""
+    """Quien dio de alta el recurso con el bot, por su número de Telegram: el catálogo guarda la dirección tal como
+    está en la hoja, que es la de la ficha (?ids=…); si no, la del recurso o la de destino de su enlace corto."""
     candidatos = []
     ids = urllib.parse.parse_qs(urllib.parse.urlparse(r.get("ficha", "")).query).get("ids", [])
     candidatos += ids
     candidatos.append(r.get("url", ""))
     for c in candidatos:
-        uid = recursos.get(c.strip().lower().rstrip("/"))
+        uid = recursos.get(_clave(c))
         if uid:
             return int(uid)
     return None
@@ -181,6 +234,7 @@ def main():
         recursos = json.loads((DATOS / "catalogo.json").read_text()).get("recursos", {})
     except (OSError, ValueError):
         recursos = {}
+    recursos = con_destinos(recursos)
     personas = {}   # id de Telegram -> ids de pieza, en el orden del número
     for p in d["piezas"]:
         if p.get("seccion") in FUERA:
@@ -198,11 +252,13 @@ def main():
                 quienes.add(dueno_recurso({"url": x.get("url", "")}, recursos))
             if m and es_persona(m) and nombra(p, m.get("autor", "").strip()):
                 quienes.add(int(m["autor_id"]))
-            # El anuncio del bot de un recurso nuevo: «Nombre (@usuario) ha creado…», si la pieza lo nombra
+            # El anuncio del bot de un recurso nuevo empieza por su autor: «Nombre (@usuario) ha creado…». El bot solo
+            # anuncia así a quien lo creó, así que se le avisa por su cuenta, sin mirar cómo lo nombra la pieza
+            # (30-11-2026). Otras menciones del mensaje no cuentan
             elif m and not es_persona(m):
-                for nombre, usuario in re.findall(r"([^\n()]+?)\s*\(@(\w+)\)", m.get("texto", "")):
-                    if usuario.lower() in por_usuario and nombra(p, nombre.strip()):
-                        quienes.add(por_usuario[usuario.lower()])
+                a = re.match(r"\s*[^\n()]+?\s*\(@(\w+)\)", m.get("texto", ""))
+                if a and a.group(1).lower() in por_usuario:
+                    quienes.add(por_usuario[a.group(1).lower()])
         for uid in quienes - {None}:
             if p["id"] not in personas.setdefault(uid, []):
                 personas[uid].append(p["id"])
