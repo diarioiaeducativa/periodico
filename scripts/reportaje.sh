@@ -15,6 +15,9 @@
 # archivo, sale sin infografía. Si aun así no hay, sale con 2 y noche.sh pone el reportaje de reserva
 # (scripts/reserva_reportaje.py). Este guion nunca impide que salga el número.
 #
+# Los sábados de scripts/cifras_ano.py (BALANCES), el reportaje es el balance del año de un grupo (ADR 0108):
+# el material son las cifras del año y su mapa, y cada agente recibe además lo propio del balance.
+#
 # Con RESERVA=1 y una clave 2099-02-NN escribe un reportaje de reserva, sobre un tema que no caduque:
 #   RESERVA=1 scripts/reportaje.sh 2099-02-01      (lo lanza reserva.sh; después, reserva_reportaje.py guardar)
 set -uo pipefail
@@ -66,12 +69,24 @@ mensajes de los grupos («mensajes»: []), salvo que enlaces piezas ya publicada
 reportajes de reserva guardados (reserva/reportajes/*/reportajes.json, su titular y su entradilla): elige
 un tema distinto de todos ellos, para que el sábado el juez tenga opciones de verdad.
 RES
+elif BALANCE=$(python3 scripts/cifras_ano.py balance "$FECHA" 2>/dev/null); then   # el balance del año de un grupo (ADR 0108)
+  log "el reportaje de este domingo es el balance del año de $BALANCE"
+  { python3 scripts/cifras_ano.py "${FECHA:0:4}" --hasta "$FECHA" && python3 scripts/cifras_ano.py material "$FECHA"; } >> "$REG" 2>&1 \
+    || sin "no se pudo preparar el material del balance de $BALANCE"
 else
   python3 scripts/semana.py "$DATOS" semanas "$FECHA" >> "$REG" 2>&1 || sin "la semana no tiene mensajes o no se pudieron leer"
 fi
+# En un balance, cada agente recibe además lo suyo (ADR 0108); en una semana normal, nada.
+EXTRA_TEMA= EXTRA_REDACCION= EXTRA_REPASO= MIN_TEMA=20 MIN_REDACCION=60
+if [ -n "${BALANCE:-}" ]; then
+  EXTRA_TEMA="Este sábado no hay reportaje de la semana: es el balance del año del grupo $BALANCE. Lee encargos/balance.md. El tema ya está decidido; tu trabajo es elegir los hilos del año. Con semanas/{FECHA}.md y el historial del grupo (mcp__diario__buscar_mensajes, desde el 1 de enero), elige de tres a cinco temas que hayan durado o hayan cambiado a lo largo del año y lo que queda abierto. Pon el balance en \"tema\", la idea que define el año del grupo en \"enfoque\", cada hilo con sus mensajes clave en \"preguntas\" y \"mensajes\", y \"hay_reportaje\": true."
+  EXTRA_REDACCION="Es el balance del año de un grupo: sigue encargos/balance.md, que manda sobre encargos/reportaje.md donde no coinciden. Las cifras, solo las de semanas/{FECHA}.md."
+  EXTRA_REPASO="Es el balance del año de un grupo (encargos/balance.md). Las cifras del grupo y el gráfico de mensajes por mes se comprueban contra semanas/{FECHA}.md, que es su fuente, valor a valor; cada conversación citada, abriendo su mensaje con mcp__diario__contexto_mensaje. Y que no haya ninguna clasificación de personas."
+  MIN_TEMA=30 MIN_REDACCION=90
+fi
 rm -f "reportajes-borrador/$FECHA-tema.json" "reportajes-borrador/$FECHA.json" "reportajes/$FECHA.json" $(traducidos reportajes)
 
-agente "$OPUS" 7-reportaje-tema 20
+agente "$OPUS" 7-reportaje-tema "$MIN_TEMA" "$EXTRA_TEMA"
 json_ok "reportajes-borrador/$FECHA-tema.json" || sin "el jefe de reportajes no dejó el tema"
 if ! hay "reportajes-borrador/$FECHA-tema.json"; then   # siempre hay reportaje: el jefe elige otro tema
   log "el jefe de reportajes no ve tema en la semana: se le pide otro"
@@ -89,14 +104,14 @@ for f in sorted(glob.glob("reportajes/20*.json")) + sorted(glob.glob("reserva/re
         pass
 PY
 for intento in 1 2; do
-  agente "$OPUS" 8-reportaje-redaccion 60
+  agente "$OPUS" 8-reportaje-redaccion "$MIN_REDACCION" "$EXTRA_REDACCION"
   json_ok "reportajes-borrador/$FECHA.json" && break
   log "el borrador del reportaje no está o no es JSON válido (intento $intento)"
 done
 hay "reportajes-borrador/$FECHA.json" || sin "no hay borrador del reportaje"
 
 for intento in 1 2; do
-  agente "$SONNET" 9-reportaje-repaso 60
+  agente "$SONNET" 9-reportaje-repaso 60 "$EXTRA_REPASO"
   json_ok "reportajes/$FECHA.json" && break
   log "el reportaje verificado no está o no es JSON válido (intento $intento)"
 done
@@ -104,8 +119,8 @@ if ! hay "reportajes/$FECHA.json"; then   # una segunda vuelta: el reportero lo 
   motivo=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("motivo",""))' "reportajes/$FECHA.json" 2>/dev/null)
   log "el verificador no lo da por bueno ($motivo): el reportero lo corrige y se verifica otra vez"
   rm -f "reportajes/$FECHA.json"
-  agente "$OPUS" 8-reportaje-redaccion 60 "El verificador no ha dado por bueno tu primer borrador. Su motivo: «$motivo». Corrígelo a fondo con eso (quita o sustituye lo que no se pueda confirmar, con fuentes oficiales) y vuelve a escribir reportajes-borrador/{FECHA}.json."
-  json_ok "reportajes-borrador/$FECHA.json" && agente "$SONNET" 9-reportaje-repaso 60
+  agente "$OPUS" 8-reportaje-redaccion "$MIN_REDACCION" "El verificador no ha dado por bueno tu primer borrador. Su motivo: «$motivo». Corrígelo a fondo con eso (quita o sustituye lo que no se pueda confirmar, con fuentes oficiales) y vuelve a escribir reportajes-borrador/{FECHA}.json. $EXTRA_REDACCION"
+  json_ok "reportajes-borrador/$FECHA.json" && agente "$SONNET" 9-reportaje-repaso 60 "$EXTRA_REPASO"
   hay "reportajes/$FECHA.json" || sin "el verificador no lo da por bueno ni a la segunda: $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("motivo",""))' "reportajes/$FECHA.json" 2>/dev/null)"
 fi
 
@@ -117,7 +132,8 @@ json_ok "reportajes/$FECHA.json" || { log "el ilustrador estropeó el JSON del r
 [ "${RESERVA:-0}" = 1 ] || revisar_dibujos "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' "reportajes/$FECHA.json")"
 # 11b. Si hay reportajes de reserva, el juez de reportajes elige el mejor entre el nuevo y todos ellos (ADR 0028).
 # Si gana uno de reserva, se publica ese y el nuevo se guarda aparte, sin traducir; los demás siguen guardados.
-if [ "${RESERVA:-0}" != 1 ] && cands=$(python3 scripts/reserva_reportaje.py candidatos 2>>"$REG") && [ -n "$cands" ]; then
+# Un balance no compite con los de reserva: es el reportaje de ese domingo (ADR 0108).
+if [ "${RESERVA:-0}" != 1 ] && [ -z "${BALANCE:-}" ] && cands=$(python3 scripts/reserva_reportaje.py candidatos 2>>"$REG") && [ -n "$cands" ]; then
   rm -f "reportajes-borrador/$FECHA-eleccion.json"
   lista=$(for c in $cands; do printf '%s/reportajes.json (clave %s; su infografía, en %s/ilustraciones/); ' "$c" "${c##*/}" "$c"; done)
   agente "$OPUS" 11b-reportaje-eleccion 30 "Los de reserva: $lista"

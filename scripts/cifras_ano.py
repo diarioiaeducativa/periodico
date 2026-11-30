@@ -1,0 +1,330 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""Las cifras del año de los grupos, calculadas por programa, sin IA: para los balances de fin de año y el número
+especial del 31 de diciembre (ADR 0108).
+
+    python3 scripts/cifras_ano.py 2026                       hasta hoy
+    python3 scripts/cifras_ano.py 2026 --hasta 2026-12-12    hasta ese día (el sábado de un balance)
+    python3 scripts/cifras_ano.py balance 2026-12-12          el grupo del balance de ese sábado, o nada (sale con 1)
+    python3 scripts/cifras_ano.py material 2026-12-12         el material del balance para los agentes, en semanas/
+
+Deja en `cifras/AÑO/` un JSON y un Markdown por grupo (`chatgpt`, `vce`, `edumedia`) y los de los tres juntos
+(`conjunto`). El Markdown es lo que lee el agente que escribe: cada cifra, con lo que mide y hasta qué día.
+`material` junta en `semanas/FECHA.md` (donde el reportaje busca su material) las cifras del grupo y un mapa del año:
+las conversaciones que reunieron a más personas, mes a mes, con su enlace. Lo demás lo busca el agente en el
+historial con los buscadores del diario.
+
+Lee los mensajes que guarda el Bot de IA Educativa (`$DATOS_BOT`, por omisión /bot-datos). Los miembros no están
+ahí: salen del recuento que hace `scripts/miembros_grupos.py` con la cuenta de Juanjo (`cifras/AÑO/miembros.json`,
+solo totales); si no está, las cifras salen sin miembros.
+
+Lo que no hace, a propósito: ninguna clasificación de personas (quién escribe más). Las personas se cuentan por su
+número de cuenta, no por el nombre que enseñan, y sin los bots.
+"""
+import argparse
+import collections
+import datetime
+import json
+import os
+import pathlib
+import re
+import sys
+import urllib.parse
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+DATOS = pathlib.Path(os.environ.get("DATOS_BOT", "/bot-datos"))
+GRUPOS = {"chatgpt": "ChatGPT-IA-edu", "vce": "Vibe Coding Educativo", "edumedia": "EduMedia-IAG"}
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre"]
+# Los balances del año, uno por grupo, en lugar del reportaje del domingo (Juanjo, 21-11-2026): la fecha es la del
+# sábado en que se escribe, como la de cualquier reportaje. El orden lo eligió él: el grupo más grande, el último.
+BALANCES = {"2026-12-12": "edumedia", "2026-12-19": "vce", "2026-12-26": "chatgpt"}
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+URL = re.compile(r"https?://[^\s<>()\"'«»]+")
+# Dominios que no son una herramienta o una web que se recomienda: Telegram, acortadores y lo del propio diario.
+DOMINIOS_FUERA = {"t.me", "telegram.me", "telegram.org", "bit.ly", "ja.cat", "tinyurl.com", "goo.gl",
+                  "diarioiaeducativa.github.io", "chatgpt-ia-edu.github.io", "vceduca.github.io"}
+
+
+def es_bot(m):
+    return (m.get("usuario") or "").lower().endswith("bot") or not m.get("autor_id") or m["autor_id"] <= 0
+
+
+def dominio(url):
+    try:
+        d = urllib.parse.urlsplit(url).hostname or ""
+    except ValueError:
+        return ""
+    d = d.lower().removeprefix("www.").removeprefix("m.")
+    return d
+
+
+def cargar(grupo):
+    f = DATOS / grupo / "mensajes.jsonl"
+    ms = [json.loads(linea) for linea in f.open(encoding="utf-8") if linea.strip()]
+    t = DATOS / grupo / "temas.json"
+    temas = json.loads(t.read_text(encoding="utf-8")) if t.exists() else {}
+    return ms, temas
+
+
+def dentro(m, desde, hasta):
+    return desde <= m["fecha"][:10] <= hasta
+
+
+def cifras_grupo(grupo, ano, hasta):
+    ms, temas = cargar(grupo)
+    desde = f"{ano}-01-01"
+    ano_m = [m for m in ms if dentro(m, desde, hasta)]
+    personas_m = [m for m in ano_m if not es_bot(m)]
+    # El mismo tramo del año anterior, para comparar (si el grupo ya existía).
+    hasta_ant = f"{int(ano) - 1}{hasta[4:]}"
+    ant = [m for m in ms if dentro(m, f"{int(ano) - 1}-01-01", hasta_ant) and not es_bot(m)]
+    primero = min(m["fecha"][:10] for m in ms)
+
+    por_mes = collections.Counter(int(m["fecha"][5:7]) for m in personas_m)
+    por_dia = collections.Counter(datetime.date.fromisoformat(m["fecha"][:10]).weekday() for m in personas_m)
+    por_hora = collections.Counter(int(m["fecha"][11:13]) for m in personas_m)
+    por_fecha = collections.Counter(m["fecha"][:10] for m in personas_m)
+
+    autores = {m["autor_id"] for m in personas_m}
+    antes = {m["autor_id"] for m in ms if m["fecha"][:10] < desde and not es_bot(m)}
+    autores_ant = {m["autor_id"] for m in ant}
+
+    # Conversaciones: cada mensaje sube por las respuestas hasta el primero, que da nombre a la conversación.
+    por_id = {m["id"]: m for m in ms}
+
+    def raiz(m):
+        vistos = set()
+        while m.get("responde_a") in por_id and m["id"] not in vistos:
+            vistos.add(m["id"])
+            m = por_id[m["responde_a"]]
+        return m
+
+    conv = collections.defaultdict(lambda: {"respuestas": 0, "personas": set()})
+    for m in personas_m:
+        r = raiz(m)
+        c = conv[r["id"]]
+        c["personas"].add(m["autor_id"])
+        if m["id"] != r["id"]:
+            c["respuestas"] += 1
+
+    def ficha(rid):
+        r = por_id[rid]
+        texto = " ".join((r.get("texto") or (r.get("web") or {}).get("titulo") or "").split())
+        return {"enlace": r.get("enlace"), "fecha": r["fecha"][:10], "tema": temas.get(str(r.get("tema")), "General"),
+                "respuestas": conv[rid]["respuestas"], "personas": len(conv[rid]["personas"]),
+                "empieza": texto[:280]}
+
+    mas_resp = sorted(conv, key=lambda i: (-conv[i]["respuestas"], -len(conv[i]["personas"])))[:5]
+    mas_pers = sorted(conv, key=lambda i: (-len(conv[i]["personas"]), -conv[i]["respuestas"]))[:5]
+
+    # Enlaces: cada web cuenta una vez por persona, para que nadie la suba compartiéndola muchas veces.
+    dom_personas = collections.defaultdict(set)
+    url_personas = collections.defaultdict(set)
+    titulo = {}
+    for m in personas_m:
+        urls = set(URL.findall(m.get("texto") or ""))
+        w = m.get("web") or {}
+        if w.get("url"):
+            urls.add(w["url"])
+            titulo[w["url"].rstrip("/.,;")] = w.get("titulo") or ""
+        for u in urls:
+            u = u.rstrip("/.,;")
+            d = dominio(u)
+            if not d or d in DOMINIOS_FUERA:
+                continue
+            dom_personas[d].add(m["autor_id"])
+            url_personas[u].add(m["autor_id"])
+    webs = sorted(dom_personas, key=lambda d: (-len(dom_personas[d]), d))[:15]
+    urls = [u for u in sorted(url_personas, key=lambda u: (-len(url_personas[u]), u)) if len(url_personas[u]) >= 3][:10]
+
+    por_tema = collections.Counter(temas.get(str(m.get("tema")), "General") for m in personas_m)
+
+    mes_top = max(por_mes, key=por_mes.get) if por_mes else None
+    return {
+        "grupo": GRUPOS[grupo], "clave": grupo, "ano": int(ano), "desde": desde, "hasta": hasta,
+        "grupo_desde": primero,
+        "mensajes": len(personas_m),
+        "mensajes_bots": len(ano_m) - len(personas_m),
+        "mensajes_mismo_tramo_ano_anterior": len(ant) if primero <= f"{int(ano) - 1}-01-01" else None,
+        "mensajes_mismo_tramo_ano_anterior_parcial": len(ant) if primero > f"{int(ano) - 1}-01-01" else None,
+        "por_mes": {MESES[i - 1]: por_mes.get(i, 0) for i in range(1, int(hasta[5:7]) + 1)},
+        "mes_mas_activo": MESES[mes_top - 1] if mes_top else None,
+        "por_dia_semana": {DIAS[i]: por_dia.get(i, 0) for i in range(7)},
+        "dia_semana_mas_activo": DIAS[max(por_dia, key=por_dia.get)] if por_dia else None,
+        "por_hora": {f"{h:02d}": por_hora.get(h, 0) for h in range(24)},
+        "hora_mas_activa": f"{max(por_hora, key=por_hora.get):02d}" if por_hora else None,
+        "dia_mas_activo": max(por_fecha, key=por_fecha.get) if por_fecha else None,
+        "mensajes_dia_mas_activo": max(por_fecha.values()) if por_fecha else 0,
+        "personas_que_escriben": len(autores),
+        "personas_que_escriben_por_primera_vez": len(autores - antes),
+        "personas_que_escribieron_mismo_tramo_ano_anterior": len(autores_ant) if autores_ant else None,
+        "conversaciones_con_mas_respuestas": [ficha(i) for i in mas_resp],
+        "conversaciones_con_mas_personas": [ficha(i) for i in mas_pers],
+        "webs_mas_compartidas": [{"web": d, "personas": len(dom_personas[d])} for d in webs],
+        "enlaces_compartidos_por_mas_personas": [{"url": u, "titulo": titulo.get(u, ""), "personas": len(url_personas[u])}
+                                                 for u in urls],
+        "por_tema": dict(por_tema.most_common()),
+        "_autores": autores,   # solo para lo conjunto; no se guarda
+    }
+
+
+def miembros(ano):
+    f = RAIZ / "cifras" / str(ano) / "miembros.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def conjunto(cg, ano, hasta, mb):
+    todos = set().union(*(c["_autores"] for c in cg.values()))
+    en = collections.Counter(a for c in cg.values() for a in c["_autores"])
+    por_mes = collections.Counter()
+    for c in cg.values():
+        por_mes.update(c["por_mes"])
+    return {
+        "grupos": [c["grupo"] for c in cg.values()], "ano": int(ano), "desde": f"{ano}-01-01", "hasta": hasta,
+        "mensajes": sum(c["mensajes"] for c in cg.values()),
+        "mensajes_por_grupo": {c["grupo"]: c["mensajes"] for c in cg.values()},
+        "por_mes": {m: por_mes[m] for m in MESES if m in por_mes},
+        "personas_que_escriben": len(todos),
+        "personas_que_escriben_en_dos_grupos_o_mas": sum(1 for v in en.values() if v >= 2),
+        "personas_que_escriben_en_los_tres": sum(1 for v in en.values() if v == 3),
+        "miembros": mb.get("conjunto") if mb else None,
+    }
+
+
+def markdown(c, mb=None):
+    l = [f"# Cifras de {c['ano']}: {c.get('grupo') or 'los tres grupos juntos'}", "",
+         f"Calculadas por programa (sin IA) con los mensajes del {c['desde']} al {c['hasta']}, ambos incluidos. "
+         "Las personas se cuentan por su cuenta de Telegram, sin los bots. Sin datos de nadie en concreto: "
+         "no se publica quién escribe más.", ""]
+    if "grupos" in c:
+        l += [f"- Mensajes de los tres grupos: **{c['mensajes']}** ({', '.join(f'{g}: {n}' for g, n in c['mensajes_por_grupo'].items())})",
+              f"- Personas distintas que han escrito en alguno: **{c['personas_que_escriben']}**; "
+              f"en dos grupos o más: {c['personas_que_escriben_en_dos_grupos_o_mas']}; en los tres: {c['personas_que_escriben_en_los_tres']}",
+              "- Mensajes por mes, los tres juntos: " + ", ".join(f"{m} {n}" for m, n in c["por_mes"].items())]
+        if c["miembros"]:
+            m = c["miembros"]
+            l.append(f"- Miembros (personas distintas en alguno de los tres grupos, el {m['fecha']}): **{m['total']}**; "
+                     f"en dos grupos o más: {m['en_dos_o_mas']}")
+        return "\n".join(l) + "\n"
+    ant = c["mensajes_mismo_tramo_ano_anterior"]
+    l += [f"- Mensajes del año: **{c['mensajes']}**" + (f" (el mismo tramo de {c['ano'] - 1}: {ant})" if ant else ""),
+          f"- El grupo existe desde el {c['grupo_desde']}"
+          + (f"; de {c['ano'] - 1} solo hay datos desde esa fecha ({c['mensajes_mismo_tramo_ano_anterior_parcial']} mensajes hasta el mismo día)"
+             if c["mensajes_mismo_tramo_ano_anterior_parcial"] is not None else ""),
+          "- Mensajes por mes: " + ", ".join(f"{m} {n}" for m, n in c["por_mes"].items()),
+          f"- Mes más activo: {c['mes_mas_activo']}; día de la semana: {c['dia_semana_mas_activo']}; "
+          f"hora: de {c['hora_mas_activa']} a {int(c['hora_mas_activa']) + 1:02d} h; "
+          f"el día con más mensajes, el {c['dia_mas_activo']} ({c['mensajes_dia_mas_activo']})",
+          f"- Personas distintas que han escrito: **{c['personas_que_escriben']}**"
+          + ((f" (el mismo tramo de {c['ano'] - 1}: " if ant else f" (en {c['ano'] - 1}, desde que se creó el grupo hasta el mismo día: ")
+             + f"{c['personas_que_escribieron_mismo_tramo_ano_anterior']})"
+             if c["personas_que_escribieron_mismo_tramo_ano_anterior"] else "")
+          + f"; de ellas, {c['personas_que_escriben_por_primera_vez']} escriben por primera vez en el grupo"]
+    if mb and c["clave"] in mb.get("grupos", {}):
+        g = mb["grupos"][c["clave"]]
+        l.append(f"- Miembros el {mb['fecha']}: **{g['total']}**; de ellos, {g['entraron_en_el_ano']} entraron en {c['ano']} "
+                 "(solo cuenta quien sigue en el grupo: quien entró y se fue no aparece)")
+    l += ["", "## Conversaciones con más respuestas", "",
+          "Una conversación es un mensaje y todo lo que le responde, directa o indirectamente.", ""]
+    for x in c["conversaciones_con_mas_respuestas"]:
+        l.append(f"- {x['respuestas']} respuestas, {x['personas']} personas · {x['fecha']} · tema «{x['tema']}» · {x['enlace']}\n  Empieza: {x['empieza']}")
+    l += ["", "## Conversaciones con más personas distintas", ""]
+    for x in c["conversaciones_con_mas_personas"]:
+        l.append(f"- {x['personas']} personas, {x['respuestas']} respuestas · {x['fecha']} · tema «{x['tema']}» · {x['enlace']}\n  Empieza: {x['empieza']}")
+    l += ["", "## Webs más compartidas (por número de personas distintas que las enlazan)", ""]
+    l += [f"- {x['web']}: {x['personas']}" for x in c["webs_mas_compartidas"]]
+    if c["enlaces_compartidos_por_mas_personas"]:
+        l += ["", "## Enlaces concretos que han compartido tres personas o más", ""]
+        l += [f"- {x['personas']} personas · {x['url']}" + (f" · {x['titulo']}" if x["titulo"] else "")
+              for x in c["enlaces_compartidos_por_mas_personas"]]
+    if len(c["por_tema"]) > 1:
+        l += ["", "## Mensajes por tema del grupo", ""] + [f"- {t}: {n}" for t, n in c["por_tema"].items()]
+    return "\n".join(l) + "\n"
+
+
+def mapa_del_ano(grupo, ano, hasta, por_mes=6):
+    """Mes a mes, las conversaciones que reunieron a más personas distintas (tres como mínimo)."""
+    ms, temas = cargar(grupo)
+    por_id = {m["id"]: m for m in ms}
+
+    def raiz(m):
+        vistos = set()
+        while m.get("responde_a") in por_id and m["id"] not in vistos:
+            vistos.add(m["id"])
+            m = por_id[m["responde_a"]]
+        return m
+
+    conv = collections.defaultdict(lambda: {"respuestas": 0, "personas": set()})
+    for m in ms:
+        if not dentro(m, f"{ano}-01-01", hasta) or es_bot(m):
+            continue
+        r = raiz(m)
+        conv[r["id"]]["personas"].add(m["autor_id"])
+        conv[r["id"]]["respuestas"] += m["id"] != r["id"]
+    l = []
+    for mes in range(1, int(hasta[5:7]) + 1):
+        clave = f"{ano}-{mes:02d}"
+        aqui = [i for i in conv if por_id[i]["fecha"][:7] == clave and len(conv[i]["personas"]) >= 3]
+        aqui.sort(key=lambda i: (-len(conv[i]["personas"]), -conv[i]["respuestas"]))
+        l += ["", f"### {MESES[mes - 1].capitalize()}", ""]
+        if not aqui:
+            l.append("- Ninguna conversación reunió a tres personas o más.")
+        for i in aqui[:por_mes]:
+            r = por_id[i]
+            texto = " ".join((r.get("texto") or (r.get("web") or {}).get("titulo") or "").split())[:280]
+            l.append(f"- {r['fecha'][:10]} · {len(conv[i]['personas'])} personas, {conv[i]['respuestas']} respuestas · "
+                     f"tema «{temas.get(str(r.get('tema')), 'General')}» · {r.get('enlace')}\n  Empieza: {texto}")
+    return "\n".join(l)
+
+
+def material(fecha):
+    grupo = BALANCES[fecha]
+    ano = fecha[:4]
+    md = (RAIZ / "cifras" / ano / f"{grupo}.md").read_text(encoding="utf-8")
+    texto = (f"# Balance del año {ano} de {GRUPOS[grupo]} (no hay mensajes de la semana)\n\n"
+             f"Este sábado no se escribe el reportaje de la semana: el del domingo es el balance del año del grupo "
+             f"{GRUPOS[grupo]}. Sigue encargos/balance.md. Aquí tienes las cifras del año, calculadas por programa, y un "
+             f"mapa: las conversaciones que reunieron a más personas, mes a mes. No es todo lo que pasó: busca lo demás "
+             f"con mcp__diario__buscar_mensajes (grupo {grupo}, desde {ano}-01-01) y abre cada conversación con "
+             f"mcp__diario__contexto_mensaje antes de contarla.\n\n"
+             + md.replace("\n# ", "\n## ").replace("\n## ", "\n### ").replace("# Cifras", "## Cifras", 1)
+             + f"\n## Mapa del año: las conversaciones con más personas, mes a mes\n"
+             + mapa_del_ano(grupo, ano, fecha) + "\n")
+    sal = RAIZ / "semanas" / f"{fecha}.md"
+    sal.parent.mkdir(exist_ok=True)
+    sal.write_text(texto, encoding="utf-8")
+    print(f"semanas/{fecha}.md: balance de {GRUPOS[grupo]}")
+
+
+def main():
+    if len(sys.argv) == 3 and sys.argv[1] in ("balance", "material"):
+        fecha = sys.argv[2]
+        if fecha not in BALANCES:
+            sys.exit(1)
+        if sys.argv[1] == "balance":
+            print(BALANCES[fecha])
+        else:
+            material(fecha)
+        return
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("ano")
+    ap.add_argument("--hasta", default=datetime.date.today().isoformat())
+    a = ap.parse_args()
+    hasta = min(a.hasta, f"{a.ano}-12-31")
+    sal = RAIZ / "cifras" / a.ano
+    sal.mkdir(parents=True, exist_ok=True)
+    mb = miembros(a.ano)
+    cg = {g: cifras_grupo(g, a.ano, hasta) for g in GRUPOS}
+    todo = dict(cg, conjunto=conjunto(cg, a.ano, hasta, mb))
+    for clave, c in todo.items():
+        c = {k: v for k, v in c.items() if not k.startswith("_")}
+        if clave != "conjunto" and mb and clave in mb.get("grupos", {}):
+            c["miembros"] = dict(mb["grupos"][clave], fecha=mb["fecha"])
+        (sal / f"{clave}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (sal / f"{clave}.md").write_text(markdown(c, mb), encoding="utf-8")
+    print(f"cifras/{a.ano}/: {', '.join(todo)} (hasta el {hasta}" + ("" if mb else "; sin miembros") + ")")
+
+
+if __name__ == "__main__":
+    main()

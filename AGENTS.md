@@ -136,6 +136,9 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 - **Qué sale cada día** (el detalle, en cada pieza): el reportaje, el domingo (se escribe la noche del sábado, con la fecha del sábado en `reportajes/`); la columna de opinión, el miércoles (la noche del martes); el comentario de la semana, con el número del lunes (la noche del domingo); «La semana del repositorio», el viernes; «Hace un año», cada día; «La semana en vídeo», la noche del sábado, y el dominical, el domingo a las 9:00.
 - **Reportaje del domingo** (ADR 0004): `scripts/reportaje.sh`, que lanza
   `noche.sh` los sábados (o con `REPORTAJE=1`).
+  Los sábados de `BALANCES` (`scripts/cifras_ano.py`; en 2026, el 12, el 19 y el 26 de diciembre) es el balance del
+  año de un grupo (ADR 0108, `encargos/balance.md`), con las cifras del año calculadas sin IA en `cifras/AÑO/`; los
+  miembros los sube el crontab del portátil de Juanjo (`scripts/miembros-grupos.sh`).
 - **Revisión de dibujos** (ADR 0005): `scripts/revisar-dibujos.py`; lo que
   sigue mal va a `revision/FECHA/retirados/` y avisa.
   Los rótulos con número (ADR 0089): el revisor dice de cada uno de qué frase sale y cuántos objetos lo

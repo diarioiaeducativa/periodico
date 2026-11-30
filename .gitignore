@@ -49,3 +49,6 @@ android/.gradle/
 # La columna de opinión (ADR 0092): el material del columnista y los borradores se rehacen cada vez
 columnas-trabajo/
 columnas-borrador/
+# Las cifras del año (ADR 0108): solo los miembros se guardan; lo demás lo rehace scripts/cifras_ano.py
+cifras/*/*
+!cifras/*/miembros.json
