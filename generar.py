@@ -2109,7 +2109,7 @@ def apertura_portada(prof, p0, anuncio, mostrar_fecha):
 
 
 def miniaturas_semana(prof, eds, sem, p0):
-    """Los dibujos de las aperturas de la semana, en pequeño y enlazados, para el anuncio del resumen semanal (ADR 0107):
+    """Los dibujos de las aperturas de la semana, en pequeño y enlazados al resumen, para su anuncio (ADR 0107):
     llenan el espacio que deja junto a una apertura alta. Sin la de hoy, que está al lado; de la más reciente atrás."""
     ds = por_semanas(eds).get(sem, []) if eds else []
     items = []
@@ -2117,8 +2117,12 @@ def miniaturas_semana(prof, eds, sem, p0):
         for x in ([d["reportaje"]] if d.get("reportaje") else []) + d.get("piezas", [])[:1]:
             if x.get("id") == p0.get("id") or not con_traduccion("ilustraciones", f'{x["fecha"]}-{x["id"]}.svg').exists():
                 continue
-            items.append(f'<a class="sec-{e(x.get("seccion") or "reportaje")}" href="{href(prof, x)}" title="{e(x["titular"])}">{ilustracion(x["fecha"], x, prof)}</a>')
-    return f'<div class="semana-ilus"><div>{"".join(items[:6])}</div></div>' if items else ""
+            items.append(f'<span class="sec-{e(x.get("seccion") or "reportaje")}" title="{e(x["titular"])}">{ilustracion(x["fecha"], x, prof)}</span>')
+    # Todo el recuadro lleva al resumen (Juanjo, 30-11-2026: es lo que se espera al pulsar): un solo enlace a la
+    # página de la semana; el titular de cada dibujo, al pasar el ratón
+    url = f"{prof}semana/{sem}/"
+    return (f'<div class="semana-ilus"><a href="{url}" aria-label="{e(L["leer_semana"])}">{"".join(items[:6])}</a></div>'
+            if items else "")
 
 
 def anuncio_semana(prof, fecha, eds=(), p0=None):

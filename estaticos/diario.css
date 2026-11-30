@@ -567,9 +567,9 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
      (flex-basis 0) y la rejilla, encajada en ese espacio (position: absolute), cuenta las filas enteras que caben
      (auto-fill); las que no caben tienen altura 0. Si la apertura es baja, ninguna */
   .semana-ilus { flex: 1 1 0; min-height: 0; position: relative; margin-top: 1rem; }
-  .semana-ilus > div { position: absolute; inset: 0; overflow: hidden; display: grid; grid-template-columns: repeat(3, 1fr);
+  .semana-ilus > a { position: absolute; inset: 0; overflow: hidden; display: grid; grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(auto-fill, 4.4rem); grid-auto-rows: 0; gap: 0 0.5rem; align-content: start; }
-  .semana-ilus a { display: block; min-height: 0; overflow: hidden; }
+  .semana-ilus span { display: block; min-height: 0; overflow: hidden; }
   .semana-ilus .ilu { margin: 0; height: 3.95rem; background: var(--sec-tinte, var(--papel)); }
   .semana-ilus .ilu svg { width: 100%; height: 100%; display: block; }
 }

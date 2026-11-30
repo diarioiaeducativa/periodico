@@ -12,8 +12,10 @@ las opciones que se le dieron, una fila de miniaturas de las ilustraciones de la
 ## Decisión
 
 - **Qué**: los dibujos de las aperturas de los números de la semana (el reportaje y la primera pieza de cada día),
-  del más reciente al más antiguo, sin la apertura de ese día, que está al lado. Cada uno enlaza a su artículo, con el
-  titular como título, y lleva el fondo de su sección. Como mucho, seis, en tres columnas.
+  del más reciente al más antiguo, sin la apertura de ese día, que está al lado. Todos llevan a la página de la semana,
+  como el resto del recuadro, que es lo que se espera al pulsar (Juanjo, 30-11-2026; al principio cada uno llevaba a
+  su artículo); el titular de cada dibujo sale al pasar el ratón, y el lector de pantalla oye un solo enlace al resumen.
+  Cada uno lleva el fondo de su sección. Como mucho, seis, en tres columnas.
 - **Cuántos se ven**: los que caben. En escritorio (desde 64 rem) la rejilla no suma altura al recuadro
   (`flex: 1 1 0`) y sus filas se cuentan con `repeat(auto-fill, …)` sobre el espacio libre: solo se ven las filas
   enteras que caben, y si la apertura es baja, ninguna. En tableta y móvil el anuncio va debajo de la apertura, sin
