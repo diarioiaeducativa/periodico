@@ -18,6 +18,10 @@
 # Los sábados de scripts/cifras_ano.py (BALANCES), el reportaje es el balance del año de un grupo (ADR 0108):
 # el material son las cifras del año y su mapa, y cada agente recibe además lo propio del balance.
 #
+# Con ESPECIAL="el encargo" escribe un reportaje especial sobre el tema que se le da, para el número de cualquier día
+# (ADR 0110). Lo lanza noche.sh cuando existe estado/FECHA.reportaje-especial, con ese archivo como encargo. El tema
+# no lo elige el jefe de reportajes, el juez no lo cambia por uno de reserva y, si no sale, no se pone ninguno de reserva.
+#
 # Con RESERVA=1 y una clave 2099-02-NN escribe un reportaje de reserva, sobre un tema que no caduque:
 #   RESERVA=1 scripts/reportaje.sh 2099-02-01      (lo lanza reserva.sh; después, reserva_reportaje.py guardar)
 set -uo pipefail
@@ -55,7 +59,7 @@ json_ok() { python3 -c 'import json,sys; json.load(open(sys.argv[1]))' "$1" 2>/d
 hay() { python3 -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("hay_reportaje") else 1)' "$1" 2>/dev/null; }
 sin() { log "sin reportaje: $*"; rm -f reportajes/"$FECHA".json $(traducidos reportajes); exit 2; }
 
-log "=== reportaje del domingo $PUBLICA, con la semana que acaba el $FECHA"
+log "=== reportaje ${ESPECIAL:+especial }del número del $PUBLICA, con la semana que acaba el $FECHA"
 if [ "${RESERVA:-0}" = 1 ]; then   # un reportaje de reserva: sin semana, sobre un tema que no caduque
   cat > "semanas/$FECHA.md" <<'RES'
 # Reportaje de reserva (no hay mensajes de esta semana)
@@ -73,6 +77,9 @@ elif BALANCE=$(python3 scripts/cifras_ano.py balance "$FECHA" 2>/dev/null); then
   log "el reportaje de este domingo es el balance del año de $BALANCE"
   { python3 scripts/cifras_ano.py "${FECHA:0:4}" --hasta "$FECHA" && python3 scripts/cifras_ano.py material "$FECHA"; } >> "$REG" 2>&1 \
     || sin "no se pudo preparar el material del balance de $BALANCE"
+elif [ -n "${ESPECIAL:-}" ]; then   # un especial: la semana es solo contexto; sin ella, sale igual (ADR 0110)
+  log "reportaje especial por encargo de la dirección"
+  python3 scripts/semana.py "$DATOS" semanas "$FECHA" >> "$REG" 2>&1 || printf '# Reportaje especial\n\nNo hay mensajes de la semana: el tema lo fija el encargo.\n' > "semanas/$FECHA.md"
 else
   python3 scripts/semana.py "$DATOS" semanas "$FECHA" >> "$REG" 2>&1 || sin "la semana no tiene mensajes o no se pudieron leer"
 fi
@@ -83,6 +90,12 @@ if [ -n "${BALANCE:-}" ]; then
   EXTRA_REDACCION="Es el balance del año de un grupo: sigue encargos/balance.md, que manda sobre encargos/reportaje.md donde no coinciden. Las cifras, solo las de semanas/{FECHA}.md."
   EXTRA_REPASO="Es el balance del año de un grupo (encargos/balance.md). Las cifras del grupo y el gráfico de mensajes por mes se comprueban contra semanas/{FECHA}.md, que es su fuente, valor a valor; cada conversación citada, abriendo su mensaje con mcp__diario__contexto_mensaje. Y que no haya ninguna clasificación de personas."
   MIN_TEMA=30 MIN_REDACCION=90
+fi
+if [ -n "${ESPECIAL:-}" ]; then   # el tema lo fija la dirección del diario (ADR 0110)
+  EXTRA_TEMA="Es un REPORTAJE ESPECIAL, encargado por la dirección del diario, y sale con el número del $PUBLICA. El tema ya está decidido y no se cambia; tu trabajo es el enfoque, las preguntas, los actores y los mensajes de los grupos que lo tocan (búscalos con mcp__diario__buscar_mensajes, también de semanas anteriores). Donde el encargo de la sección hable de «la semana» o «el domingo», entiende «este número». Pon \"hay_reportaje\": true. El encargo de la dirección: $ESPECIAL"
+  EXTRA_REDACCION="Es un REPORTAJE ESPECIAL encargado por la dirección del diario, que sale con el número del $PUBLICA: no escribas «el reportaje del domingo» ni hables de «esta semana» como marco. Si el encargo trata de un documento, léelo entero antes de escribir y deja en \"comprobado\" que lo has leído entero y de dónde. El encargo: $ESPECIAL"
+  EXTRA_REPASO="Es un REPORTAJE ESPECIAL encargado por la dirección del diario (no es el del domingo). Comprueba que responde a su encargo: $ESPECIAL"
+  MIN_REDACCION=90
 fi
 rm -f "reportajes-borrador/$FECHA-tema.json" "reportajes-borrador/$FECHA.json" "reportajes/$FECHA.json" $(traducidos reportajes)
 
@@ -133,7 +146,7 @@ json_ok "reportajes/$FECHA.json" || { log "el ilustrador estropeó el JSON del r
 # 11b. Si hay reportajes de reserva, el juez de reportajes elige el mejor entre el nuevo y todos ellos (ADR 0028).
 # Si gana uno de reserva, se publica ese y el nuevo se guarda aparte, sin traducir; los demás siguen guardados.
 # Un balance no compite con los de reserva: es el reportaje de ese domingo (ADR 0108).
-if [ "${RESERVA:-0}" != 1 ] && [ -z "${BALANCE:-}" ] && cands=$(python3 scripts/reserva_reportaje.py candidatos 2>>"$REG") && [ -n "$cands" ]; then
+if [ "${RESERVA:-0}" != 1 ] && [ -z "${BALANCE:-}" ] && [ -z "${ESPECIAL:-}" ] && cands=$(python3 scripts/reserva_reportaje.py candidatos 2>>"$REG") && [ -n "$cands" ]; then
   rm -f "reportajes-borrador/$FECHA-eleccion.json"
   lista=$(for c in $cands; do printf '%s/reportajes.json (clave %s; su infografía, en %s/ilustraciones/); ' "$c" "${c##*/}" "$c"; done)
   agente "$OPUS" 11b-reportaje-eleccion 30 "Los de reserva: $lista"

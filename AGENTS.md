@@ -93,6 +93,11 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   aviso de ChatGPT-IA-edu salió hablando de la anterior. Ya enviado, un
   aviso se edita con el bot (`editMessageText`, ADR 0037 del bot): son dos mensajes, la portada y el texto
   (ADR 0054 del bot), y sus números están en `datos/diario/<fecha>.publicado.json` del bot.
+- **Reportaje especial por encargo** (ADR 0110): cuando Juanjo pida un reportaje sobre un tema para un número
+  concreto, escribir el encargo en `estado/FECHA.reportaje-especial` (FECHA, la noche que se prepara: el día antes de
+  que salga), con el tema, lo que tiene que explicar y, si es un documento, su texto completo en
+  `reportajes-borrador/FECHA-documento.txt`. `noche.sh` lo escribe esa noche con el equipo del reportaje y sale con
+  el rótulo «Reportaje especial».
 - **Reportaje de reserva a propósito**: crear `estado/<sábado>.reportaje-reserva`
   (ADR 0028).
 - **Reportajes de reserva, uno por semana y varios a la vez** (ADR 0028): se escribe uno cuando el más reciente

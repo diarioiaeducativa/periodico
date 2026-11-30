@@ -102,6 +102,21 @@ def recientes(fecha):
             lineas.append(f"- fecha {f.stem}, id {p['id']} ({p.get('seccion')}): {p['titular']}"
                           + (f" — fuentes: {fuentes}" if fuentes else "")
                           + (f" — leído: {leido}" if leido else ""))
+    # Y los reportajes, también el especial que se acaba de escribir para el número de hoy (ADR 0110)
+    for f in sorted((RAIZ / "reportajes").glob("*.json"), reverse=True):
+        if not (desde <= f.stem <= fecha):
+            continue
+        try:
+            r = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        if not r.get("hay_reportaje") or not r.get("id"):
+            continue
+        fuentes = " · ".join(x.get("url", "") for x in r.get("fuentes", []) if x.get("url"))
+        leido = " ".join(str(r.get("comprobado") or "").split())[:400]
+        lineas.append(f"- fecha {f.stem}, id {r['id']} (reportaje): {r['titular']}"
+                      + (f" — fuentes: {fuentes}" if fuentes else "")
+                      + (f" — leído: {leido}" if leido else ""))
     return lineas
 
 

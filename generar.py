@@ -141,7 +141,7 @@ IDIOMAS = {
         "buscar_txt": "Busca en todo lo publicado en el diario, en castellano: artículos, breves, reportajes y la Biblioteca. Encuentra también las formas de una misma palabra: «evaluar» encuentra «evaluación».",
         "resultados_1": "1 resultado", "resultados_n": "{n} resultados", "sin_resultados": "No hay nada publicado con esas palabras.",
         "todas": "Todas", "mas_resultados": "Más resultados", "buscando": "Buscando…", "sin_buscador": "El buscador no ha podido cargarse.",
-        "reportaje": "El reportaje del domingo", "reportajes": "Reportajes", "leer_reportaje": "Leer el reportaje", "leer_hace_un_ano": "Leer cómo ha cambiado", "leer_opinion": "Leer la columna", "leer_semana": "Leer el resumen de la semana", "sem_anuncio": "Recoge los asuntos más importantes que publicó el diario, con un resumen de cada grupo, y todos los artículos por secciones.", "sem_anuncio_sin": "Recoge todos los artículos de la semana, por secciones.", "opinion_firma": "Por {autor}", "opinion_quien": "Columnista de IA · {modelo}, de {casa}", "opinion_nota": "Columna de opinión escrita por {autor}. El diario comprueba sus datos; la opinión es del modelo, dentro de los {principios} del diario.", "principios_txt": "principios",
+        "reportaje": "El reportaje del domingo", "reportaje_especial": "Reportaje especial", "reportajes": "Reportajes", "leer_reportaje": "Leer el reportaje", "leer_hace_un_ano": "Leer cómo ha cambiado", "leer_opinion": "Leer la columna", "leer_semana": "Leer el resumen de la semana", "sem_anuncio": "Recoge los asuntos más importantes que publicó el diario, con un resumen de cada grupo, y todos los artículos por secciones.", "sem_anuncio_sin": "Recoge todos los artículos de la semana, por secciones.", "opinion_firma": "Por {autor}", "opinion_quien": "Columnista de IA · {modelo}, de {casa}", "opinion_nota": "Columna de opinión escrita por {autor}. El diario comprueba sus datos; la opinión es del modelo, dentro de los {principios} del diario.", "principios_txt": "principios",
         "claves": "Claves", "en_el_diario": "En el diario esta semana", "semana_repo": "Cada sábado, el diario repasa los recursos que han entrado durante la semana en el {repositorio} de Vibe Coding Educativo, la colección de aplicaciones y materiales con licencia abierta que crea y comparte el profesorado de esa comunidad.", "ya_contados": "Ya publicados en el diario", "otras_semanas": "Otras semanas del repositorio", "sin_reportajes": "Todavía no hay reportajes.",
         "reportajes_txt": "Cada domingo, un tema de la semana tratado a fondo.", "palabras": "minutos de lectura",
         "redaccion": {
@@ -283,7 +283,7 @@ IDIOMAS = {
         "buscar_txt": "Cerca en tot el que s'ha publicat al diari, en català: articles, breus, reportatges i la Biblioteca. Troba també les formes d'una mateixa paraula: «avaluar» troba «avaluació».",
         "resultados_1": "1 resultat", "resultados_n": "{n} resultats", "sin_resultados": "No hi ha res publicat amb aquestes paraules.",
         "todas": "Totes", "mas_resultados": "Més resultats", "buscando": "Cercant…", "sin_buscador": "El cercador no s'ha pogut carregar.",
-        "reportaje": "El reportatge del diumenge", "reportajes": "Reportatges", "leer_reportaje": "Llegeix el reportatge", "leer_hace_un_ano": "Llegeix com ha canviat", "leer_opinion": "Llegeix la columna", "leer_semana": "Llegeix el resum de la setmana", "sem_anuncio": "Recull els assumptes més importants que va publicar el diari, amb un resum de cada grup, i tots els articles per seccions.", "sem_anuncio_sin": "Recull tots els articles de la setmana, per seccions.", "opinion_firma": "Per {autor}", "opinion_quien": "Columnista d'IA · {modelo}, d'{casa}", "opinion_nota": "Columna d'opinió escrita per {autor}. El diari en comprova les dades; l'opinió és del model, dins dels {principios} del diari.", "principios_txt": "principis",
+        "reportaje": "El reportatge del diumenge", "reportaje_especial": "Reportatge especial", "reportajes": "Reportatges", "leer_reportaje": "Llegeix el reportatge", "leer_hace_un_ano": "Llegeix com ha canviat", "leer_opinion": "Llegeix la columna", "leer_semana": "Llegeix el resum de la setmana", "sem_anuncio": "Recull els assumptes més importants que va publicar el diari, amb un resum de cada grup, i tots els articles per seccions.", "sem_anuncio_sin": "Recull tots els articles de la setmana, per seccions.", "opinion_firma": "Per {autor}", "opinion_quien": "Columnista d'IA · {modelo}, d'{casa}", "opinion_nota": "Columna d'opinió escrita per {autor}. El diari en comprova les dades; l'opinió és del model, dins dels {principios} del diari.", "principios_txt": "principis",
         "claves": "Claus", "en_el_diario": "Al diari aquesta setmana", "semana_repo": "Cada dissabte, el diari repassa els recursos que han entrat durant la setmana al {repositorio} de Vibe Coding Educativo, la col·lecció d'aplicacions i materials amb llicència oberta que crea i comparteix el professorat d'aquesta comunitat.", "ya_contados": "Ja publicats al diari", "otras_semanas": "Altres setmanes del repositori", "sin_reportajes": "Encara no hi ha reportatges.",
         "reportajes_txt": "Cada diumenge, un tema de la setmana tractat a fons.", "palabras": "minuts de lectura",
         "redaccion": {
@@ -402,6 +402,11 @@ def fecha_larga(iso):
     if L["codigo"] == "eu":   # «2026ko azaroaren 6a, ostirala»
         return f"{d.year}ko {mes}ren {d.day}a, {dia}"
     return f"{dia}, {d.day} {de_mes(mes)} de {d.year}"
+
+
+def rotulo_reportaje(r):
+    """«El reportaje del domingo», o «Reportaje especial» el que sale otro día por encargo (ADR 0110)."""
+    return L["reportaje"] if datetime.date.fromisoformat(publicacion(r["fecha"])).isoweekday() == 7 else L["reportaje_especial"]
 
 
 def publicacion(iso):
@@ -633,6 +638,7 @@ def cargar():
     # Un documento de la Biblioteca que el diario ya había contado no tiene artículo propio: la pieza
     # que lo contó pasa también a la sección Biblioteca, con el enlace al documento (ADR 0006)
     por_id = {(p["fecha"], p["id"]): p for d in eds for p in d["piezas"]}
+    por_id.update({(d["fecha"], d["reportaje"]["id"]): d["reportaje"] for d in eds if d.get("reportaje")})   # un especial (ADR 0110)
     for f in sorted((RAIZ / "biblioteca").glob("*.json")):
         for y in json.loads(f.read_text()).get("ya_contado", []):
             p = por_id.get((y.get("fecha"), y.get("id")))
@@ -1386,6 +1392,8 @@ def origen(p):
     bib = url_mensaje(p.get("biblioteca"))   # una noticia sobre un documento que luego entró en la Biblioteca
     if u and bib:
         return f'<p class="origen" data-pagefind-ignore>{enlace(u, L["leer_conv"] + " " + n)} · {enlace(bib, L["en_biblioteca"])}</p>'
+    if bib and p.get("reportaje"):   # un reportaje especial sobre un documento de la Biblioteca (ADR 0110)
+        return f'<p class="origen" data-pagefind-ignore>{enlace(bib, L["en_biblioteca"])}</p>'
     if u:
         return f'<p class="origen" data-pagefind-ignore>{enlace(u, L["leer_conv"] + " " + n)}</p>'
     return f'<p class="origen" data-pagefind-ignore>{L["tema_en"]} {enlace("https://t.me/" + a, n)}</p>' if n else ""
@@ -2015,7 +2023,7 @@ def franja_reportaje(prof, r):
         return ""
     return f"""<section class="editorial reportaje-franja" aria-labelledby="rep-{e(r["id"])}">
   <div class="texto">
-    <p class="seccion"><span><a href="{prof}reportajes.html">{icono("reportaje")} {L["reportaje"]}</a></span> <span class="fecha-pieza">{fecha_corta(publicacion(r["fecha"]), dia=False)}</span></p>
+    <p class="seccion"><span><a href="{prof}reportajes.html">{icono("reportaje")} {rotulo_reportaje(r)}</a></span> <span class="fecha-pieza">{fecha_corta(publicacion(r["fecha"]), dia=False)}</span></p>
     <p class="antetitulo">{e(r["antetitulo"])}</p>
     <h2 id="rep-{e(r["id"])}" class="titular"><a href="{href(prof, r)}">{e(r["titular"])}</a></h2>
     <p class="entradilla">{e(r["entradilla"])}</p>
@@ -2271,7 +2279,7 @@ def enlaces_biblioteca(prof, texto, eds, propia=None):
     """Un enlace a un documento de la Biblioteca digital lleva a su artículo del diario, si lo tiene. En el
     artículo del propio documento (`propia`) se queda como está: llevaría a la página en que ya se está."""
     articulos = {int((x.get("mensaje") or {}).get("id") or 0): x for dd in eds for x in dd["piezas"] if x.get("seccion") == "biblioteca"}
-    articulos.update({int(x["biblioteca"].get("id") or 0): x for dd in eds for x in dd["piezas"]
+    articulos.update({int(x["biblioteca"].get("id") or 0): x for dd in eds for x in ([dd["reportaje"]] if dd.get("reportaje") else []) + dd["piezas"]
                       if x.get("biblioteca") and int(x["biblioteca"].get("id") or 0) not in articulos})
     def cambia(m):
         x = articulos.get(int(m.group(2)))
@@ -2438,7 +2446,7 @@ def pagina_papel(d, eds):
         piezas.append((ed, L["quees"], articulo(prof, f'{d["fecha"]}/{ed["id"]}.html', d, ed, eds)))
     if d.get("reportaje"):
         r = d["reportaje"]
-        piezas.append((r, L["reportaje"], articulo_reportaje(prof, f'{d["fecha"]}/{r["id"]}.html', d, r, eds)))
+        piezas.append((r, rotulo_reportaje(r), articulo_reportaje(prof, f'{d["fecha"]}/{r["id"]}.html', d, r, eds)))
     orden = [x for x in d["piezas"] if x.get("seccion") not in SECCIONES_FUERA] + [x for x in d["piezas"] if x.get("seccion") in SECCIONES_FUERA]
     for x in orden:
         piezas.append((x, L["secciones"].get(x.get("seccion"), ""), articulo(prof, f'{d["fecha"]}/{x["id"]}.html', d, x, eds)))
@@ -2653,7 +2661,7 @@ def articulo_reportaje(prof, ruta, d, r, eds):
 <main class="articulo reportaje en-columnas">
   <article class="sec-reportaje"{indexado("reportaje", L["reportajes"], d["fecha"], imagen_buscador(d["fecha"], r))}>
     {qr_papel(ruta)}
-    <p class="seccion"><span><a href="{prof}reportajes.html">{icono("reportaje")} {L["reportaje"]}</a></span> <span class="seccion-dcha">{boton_escuchar()}{boton_columnas()} <span class="fecha-pieza">{fecha_corta(publicacion(r["fecha"]), dia=False)}</span></span></p>
+    <p class="seccion"><span><a href="{prof}reportajes.html">{icono("reportaje")} {rotulo_reportaje(r)}</a></span> <span class="seccion-dcha">{boton_escuchar()}{boton_columnas()} <span class="fecha-pieza">{fecha_corta(publicacion(r["fecha"]), dia=False)}</span></span></p>
     {cab}
     <div class="cuerpo">{"".join(apartados)}{cola_papel(ruta, origen(dict(r, grupo=(r.get("mensaje") or {}).get("grupo"))), comprobado)}</div>
     {f'<p class="correccion">{md(r["correccion"])}</p>' if r.get("correccion") else ""}
@@ -3782,7 +3790,7 @@ def dias_lista(prof, ds):
         sale = publicacion(d["fecha"])
         num = f' <span class="num">· {L["num"]}&nbsp;{d["numero"]}</span>' if d["numero"] else ""
         abre = d["reportaje"] if d.get("reportaje") else d["piezas"][0]
-        marca = f'<span class="rep">{L["reportaje"]}</span>' if d.get("reportaje") else ""
+        marca = f'<span class="rep">{rotulo_reportaje(d["reportaje"])}</span>' if d.get("reportaje") else ""
         items.append(f'<li><a href="{prof}{d["fecha"]}/">{mayus(fecha_larga(sale))}</a>{num}'
                      f'<span class="abre">{marca}<a href="{prof}{d["fecha"]}/{e(abre["id"])}.html">{e(abre["titular"])}</a></span></li>')
     return f'<ul class="dias">{"".join(items)}</ul>'
@@ -4376,7 +4384,7 @@ def lista_opinion(prof, ps):
 
 
 def lista_seccion(eds, clave):
-    todas = [p for d in reversed(eds) for p in d["piezas"]
+    todas = [p for d in reversed(eds) for p in ([d["reportaje"]] if d.get("reportaje") else []) + d["piezas"]
              if p.get("seccion") == clave or (clave == "biblioteca" and p.get("biblioteca"))]
     nombre = L["secciones"][clave]
     return {"carpeta": clave, "pagina": f"{clave}.html", "nombre": nombre, "icono": icono(clave), "clase": f"sec-{clave}",
@@ -4696,7 +4704,7 @@ def ficha_datos(d, x, tipo):
         sec = "reportaje" if tipo == "reportaje" else x.get("seccion", "")
         titular, entradilla = texto_plano(x["titular"]), texto_plano(x.get("entradilla", ""))
         img, alt = imagen_pieza(d["fecha"], x)
-        nombre = L["reportaje"] if tipo == "reportaje" else L["secciones"].get(sec, "")
+        nombre = rotulo_reportaje(x) if tipo == "reportaje" else L["secciones"].get(sec, "")
     return {"id": pid, "tipo": tipo, "seccion": sec, "seccion_nombre": nombre,
             "biblioteca": sec == "biblioteca" or bool(x.get("biblioteca")), "grupo": grupo_de(x),
             "antetitulo": texto_plano(x.get("antetitulo", "")), "titular": titular, "entradilla": entradilla,

@@ -240,8 +240,25 @@ else
   log "no hay guiones válidos: sale sin viñeta"
 fi
 
+# 3 bis (antes). Un reportaje especial por encargo de la dirección (ADR 0110): si existe estado/FECHA.reportaje-especial,
+# su contenido es el encargo y el reportaje sale con este número, sea el día que sea. Si cae en sábado, sustituye al
+# del domingo. Si no sale, el número sale sin él (no se pone uno de reserva) y se avisa. Nunca impide el número.
+ESPECIAL_HECHO=0
+if [ -s "estado/$FECHA.reportaje-especial" ]; then
+  ESPECIAL="$(cat "estado/$FECHA.reportaje-especial")" bash scripts/reportaje.sh "$FECHA"
+  codigo=$?
+  if [ "$codigo" = 0 ]; then
+    ESPECIAL_HECHO=1
+  else
+    rm -f reportajes/"$FECHA".json $(traducidos reportajes)
+    incidencia "El reportaje especial encargado para el número del $(date -d "$FECHA + 1 day" +%F) no ha podido salir (código $codigo): el número sale sin él. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log"
+  fi
+fi
+
 # 3 bis. El reportaje del domingo, si la semana acaba hoy (sábado). Nunca impide el número.
-if [ "$(date -d "$FECHA" +%u)" = 6 ] || [ "${REPORTAJE:-0}" = 1 ]; then
+if [ "$ESPECIAL_HECHO" = 1 ]; then
+  log "reportaje: este número lleva el especial encargado; no se escribe el del domingo"
+elif [ "$(date -d "$FECHA" +%u)" = 6 ] || [ "${REPORTAJE:-0}" = 1 ]; then
   if [ -e "estado/$FECHA.reportaje-reserva" ]; then   # decisión de la redacción: sale el de reserva (ADR 0028)
     log "reportaje: se ha pedido publicar el de reserva; no se escribe uno nuevo"
     log "sin reportaje: se ha pedido publicar el de reserva"
