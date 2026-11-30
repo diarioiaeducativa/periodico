@@ -23,6 +23,9 @@ mencionarlas en el aviso de cada grupo.
   - Piezas del redactor: quien escribió el mensaje, solo si la pieza lo nombra en lo que se publica
     (titular, entradilla o cuerpo), es decir, si es el autor del recurso. A quien opina o pregunta el
     diario no lo nombra, así que no se le avisa. También el autor que nombra un anuncio de alta del bot.
+    Vale el nombre completo de Telegram o el nombre con el primer apellido («Felip Sarroca i Gil» o «Felip
+    Sarroca»), porque el redactor suele firmar así (30-11-2026: hasta entonces, Felip Sarroca se quedó sin aviso
+    por Traces y por la agencia de viajes en tren).
   - «Hace un año» no avisa: cuenta lo que pasó entonces.
 - **Un mensaje por persona y día**, con todas sus piezas, y un botón para no recibirlos más (ADR 0036 del bot).
 - **Solo a quien ha hablado alguna vez con el bot**: Telegram no deja a un bot escribir primero a nadie.
@@ -41,4 +44,5 @@ mencionarlas en el aviso de cada grupo.
 
 - El diario sigue sin nombrar a quien solo sube un documento.
 - Un nombre de Telegram distinto del que firma en el diario impide reconocer al autor de una pieza del
-  redactor, salvo que el recurso esté en el catálogo; para Juan José de Haro hay una equivalencia fija.
+  redactor, salvo que el recurso esté en el catálogo; para Juan José de Haro hay una equivalencia fija. El nombre
+  con el primer apellido sí se reconoce (`nombre_corto()`).
