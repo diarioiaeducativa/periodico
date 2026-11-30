@@ -1757,7 +1757,7 @@ def bloque_alterno(prof, ps, apertura, mostrar_fecha):
     return f'<div class="bloque-piezas alt-b" style="--n:3">{fila}</div>'
 
 
-def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira=""):
+def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira="", eds=()):
     """Como en un periódico: la apertura a todo el ancho, una fila de destacadas con dibujo,
     la viñeta y, debajo, un bloque por sección con su título a la izquierda (al estilo de
     The Guardian). Las secciones sin piezas no salen. En la portada, los breves del último número
@@ -1790,7 +1790,7 @@ def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira=""):
     if len(mas_hoy) == 1:
         destacadas.append(mas_hoy.pop())
     # El día que sale la columna, su anuncio junto a la apertura (ADR 0092); el lunes, el del resumen de la semana (ADR 0100)
-    anuncio = anuncio_opinion(prof, opinion) if opinion else anuncio_semana(prof, p0["fecha"])
+    anuncio = anuncio_opinion(prof, opinion) if opinion else anuncio_semana(prof, p0["fecha"], eds, p0)
     html_ = apertura_portada(prof, p0, anuncio, mostrar_fecha)
     if destacadas:
         html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas")
@@ -2108,7 +2108,20 @@ def apertura_portada(prof, p0, anuncio, mostrar_fecha):
 </div>"""
 
 
-def anuncio_semana(prof, fecha):
+def miniaturas_semana(prof, eds, sem, p0):
+    """Los dibujos de las aperturas de la semana, en pequeño y enlazados, para el anuncio del resumen semanal (ADR 0107):
+    llenan el espacio que deja junto a una apertura alta. Sin la de hoy, que está al lado; de la más reciente atrás."""
+    ds = por_semanas(eds).get(sem, []) if eds else []
+    items = []
+    for d in reversed(ds):
+        for x in ([d["reportaje"]] if d.get("reportaje") else []) + d.get("piezas", [])[:1]:
+            if x.get("id") == p0.get("id") or not con_traduccion("ilustraciones", f'{x["fecha"]}-{x["id"]}.svg').exists():
+                continue
+            items.append(f'<a class="sec-{e(x.get("seccion") or "reportaje")}" href="{href(prof, x)}" title="{e(x["titular"])}">{ilustracion(x["fecha"], x, prof)}</a>')
+    return f'<div class="semana-ilus">{"".join(items[:6])}</div>' if items else ""
+
+
+def anuncio_semana(prof, fecha, eds=(), p0=None):
     """El número del lunes (el que cuenta el domingo) cierra la semana: junto a la apertura, el anuncio de su resumen
     semanal (ADR 0100), con el titular del comentario general, si lo hay. Los demás días, nada."""
     if datetime.date.fromisoformat(fecha).weekday() != 6:
@@ -2126,6 +2139,7 @@ def anuncio_semana(prof, fecha):
   <p class="seccion"><span><a href="{url}">{icono("semana")} {L["semana_actual"]}</a></span> <span class="fecha-pieza" title="{e(titulo_semana(sem))}">{L["semana_n"].format(n=int(sem.split("-")[1]))}</span></p>
   <h2 id="sem-{sem}" class="titular"><a href="{url}">{e(titular)}</a></h2>
   <p class="entradilla">{L["sem_anuncio"] if con_comentario else L["sem_anuncio_sin"]}</p>
+  {miniaturas_semana(prof, eds, sem, p0 or {})}
   <p class="leer"><a href="{url}">{L["leer_semana"]}</a></p>
 </section>"""
 
@@ -2240,7 +2254,7 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 {franja_reserva(dia)}
 {franja_editorial(prof, dia)}
 {franja_reportaje(prof, rep) if arriba else ""}
-{cuerpo_portada(prof, piezas, breves, es_portada, bloque_vineta(prof, eds, fecha) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op))}
+{cuerpo_portada(prof, piezas, breves, es_portada, bloque_vineta(prof, eds, fecha) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
 </main>
 {pie(prof, eds, None if es_portada else fecha)}
 {SCRIPT_TEMA}

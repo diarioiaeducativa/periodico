@@ -563,7 +563,16 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 @media (min-width: 64rem) {
   .semana-anuncio { justify-content: flex-start; }
   .semana-anuncio .leer { margin-top: auto; padding-top: 0.9rem; }
+  /* Los dibujos de las aperturas de la semana llenan el espacio que queda (ADR 0107): no suman altura al recuadro
+     (flex-basis 0) y solo se ven las filas enteras que caben; si la apertura es baja, ninguna */
+  .semana-ilus { flex: 1 1 0; min-height: 0; overflow: hidden; margin-top: 1rem; display: grid;
+    grid-template-columns: 1fr 1fr; grid-template-rows: repeat(auto-fill, 5.6rem); grid-auto-rows: 0; gap: 0 0.6rem;
+    align-content: start; }
+  .semana-ilus a { display: block; height: 5.6rem; overflow: hidden; }
+  .semana-ilus .ilu { margin: 0; height: 5.1rem; background: var(--sec-tinte, var(--papel)); }
+  .semana-ilus .ilu svg { width: 100%; height: 100%; display: block; }
 }
+@media (max-width: 63.99rem) { .semana-ilus { display: none; } }
 .apertura.con-opinion { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
 @media (min-width: 64rem) {
   .apertura.con-opinion { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.4rem; align-items: stretch; }

@@ -108,5 +108,6 @@
 | [0104](0104-los-buscadores-de-los-agentes-tambien-por-significado.md) | Los buscadores de los agentes, también por significado |
 | [0105](0105-las-reservas-se-repasan-cada-manana-contra-lo-publicado.md) | Las reservas se repasan cada mañana contra lo publicado |
 | [0106](0106-biblioteca-y-repositorio-reciben-lo-ya-publicado-mas-parecido.md) | Los agentes de la Biblioteca y del Repositorio reciben lo ya publicado más parecido |
+| [0107](0107-el-anuncio-del-resumen-semanal-lleva-los-dibujos-de-la-semana.md) | El anuncio del resumen semanal lleva los dibujos de la semana |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.
