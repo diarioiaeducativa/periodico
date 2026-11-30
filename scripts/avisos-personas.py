@@ -61,10 +61,27 @@ def es_persona(m):
         and not usuario.lower().endswith("bot") and int(m["autor_id"]) > 0
 
 
+PARTICULAS = {"de", "del", "la", "las", "los", "i", "y", "e", "da", "do", "dos", "van", "von", "der"}
+
+
+def nombre_corto(nombre):
+    """El nombre y el primer apellido, con sus partículas: «Felip Sarroca i Gil» → «Felip Sarroca», «José de Haro
+    Ollé» → «José de Haro». El redactor suele firmar así a quien en Telegram lleva los dos apellidos, y entonces el
+    nombre completo no aparece en la pieza (30-11-2026: Traces, de Felip Sarroca, sin aviso privado)."""
+    palabras, llenas = [], 0
+    for w in nombre.split():
+        palabras.append(w)
+        if w.lower() not in PARTICULAS:
+            llenas += 1
+            if llenas == 2:
+                break
+    return " ".join(palabras) if llenas == 2 else ""
+
+
 def nombra(p, nombre):
     # Solo lo que lee el público: «comprobado» es una nota interna y puede nombrar a quien no sale
     texto = " ".join(str(p.get(k) or "") for k in ("antetitulo", "titular", "entradilla", "cuerpo"))
-    return any(n and n in texto for n in [nombre] + OTROS_NOMBRES.get(nombre, []))
+    return any(n and n in texto for n in [nombre, nombre_corto(nombre)] + OTROS_NOMBRES.get(nombre, []))
 
 
 def de_la_biblioteca(m, por_usuario, por_nombre):
