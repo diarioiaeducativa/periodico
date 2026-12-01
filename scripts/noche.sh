@@ -141,6 +141,10 @@ log "=== número del $PUBLICA, con las conversaciones del $FECHA"
 # Lo que se haya cambiado desde el portátil (encargos, generador) llega solo antes de empezar.
 antes=$(git rev-parse HEAD)
 git pull -q --ff-only >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo último de GitHub; sigo con lo que hay"
+# Suplencia (ADR 0112): si Fable ha llegado a su tope semanal, la viñeta la hace el modelo que diga el aguador de
+# Vilamussol, que deja el nivel del agua junto a la configuración de los avisos. Sin ese archivo, nada cambia.
+SUPLENTE=$(python3 -c 'import json,os,sys; print(json.load(open(os.path.expanduser("~/.config/avisar-juanjo/agua.json")))["suplencias"].get(sys.argv[1], ""))' "$FABLE" 2>/dev/null || true)
+[ -n "$SUPLENTE" ] && { log "suplencia: $FABLE ha llegado a su tope semanal; la viñeta la hace $SUPLENTE"; FABLE="$SUPLENTE"; }
 # Bash ya ha leído este script: si el pull lo ha cambiado, seguiría el viejo con los encargos
 # nuevos. Se relanza una vez con la versión recién traída.
 if [ "$(git rev-parse HEAD)" != "$antes" ] && [ -z "${NOCHE_RELANZADO:-}" ] \

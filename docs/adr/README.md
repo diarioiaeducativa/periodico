@@ -113,5 +113,6 @@
 | [0109](0109-los-avisos-a-juanjo-llevan-su-tipo.md) | Los avisos a Juanjo llevan su tipo en la primera línea |
 | [0110](0110-reportajes-especiales-por-encargo.md) | Reportajes especiales por encargo, cualquier día |
 | [0111](0111-ninguna-pieza-sale-sin-dibujo.md) | Ninguna pieza sale sin dibujo: el reparador vuelve a poner el retirado |
+| [0112](0112-suplencia-de-fable-en-la-vineta.md) | Suplencia: si Fable llega a su tope semanal, la viñeta la hace Opus |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

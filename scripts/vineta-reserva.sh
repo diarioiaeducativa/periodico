@@ -18,6 +18,9 @@ mkdir -p registro vinetas
 REG="registro/$FECHA.log"
 
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
+# Suplencia (ADR 0112): como en noche.sh, si Fable ha llegado a su tope semanal la hace el modelo que diga el aguador.
+SUPLENTE=$(python3 -c 'import json,os,sys; print(json.load(open(os.path.expanduser("~/.config/avisar-juanjo/agua.json")))["suplencias"].get(sys.argv[1], ""))' "$FABLE" 2>/dev/null || true)
+[ -n "$SUPLENTE" ] && { log "suplencia: $FABLE ha llegado a su tope semanal; la viñeta la hace $SUPLENTE"; FABLE="$SUPLENTE"; }
 
 agente() {   # el mismo de noche.sh: sin terminal y sin leer fuera de la redacción (ADR 0002)
   local modelo=$1 paso=$2 minutos=$3 salida
