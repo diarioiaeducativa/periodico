@@ -25,7 +25,9 @@ añadió: «otras veces te pediré más cosas como esta, por lo que el diario de
   del domingo.
 - **El rótulo dice «Reportaje especial»** (y su traducción en las cinco lenguas, `reportaje_especial`) cuando el
   número no sale en domingo: `rotulo_reportaje()` en `generar.py`, en la portada, el artículo, el papel, el índice
-  y el buscador.
+  y el buscador, y en la imagen al compartir de la pieza (`scripts/og-numero.py`). Esa imagen
+  ponía el rótulo fijo y el primer especial (la guía de la AEPD, 01-12-2026) se anunció con «El reportaje del
+  domingo» un martes: todo rótulo del reportaje se pide a `rotulo_reportaje()`, nunca a `L["reportaje"]`.
 - **Un especial sobre un documento de la Biblioteca no se cuenta dos veces**: `biblioteca.py` da al documentalista
   también los reportajes de los últimos 30 días, con sus fuentes y lo que leyó quien lo escribió, así que el
   documento va a `ya_contado` con el id del reportaje. `generar.py` admite un reportaje en `ya_contado`: aparece en

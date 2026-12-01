@@ -52,7 +52,8 @@ def pagina(d, p):
     L = generar.L
     e = html.escape
     sale = generar.publicacion(d["fecha"])
-    seccion = L["reportaje"] if p.get("reportaje") else L["secciones"].get(p.get("seccion"), "")
+    # El rótulo de la web: «El reportaje del domingo» solo si sale en domingo; si no, «Reportaje especial» (ADR 0110)
+    seccion = generar.rotulo_reportaje(dict(p, fecha=d["fecha"])) if p.get("reportaje") else L["secciones"].get(p.get("seccion"), "")
     return f"""<!doctype html><html lang="{L["codigo"]}" data-theme="light"><head><meta charset="utf-8">
 <link rel="stylesheet" href="{EST}/fuentes.css"><link rel="stylesheet" href="{EST}/comun.css"><link rel="stylesheet" href="{EST}/diario.css">
 <style>
