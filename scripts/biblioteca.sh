@@ -96,6 +96,8 @@ for intento in 1 2; do
   json_ok "biblioteca/$FECHA.json" && break
   log "la biblioteca repasada no está o no es JSON válida (intento $intento)"
 done
+# Lo que ya cuenta el reportaje especial del mismo número, a ya_contado aunque al documentalista se le pasara (ADR 0110)
+json_ok "biblioteca/$FECHA.json" && python3 scripts/biblioteca.py especial "$FECHA" >> "$REG" 2>&1
 ids=$(piezas "biblioteca/$FECHA.json")
 ya=$(contados "biblioteca/$FECHA.json")
 [ -n "$ya" ] && log "biblioteca: ya contados en el diario, sin artículo nuevo: $ya"

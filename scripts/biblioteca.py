@@ -184,5 +184,39 @@ def main():
     sys.exit(0 if nuevas else 3)
 
 
+def especial(fecha):
+    """Un documento que el reportaje especial del mismo número ya cuenta no lleva artículo en la Biblioteca (ADR 0110).
+    El documentalista recibe el reportaje en su lista, pero entre cientos de líneas se le puede pasar (pasó el
+    01-12-2026 con la guía de la AEPD): esta comprobación, sin IA, lo pasa a `ya_contado` si el reportaje de esa
+    fecha cita el documento o su mensaje de la Biblioteca entre sus fuentes."""
+    fb, fr = RAIZ / "biblioteca" / f"{fecha}.json", RAIZ / "reportajes" / f"{fecha}.json"
+    try:
+        d, r = json.loads(fb.read_text()), json.loads(fr.read_text())
+    except (OSError, ValueError):
+        return
+    if not r.get("hay_reportaje") or not r.get("id"):
+        return
+    norma = lambda u: (u or "").strip().rstrip("/").split("#")[0].lower()   # noqa: E731
+    citadas = {norma(x.get("url")) for x in r.get("fuentes", []) if x.get("url")}
+    quedan, pasan = [], []
+    for p in d.get("piezas", []):
+        doc = p.get("documento") or {}
+        urls = {norma(doc.get("url")), norma(doc.get("descarga"))} - {""}
+        mid = (p.get("mensaje") or {}).get("id")
+        por_mensaje = bool(mid) and any(c.endswith(f"/{mid}") and "t.me/" in c for c in citadas)
+        (pasan if urls & citadas or por_mensaje else quedan).append(p)
+    if not pasan:
+        return
+    d["piezas"] = quedan
+    for p in pasan:
+        d.setdefault("ya_contado", []).append({"mensaje": p.get("mensaje"), "fecha": fecha, "id": r["id"], "titular": r["titular"],
+                                               "motivo": "el reportaje del mismo número cita este documento entre sus fuentes (biblioteca.py especial)"})
+        print(f"biblioteca: {p['id']} pasa a ya_contado: lo cuenta el reportaje {r['id']}")
+    fb.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["especial"]:
+        especial(sys.argv[2])
+    else:
+        main()

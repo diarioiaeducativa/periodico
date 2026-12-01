@@ -40,3 +40,16 @@ señalaba, `generar.py` en una copia aparte de la web (`PERIODICO_SITIO_RESERVA`
 portada del número, el artículo y el papel en castellano, «Reportatge especial» en catalán y «Special feature» en
 inglés; el del 28-11 seguía como «El reportaje del domingo»; el reportaje salía en la sección Biblioteca y su pie
 enlazaba el documento. La primera ejecución real es la de la noche del 30-11 al 01-12-2026.
+
+## Ampliación del 01-12-2026: la comprobación sin IA
+
+El primer especial salió acompañado de un artículo de la Biblioteca sobre el mismo documento: el documentalista
+tenía el reportaje en su lista (línea 363 de una entrada de 113 KB), pero escribió que «ninguna leyó esta guía», y
+el repaso tampoco lo vio. Juanjo lo vio en la vista previa («es lo mismo») y se pasó a mano a `ya_contado`.
+
+- Después del repaso, `biblioteca.sh` ejecuta `scripts/biblioteca.py especial FECHA`: si el reportaje de esa fecha
+  cita entre sus fuentes el documento (`documento.url` o `descarga`) o su mensaje de la Biblioteca, la pieza pasa a
+  `ya_contado` con el id del reportaje, sin depender de que el agente se dé cuenta. Las traducciones se hacen
+  después, así que ya no llevan la pieza.
+- Validación: con la Biblioteca y el reportaje del 30-11 tal como los dejó la noche, la pieza pasa a `ya_contado`;
+  una segunda vuelta no cambia nada.
