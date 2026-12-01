@@ -149,12 +149,32 @@ def ya_publicada(d, docs=None, mensajes=None):
     mias = {norma_url(u) for u in lo_que_presenta(d)}
     if not mias:
         return None
+    # La portada de un sitio (sin ruta, como notebook.google.com) la enlazan muchas piezas que solo nombran la
+    # herramienta de pasada: sola no prueba nada. Cuenta si además el titular o la entradilla de la pieza publicada
+    # nombran lo que presenta la reserva. El 01-12-2026, una pieza sobre los resúmenes en vídeo de Gemini Notebook se
+    # retiró por un cómic de la tabla periódica que enlazaba esa portada.
+    portadas = {u for u in mias if "/" not in u}
+    concretas = mias - portadas
+    nombres = [n.lower() for n in nombres_de(d)]
     for x in docs if docs is not None else documentos():
         if x["fecha"] >= PREFIJO[:4]:   # las claves provisionales y lo que aún no ha salido
             continue
-        if mias & {norma_url(u) for u in URL.findall(x["texto"])}:
+        suyas = {norma_url(u) for u in URL.findall(x["texto"])}
+        if concretas & suyas:
+            return x
+        if portadas & suyas and any(n in (x.get("titular", "") + " " + x.get("entradilla", "")).lower() for n in nombres):
             return x
     return None
+
+
+def nombres_de(d):
+    """Los nombres de lo que presenta cada pieza de una reserva (la herramienta, el recurso, el documento)."""
+    out = set()
+    for p in json.loads(principal(d).read_text()).get("piezas", []):
+        out.add((p.get("herramienta") or {}).get("nombre"))
+        out.add((p.get("documento") or {}).get("titulo"))
+        out |= {r.get("nombre") or r.get("titulo") for r in p.get("recursos", [])}
+    return {n.strip() for n in out if n and len(n.strip()) >= 3}
 
 
 def caducar():

@@ -40,3 +40,17 @@ alguna debe salir se puede reponer con otra»).
 - En una carpeta temporal, tres reservas inventadas: una con la web de soldadura publicada el 29-11 (con la barra
   final distinta), otra con el mensaje del que salió el artículo de las skills y otra nueva. Se retiran las dos
   primeras, con el motivo y la pieza que las repite, y la tercera se queda.
+
+## Ampliación del 01-12-2026: la portada de un sitio sola no basta
+
+La pieza de reserva «Gemini Notebook crea resúmenes en vídeo…» (`herramienta.url`: `https://notebook.google.com/`)
+se retiró como ya publicada por «Elemental Cómics presenta la tabla periódica…» (26-11), que solo enlazaba esa
+portada de pasada. `ya_publicada()` (`scripts/reserva.py`) distingue ahora:
+
+- las direcciones con ruta (un recurso, un documento, una página concreta): como antes, basta que salgan en una pieza
+  publicada;
+- la portada de un sitio, sin ruta: cuenta solo si además el titular o la entradilla de la pieza publicada nombran lo
+  que presenta la reserva (`nombres_de()`: `herramienta.nombre`, el título del documento, el nombre de cada recurso).
+
+Validación (01-12-2026, en el NAS, con lo publicado hasta el 29-11): la pieza de Gemini Notebook ya no coincide con
+el cómic; con el número del 30-11, donde sí salió, se reconoce como publicada.

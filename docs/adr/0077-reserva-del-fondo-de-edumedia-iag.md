@@ -81,3 +81,17 @@ Una tercera fuente de reserva, «Del fondo de EduMedia», escrita como las otras
   cada traducción (lo llama `traducir`, en `scripts/traducir.sh`; ADR 0026); y `cargar()` de
   `generar.py` lo parte también al leer, por si llega por otro camino. Probado con el archivo que falló: cuatro
   párrafos, lo demás idéntico, y una segunda pasada no cambia nada.
+
+## Ampliación del 01-12-2026: mirar todos los candidatos
+
+El 30-11-2026, al reponer la reserva, el documentalista miró 6 de los 25 candidatos en 42 segundos, no dio ninguno
+por bueno y dejó el resto «sin mirar»; la reserva se completó con una pieza del Repositorio y el número del 01-12
+salió sin nada de EduMedia-IAG hasta que Juanjo lo vio en la vista previa («en el numero de hoy no hay nada de
+edumedia?»). Lanzado a mano con los mismos candidatos, encontró uno (Gemini Notebook) en minuto y medio.
+
+- `encargos/edumedia-fondo.md`: solo puede no haber artículo si se han mirado **todos** los candidatos y están en
+  `descartado` con su motivo; un corto personal o un enlace que no sirve en el aula se descarta, no se salta.
+- `scripts/edumedia-fondo.sh`: si la primera vuelta no da artículo y quedan candidatos fuera de `descartado`, una
+  segunda vuelta del mismo paso con la lista de los que faltan.
+- Validación: el cálculo de los que quedan, con una entrada y un borrador de prueba (3 candidatos, 1 descartado →
+  quedan 2; sin borrador → quedan 3). La segunda vuelta con un agente de verdad, la próxima vez que haga falta.

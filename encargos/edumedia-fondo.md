@@ -32,8 +32,14 @@ cada uno: qué se dijo, quién lo probó, qué problemas salieron.
 
 A `descartado` van **solo los que has mirado y no valen**, cada uno empezando por «mensaje <id>:» y
 con el motivo comprobado («mensaje 9876: ahora solo es de pago»): ya no se vuelven a proponer nunca.
-Los que no has llegado a mirar no se ponen, para que salgan otro día; tampoco el que eliges. Si
-ninguno de los que miras vale, no hay artículo.
+Los que no has llegado a mirar no se ponen, para que salgan otro día; tampoco el que eliges.
+
+**Míralos uno a uno hasta encontrar el que vale.** Solo puede no haber artículo si has mirado
+**todos** los candidatos de la entrada y todos están en `descartado` con su motivo comprobado. Un
+vídeo o un tutorial cuenta como candidato si enseña a usar una herramienta en clase; un corto
+personal o un enlace que no sirve en el aula se descarta con ese motivo, no se salta. Sin artículo
+de EduMedia, el número sale sin ese grupo (01-12-2026: el agente miró 6 de 25 candidatos en 42
+segundos, no dio ninguno y al día siguiente EduMedia-IAG se quedó sin pieza).
 
 ## Cómo es el artículo
 

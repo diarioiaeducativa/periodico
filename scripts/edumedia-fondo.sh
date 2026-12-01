@@ -58,6 +58,29 @@ for intento in 1 2; do
   json_ok "ediciones-borrador/$FECHA.json" && break
   log "el borrador del fondo de EduMedia no está o no es JSON válido (intento $intento)"
 done
+# Sin artículo y con candidatos sin mirar, otra vuelta con los que quedan: el encargo pide mirarlos todos, pero el
+# 30-11-2026 el agente miró 6 de 25 y lo dejó (ADR 0077)
+if [ -z "$(piezas "ediciones-borrador/$FECHA.json")" ]; then
+  quedan=$(python3 - "$FECHA" <<'PY'
+import json, re, sys
+f = sys.argv[1]
+todos = re.findall(r"^## mensaje (\d+)", open(f"edumedia-fondo-entrada/{f}.md").read(), re.M)
+try:
+    vistos = set(re.findall(r"mensaje (\d+)", json.dumps(json.load(open(f"ediciones-borrador/{f}.json")).get("descartado", []))))
+except (OSError, ValueError):
+    vistos = set()
+print(" ".join(x for x in todos if x not in vistos))
+PY
+)
+  if [ -n "$quedan" ]; then
+    log "edumedia-fondo: sin artículo y con $(echo "$quedan" | wc -w) candidatos sin mirar: otra vuelta con ellos"
+    { cat encargos/pasos/32-edumedia-fondo-articulo.md
+      printf '\nSegunda vuelta: en la primera no se eligió ninguno y quedaron sin mirar estos candidatos de la entrada: mensajes %s. Míralos uno a uno hasta encontrar uno que valga o haberlos descartado todos con su motivo. Conserva en `descartado` lo que ya hay en ediciones-borrador/{FECHA}.json.\n' "$quedan"
+    } > encargos/pasos/_32-segunda.md
+    agente "$SONNET" _32-segunda 40
+    rm -f encargos/pasos/_32-segunda.md
+  fi
+fi
 [ -n "$(piezas "ediciones-borrador/$FECHA.json")" ] || { log "edumedia-fondo: ningún candidato vale"; exit 2; }
 for intento in 1 2; do
   agente "$SONNET" 33-edumedia-fondo-repaso 40
