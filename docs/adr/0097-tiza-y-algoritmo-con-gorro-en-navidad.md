@@ -12,8 +12,11 @@ gorro, no?».
 
 ## Decisión
 
-- **Cuándo**: los números que salen del 22 de diciembre al 6 de enero, ambos incluidos (las vacaciones escolares
-  de Cataluña, Orden EDF/66/2026), cada año. `vineta.navidad(AAAA-MM-DD)` lo decide por la fecha de
+- **Cuándo**: los números que salen del 21 de diciembre, último día de clase, al 7 de enero, último de vacaciones,
+  ambos incluidos (las vacaciones escolares de Cataluña son del 22-12 al 7-1, Orden EDF/66/2026), cada año: el
+  gorro aparece y desaparece con el número de las 6:50, y a esa misma hora lo ponen y lo quitan los bots y las fotos
+  de los grupos (ADR 0051 del bot). Juanjo, 01-12-2026: «haz que todos los gorros se pongan a la misma hora del
+  diario» y quitarlo el 8 (antes, del 22-12 al 6-1). `vineta.navidad(AAAA-MM-DD)` lo decide por la fecha de
   publicación (`publicacion()`), así que la hemeroteca enseña cada número como salió.
 - **Dónde**: en la viñeta (`vineta.tira()` y `vineta.panel()`, también en el carrusel de Instagram), en los dos
   personajes de la cabecera (`orejas()`) y en el icono de la web (`estaticos/favicon-navidad.svg` y su PNG de 32,
@@ -26,7 +29,7 @@ gorro, no?».
 
 ## Evidencia y validación
 
-- `navidad()`: el 21-12 no, el 22-12 y el 6-1 sí, el 7-1 no.
+- `navidad()`: el 21-12 no, el 22-12 y el 6-1 sí, el 7-1 no (con las fechas del 21-11; con las del 01-12-2026: el 20-12 no, el 21-12 y el 7-1 sí, el 8-1 no).
 - La viñeta del 20-11 y una tira de prueba con las posturas que se acercan a la cabeza (`cabeza`, `arriba`,
   `pensar`, `cruzar`) y la expresión `cargando`, en tema claro y oscuro: el gorro no tapa la cara.
 - El sitio entero generado como si fuera Navidad, con `probar-web` en Chromium, Firefox y WebKit, en

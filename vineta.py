@@ -119,9 +119,11 @@ def brazos(postura, hombro_y, medio, clase, barbilla=18, cabeza=58):
 
 
 # ---------- El gorro de Papá Noel (Juanjo, 21-11-2026) ----------
-# En las vacaciones de Navidad (del 22 de diciembre a Reyes, las de Cataluña, por la fecha de publicación del
-# número), Tiza y Algoritmo llevan gorro. Lo pasa quien pinta (generar.py, instagram.py) con `navidad()`.
-NAVIDAD = ("12-22", "01-06")
+# En las vacaciones de Navidad, Tiza y Algoritmo llevan gorro, por la fecha de publicación del número: del que sale el
+# 21 de diciembre, último día de clase en Cataluña, al del 7 de enero, último de vacaciones (Juanjo, 01-12-2026; antes,
+# del 22-12 al 6-1). Los bots y las fotos de los grupos cambian a la misma hora, las 6:50 (ADR 0051 del bot). Lo pasa
+# quien pinta (generar.py, instagram.py) con `navidad()`.
+NAVIDAD = ("12-21", "01-07")
 
 
 def navidad(publica):
