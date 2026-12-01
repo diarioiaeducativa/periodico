@@ -59,7 +59,7 @@ IDS=$(echo "$hechos" | sed 's/ *$//; s/ /, /g')
 for c in $TRADUCCIONES; do   # los dibujos, también en cada idioma que tenga ya su edición (ADR 0026)
   [ -e "ediciones-$c/$FECHA.json" ] || continue
   cp "ediciones-$c/$FECHA.json" "registro/$FECHA-antes-$c.json"
-  python3 scripts/idiomas.py encargo 2e-ilustraciones-traduccion "$c" > "encargos/pasos/_2e-$c.md"
+  python3 scripts/idiomas.py encargo 2e-ilustraciones-traduccion "$c" | sed 's/{CARPETA}/ediciones/g' > "encargos/pasos/_2e-$c.md"
   agente "$SONNET" "_2e-$c" 20
   rm -f "encargos/pasos/_2e-$c.md"
   python3 -c 'import json,sys; json.load(open(sys.argv[1]))' "ediciones-$c/$FECHA.json" 2>/dev/null \

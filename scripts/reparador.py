@@ -429,15 +429,23 @@ def lanzar_agente(copia, incs, fecha, fase, minutos, medidas, ident):
 def traducir_lo_pedido(copia, fecha, informe):
     """Las traducciones que el agente pide rehacer las hacen aquí los traductores de la noche, en la copia y antes
     de comprobar: dentro de la sesión del agente no se pueden lanzar, porque Claude Code no pasa su permiso a las
-    órdenes que ejecuta. `traducir` es una lista de idiomas, o ["faltan"] para traducir solo lo que no está."""
+    órdenes que ejecuta. `traducir` es una lista de idiomas, o ["faltan"] para traducir solo lo que no está, y
+    puede llevar además "dibujos": los dibujos que ha vuelto a poner, en cada idioma (ADR 0111)."""
     pedido = [str(x) for x in informe.get("traducir") or []]
     if not pedido:
         return ""
-    validos = correr([sys.executable, "scripts/idiomas.py", "lista"], copia)[1].split()
-    idiomas = [c for c in pedido if c in validos]
     entorno = dict(os.environ, REPARADOR="0", REPARADOR_NO_LANZAR="1")
-    codigo, salida = correr(["bash", "scripts/traducir-dia.sh", fecha, *idiomas], copia, tope=30 * 60, entorno=entorno)
-    return f"traducir-dia.sh {' '.join(idiomas) or '(lo que falta)'}: código {codigo}; {salida.strip().splitlines()[-1][:160] if salida.strip() else ''}"
+    hecho = []
+    resto = [x for x in pedido if x != "dibujos"]
+    if resto:
+        validos = correr([sys.executable, "scripts/idiomas.py", "lista"], copia)[1].split()
+        idiomas = [c for c in resto if c in validos]
+        codigo, salida = correr(["bash", "scripts/traducir-dia.sh", fecha, *idiomas], copia, tope=30 * 60, entorno=entorno)
+        hecho.append(f"traducir-dia.sh {' '.join(idiomas) or '(lo que falta)'}: código {codigo}; {salida.strip().splitlines()[-1][:160] if salida.strip() else ''}")
+    if "dibujos" in pedido:   # después de las piezas: un dibujo se traduce en el idioma que ya tiene la pieza
+        codigo, salida = correr(["bash", "scripts/traducir-dibujos.sh", fecha], copia, tope=30 * 60, entorno=entorno)
+        hecho.append(f"traducir-dibujos.sh: código {codigo}; {salida.strip().splitlines()[-1][:160] if salida.strip() else ''}")
+    return " · ".join(hecho)
 
 
 # --- atender -------------------------------------------------------------------------------------------------

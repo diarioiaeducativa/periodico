@@ -22,8 +22,9 @@ comprobación con programa y un revisor con IA, y lo aprobó.
   capturas y la pieza, y devuelve lo que no se ve bien o no explica la noticia; solo errores
   de bulto, no de gusto.
 - **Una vuelta al ilustrador** (`2c-ilustraciones-rehacer.md`) con todos los motivos. Si tras
-  ella el dibujo sigue mal, la pieza sale sin dibujo, el SVG se guarda en
-  `revision/FECHA/retirados/` y se avisa a Juanjo. Nunca retrasa ni impide el número.
+  ella el dibujo sigue mal, se retira (el SVG se guarda en `revision/FECHA/retirados/`) y, desde el 01-12-2026,
+  el reparador lo corrige y lo vuelve a poner (ADR 0111); si no puede, se avisa a Juanjo. Nunca retrasa ni
+  impide el número.
 - Se aplica a los dibujos del día (tras el paso 2 de `noche.sh`) y a la infografía del
   reportaje (en `reportaje.sh`). Los dibujos catalanes pasan solo el programa tras la
   traducción: el que falla se retira y la página catalana usa el castellano, ya revisado.

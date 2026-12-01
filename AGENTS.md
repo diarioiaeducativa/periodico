@@ -146,8 +146,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   Los sábados de `BALANCES` (`scripts/cifras_ano.py`; en 2026, el 12, el 19 y el 26 de diciembre) es el balance del
   año de un grupo (ADR 0108, `encargos/balance.md`), con las cifras del año calculadas sin IA en `cifras/AÑO/`; los
   miembros los sube el crontab del portátil de Juanjo (`scripts/miembros-grupos.sh`).
-- **Revisión de dibujos** (ADR 0005): `scripts/revisar-dibujos.py`; lo que
-  sigue mal va a `revision/FECHA/retirados/` y avisa.
+- **Revisión de dibujos** (ADR 0005 y 0111): `scripts/revisar-dibujos.py`; lo que
+  sigue mal va a `revision/FECHA/retirados/` (con lo que dijo el revisor en `motivos.json`) y el reparador lo
+  corrige y lo vuelve a poner: ninguna pieza sale sin dibujo (Juanjo, 01-12-2026). Sus rótulos en cada idioma,
+  `scripts/traducir-dibujos.sh FECHA`.
   Los rótulos con número (ADR 0089): el revisor dice de cada uno de qué frase sale y cuántos objetos lo
   representan, y `scripts/recuentos.py comprobar FECHA` lo comprueba; `recuentos.py inventario` lista los dibujos con cifras.
 - **Biblioteca** (ADR 0006): `scripts/biblioteca.sh FECHA [ids]`. Su entrada, y la del Repositorio, lleva al final lo ya publicado más parecido a cada

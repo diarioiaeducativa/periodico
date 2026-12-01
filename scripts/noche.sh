@@ -291,7 +291,9 @@ elif [ "$(date -d "$FECHA" +%u)" = 6 ] || [ "${REPORTAJE:-0}" = 1 ]; then
         for f in ilustraciones/"$FECHA-$rid".svg $(for c in $TRADUCCIONES; do printf 'ilustraciones-%s/%s-%s.svg ' "$c" "$FECHA" "$rid"; done); do
           [ -e "$f" ] && mv -f "$f" "revision/$FECHA/retirados/${f%%/*}-$FECHA-$rid.svg"
         done
-        log "la infografía del reportaje de reserva falla la revisión: sale sin ella"
+        guardar_motivos
+        log "la infografía del reportaje de reserva falla la revisión: se retira"
+        dibujo_retirado "la infografía del reportaje de reserva no pasa la revisión" "$rid"
       fi
       if [ -e "estado/$FECHA.reportaje-reserva" ]; then
         avisar-juanjo --de "Diario de IA Educativa" --tipo info "Como pediste, el domingo sale con el reportaje de reserva, y mañana se escribe otro de reserva. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log" >/dev/null 2>&1 || true

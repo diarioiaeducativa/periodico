@@ -16,13 +16,25 @@ verdad. Tú no publicas nada.
    síntoma: si fallan a la vez las cuatro traducciones, el problema suele estar en el original; si un
    programa falla con el número de hoy y no con los anteriores, mira qué tiene de distinto el de hoy.
 3. Comprueba si es una decisión tomada a propósito. Muchos avisos del registro cuentan un plan B que
-   ya ha funcionado (un dibujo retirado, un corrector cuyos cambios se descartan, un vídeo que se
-   subirá otra noche). Si el número está bien y no hay nada roto, **no hay nada que arreglar**: dilo.
+   ya ha funcionado (un corrector cuyos cambios se descartan, un vídeo que se subirá otra noche). Si el
+   número está bien y no hay nada roto, **no hay nada que arreglar**: dilo.
+4. **Una pieza sin dibujo nunca es un plan B que valga** (ADR 0111): si un dibujo se ha retirado,
+   tu trabajo es volver a ponerlo (abajo, «Volver a poner un dibujo»).
 
 ## Qué puedes hacer
 
 - **Arreglar los datos del número**: la forma de un JSON, un dibujo, un archivo roto. Para generar el
   sitio, `python3 generar.py`.
+- **Volver a poner un dibujo retirado** (ADR 0111). El retirado está en `revision/FECHA/retirados/`
+  (`es-FECHA-<id>.svg`) y lo que dijo el revisor, en `revision/FECHA/retirados/motivos.json`. Lee la
+  pieza y `encargos/ilustraciones.md`, corrige lo que señala el revisor sin rehacer lo que estaba bien
+  (si no hay retirado, dibújalo tú siguiendo ese encargo) y déjalo en `ilustraciones/FECHA-<id>.svg`.
+  Pon al día su `ilustracion_alt` en el JSON original para que describa el dibujo tal como queda (es un
+  campo del dibujo, no texto de la redacción: sí puedes cambiarlo). Míralo como lo verá el público:
+  `python3 generar.py` y `python3 scripts/revisar-dibujos.py FECHA es <id>` dejan las capturas en tema
+  claro y oscuro en `revision/FECHA/`; ábrelas y comprueba que los rótulos caben, no se tocan y dicen lo
+  mismo que el texto. Para los otros idiomas, pide `"traducir": ["dibujos"]`: no traduzcas tú los
+  rótulos ni dejes en la carpeta de un idioma el dibujo en castellano.
 - **Pedir que se rehagan traducciones**. No las escribas tú ni lances al traductor: dentro de tu sesión
   los agentes de la noche no arrancan («Not logged in»). Arregla el original y pon en tu informe
   `"traducir": ["faltan"]` (solo lo que no está) o los idiomas que haya que rehacer enteros
@@ -74,7 +86,7 @@ líneas:
   "causa": "la causa técnica, con archivos y funciones, para quien mantenga el programa",
   "commit": "si has cambiado código: una línea que diga qué corrige",
   "borrar": ["archivos de datos del número que sobran, si los hay"],
-  "traducir": ["faltan, o los idiomas que hay que rehacer: ca, gl, eu, en"],
+  "traducir": ["faltan, o los idiomas que hay que rehacer: ca, gl, eu, en; y dibujos, si has vuelto a poner uno"],
   "reintentar": ["web | instagram | publicar | reserva: lo que hay que repetir después"],
   "pendiente": "lo que queda sin resolver o hay que mirar con calma, si lo hay"
 }

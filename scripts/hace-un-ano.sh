@@ -81,7 +81,7 @@ for intento in 1 2; do
 done
 json_ok "hace-un-ano/$FECHA.json" || sin "no ha pasado el repaso"
 
-# El díptico «Entonces / Ahora», con la misma revisión que los demás dibujos (ADR 0005): si no pasa, sin dibujo
+# El díptico «Entonces / Ahora», con la misma revisión que los demás dibujos (ADR 0005): si no pasa, lo vuelve a poner el reparador (ADR 0111)
 id=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["piezas"][0]["id"])' "hace-un-ano/$FECHA.json")
 cp "hace-un-ano/$FECHA.json" "registro/$FECHA-hace-un-ano-antes.json"
 agente "$SONNET" 26-hace-un-ano-ilustracion 20
@@ -89,9 +89,11 @@ if json_ok "hace-un-ano/$FECHA.json" && [ "$(python3 scripts/hace_un_ano.py comp
   # Por adelantado no hay página donde mirarlo: se revisa la noche en que sale
   [ "${ADELANTO:-0}" = 1 ] || revisar_dibujos "$id"
 else
-  log "el ilustrador estropeó la pieza: sale sin dibujo"
+  log "el ilustrador estropeó la pieza: se deja como estaba y el dibujo se retira"
   cp "registro/$FECHA-hace-un-ano-antes.json" "hace-un-ano/$FECHA.json"
-  rm -f "ilustraciones/$FECHA-$id.svg"
+  mkdir -p "revision/$FECHA/retirados"
+  [ -e "ilustraciones/$FECHA-$id.svg" ] && mv -f "ilustraciones/$FECHA-$id.svg" "revision/$FECHA/retirados/es-$FECHA-$id.svg"
+  [ "${ADELANTO:-0}" = 1 ] || dibujo_retirado "el ilustrador del díptico de «Hace un año» no lo dejó bien" "$id"
 fi
 
 traducir 25-hace-un-ano-traduccion hace-un-ano 15

@@ -112,5 +112,6 @@
 | [0108](0108-balances-del-ano-y-cifras-sin-ia.md) | Los balances del año de cada grupo, con cifras calculadas sin IA |
 | [0109](0109-los-avisos-a-juanjo-llevan-su-tipo.md) | Los avisos a Juanjo llevan su tipo en la primera línea |
 | [0110](0110-reportajes-especiales-por-encargo.md) | Reportajes especiales por encargo, cualquier día |
+| [0111](0111-ninguna-pieza-sale-sin-dibujo.md) | Ninguna pieza sale sin dibujo: el reparador vuelve a poner el retirado |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

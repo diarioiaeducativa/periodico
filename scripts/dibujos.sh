@@ -4,7 +4,8 @@
 #
 #   revisar_dibujos [id ...]    los dibujos del día en castellano (o solo esos): programa,
 #                               revisor visual y, si hace falta, una vuelta al ilustrador; lo que
-#                               sigue mal sale sin dibujo y se avisa a Juanjo
+#                               sigue mal se retira y lo corrige el reparador (ADR 0111)
+#   dibujo_retirado "por qué" id ...   pide al reparador que vuelva a poner un dibujo retirado
 #   revisar_dibujos_ca          los de la edición catalana, solo con el programa: si uno falla,
 #                               la página catalana usa el castellano, ya revisado
 
@@ -76,11 +77,42 @@ revisar_dibujos() {
     done
     retirados="$retirados $id"
   done
-  log "sin dibujo, porque sigue mal tras rehacerlo:$retirados"
-  # Al reparador (ADR 0087); si no responde, el aviso de siempre
-  m="Sale sin dibujo, porque el revisor lo rechazó dos veces:$retirados. Motivos en /volume1/docker/diario-ia-educativa/repo/revision/$FECHA/rehacer.json"
-  python3 scripts/reparador.py incidencia "$m" >/dev/null 2>&1 || avisar-juanjo --de "Diario de IA Educativa" --tipo fallo "$m" >/dev/null 2>&1 || true
+  guardar_motivos
+  log "retirado, porque sigue mal tras rehacerlo:$retirados"
+  # Ninguna pieza sale sin dibujo (ADR 0111): el reparador lo corrige y lo vuelve a poner; si no responde, el aviso de siempre
+  # shellcheck disable=SC2086
+  dibujo_retirado "el revisor lo rechazó dos veces" $retirados
   python3 generar.py >> "$REG" 2>&1
+}
+
+guardar_motivos() {   # lo que dijo el revisor de cada dibujo retirado, aparte: rehacer.json lo pisa la siguiente revisión del día
+  python3 - "$FECHA" <<'PY'
+import json, pathlib, sys
+d = pathlib.Path("revision") / sys.argv[1]
+f = d / "retirados" / "motivos.json"
+try:
+    todos = json.loads(f.read_text())
+except Exception:
+    todos = {}
+for nombre, clave in (("es.json", "problemas"), ("rehacer.json", "motivos")):   # lo del programa y, encima, lo del revisor
+    try:
+        for x in json.loads((d / nombre).read_text())["dibujos"]:
+            if x.get(clave):
+                todos[x["id"]] = x[clave]
+    except Exception:
+        pass
+f.write_text(json.dumps(todos, ensure_ascii=False, indent=1))
+PY
+}
+
+dibujo_retirado() {   # dibujo_retirado "por qué" id ...: pide al reparador que lo corrija y lo vuelva a poner (ADR 0111)
+  local porque=$1; shift
+  local m="Hay piezas sin dibujo ($porque): $*. Ninguna pieza puede salir sin dibujo: corrige el retirado (revision/$FECHA/retirados/es-$FECHA-<id>.svg, con lo que dijo el revisor en revision/$FECHA/retirados/motivos.json) y vuelve a ponerlo"
+  local con_fecha=(--fecha "$FECHA")
+  case $FECHA in 2099-*) con_fecha=() ;; esac   # una pieza de la reserva: el reparador la mira con el número del día
+  mkdir -p "revision/$FECHA/retirados"
+  python3 scripts/reparador.py incidencia "${con_fecha[@]}" "$m" >/dev/null 2>&1 \
+    || avisar-juanjo --de "Diario de IA Educativa" --tipo fallo "$m. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log" >/dev/null 2>&1 || true
 }
 
 revisar_dibujos_traducidos() {   # cada idioma, solo con el programa: el dibujo que falle sale en castellano
