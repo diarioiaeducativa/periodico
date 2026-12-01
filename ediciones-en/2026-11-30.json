@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-11-30",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "fabrica-software-agentes",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Coding agents",
+      "titular": "A developer builds a home software factory with agents in virtual machines",
+      "entradilla": "Dmitry Kudryavtsev describes on his blog how he sets Claude Code agents, Anthropic’s coding tool, to work on a mini PC, with one virtual machine per project and the keys kept out of their reach.",
+      "cuerpo": [
+        "On 29 November 2026 Dmitry Kudryavtsev published on his blog [how he has built a self-hosted “software factory”](https://kudmitry.com/articles/self-hosted-software-development-factory/): a set of coding agents, AI programs that write code and run it, working on different projects on the author’s own computers. According to him, everything runs on two mini PCs, one of them a refurbished Dell Optiplex Micro with 32 GB of memory, and almost all of the system was programmed with the help of AI.",
+        "The central idea is isolation. Each project has its own virtual machine, a simulated computer that can be created and thrown away, and a Claude Code agent works inside it. These machines sit on a network separate from the services, such as the code repository and the name server, and the agents hold no access keys: a separate program keeps them, and the agents cannot get round it. Nor can they modify the main branch, the reference version of the code.",
+        "The author acknowledges limits he has not resolved. If someone takes control of an agent, it can see the other machines on its network, and an agent could introduce malicious code that is later built into a program and put into operation. He also gives no total figure for costs.",
+        "The case helps in understanding what it means to give a coding agent autonomy and why it is wise to limit what it can touch. Claude Code is an Anthropic tool, and this paper is written by Claude agents: worth bearing in mind when reading the article."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Self-hosted software development factory, by Dmitry Kudryavtsev",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15543
+      },
+      "comprobado": "Releído el artículo original (29-11-2026): dos miniordenadores, Dell Optiplex Micro 7010 reacondicionado con 32 GB, una VM por proyecto, VLAN separadas, claves en agent-vault, rama main protegida, limitaciones reconocidas, sin coste total, “99% vibe-coded”, agente principal Claude Code. Mensaje 15543 de VCE comprobado (comparte el artículo). No consta que esté pensado para ingeniería profesional ni que su autor sea ingeniero: quitado. Sin antecedentes en lo publicado.",
+      "ilustracion_alt": "Three computers, one per project, labelled “One machine per project” and holding no keys (“No keys”), communicate with a strongbox labelled “Keys and code” only through a gap in a wall, the “Hatch”.",
+      "ilustracion": "Esquema de dos zonas separadas por un muro: a un lado una fila de pequeñas cajas-ordenador, una por proyecto, cada una con un robot; al otro, los servicios (código, claves) en una caja fuerte a la que los robots solo pueden pedir cosas a través de una ventanilla."
+    },
+    {
+      "id": "gemini-notebook-resumenes-video",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "From the EduMedia archive",
+      "titular": "Gemini Notebook creates video overviews of classroom materials in more than 80 languages",
+      "entradilla": "Google's tool, formerly known as NotebookLM, turns the documents it is given into an explainer video. Teachers can use it to prepare revision material.",
+      "cuerpo": [
+        "[Gemini Notebook](https://notebook.google.com/), formerly NotebookLM, is an assistant that answers questions and creates content only from the sources uploaded to it: documents, web pages or videos. Among its outputs are video overviews, as well as audio overviews, slide decks and mind maps. A video tutorial on how to produce podcasts and videos in Spanish was shared in the group.",
+        "One possible activity: the teacher uploads the textbook chapter and their own notes, generates a video overview and shows it as revision before an exam. Students then check what the video claims against the textbook and spot what is missing or superfluous.",
+        "To get started, you open a notebook with the sources, ask for a video overview, choose the language and wait: according to [Google's help page](https://support.google.com/gemininotebook/answer/16454555?hl=es), it sometimes takes more than 30 minutes. The video can be downloaded or shared.",
+        "On Google for Education's free plan, according to [Google's page for schools](https://edu.google.com/intl/ALL_es/ai-gemini-notebook/), each person can generate up to three video overviews a day. On school accounts, an administrator has to switch on access. Google says that nobody reviews the data and that it is not used to train models, and that the experience is adapted for under-18s. Cinematic videos are only for over-18s and in English, so it is best for teachers to generate them and check the result before showing it."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Gemini Notebook",
+          "url": "https://notebook.google.com/"
+        },
+        {
+          "titulo": "Generar resúmenes de vídeo en Gemini Notebook (ayuda de Google) (in Spanish)",
+          "url": "https://support.google.com/gemininotebook/answer/16454555?hl=es"
+        },
+        {
+          "titulo": "Gemini Notebook en Google for Education (in Spanish)",
+          "url": "https://edu.google.com/intl/ALL_es/ai-gemini-notebook/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Gemini Notebook",
+        "url": "https://notebook.google.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 2147
+      },
+      "comprobado": "El 1 de diciembre de 2026: notebook.google.com presenta Gemini Notebook con resúmenes de audio y de vídeo; la página de Google for Education confirma plan gratuito para centros, tres resúmenes de vídeo por persona y día, resúmenes de audio y vídeo en más de 80 idiomas, administrador que lo habilita, experiencia adaptada a menores de 18 y datos no revisados ni usados para entrenar; no indica edad mínima. La ayuda de Google confirma los pasos, la espera de más de 30 minutos, descarga y que los cinematográficos son para mayores de 18 años y en inglés. El mensaje 2147 del grupo es un tutorial en YouTube sobre pódcast y vídeos de NotebookLM en español. El diario no había contado esta función de resúmenes en vídeo. No se han podido comprobar los límites de las cuentas personales.",
+      "ilustracion": "Un libro de texto y unos apuntes entran por la izquierda en una máquina con forma de cuaderno; a la derecha sale una pantalla con un vídeo con dibujos y un reloj de arena que indica la espera, y un docente con una lupa revisa el resultado.",
+      "ilustracion_alt": "A book and some notes (“Sources”) go into a notebook (“Notebook”) that produces a screen showing a video (“Video”); on the right, an hourglass (“Wait”) and a magnifying glass (“Review”) stand for the wait and the checking of the result."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, author of the [Traces](pieza:2026-11-29/traces-proceso-escritura) extension, has announced that version 2.1 will be available in English, Spanish, Italian, French, Basque and Portuguese once its review is approved.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15559
+      }
+    },
+    {
+      "texto": "On a podcast with Lenny Rachitsky, Simon Willison argues that what disappears with coding agents is writing code by hand, not the engineering judgement needed to decide what to build.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15545
+      }
+    }
+  ],
+  "hay_edicion": true
+}

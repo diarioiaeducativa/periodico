@@ -1,0 +1,39 @@
+{
+ "fecha": "2026-11-30",
+ "elegida": {
+  "n": 1,
+  "pieza": "fabrica-software-agentes",
+  "idea": "Algorisme s'ofèn perquè un desenvolupador tanca els seus agents sense claus, fins que Guix li diu que el tancament el va programar quasi tot la IA (el xasco és d'Algorisme, que remata reconeixent-ho).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A l'aula, comentant una fàbrica de programari casolana.",
+     "escenario": "aula",
+     "tiza": {"expresion": "neutral", "postura": "senalar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "sorprendido", "postura": "abajo", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Un desenvolupador tanca els seus agents d'IA: cadascun en la seva màquina i sense claus.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {"expresion": "contento", "postura": "encoger", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "enfadado", "postura": "jarras", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Quina desconfiança! A qui se li acut una cosa així?", "tipo": "habla"},
+      {"quien": "tiza", "texto": "Ho va programar quasi tot amb ajuda de la IA.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {"expresion": "riendo", "postura": "cruzar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "avergonzado", "postura": "encoger", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "És que ens coneixem.", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

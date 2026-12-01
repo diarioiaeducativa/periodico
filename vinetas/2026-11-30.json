@@ -1,0 +1,138 @@
+{
+ "fecha": "2026-11-30",
+ "elegida": {
+  "n": 1,
+  "pieza": "fabrica-software-agentes",
+  "idea": "Algoritmo se ofende porque un desarrollador encierra a sus agentes sin llaves, hasta que Tiza le dice que el encierro lo programó casi todo la IA (el chasco es de Algoritmo, que remata reconociéndolo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el aula, comentando una fábrica de software casera.",
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Un desarrollador encierra a sus agentes de IA: cada uno en su máquina y sin llaves.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¡Qué desconfianza! ¿A quién se le ocurre algo así?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Lo programó casi todo con ayuda de la IA.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Es que nos conocemos.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la que tiene mejor remate: el chasco se lo lleva Algoritmo y lo cierra él mismo con una frase corta que da la vuelta a su indignación. Se entiende sin leer la noticia y no inventa nada: una máquina por proyecto, agentes sin claves y casi todo programado con ayuda de la IA están en la pieza. La 2 (conserjería) queda cerca, pero su remate es más largo, repite la frase anterior y roza la broma sobre un colectivo. La 3 tiene buena idea y un remate que la explica; la 4 y la 5 son flojas. La gracia de la elegida llega a 8, así que el afinado ha sido ligero.",
+ "retoques": "Viñeta 2: la pregunta de Algoritmo «¿Y quién le ha montado el encierro?» sonaba puesta para dar pie; ahora es una queja natural («¿A quién se le ocurre algo así?»), más corta que la original, y la respuesta de Tiza gana ritmo («Lo programó casi todo con ayuda de la IA.», de la misma longitud). Remate acortado: «Es que nos conocemos.». Caras de Tiza: en la viñeta 2, «pensativo» (de las más repetidas) pasa a «contento», la retranca de quien suelta el dato; en la 3, «contento» pasa a «riendo», que no había salido. El escenario aula está libre y se mantiene; el rótulo (54 caracteres) sitúa sin adelantar el chiste y se deja como estaba. El molde no repite: ayer remató Algoritmo, pero anteayer Tiza y antes fue mudo, y hoy Algoritmo acaba avergonzado y Tiza riendo, sin literalidad ni Tiza harta. Ningún bocadillo pasa de 90 caracteres y el primero no se ha alargado.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "fabrica-software-agentes",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El chasco es de Algoritmo y lo remata él con autoironía. La pregunta de la viñeta 2 era forzada; afinada."
+  },
+  {
+   "n": 2,
+   "pieza": "fabrica-software-agentes",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La conserjería la reconoce cualquier docente, pero el remate es largo, se apoya en repetir la frase anterior y se acerca a la broma sobre un colectivo."
+  },
+  {
+   "n": 3,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena idea (decidir qué construir es lo difícil), pero el remate la explica y Tiza acaba harta, el molde más gastado."
+  },
+  {
+   "n": 4,
+   "pieza": "breve-1",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Sin leer el breve no se sabe de qué extensión ni de qué revisión se habla; el remate es rebuscado y el claustro no viene a cuento."
+  },
+  {
+   "n": 5,
+   "pieza": "fabrica-software-agentes",
+   "gracia": 5,
+   "claridad": 7,
+   "remate": 4,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El chiste se agota en la viñeta 2 y el remate mudo no añade nada; además apunta al autor del artículo más que a la tecnología."
+  }
+ ]
+}

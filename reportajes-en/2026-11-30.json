@@ -1,0 +1,133 @@
+{
+ "fecha": "2026-11-30",
+ "hay_reportaje": true,
+ "motivo": "Reportaje especial encargado por la dirección del diario para el número del 1 de diciembre de 2026: la “Guía sobre protección de datos personales en el ámbito educativo” que la AEPD publicó el 30 de noviembre de 2026 y que entró ese día en la Biblioteca digital de ChatGPT-IA-edu. Es la primera actualización de las orientaciones de la AEPD para la escuela desde 2018 y responde por escrito a dudas que los grupos llevan años discutiendo (meter trabajos del alumnado en la IA, anonimizar, autorizaciones de las familias, fotos, grabaciones, mensajería). Idea que sostiene el reportaje: la guía no crea obligaciones nuevas, pero deja claro que con los datos del alumnado el docente no decide solo, y dice qué puede hacer por su cuenta. El reportaje del 29 de noviembre sobre el semáforo del INTEF se enlaza sin repetirlo.",
+ "id": "guia-aepd-datos-ambito-educativo",
+ "antetitulo": "AEPD guide",
+ "titular": "Spain’s data protection agency makes it clear: teachers do not decide alone what to do with student data",
+ "entradilla": "On 30 November 2026 the Spanish Data Protection Agency (AEPD) published a 104-page guide with more than a hundred questions and answers on personal data in schools. It creates no new obligations, but it answers in writing the questions teachers face every day (putting a piece of work into a chatbot, recording a lesson, setting up a messaging group) and separates what the education authority decides from what a teacher can do. This report goes through it page by page, with artificial intelligence in the foreground.",
+ "apartados": [
+  {
+   "ladillo": "The AEPD updates its 2018 guidance without creating new rules",
+   "parrafos": [
+    "The Spanish Data Protection Agency (AEPD) published the [Guía sobre protección de datos personales en el ámbito educativo](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) (Guide to personal data protection in education; PDF, 104 pages) on 30 November 2026, and its [press release](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa) presents it with “more than 110 questions and answers”. The same day it was added to the [digital library of ChatGPT-IA-edu](https://t.me/ChatGPTedu/21753/54810). It brings up to date the guidance the AEPD published in 2018 (p. 6), such as the [Guía para centros educativos](https://www.aepd.es/guias/guia-centros-educativos.pdf) (Guide for schools), and adds what did not exist then: generative artificial intelligence (pp. 82-90), the European AI Act (p. 83), the school’s student wellbeing and protection coordinator (p. 16), biometrics (pp. 41-43) and the regional models on mobile phones (p. 77).",
+    "The guide itself makes clear what it is: **“it does not establish new obligations and is without prejudice to the powers of the regional data protection authorities”** (p. 5). It explains how the General Data Protection Regulation (GDPR) and Spain’s Organic Law on Data Protection (LOPDGDD) apply: what it says was already compulsory; what is new is that the AEPD puts it in writing, with examples. The Ministry of Education, Vocational Training and Sport and the regional education ministries of ten autonomous communities (Andalusia, Asturias, the Canary Islands, Castilla-La Mancha, Madrid, the Valencian Community, the Balearic Islands, Navarre, the Region of Murcia and La Rioja) took part in the consultation, together with the Andalusian Transparency and Data Protection Council and ACADE, CECE and UECOE, organisations representing private and cooperative schools (p. 4). Aragon, Cantabria, Castilla y León, Catalonia, Extremadura, Galicia and the Basque Country are not listed. According to the press release, the draft was also sent to the regional data protection authorities."
+   ]
+  },
+  {
+   "ladillo": "The regional ministry or the owner decides and the teacher proposes",
+   "parrafos": [
+    "The underlying question is who is responsible for the data. In state schools, it is the education authority, normally the regional education ministry (the Ministry in Ceuta and Melilla); in private and state-funded private schools, the owning body (p. 9). The head teacher answers to that authority: before bringing in a tool that handles personal data, they have to check with the controller and, if needed, with its data protection officer (pp. 10-11). If an education authority breaks the rules, it gets a formal warning rather than a fine; private and state-funded private schools, on the other hand, can be fined (p. 10).",
+    "A teacher cannot decide alone to use a platform or app that processes student data: the decision “must be institutional” and **“teachers must use the tools made available to them by the controller and no others”** (p. 71). If they do, the data becomes their own responsibility, and they may also face disciplinary action (pp. 71-72); the same goes for a teacher who records on their own initiative (p. 52) or publishes student data on their blog (p. 80). What they can do is propose a tool to the controller and ask for authorisation, use those already approved, and use those that do not process personal data (p. 72). INTEF’s traffic-light system, which [the paper explained in its report of 29 November](pieza:2026-11-28/semaforo-intef-datos-alumnado), helps to tell which case each tool falls into.",
+    "This also settles the question of permissions. For anything that is part of teaching, families do not need to give permission; it is enough to inform them (p. 46). Consent is kept for what is incidental, such as publishing images (p. 21), and a refusal cannot leave a student out of the activity (pp. 46 and 52). In ChatGPT-IA-edu, one teacher said that [some families had not authorised the use of AI tools](https://t.me/ChatGPTedu/54028), and another member replied that [those authorised by the education authority do not need families’ permission, just like Moodle](https://t.me/ChatGPTedu/54042), as [the paper’s article on families’ authorisation](pieza:2026-11-06/autorizacion-familias-ia) reported."
+   ]
+  },
+  {
+   "ladillo": "Removing the name is not enough to take a piece of work to an AI",
+   "parrafos": [
+    "The guide asks readers not to confuse two sets of rules that apply at the same time (p. 83). Under the GDPR, “high-risk” processing is processing that requires an impact assessment; under the [European AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689), high-risk uses are those listed in its Annex III. Since 2 February 2025, the Act has banned emotion recognition of students in schools, except for medical or safety reasons, as well as social scoring and systems that exploit vulnerabilities linked to age (pp. 83-84). Following the amendment made by [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), systems that generate non-consensual intimate material or child sexual abuse material are also banned from 2 December 2026 (p. 84).",
+    "In education, four uses are high-risk: deciding admission, assessing learning, setting a student’s level or pathway, and monitoring exams. A tool that detects generated text is not high-risk on that function alone (p. 84), and the obligations apply, in general, from 2 December 2027 (p. 85). Assessing is not the same as preparing materials: a test built from a template poses fewer risks than grading an essay, and assessing with AI needs an authorised tool, a prior analysis of the risks (the impact assessment), telling students and families, and a person who genuinely oversees it (p. 85), because “it is not enough for the teacher simply to accept what the tool proposes” (p. 86).",
+    "The most direct sentence answers the most frequent question: “A teacher cannot, on their own initiative, enter personal data of their students” into freely accessible AI tools without the controller’s authorisation or a legal basis to back it, a limitation that “includes the use of personal accounts” (p. 86). And removing the name is not enough: the information is still personal if the teacher can tell which student it belongs to, through a register number or a code, through the handwriting, or because the text recounts the student’s own experiences (p. 85). In ChatGPT-IA-edu, members have pointed out that [a piece of work is personal data even without a name on it](https://t.me/ChatGPTedu/45425), and one teacher explained that [they identify their students with codes such as “CCM 6B”](https://t.me/ChatGPTedu/43452); according to the guide, that code is still personal data. Another view held that [a signed consent would be needed to put students’ texts into ChatGPT](https://t.me/ChatGPTedu/31696); the guide does not frame it as a signature from families, but as a tool authorised by the controller, with a contract that prevents the provider from using the data for its own purposes, such as training its models (p. 86). Students, for their part, should use only authorised tools with school-issued accounts, and should not be set tasks that oblige them to open personal accounts (pp. 86-87)."
+   ]
+  },
+  {
+   "ladillo": "Photos, recordings and messages go through the school’s channels",
+   "parrafos": [
+    "Taking photos or videos of students for a piece of work or an assessment is part of teaching and needs no permission, but that does not mean they can be published (p. 51). To post them on the school’s website or social media, permission has to be asked separately for each channel and each network, and being enrolled does not count as giving it (pp. 46-47 and 80). The AEPD recommends avoiding identifiable images on the open internet (p. 49) and suggests photos taken from behind or of hands (p. 79); in Murcia, a member of the group explained that, when photographing students for the school’s social media, [they try to make sure the children are shown from behind](https://t.me/ChatGPTedu/50762). With AI, the guide draws a red line: photos, videos or voices of real students or teachers cannot be used to create content without a legal basis and without telling them first, and never in a way that humiliates or ridicules them (p. 89).",
+    "An oral exam can be recorded with prior information (p. 49), but the teacher first consults the controller and never records with a personal phone (p. 50). A family may record a tutorial meeting for personal use or to defend their rights if it comes to that, but not to circulate it (pp. 50-51). Installing cameras in classrooms because of discipline problems “is not considered appropriate” (p. 55), and to monitor attendance or the canteen with fingerprints or faces, being more convenient (“mere convenience”) is not enough: the risks have to be analysed first and there must be a real way of doing it without fingerprints or faces (pp. 41-42).",
+    "On messaging, the guide recommends rather than prohibits. The AEPD says that “the use of instant messaging between teachers and their students or between teachers and parents is not recommended” (p. 81); groups with students are discouraged, urgent notices are given by the school (p. 81) and photos of students are not sent through these apps (p. 54)."
+   ]
+  },
+  {
+   "ladillo": "Catalonia, the Basque Country and Andalusia answer to their own authority",
+   "parrafos": [
+    "The guide interprets rules that apply throughout Spain, the GDPR and the LOPDGDD, so its reading is useful in any community. What changes is the authority. In Catalonia, the Basque Country and Andalusia, when a state school loses or leaks data, it must be reported to the [Catalan Data Protection Authority](https://www.apdcat.cat/ca), the [Basque Data Protection Agency](https://www.avpd.eus) and the [Andalusian Transparency and Data Protection Council](https://www.ctpdandalucia.es) (pp. 35-36), and complaints can go to the AEPD or to the competent regional authority (p. 92).",
+    "The four authorities already signed together, in March 2026, the [principles for procuring and using digital education platforms](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-proteccion-datos-publican-decalogo-contratacion-plataformas-educativas), which the new guide cites (pp. 5 and 73). The Basque Education Department and its data protection officer also offer a [quick guide for schools](https://www.euskadi.eus/la-proteccion-de-datos-en-el-ambito-educativo/web01-a2hikast/es/), and Catalonia has its [guidelines on AI in schools](pieza:2026-11-02/cat-orientacions-ia)."
+   ]
+  },
+  {
+   "ladillo": "Six steps a teacher can take at no cost",
+   "parrafos": [
+    "The guide makes it possible to turn questions into concrete steps. The first is to find out who the data protection officer of their authority is: the AEPD publishes the [list of contacts for education data protection officers](https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf) (p. 15). The second is to check which tools their regional education ministry or owning body has approved and work with those. The third is to ask in writing for authorisation for a new tool, explaining what it is for (p. 72).",
+    "The fourth is to use freely accessible AI only for generic materials, with no names, codes or texts that would allow a student to be recognised (pp. 85-86). The fifth is to run genuinely anonymous surveys, without asking at once for class, exact age and sex when that would identify someone (pp. 43-44), and to record only with the school’s devices (p. 52). The sixth is to communicate through official channels and, when in doubt, to write to the AEPD’s Canal Joven (canaljoven@aepd.es, 900 293 183), open to teachers, families and students (p. 101); if sexual or violent images of a student are circulating, there is the Priority Channel for requesting their removal (pp. 17 and 102)."
+   ]
+  }
+ ],
+ "claves": [
+  "The AEPD guide (30 November 2026, 104 pages) updates the 2018 guidance and creates no new obligations: it interprets the GDPR and the LOPDGDD (p. 5).",
+  "Tools are chosen by the regional education ministry or the owning body; a teacher who chooses on their own becomes responsible, but can propose tools, use approved ones and use those that process no data (pp. 71-72).",
+  "A teacher cannot put student data into a freely accessible AI tool or use a personal account on their own initiative, and removing the name does not anonymise (pp. 85-86).",
+  "Assessing with AI requires an authorised tool, an impact assessment, information for families and real human oversight; emotion recognition has been banned since 2025 (pp. 83-86).",
+  "Photos and videos can be taken for the educational function, but publishing them requires consent for each channel; the AEPD does not recommend messaging with students or families (pp. 51, 80-82)."
+ ],
+ "relacionadas": [
+  {
+   "fecha": "2026-11-06",
+   "id": "autorizacion-familias-ia"
+  },
+  {
+   "fecha": "2026-11-23",
+   "id": "guia-privacidad-herramientas-intef"
+  }
+ ],
+ "fuentes": [
+  {
+   "titulo": "Guía sobre protección de datos personales en el ámbito educativo (AEPD, November 2026, PDF) (in Spanish)",
+   "url": "https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf"
+  },
+  {
+   "titulo": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas (AEPD, 30 November 2026) (in Spanish)",
+   "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa"
+  },
+  {
+   "titulo": "The guide in the ChatGPT-IA-edu digital library (30 November 2026) (in Spanish)",
+   "url": "https://t.me/ChatGPTedu/21753/54810"
+  },
+  {
+   "titulo": "Guía para centros educativos (AEPD, 2018, PDF) (in Spanish)",
+   "url": "https://www.aepd.es/guias/guia-centros-educativos.pdf"
+  },
+  {
+   "titulo": "Regulation (EU) 2024/1689 on artificial intelligence (EUR-Lex)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+  },
+  {
+   "titulo": "Regulation (EU) 2026/1744, Digital Omnibus on AI (EUR-Lex)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+  },
+  {
+   "titulo": "Las autoridades de protección de datos publican un decálogo para la contratación y el uso de plataformas educativas digitales (AEPD, APDCAT, AVPD and CTPDA, March 2026) (in Spanish)",
+   "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-proteccion-datos-publican-decalogo-contratacion-plataformas-educativas"
+  },
+  {
+   "titulo": "Autoritat Catalana de Protecció de Dades (in Catalan)",
+   "url": "https://www.apdcat.cat/ca"
+  },
+  {
+   "titulo": "Autoridad Vasca de Protección de Datos (in Spanish)",
+   "url": "https://www.avpd.eus"
+  },
+  {
+   "titulo": "Consejo de Transparencia y Protección de Datos de Andalucía (in Spanish)",
+   "url": "https://www.ctpdandalucia.es"
+  },
+  {
+   "titulo": "La protección de datos en el ámbito educativo, guía rápida (Basque Government Department of Education) (in Spanish)",
+   "url": "https://www.euskadi.eus/la-proteccion-de-datos-en-el-ambito-educativo/web01-a2hikast/es/"
+  },
+  {
+   "titulo": "Contactos de los delegados de protección de datos de educación de las comunidades autónomas (AEPD, PDF) (in Spanish)",
+   "url": "https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf"
+  }
+ ],
+ "mensaje": {
+  "grupo": "chatgpt",
+  "id": 54810
+ },
+ "comprobado": "DOCUMENTO LEÍDO ENTERO por el reportero (reportajes-borrador/2026-11-30-documento.txt, extraído del PDF oficial). Ver el original en castellano.",
+ "ilustracion": "Una infografía en tres columnas bajo el título “Con los datos del alumnado”.",
+ "ilustracion_alt": "Two-band infographic. At the top, three columns with an arrow from one to the next: a building with columns labelled “The controller decides”, a figure labelled “The officer advises” and a mortarboard labelled “The teacher proposes”. Below, under the red label “Discouraged or banned”, four icons: a cloud with “Data in open AI”, a phone with “Recording on your phone”, a message bubble with “Groups with students” and a face with “Emotions: banned”.",
+ "repaso": [
+  "Ver el original en castellano."
+ ]
+}

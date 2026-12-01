@@ -1,0 +1,96 @@
+{
+  "fecha": "2026-11-30",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "fabrica-software-agentes",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Axentes de programación",
+      "titular": "Un desenvolvedor monta na casa unha fábrica de software con axentes en máquinas virtuais",
+      "entradilla": "Dmitry Kudryavtsev describe no seu blog como pon a traballar axentes de Claude Code, a ferramenta de programación de Anthropic, nun miniordenador, cunha máquina virtual por proxecto e as chaves fóra do seu alcance.",
+      "cuerpo": [
+        "Dmitry Kudryavtsev publicou o 29 de novembro de 2026 no seu blog [como montou unha «fábrica de software» autoaloxada](https://kudmitry.com/articles/self-hosted-software-development-factory/): un conxunto de axentes de programación, programas de IA que escriben código e o executan, que traballan en proxectos distintos nos ordenadores do propio autor. Segundo conta, todo funciona en dous miniordenadores, un deles un Dell Optiplex Micro reacondicionado con 32 GB de memoria, e case todo o sistema foi programado coa axuda da IA.",
+        "A idea central é o illamento. Cada proxecto ten a súa propia máquina virtual, un ordenador simulado que se pode crear e desbotar, e nela traballa un axente de Claude Code. Esas máquinas están nunha rede separada dos servizos, como o repositorio de código e o servidor de nomes, e os axentes non gardan chaves de acceso: gárdaas un programa á parte que os axentes non poden esquivar. Tampouco poden modificar a rama principal, a versión de referencia do código.",
+        "O autor recoñece límites que non resolveu. Se alguén toma o control dun axente, este pode ver as outras máquinas da súa rede, e un axente podería introducir código malicioso que logo se converta en programa e se poña en funcionamento. Tampouco ofrece unha cifra total de custos.",
+        "O caso serve para entender que significa dar autonomía a un axente de programación e por que convén limitar o que pode tocar. Claude Code é unha ferramenta de Anthropic, e este diario escríbeno axentes de Claude: convén telo en conta ao ler o artigo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Self-hosted software development factory, de Dmitry Kudryavtsev (en inglés)",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15543
+      },
+      "comprobado": "Releído el artículo original (29-11-2026): dos miniordenadores, Dell Optiplex Micro 7010 reacondicionado con 32 GB, una VM por proyecto, VLAN separadas, claves en agent-vault, rama main protegida, limitaciones reconocidas, sin coste total, «99% vibe-coded», agente principal Claude Code. Mensaje 15543 de VCE comprobado (comparte el artículo). No consta que esté pensado para ingeniería profesional ni que su autor sea ingeniero: quitado. Sin antecedentes en lo publicado.",
+      "ilustracion_alt": "Tres ordenadores, un por proxecto, rotulados «Unha máquina por proxecto», que non levan chaves («Sen chaves»), comunícanse cunha caixa forte rotulada «Chaves e código» só a través dun oco nun muro, a «Ventaniña».",
+      "ilustracion": "Esquema de dúas zonas separadas por un muro: a un lado unha fila de pequenas caixas-ordenador, unha por proxecto, cada unha cun robot; ao outro, os servizos (código, chaves) nunha caixa forte á que os robots só poden pedir cousas a través dunha ventaniña.",
+      "grafico": null
+    },
+    {
+      "id": "gemini-notebook-resumenes-video",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Do fondo de EduMedia",
+      "titular": "Gemini Notebook crea resumos en vídeo dos materiais da aula en máis de 80 idiomas",
+      "entradilla": "A ferramenta de Google que antes se chamaba NotebookLM converte os documentos que se lle dan nun vídeo explicativo. O profesorado pode usala para preparar material de reforzo.",
+      "cuerpo": [
+        "[Gemini Notebook](https://notebook.google.com/), antes NotebookLM, é un asistente que responde e crea contidos só a partir das fontes que se lle suben: documentos, páxinas web ou vídeos. Entre o que produce están os resumos en vídeo, ademais dos de audio, as presentacións e os mapas mentais. No grupo compartiuse un tutorial en vídeo sobre como conseguir pódcast e vídeos en castelán.",
+        "Unha actividade posible: o ou a docente sobe o tema do libro de texto e os seus apuntamentos, xera un resumo en vídeo e proxéctao como repaso antes dun exame. Despois, o alumnado comproba o que afirma o vídeo fronte ao libro e detecta o que falta ou sobra.",
+        "Para comezar, ábrese un caderno coas fontes, pídese un resumo de vídeo, indícase o idioma e agárdase: segundo a [axuda de Google](https://support.google.com/gemininotebook/answer/16454555?hl=es), ás veces tarda máis de 30 minutos. O vídeo pódese descargar ou compartir.",
+        "No plan gratuíto de Google for Education, segundo [a páxina de Google para centros](https://edu.google.com/intl/ALL_es/ai-gemini-notebook/), cada persoa pode xerar ata tres resumos en vídeo ao día. Nas contas de centro, unha persoa administradora ten que activar o acceso. Google afirma que os datos non os revisa ninguén nin se usan para adestrar modelos, e que para menores de 18 anos a experiencia está adaptada. Os vídeos cinematográficos son só para maiores de 18 anos e en inglés, polo que convén que os xere o profesorado e que revise o resultado antes de amosalo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Gemini Notebook",
+          "url": "https://notebook.google.com/"
+        },
+        {
+          "titulo": "Generar resúmenes de vídeo en Gemini Notebook (ayuda de Google) (en castelán)",
+          "url": "https://support.google.com/gemininotebook/answer/16454555?hl=es"
+        },
+        {
+          "titulo": "Gemini Notebook en Google for Education (en castelán)",
+          "url": "https://edu.google.com/intl/ALL_es/ai-gemini-notebook/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Gemini Notebook",
+        "url": "https://notebook.google.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 2147
+      },
+      "comprobado": "El 1 de diciembre de 2026: notebook.google.com presenta Gemini Notebook con resúmenes de audio y de vídeo; la página de Google for Education confirma plan gratuito para centros, tres resúmenes de vídeo por persona y día, resúmenes de audio y vídeo en más de 80 idiomas, administrador que lo habilita, experiencia adaptada a menores de 18 y datos no revisados ni usados para entrenar; no indica edad mínima. La ayuda de Google confirma los pasos, la espera de más de 30 minutos, descarga y que los cinematográficos son para mayores de 18 años y en inglés. El mensaje 2147 del grupo es un tutorial en YouTube sobre pódcast y vídeos de NotebookLM en español. El diario no había contado esta función de resúmenes en vídeo. No se han podido comprobar los límites de las cuentas personales.",
+      "ilustracion": "Un libro de texto y unos apuntes entran por la izquierda en una máquina con forma de cuaderno; a la derecha sale una pantalla con un vídeo con dibujos y un reloj de arena que indica la espera, y un docente con una lupa revisa el resultado.",
+      "ilustracion_alt": "Un libro e uns apuntamentos («Fontes») entran nun caderno («Caderno») do que sae unha pantalla cun vídeo («Vídeo»); á dereita, un reloxo de area («Espera») e unha lupa («Revisar») indican a espera e a revisión do resultado."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, autor da extensión [Traces](pieza:2026-11-29/traces-proceso-escritura), anunciou que a súa versión 2.1 estará en inglés, castelán, italiano, francés, éuscaro e portugués cando se aprobe a súa revisión.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15559
+      }
+    },
+    {
+      "texto": "Nun pódcast con Lenny Rachitsky, Simon Willison sostén que o que desaparece cos axentes de programación é escribir o código a man, non o criterio de enxeñaría para decidir que construír.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15545
+      }
+    }
+  ],
+  "hay_edicion": true
+}

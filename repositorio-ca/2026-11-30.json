@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-11-30",
+  "piezas": [
+    {
+      "id": "gestor-de-patis-herramienta-de-organizac",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fons del repositori",
+      "titular": "Gestor de Patis assigna els torns de pati segons les restriccions de cada docent",
+      "entradilla": "Segons la seva pàgina, aquesta aplicació web de Marc Gúdel Téllez assigna els mestres als torns de vigilància, gestiona els festius i imprimeix els horaris, i s'executa al navegador sense enviar dades a cap servidor.",
+      "cuerpo": [
+        "Muntar els torns de vigilància del pati és una d'aquelles tasques de cap d'estudis que cada curs es refà gairebé a mà. El Gestor de Patis, creat per Marc Gúdel Téllez, és una aplicació web pensada per crear, gestionar i personalitzar aquests torns a les escoles. Va entrar al Repositori de recursos de Vibe Coding Educativo el febrer de 2026, on figura amb llicència Creative Commons i per a infantil, primària i secundària.",
+        "Segons descriu la seva pàgina, l'eina automatitza l'assignació de mestres respectant les restriccions individuals de cadascun, gestiona els dies festius i imprimeix horaris visuals i clars. La fitxa del repositori afegeix que busca promoure la convivència i la inclusió durant l'esbarjo, tot i que el que es veu a la pàgina és sobretot l'organització dels torns.",
+        "El més útil per a un centre és com tracta les dades. La pàgina explica que l'aplicació s'executa completament al navegador i que no s'envia cap informació a un servidor extern, de manera que les dades del professorat es queden a l'equip. L'altra cara d'aquesta elecció és que no hi ha cap base de dades al núvol: si es tanca la pestanya o es recarrega la pàgina sense haver desat o imprès, els canvis es perden i tot torna als valors per defecte. Convé, doncs, desar o imprimir l'horari abans de sortir.",
+        "La pàgina que el presenta és en català i té apartats sobre com funciona, les actualitzacions i la descàrrega. Segons ella, l'aplicació es pot fer servir en català, castellà i anglès, i l'idioma es canvia des de la barra superior. El seu autor la presenta com a obra del creador d'e-Substitution.",
+        "Per a un docent amb tasques de coordinació, pot servir per assajar el repartiment de torns abans de decidir el següent, sabent que el que es prepari s'ha de desar o imprimir abans de tancar la pàgina."
+      ],
+      "recursos": [
+        {
+          "id": "gestor-de-patis-herramienta-de-organizac",
+          "titulo": "Gestor de Patis: Herramienta de Organización para Patios Escolares",
+          "autoria": "Marc Gúdel Téllez",
+          "url": "https://sites.google.com/xtec.cat/gestordepatis/p%C3%A0gina-principal?authuser=0",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://sites.google.com/xtec.cat/gestordepatis/p%25C3%25A0gina-principal%3Fauthuser%3D0",
+          "licencia": "Creative Commons",
+          "captura": "2026-11-30-gestor-de-patis-herramienta-de-organizac.jpg",
+          "captura_alt": "Pàgina principal de Gestor de Patis, amb una foto aèria d'un pati escolar ple d'alumnat i el text «Què és el Gestor de Patis?» en català.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Gestor de Patis (web del recurs)", "url": "https://sites.google.com/xtec.cat/gestordepatis/p%C3%A0gina-principal?authuser=0"}
+      ],
+      "comprobado": "Se miró la captura y se abrió la web del recurso (Google Sites): texto de presentación en catalán, funcionamiento local, idiomas CA/ES/EN, autoría, licencia Creative Commons y apartados de funcionamiento, actualizaciones y descarga. No se abrió la aplicación en sí (no hay enlace directo en la página), así que lo que hace se atribuye a la descripción de la página. Se quitó lo no confirmado (que no pida cuenta, que se comparta con el claustro, qué es e-Substitution) y se acortó el titular a menos de 90 caracteres."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado (superaba los 90 caracteres) y entradilla atribuida a la página («según su página»).",
+    "Quitado «el equipo directivo indica qué no puede hacer cada docente y la aplicación propone el reparto» (inferencia no confirmada).",
+    "Quitado lo de Google Sites, «sin cuenta ni instalación de servidor», «listo para compartir con el claustro» y «otra herramienta para centros educativos»: no constan en la página ni en la captura.",
+    "Comprobados título, autoría, licencia, ficha, captura y captura_alt; idiomas CA/ES/EN confirmados en la página."
+  ]
+}

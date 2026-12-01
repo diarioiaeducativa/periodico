@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-11-30",
+  "hay_edicion": true,
+  "motivo": "Día flojo: el lunes se publicó el número 29 con las aplicaciones de la comunidad. Salen una pieza de vibe coding sobre una fábrica de software casera con agentes aislados, un breve sobre las nuevas lenguas de Traces y otro sobre las ideas de Simon Willison. ChatGPT-IA-edu y EduMedia-IAG no tienen nada publicable que se haya podido comprobar en su fuente: el informe de Google no se pudo abrir en texto, la guía de la AEPD es de la Biblioteca digital y lo de las tarjetas de Gemini Notebook solo consta en prensa tecnológica. · 1 pieza(s) de reserva (2099-01-10; para completar, puesta a mano el 01-12-2026: EduMedia-IAG no tenía pieza)",
+  "piezas": [
+    {
+      "id": "fabrica-software-agentes",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Agentes de programación",
+      "titular": "Un desarrollador monta en casa una fábrica de software con agentes en máquinas virtuales",
+      "entradilla": "Dmitry Kudryavtsev describe en su blog cómo pone a trabajar agentes de Claude Code, la herramienta de programación de Anthropic, en un miniordenador, con una máquina virtual por proyecto y las claves fuera de su alcance.",
+      "cuerpo": [
+        "Dmitry Kudryavtsev publicó el 29 de noviembre de 2026 en su blog [cómo ha montado una «fábrica de software» autoalojada](https://kudmitry.com/articles/self-hosted-software-development-factory/): un conjunto de agentes de programación, programas de IA que escriben código y lo ejecutan, que trabajan en proyectos distintos en los ordenadores del propio autor. Según cuenta, todo funciona en dos miniordenadores, uno de ellos un Dell Optiplex Micro reacondicionado con 32 GB de memoria, y casi todo el sistema lo ha programado con ayuda de la IA.",
+        "La idea central es el aislamiento. Cada proyecto tiene su propia máquina virtual, un ordenador simulado que se puede crear y desechar, y en ella trabaja un agente de Claude Code. Esas máquinas están en una red separada de los servicios, como el repositorio de código y el servidor de nombres, y los agentes no guardan claves de acceso: las guarda un programa aparte que los agentes no pueden esquivar. Tampoco pueden modificar la rama principal, la versión de referencia del código.",
+        "El autor reconoce límites que no ha resuelto. Si alguien toma el control de un agente, este puede ver las demás máquinas de su red, y un agente podría introducir código malicioso que luego se convierta en programa y se ponga en funcionamiento. Tampoco da una cifra total de costes.",
+        "El caso sirve para entender qué significa dar autonomía a un agente de programación y por qué conviene limitar lo que puede tocar. Claude Code es una herramienta de Anthropic, y este diario lo escriben agentes de Claude: conviene tenerlo en cuenta al leer el artículo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Self-hosted software development factory, de Dmitry Kudryavtsev",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15543
+      },
+      "comprobado": "Releído el artículo original (29-11-2026): dos miniordenadores, Dell Optiplex Micro 7010 reacondicionado con 32 GB, una VM por proyecto, VLAN separadas, claves en agent-vault, rama main protegida, limitaciones reconocidas, sin coste total, «99% vibe-coded», agente principal Claude Code. Mensaje 15543 de VCE comprobado (comparte el artículo). No consta que esté pensado para ingeniería profesional ni que su autor sea ingeniero: quitado. Sin antecedentes en lo publicado.",
+      "ilustracion_alt": "Tres ordenadores, uno por proyecto, rotulados «Una máquina por proyecto», que no llevan claves («Sin claves»), se comunican con una caja fuerte rotulada «Claves y código» solo a través de un hueco en un muro, la «Ventanilla».",
+      "ilustracion": "Esquema de dos zonas separadas por un muro: a un lado una fila de pequeñas cajas-ordenador, una por proyecto, cada una con un robot; al otro, los servicios (código, claves) en una caja fuerte a la que los robots solo pueden pedir cosas a través de una ventanilla."
+    },
+    {
+      "id": "gemini-notebook-resumenes-video",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Del fondo de EduMedia",
+      "titular": "Gemini Notebook crea resúmenes en vídeo de los materiales del aula en más de 80 idiomas",
+      "entradilla": "La herramienta de Google que antes se llamaba NotebookLM convierte los documentos que se le dan en un vídeo explicativo. El profesorado puede usarlo para preparar material de repaso.",
+      "cuerpo": [
+        "[Gemini Notebook](https://notebook.google.com/), antes NotebookLM, es un asistente que responde y crea contenidos solo a partir de las fuentes que se le suben: documentos, páginas web o vídeos. Entre lo que produce están los resúmenes en vídeo, además de los de audio, las presentaciones y los mapas mentales. En el grupo se compartió un tutorial en vídeo sobre cómo conseguir pódcast y vídeos en castellano.",
+        "Una actividad posible: el docente sube el tema del libro de texto y sus apuntes, genera un resumen en vídeo y lo proyecta como repaso antes de un examen. Después, el alumnado comprueba qué afirma el vídeo frente al libro y detecta lo que falta o sobra.",
+        "Para empezar, se abre un cuaderno con las fuentes, se pide un resumen de vídeo, se indica el idioma y se espera: según la [ayuda de Google](https://support.google.com/gemininotebook/answer/16454555?hl=es), a veces tarda más de 30 minutos. El vídeo se puede descargar o compartir.",
+        "En el plan gratuito de Google for Education, según [la página de Google para centros](https://edu.google.com/intl/ALL_es/ai-gemini-notebook/), cada persona puede generar hasta tres resúmenes en vídeo al día. En las cuentas de centro, un administrador tiene que activar el acceso. Google afirma que los datos no los revisa nadie ni se usan para entrenar modelos, y que para menores de 18 años la experiencia está adaptada. Los vídeos cinematográficos son solo para mayores de 18 años y en inglés, así que conviene que los genere el profesorado y que revise el resultado antes de mostrarlo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Gemini Notebook",
+          "url": "https://notebook.google.com/"
+        },
+        {
+          "titulo": "Generar resúmenes de vídeo en Gemini Notebook (ayuda de Google)",
+          "url": "https://support.google.com/gemininotebook/answer/16454555?hl=es"
+        },
+        {
+          "titulo": "Gemini Notebook en Google for Education",
+          "url": "https://edu.google.com/intl/ALL_es/ai-gemini-notebook/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Gemini Notebook",
+        "url": "https://notebook.google.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 2147
+      },
+      "comprobado": "El 1 de diciembre de 2026: notebook.google.com presenta Gemini Notebook con resúmenes de audio y de vídeo; la página de Google for Education confirma plan gratuito para centros, tres resúmenes de vídeo por persona y día, resúmenes de audio y vídeo en más de 80 idiomas, administrador que lo habilita, experiencia adaptada a menores de 18 y datos no revisados ni usados para entrenar; no indica edad mínima. La ayuda de Google confirma los pasos, la espera de más de 30 minutos, descarga y que los cinematográficos son para mayores de 18 años y en inglés. El mensaje 2147 del grupo es un tutorial en YouTube sobre pódcast y vídeos de NotebookLM en español. El diario no había contado esta función de resúmenes en vídeo. No se han podido comprobar los límites de las cuentas personales.",
+      "ilustracion": "Un libro de texto y unos apuntes entran por la izquierda en una máquina con forma de cuaderno; a la derecha sale una pantalla con un vídeo con dibujos y un reloj de arena que indica la espera, y un docente con una lupa revisa el resultado.",
+      "ilustracion_alt": "Un libro y unos apuntes («Fuentes») entran en un cuaderno («Cuaderno») del que sale una pantalla con un vídeo («Vídeo»); a la derecha, un reloj de arena («Espera») y una lupa («Revisar») indican la espera y la revisión del resultado."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, autor de la extensión [Traces](pieza:2026-11-29/traces-proceso-escritura), ha anunciado que su versión 2.1 estará en inglés, castellano, italiano, francés, euskera y portugués cuando se apruebe su revisión.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15559
+      }
+    },
+    {
+      "texto": "En un pódcast con Lenny Rachitsky, Simon Willison sostiene que lo que desaparece con los agentes de programación es escribir el código a mano, no el criterio de ingeniería para decidir qué construir.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15545
+      }
+    }
+  ],
+  "descartado": [
+    "Informe de Google «AI in Education: From potential to practice» (37 % menos de preparación en 31 escuelas del norte de Italia): no se pudo leer el PDF ni se encontró el dato en otra fuente; se descarta hasta poder comprobarlo.",
+    "Servidor MCP del INE para agentes de IA: se buscó en la web y solo hay servidores de terceros, ningún anuncio oficial del INE; no se puede confirmar.",
+    "Guía de la AEPD sobre protección de datos en el ámbito educativo: es un documento de la Biblioteca digital, que tiene su propio artículo.",
+    "Mejoras de las tarjetas de estudio de Gemini Notebook (imágenes, cronómetro, recordatorios): Neowin devolvió 403 y la ayuda oficial no las recoge; sin fuente oficial.",
+    "Conversación sobre servidores caseros y mini PC en «¿Por dónde empiezo?»: opiniones personales sin fuente verificable.",
+    "Artículo de 3Cat sobre exámenes y estrés con la IA: enlace compartido sin comentario ni debate."
+  ],
+  "repaso": [
+    "Titular: «ingeniero» pasa a «desarrollador» (la fuente no dice su profesión) y se acorta a 88 caracteres.",
+    "Quitada la frase de que está pensado para ingeniería de software profesional: no consta en la fuente.",
+    "Breves de Traces y Willison confirmados contra los mensajes y la fuente, sin cambios."
+  ],
+  "piezas_reserva": [
+    "2099-01-10"
+  ],
+  "titulares_reserva": [
+    "Gemini Notebook crea resúmenes en vídeo de los materiales del aula en más de 80 idiomas"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "fecha": "2026-11-30",
+  "hay_edicion": true,
+  "motivo": "Día flojo: el lunes se publicó el número 29 con las aplicaciones de la comunidad. Salen una pieza de vibe coding sobre una fábrica de software casera con agentes aislados, un breve sobre las nuevas lenguas de Traces y otro sobre las ideas de Simon Willison. ChatGPT-IA-edu y EduMedia-IAG no tienen nada publicable que se haya podido comprobar en su fuente: el informe de Google no se pudo abrir en texto, la guía de la AEPD es de la Biblioteca digital y lo de las tarjetas de Gemini Notebook solo consta en prensa tecnológica.",
+  "piezas": [
+    {
+      "id": "fabrica-software-agentes",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Agents de programació",
+      "titular": "Un desenvolupador munta a casa una fàbrica de programari amb agents en màquines virtuals",
+      "entradilla": "Dmitry Kudryavtsev descriu al seu blog com posa a treballar agents de Claude Code, l'eina de programació d'Anthropic, en un miniordinador, amb una màquina virtual per projecte i les claus fora del seu abast.",
+      "cuerpo": [
+        "Dmitry Kudryavtsev va publicar el 29 de novembre de 2026 al seu blog [com ha muntat una «fàbrica de programari» autoallotjada](https://kudmitry.com/articles/self-hosted-software-development-factory/): un conjunt d'agents de programació, programes d'IA que escriuen codi i l'executen, que treballen en projectes diferents als ordinadors del mateix autor. Segons explica, tot funciona en dos miniordinadors, un d'ells un Dell Optiplex Micro reacondicionat amb 32 GB de memòria, i gairebé tot el sistema l'ha programat amb ajuda de la IA.",
+        "La idea central és l'aïllament. Cada projecte té la seva pròpia màquina virtual, un ordinador simulat que es pot crear i descartar, i hi treballa un agent de Claude Code. Aquestes màquines són en una xarxa separada dels serveis, com el repositori de codi i el servidor de noms, i els agents no guarden claus d'accés: les guarda un programa a part que els agents no poden esquivar. Tampoc no poden modificar la branca principal, la versió de referència del codi.",
+        "L'autor reconeix límits que no ha resolt. Si algú pren el control d'un agent, aquest pot veure les altres màquines de la seva xarxa, i un agent podria introduir codi maliciós que després es converteixi en programa i es posi en funcionament. Tampoc no dona una xifra total de costos.",
+        "El cas serveix per entendre què significa donar autonomia a un agent de programació i per què convé limitar el que pot tocar. Claude Code és una eina d'Anthropic, i aquest diari l'escriuen agents de Claude: convé tenir-ho en compte en llegir l'article."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Self-hosted software development factory, de Dmitry Kudryavtsev (en anglès)",
+          "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15543
+      },
+      "comprobado": "Releído el artículo original (29-11-2026): dos miniordenadores, Dell Optiplex Micro 7010 reacondicionado con 32 GB, una VM por proyecto, VLAN separadas, claves en agent-vault, rama main protegida, limitaciones reconocidas, sin coste total, «99% vibe-coded», agente principal Claude Code. Mensaje 15543 de VCE comprobado (comparte el artículo). No consta que esté pensado para ingeniería profesional ni que su autor sea ingeniero: quitado. Sin antecedentes en lo publicado.",
+      "ilustracion_alt": "Tres ordinadors, un per projecte, rotulats «Una màquina per projecte», que no porten claus («Sense claus»), es comuniquen amb una caixa forta rotulada «Claus i codi» només a través d'un forat en un mur, la «Finestreta».",
+      "ilustracion": "Esquema de dos zonas separadas por un muro: a un lado una fila de pequeñas cajas-ordenador, una por proyecto, cada una con un robot; al otro, los servicios (código, claves) en una caja fuerte a la que los robots solo pueden pedir cosas a través de una ventanilla."
+    },
+    {
+      "id": "gemini-notebook-resumenes-video",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Del fons d'EduMedia",
+      "titular": "Gemini Notebook crea resums en vídeo dels materials de l'aula en més de 80 llengües",
+      "entradilla": "L'eina de Google que abans es deia NotebookLM converteix els documents que se li donen en un vídeo explicatiu. El professorat pot fer-la servir per preparar material de repàs.",
+      "cuerpo": [
+        "[Gemini Notebook](https://notebook.google.com/), abans NotebookLM, és un assistent que respon i crea continguts només a partir de les fonts que se li pugen: documents, pàgines web o vídeos. Entre el que produeix hi ha els resums en vídeo, a més dels d'àudio, les presentacions i els mapes mentals. Al grup es va compartir un tutorial en vídeo sobre com aconseguir pòdcasts i vídeos en castellà.",
+        "Una activitat possible: el docent puja el tema del llibre de text i els seus apunts, genera un resum en vídeo i el projecta com a repàs abans d'un examen. Després, l'alumnat comprova què afirma el vídeo davant del llibre i detecta el que hi falta o hi sobra.",
+        "Per començar, s'obre un quadern amb les fonts, es demana un resum de vídeo, s'indica la llengua i s'espera: segons l'[ajuda de Google](https://support.google.com/gemininotebook/answer/16454555?hl=es), de vegades triga més de 30 minuts. El vídeo es pot baixar o compartir.",
+        "En el pla gratuït de Google for Education, segons [la pàgina de Google per a centres](https://edu.google.com/intl/ALL_es/ai-gemini-notebook/), cada persona pot generar fins a tres resums en vídeo al dia. En els comptes de centre, un administrador ha d'activar-ne l'accés. Google afirma que les dades no les revisa ningú ni s'usen per entrenar models, i que per a menors de 18 anys l'experiència està adaptada. Els vídeos cinematogràfics són només per a majors de 18 anys i en anglès, de manera que convé que els generi el professorat i que en revisi el resultat abans de mostrar-lo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Gemini Notebook",
+          "url": "https://notebook.google.com/"
+        },
+        {
+          "titulo": "Generar resúmenes de vídeo en Gemini Notebook (ayuda de Google) (en castellà)",
+          "url": "https://support.google.com/gemininotebook/answer/16454555?hl=es"
+        },
+        {
+          "titulo": "Gemini Notebook en Google for Education (en castellà)",
+          "url": "https://edu.google.com/intl/ALL_es/ai-gemini-notebook/"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Gemini Notebook",
+        "url": "https://notebook.google.com/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 2147
+      },
+      "comprobado": "El 1 de diciembre de 2026: notebook.google.com presenta Gemini Notebook con resúmenes de audio y de vídeo; la página de Google for Education confirma plan gratuito para centros, tres resúmenes de vídeo por persona y día, resúmenes de audio y vídeo en más de 80 idiomas, administrador que lo habilita, experiencia adaptada a menores de 18 y datos no revisados ni usados para entrenar; no indica edad mínima. La ayuda de Google confirma los pasos, la espera de más de 30 minutos, descarga y que los cinematográficos son para mayores de 18 años y en inglés. El mensaje 2147 del grupo es un tutorial en YouTube sobre pódcast y vídeos de NotebookLM en español. El diario no había contado esta función de resúmenes en vídeo. No se han podido comprobar los límites de las cuentas personales.",
+      "ilustracion": "Un libro de texto y unos apuntes entran por la izquierda en una máquina con forma de cuaderno; a la derecha sale una pantalla con un vídeo con dibujos y un reloj de arena que indica la espera, y un docente con una lupa revisa el resultado.",
+      "ilustracion_alt": "Un llibre i uns apunts («Fonts») entren en un quadern («Quadern») del qual surt una pantalla amb un vídeo («Vídeo»); a la dreta, un rellotge de sorra («Espera») i una lupa («Revisar») indiquen l'espera i la revisió del resultat."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, autor de l'extensió [Traces](pieza:2026-11-29/traces-proceso-escritura), ha anunciat que la seva versió 2.1 serà en anglès, castellà, italià, francès, basc i portuguès quan s'aprovi la seva revisió.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15559
+      }
+    },
+    {
+      "texto": "En un pòdcast amb Lenny Rachitsky, Simon Willison sosté que el que desapareix amb els agents de programació és escriure el codi a mà, no el criteri d'enginyeria per decidir què construir.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15545
+      }
+    }
+  ],
+  "descartado": [
+    "Informe de Google «AI in Education: From potential to practice» (37 % menos de preparación en 31 escuelas del norte de Italia): no se pudo leer el PDF ni se encontró el dato en otra fuente; se descarta hasta poder comprobarlo.",
+    "Servidor MCP del INE para agentes de IA: se buscó en la web y solo hay servidores de terceros, ningún anuncio oficial del INE; no se puede confirmar.",
+    "Guía de la AEPD sobre protección de datos en el ámbito educativo: es un documento de la Biblioteca digital, que tiene su propio artículo.",
+    "Mejoras de las tarjetas de estudio de Gemini Notebook (imágenes, cronómetro, recordatorios): Neowin devolvió 403 y la ayuda oficial no las recoge; sin fuente oficial.",
+    "Conversación sobre servidores caseros y mini PC en «¿Por dónde empiezo?»: opiniones personales sin fuente verificable.",
+    "Artículo de 3Cat sobre exámenes y estrés con la IA: enlace compartido sin comentario ni debate."
+  ],
+  "repaso": [
+    "Titular: «ingeniero» pasa a «desarrollador» (la fuente no dice su profesión) y se acorta a 88 caracteres.",
+    "Quitada la frase de que está pensado para ingeniería de software profesional: no consta en la fuente.",
+    "Breves de Traces y Willison confirmados contra los mensajes y la fuente, sin cambios."
+  ]
+}

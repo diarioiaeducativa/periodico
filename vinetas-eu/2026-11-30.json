@@ -1,0 +1,85 @@
+{
+ "fecha": "2026-11-30",
+ "elegida": {
+  "n": 1,
+  "pieza": "fabrica-software-agentes",
+  "idea": "Algoritmok min hartzen du garatzaile batek bere agenteak gakorik gabe eta makina banatan giltzapetzen dituelako, Klarionek esan arte giltzapetzea ia osorik AAk programatu duela (txasko hori Algoritmorena da, eta berak onartuz amaitzen du).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Ikasgelan, etxeko software-fabrika bati buruz hizketan.",
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Garatzaile batek bere AA agenteak giltzapetzen ditu: bakoitza bere makinan, gakorik gabe.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Zer mesfidantza! Nork pentsatuko du halakorik?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Ia dena AAren laguntzarekin programatu zuen.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Ezagutzen dugu elkar, ba.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
