@@ -35,7 +35,7 @@ log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
 agente() {   # el mismo de noche.sh: sin terminal y sin leer fuera de la redacción (ADR 0002)
   local modelo=$1 paso=$2 minutos=$3 extra=${4:-} salida
   log "empieza $paso ($modelo)"
-  salida=$( { sed -e "s/{FECHA}/$CLAVE/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"; [ -n "$extra" ] && printf '\n%s\n' "$extra"; } \
+  salida=$( { sed -e "s/{FECHA}/$CLAVE/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"; if [ -n "$extra" ]; then printf '\n%s\n' "$extra"; fi; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
         --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" \
