@@ -76,9 +76,9 @@ IDIOMAS = {
         "secciones": {"herramientas": "Herramientas", "vibecoding": "Vibe coding", "multimedia": "Multimedia",
                       "debates": "Debates", "novedades": "Instituciones y empresas", "biblioteca": "Biblioteca", "hace-un-ano": "Hace un año", "opinion": "Opinión"},
         "num_prueba": "Número de prueba", "actualizado": "Actualizado el", "num": "Núm.", "numero_largo": "Número",
-        "tema": "Cambiar entre tema claro y oscuro", "navegacion": "Navegación",
+        "tema": "Cambiar entre tema claro y oscuro", "tam_letra": "Tamaño de la letra", "tam_letra_niveles": ["normal", "grande", "más grande", "muy grande"], "navegacion": "Navegación",
         "contacto": {"titulo": "Contacto", "enlace": "página de contacto", "txt": "Para avisar de un error, pedir que se retire algo o hacer cualquier consulta sobre el diario o su app.", "correo": "Correo", "otras": "También se puede abrir una incidencia en {incidencias} o escribir a las personas que administran cada grupo."},
-        "privacidad": {"titulo": "Privacidad", "enlace": "página de privacidad", "txt": "El {diario} no pide cuentas, no lleva publicidad y no guarda datos de las personas que lo leen.", "doc": "en su documentación", "dudas": "Las dudas se pueden plantear en la {contacto}.", "apartados": [("Las visitas", "El diario cuenta las visitas y las páginas que se abren, sin cookies. Al contador solo le llega la suma: ni la dirección IP, ni el navegador, ni ningún identificador. Las cifras se guardan por horas 25 meses como máximo, el plazo que da como referencia la {aepd} en su guía sobre medición de audiencia, y después queda solo el total de cada año."), ("Lo que queda en el dispositivo del usuario", "El navegador o la app recuerdan durante 13 meses qué páginas ya se han contado, para no contarlas dos veces. También recuerdan el tema, el idioma, la lectura en columnas y la velocidad de la lectura en voz alta que se eligen, y guardan una copia de las páginas abiertas y del último número para leer sin conexión. La lectura en voz alta usa solo las voces del propio dispositivo. Nada de esto sale del dispositivo."), ("La app de Android", "Es esta misma web y no recoge nada más. Los avisos del número son optativos: el móvil mira en la web del diario si ya está publicado y no se envían datos."), ("Otros servicios", "El diario se publica en GitHub Pages, que registra la dirección IP de cada visita por seguridad, como explica {github}. El contador está en un servidor de IONOS, que guarda en sus registros la dirección IP sin su última parte durante unas ocho semanas. Los vídeos se descargan de Internet Archive solo al pulsar para verlos. Los comentarios se publican con giscus en GitHub. El diario muestra una copia en su propio sitio, y giscus solo se carga al pulsar «{comentar}». Para comentar hace falta una cuenta de GitHub, que guarda el comentario y el nombre de usuario con su propia política de privacidad.")]},
+        "privacidad": {"titulo": "Privacidad", "enlace": "página de privacidad", "txt": "El {diario} no pide cuentas, no lleva publicidad y no guarda datos de las personas que lo leen.", "doc": "en su documentación", "dudas": "Las dudas se pueden plantear en la {contacto}.", "apartados": [("Las visitas", "El diario cuenta las visitas y las páginas que se abren, sin cookies. Al contador solo le llega la suma: ni la dirección IP, ni el navegador, ni ningún identificador. Las cifras se guardan por horas 25 meses como máximo, el plazo que da como referencia la {aepd} en su guía sobre medición de audiencia, y después queda solo el total de cada año."), ("Lo que queda en el dispositivo del usuario", "El navegador o la app recuerdan durante 13 meses qué páginas ya se han contado, para no contarlas dos veces. También recuerdan el tema, el idioma, el tamaño de la letra, la lectura en columnas y la velocidad de la lectura en voz alta que se eligen, y guardan una copia de las páginas abiertas y del último número para leer sin conexión. La lectura en voz alta usa solo las voces del propio dispositivo. Nada de esto sale del dispositivo."), ("La app de Android", "Es esta misma web y no recoge nada más. Los avisos del número son optativos: el móvil mira en la web del diario si ya está publicado y no se envían datos."), ("Otros servicios", "El diario se publica en GitHub Pages, que registra la dirección IP de cada visita por seguridad, como explica {github}. El contador está en un servidor de IONOS, que guarda en sus registros la dirección IP sin su última parte durante unas ocho semanas. Los vídeos se descargan de Internet Archive solo al pulsar para verlos. Los comentarios se publican con giscus en GitHub. El diario muestra una copia en su propio sitio, y giscus solo se carga al pulsar «{comentar}». Para comentar hace falta una cuenta de GitHub, que guarda el comentario y el nombre de usuario con su propia política de privacidad.")]},
         "quees": "La redacción", "normas_pie": "Normas editoriales", "portada": "Portada", "volver": "Volver a la portada",
         "dia_ant": "Día anterior", "dia_sig": "Día siguiente", "hoy": "Hoy", "hoy_titulo": "La portada del número de hoy", "este_numero": "La portada de este número", "imprimir": "Imprimir", "papel": "Edición en papel", "papel_imprimir": "Imprimir o guardar en PDF", "papel_volver": "Volver al número", "papel_sumario": "En este número", "papel_consejo": "En el diálogo de imprimir, elige «Guardar como PDF» para tenerla en un archivo.", "papel_titulo": "Edición en papel del número {n}",
         "leer_conv": "Lee la conversación original en", "tema_en": "Tema tratado en",
@@ -217,9 +217,9 @@ IDIOMAS = {
         "secciones": {"herramientas": "Eines", "vibecoding": "Vibe coding", "multimedia": "Multimèdia",
                       "debates": "Debats", "novedades": "Institucions i empreses", "biblioteca": "Biblioteca", "hace-un-ano": "Fa un any", "opinion": "Opinió"},
         "num_prueba": "Número de prova", "actualizado": "Actualitzat el", "num": "Núm.", "numero_largo": "Número",
-        "tema": "Canviar entre tema clar i fosc", "navegacion": "Navegació",
+        "tema": "Canviar entre tema clar i fosc", "tam_letra": "Mida de la lletra", "tam_letra_niveles": ["normal", "gran", "més gran", "molt gran"], "navegacion": "Navegació",
         "contacto": {"titulo": "Contacte", "enlace": "pàgina de contacte", "txt": "Per avisar d'un error, demanar que es retiri alguna cosa o fer qualsevol consulta sobre el diari o la seva app.", "correo": "Correu", "otras": "També es pot obrir una incidència a {incidencias} o escriure a les persones que administren cada grup."},
-        "privacidad": {"titulo": "Privadesa", "enlace": "pàgina de privadesa", "txt": "El {diario} no demana comptes, no porta publicitat i no desa dades de les persones que el llegeixen.", "doc": "a la seva documentació", "dudas": "Els dubtes es poden plantejar a la {contacto}.", "apartados": [("Les visites", "El diari compta les visites i les pàgines que s'obren, sense galetes. Al comptador només hi arriba la suma: ni l'adreça IP, ni el navegador, ni cap identificador. Les xifres es desen per hores 25 mesos com a màxim, el termini que dona com a referència l'{aepd} a la seva guia sobre mesurament d'audiència, i després només en queda el total de cada any."), ("El que queda al dispositiu de l'usuari", "El navegador o l'app recorden durant 13 mesos quines pàgines ja s'han comptat, per no comptar-les dues vegades. També recorden el tema, l'idioma, la lectura en columnes i la velocitat de la lectura en veu alta que es trien, i desen una còpia de les pàgines obertes i de l'últim número per llegir sense connexió. La lectura en veu alta només fa servir les veus del mateix dispositiu. Res d'això no surt del dispositiu."), ("L'app d'Android", "És aquest mateix web i no recull res més. Els avisos del número són opcionals: el mòbil mira al web del diari si ja s'ha publicat i no s'envien dades."), ("Altres serveis", "El diari es publica a GitHub Pages, que registra l'adreça IP de cada visita per seguretat, tal com explica {github}. El comptador és en un servidor d'IONOS, que desa als seus registres l'adreça IP sense l'última part durant unes vuit setmanes. Els vídeos es descarreguen d'Internet Archive només en prémer per veure'ls. Els comentaris es publiquen amb giscus a GitHub. El diari en mostra una còpia al seu propi web, i giscus només es carrega en prémer «{comentar}». Per comentar cal un compte de GitHub, que desa el comentari i el nom d'usuari amb la seva pròpia política de privadesa.")]},
+        "privacidad": {"titulo": "Privadesa", "enlace": "pàgina de privadesa", "txt": "El {diario} no demana comptes, no porta publicitat i no desa dades de les persones que el llegeixen.", "doc": "a la seva documentació", "dudas": "Els dubtes es poden plantejar a la {contacto}.", "apartados": [("Les visites", "El diari compta les visites i les pàgines que s'obren, sense galetes. Al comptador només hi arriba la suma: ni l'adreça IP, ni el navegador, ni cap identificador. Les xifres es desen per hores 25 mesos com a màxim, el termini que dona com a referència l'{aepd} a la seva guia sobre mesurament d'audiència, i després només en queda el total de cada any."), ("El que queda al dispositiu de l'usuari", "El navegador o l'app recorden durant 13 mesos quines pàgines ja s'han comptat, per no comptar-les dues vegades. També recorden el tema, l'idioma, la mida de la lletra, la lectura en columnes i la velocitat de la lectura en veu alta que es trien, i desen una còpia de les pàgines obertes i de l'últim número per llegir sense connexió. La lectura en veu alta només fa servir les veus del mateix dispositiu. Res d'això no surt del dispositiu."), ("L'app d'Android", "És aquest mateix web i no recull res més. Els avisos del número són opcionals: el mòbil mira al web del diari si ja s'ha publicat i no s'envien dades."), ("Altres serveis", "El diari es publica a GitHub Pages, que registra l'adreça IP de cada visita per seguretat, tal com explica {github}. El comptador és en un servidor d'IONOS, que desa als seus registres l'adreça IP sense l'última part durant unes vuit setmanes. Els vídeos es descarreguen d'Internet Archive només en prémer per veure'ls. Els comentaris es publiquen amb giscus a GitHub. El diari en mostra una còpia al seu propi web, i giscus només es carrega en prémer «{comentar}». Per comentar cal un compte de GitHub, que desa el comentari i el nom d'usuari amb la seva pròpia política de privadesa.")]},
         "quees": "La redacció", "normas_pie": "Normes editorials", "portada": "Portada", "volver": "Torna a la portada",
         "dia_ant": "Dia anterior", "dia_sig": "Dia següent", "hoy": "Avui", "hoy_titulo": "La portada del número d'avui", "este_numero": "La portada d'aquest número", "imprimir": "Imprimeix", "papel": "Edició en paper", "papel_imprimir": "Imprimeix o desa en PDF", "papel_volver": "Torna al número", "papel_sumario": "En aquest número", "papel_consejo": "Al diàleg d'imprimir, tria «Desa com a PDF» per tenir-la en un fitxer.", "papel_titulo": "Edició en paper del número {n}",
         "leer_conv": "Llegeix la conversa original a", "tema_en": "Tema tractat a",
@@ -744,6 +744,7 @@ if(c&&ahora-c>%d){var v=JSON.parse(s.getItem('diario.visita')||'null');s.removeI
 if(v&&ahora-v.t<18e5)s.setItem('diario.visita',JSON.stringify(v));}
 if(!c&&s.getItem('diario.visita')!==null)s.setItem('diario.desde',ahora);
 var t=s.getItem('sala.tema');if(t)document.documentElement.dataset.theme=t;
+var a=s.getItem('diario.letra');if(/^[234]$/.test(a))document.documentElement.dataset.letra=a;
 if(/^android-app:\\/\\/io\\.github\\.diarioiaeducativa/.test(document.referrer))sessionStorage.setItem('diario.app','1');})();}catch(_){}</script>""" % (395 * 86400000)
 def datos_noticia(titular, ruta, fecha, imagen=None, corregido=None):
     """Los datos estructurados de una pieza, para los buscadores (schema.org, ADR 0039): qué es, cuándo
@@ -926,6 +927,15 @@ def comentarios(ruta):
   </section>"""
 
 
+def boton_letra():
+    """El tamaño de la letra (ADR 0113): cada pulsación pasa al siguiente de los cuatro y del último vuelve al
+    normal. El rótulo dice el tamaño que se está viendo; SCRIPT_TEMA lo cambia y lo recuerda en el dispositivo."""
+    n = L["tam_letra_niveles"]
+    return (f'<button type="button" class="letra" id="letra" data-rotulo="{L["tam_letra"]}" data-niveles="{"|".join(n)}" '
+            f'title="{L["tam_letra"]}: {n[0]}" aria-label="{L["tam_letra"]}: {n[0]}">'
+            '<span class="aa" aria-hidden="true">A<b>A</b></span></button>')
+
+
 def boton_tema():
     return f'<button type="button" class="tema" id="tema" title="{L["tema"]}" aria-label="{L["tema"]}">{LUNA}{SOL}</button>'
 
@@ -1052,6 +1062,19 @@ SCRIPT_TEMA = """<script>
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
+  // Tamaño de la letra (ADR 0113): 1 es el normal y no se guarda; al cambiarlo, la portada rehace sus filas
+  (function(){
+    var b=document.getElementById('letra'); if(!b) return;
+    var niveles=b.dataset.niveles.split('|');
+    function rotula(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);}
+    rotula();
+    b.addEventListener('click',function(){
+      var n=(+(raiz.dataset.letra||1))%niveles.length+1;
+      if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
+      try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
+      rotula(); window.dispatchEvent(new Event('resize'));
+    });
+  })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
   if(bc) bc.addEventListener('click',function(){
@@ -1368,7 +1391,7 @@ def cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True, activa=None, ant=""
   <div class="cabecera-fila">
     <span class="cuando">{cuando}</span>
     {numero if cuenta else '<span></span>'}
-    <div class="controles">{f'<a class="ico-papel" href="{papel}" title="{L["papel"]}" aria-label="{L["papel"]}">{IMPRESORA}</a>' if papel else ""}<a class="ico-video" href="{prof}videos.html" title="{L["videos"]}" aria-label="{L["videos"]}">{PLAY}</a><a class="lupa" href="{prof}buscar.html" title="{L["buscar_etiqueta"]}" aria-label="{L["buscar_etiqueta"]}">{LUPA}<span class="lupa-rotulo">{L["buscar"]}</span></a>{selector_idioma(prof, ruta)}{boton_tema()}</div>
+    <div class="controles">{f'<a class="ico-papel" href="{papel}" title="{L["papel"]}" aria-label="{L["papel"]}">{IMPRESORA}</a>' if papel else ""}<a class="ico-video" href="{prof}videos.html" title="{L["videos"]}" aria-label="{L["videos"]}">{PLAY}</a><a class="lupa" href="{prof}buscar.html" title="{L["buscar_etiqueta"]}" aria-label="{L["buscar_etiqueta"]}">{LUPA}<span class="lupa-rotulo">{L["buscar"]}</span></a>{selector_idioma(prof, ruta)}{boton_letra()}{boton_tema()}</div>
   </div>
   <{etiqueta} class="mancheta">{nombre}</{etiqueta}>
   <p class="lema">{L["lema"]}</p>
