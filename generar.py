@@ -927,13 +927,23 @@ def comentarios(ruta):
   </section>"""
 
 
+# Cada opción del menú del tamaño de la letra se escribe a su tamaño, para que se vea cuál es cada una (ADR 0113)
+TAM_LETRA_MUESTRA = (0.95, 1.09, 1.24, 1.43)
+
+
 def boton_letra():
-    """El tamaño de la letra (ADR 0113): cada pulsación pasa al siguiente de los cuatro y del último vuelve al
-    normal. El rótulo dice el tamaño que se está viendo; SCRIPT_TEMA lo cambia y lo recuerda en el dispositivo."""
+    """El tamaño de la letra (ADR 0113): el botón «AA» despliega los cuatro tamaños, como el selector de idioma, y se
+    elige cualquiera de un toque, también volver al normal. El rótulo del botón dice el que se está viendo; SCRIPT_TEMA
+    lo cambia y lo recuerda en el dispositivo."""
     n = L["tam_letra_niveles"]
-    return (f'<button type="button" class="letra" id="letra" data-rotulo="{L["tam_letra"]}" data-niveles="{"|".join(n)}" '
-            f'title="{L["tam_letra"]}: {n[0]}" aria-label="{L["tam_letra"]}: {n[0]}">'
-            '<span class="aa" aria-hidden="true">A<b>A</b></span></button>')
+    rotulo = f'{L["tam_letra"]}: {n[0]}'
+    actual = ' aria-current="true"'
+    items = "".join(f'<li><button type="button" data-letra="{i + 1}" style="font-size:{m}rem"{actual if i == 0 else ""}>'
+                    f'{t[:1].upper() + t[1:]}</button></li>' for i, (t, m) in enumerate(zip(n, TAM_LETRA_MUESTRA)))
+    return (f'<div class="letras"><button type="button" class="letra" id="letra" aria-expanded="false" aria-controls="menu-letra" '
+            f'data-rotulo="{L["tam_letra"]}" data-niveles="{"|".join(n)}" title="{rotulo}" aria-label="{rotulo}">'
+            '<span class="aa" aria-hidden="true">A<b>A</b></span></button>'
+            f'<ul class="idioma-menu letra-menu" id="menu-letra" hidden>{items}</ul></div>')
 
 
 def boton_tema():
@@ -1062,18 +1072,25 @@ SCRIPT_TEMA = """<script>
     var nuevo = oscuro()?'light':'dark'; raiz.dataset.theme=nuevo;
     try{ if((nuevo==='dark')===sistema.matches) localStorage.removeItem('sala.tema'); else localStorage.setItem('sala.tema',nuevo);}catch(_){}
   });
-  // Tamaño de la letra (ADR 0113): 1 es el normal y no se guarda; al cambiarlo, la portada rehace sus filas
+  // Tamaño de la letra (ADR 0113): un menú con los cuatro tamaños, como el de idiomas; 1 es el normal y no se guarda.
+  // Al cambiarlo, la portada rehace sus filas (resize)
   (function(){
-    var b=document.getElementById('letra'); if(!b) return;
+    var b=document.getElementById('letra'), m=document.getElementById('menu-letra'); if(!b||!m) return;
     var niveles=b.dataset.niveles.split('|');
-    function rotula(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);}
-    rotula();
-    b.addEventListener('click',function(){
-      var n=(+(raiz.dataset.letra||1))%niveles.length+1;
+    function marca(){var n=+(raiz.dataset.letra||1),r=b.dataset.rotulo+': '+niveles[n-1];b.title=r;b.setAttribute('aria-label',r);
+      m.querySelectorAll('[data-letra]').forEach(function(o){if(+o.dataset.letra===n)o.setAttribute('aria-current','true');else o.removeAttribute('aria-current');});}
+    function abre(si){m.hidden=!si; b.setAttribute('aria-expanded',si?'true':'false'); if(si){var o=m.querySelector('[aria-current]'); o&&o.focus();}}
+    marca();
+    b.addEventListener('click',function(){abre(m.hidden);});
+    m.addEventListener('click',function(ev){
+      var o=ev.target.closest('[data-letra]'); if(!o) return; ev.stopPropagation();
+      var n=+o.dataset.letra;
       if(n>1) raiz.dataset.letra=n; else delete raiz.dataset.letra;
       try{ if(n>1) localStorage.setItem('diario.letra',n); else localStorage.removeItem('diario.letra');}catch(_){}
-      rotula(); window.dispatchEvent(new Event('resize'));
+      marca(); abre(false); b.focus(); window.dispatchEvent(new Event('resize'));
     });
+    document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&!b.contains(ev.target))abre(false);});
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden){abre(false);b.focus();}});
   })();
   // Columnas o una columna (ADR 0044): se recuerda en el dispositivo para todas las noticias
   var bc=document.querySelector('.columnas-boton');
@@ -1088,8 +1105,8 @@ SCRIPT_TEMA = """<script>
   var bi=document.querySelector('.idioma-boton'), mi=document.getElementById('menu-idiomas');
   if(bi&&mi){
     function idiomas(abre){mi.hidden=!abre; bi.setAttribute('aria-expanded',abre?'true':'false'); if(abre){var a=mi.querySelector('[aria-current]')||mi.querySelector('a'); a&&a.focus();}}
-    bi.addEventListener('click',function(ev){ev.stopPropagation(); idiomas(mi.hidden);});
-    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target))idiomas(false);});
+    bi.addEventListener('click',function(){idiomas(mi.hidden);});   // sin parar el clic: así se cierra el menú de la letra
+    document.addEventListener('click',function(ev){if(!mi.hidden&&!mi.contains(ev.target)&&!bi.contains(ev.target))idiomas(false);});
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!mi.hidden){idiomas(false);bi.focus();}});
   }
   // En el móvil las secciones se deslizan: la sección abierta, a la vista

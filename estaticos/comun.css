@@ -53,7 +53,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-/* Tamaño de la letra (ADR 0113): lo elige quien lee con el botón «Aa» de la cabecera y se guarda en su dispositivo
+/* Tamaño de la letra (ADR 0113): lo elige quien lee en el menú del botón «AA» de la cabecera y se guarda en su dispositivo
    («diario.letra»). Cada tamaño de letra del contenido se multiplica por --letra, y los de 1,4 rem o más (titulares
    y títulos, ya grandes), por --letra-t, que crece un tercio de lo que crece el texto: en el móvil, un titular
    multiplicado entero parte las palabras. La cabecera, el menú y el pie se
@@ -182,7 +182,7 @@ main:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 @media print {
   :root, :root[data-theme="dark"] { --papel: #fff; --papel-2: #fff; --tinta: #000; --tinta-2: #333; --filete: #999; --azul: #000; --rojo: #000; --verde: #000; }
-  .tema, .letra, .lupa, .ico-video, .ico-papel, .idiomas, .dia-ant, .dia-sig, .pie-unete { display: none !important; }
+  .tema, .letras, .lupa, .ico-video, .ico-papel, .idiomas, .dia-ant, .dia-sig, .pie-unete { display: none !important; }
 }
 
 /* Viñeta: Tiza y Algoritmo. La tiza es blanca en los dos temas; el cursor, azul. */
@@ -238,6 +238,14 @@ main:focus { outline: none; }
 .idioma-menu[hidden] { display: none; }
 .idioma-menu a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.5rem; padding: 0 0.9rem; color: var(--tinta); text-decoration: none; }
 .idioma-menu a:hover, .idioma-menu a:focus-visible { background: var(--papel-2); }
+/* El menú del tamaño de la letra (ADR 0113) usa el del idioma; sus opciones son botones, cada una a su tamaño */
+.letras { position: relative; display: inline-flex; }
+.letra[aria-expanded="true"] { color: var(--tinta); background: var(--papel-2); }
+.letra-menu button { appearance: none; border: 0; background: transparent; font: inherit; cursor: pointer; width: 100%;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.5rem; padding: 0 0.9rem; color: var(--tinta); text-align: left; }
+.letra-menu button:hover, .letra-menu button:focus-visible { background: var(--papel-2); }
+.letra-menu button[aria-current] { color: var(--azul); }
+.letra-menu button[aria-current]::after { content: ""; flex: none; width: 0.8rem; height: 0.4rem; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.15rem) rotate(-45deg); }
 .idioma-menu a[aria-current] { color: var(--azul); }
 .idioma-menu a[aria-current]::after { content: ""; width: 0.8rem; height: 0.4rem; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-0.15rem) rotate(-45deg); }
 

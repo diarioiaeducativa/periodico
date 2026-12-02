@@ -302,7 +302,7 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 - **Lectura en voz alta** (ADR 0073): «Escuchar» en artículos y reportajes, con la voz del dispositivo (Web Speech
   API) y solo voces locales, salvo en Firefox, eligiendo la mejor (`puntos()`); sin voz del idioma, no sale. `boton_escuchar()` y `SCRIPT_LECTOR` en
   `generar.py`. Si cambia lo que se lee o lo que se guarda (`diario.velocidad`), también la página de privacidad.
-- **Tamaño de la letra** (ADR 0113): el botón «Aa» de la cabecera (`boton_letra()`) multiplica la letra del
+- **Tamaño de la letra** (ADR 0113): el menú «AA» de la cabecera (`boton_letra()`, cuatro tamaños) multiplica la letra del
   contenido por `--letra` (×1 a ×1,5, guardado en `diario.letra`). Un `font-size` nuevo del contenido en `diario.css`
   va como `calc(Xrem * var(--letra))`, o con `var(--letra-t)` si es de 1,4 rem o más; la cabecera, el menú y el pie,
   sin multiplicar. Al cambiar la maqueta, `revisar-maqueta.js` también con `-l diario.letra=4`.

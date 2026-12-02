@@ -11,10 +11,13 @@ no conoce esas vías, y dentro de la app de Android no hay menú del navegador.
 
 ## Decisión
 
-Un botón «Aa» en la cabecera de todas las páginas, junto al del tema (`boton_letra()` en `generar.py`), general y
-no por artículo: quien necesita la letra grande la necesita en todo el diario. Cada pulsación pasa al tamaño
-siguiente (normal, grande, más grande, muy grande: ×1, ×1,15, ×1,3 y ×1,5) y del último vuelve al normal; el rótulo
-dice el que se está viendo, en los cinco idiomas (`tam_letra`, `tam_letra_niveles`). Se guarda en el dispositivo
+Un botón «AA» en la cabecera de todas las páginas, junto al del tema (`boton_letra()` en `generar.py`), general y
+no por artículo: quien necesita la letra grande la necesita en todo el diario. Al pulsarlo despliega un menú, como
+el de idiomas, con los cuatro tamaños (normal, grande, más grande, muy grande: ×1, ×1,15, ×1,3 y ×1,5), cada uno
+escrito a su tamaño y con una marca en el actual; se elige cualquiera de un toque, también volver al normal. Al
+principio era un botón que pasaba al tamaño siguiente con cada pulsación, y para volver al normal había que
+recorrerlos todos; Juanjo pidió el mismo día algo más práctico. El rótulo del botón dice el tamaño que se está
+viendo, en los cinco idiomas (`tam_letra`, `tam_letra_niveles`). Se guarda en el dispositivo
 (`diario.letra`, solo si no es el normal) y se aplica en el primer script de la cabecera (`CADUCIDAD`), antes de
 pintar, como el tema. La página de privacidad lo cuenta entre lo que recuerda el dispositivo.
 
@@ -43,8 +46,10 @@ fechas de la línea de sección y de la viñeta pueden partirse, y la línea de 
 
 ## Validación
 
-En una copia, `generar.py` y `probar-web` en Chromium, Firefox y WebKit, en escritorio y móvil: el botón recorre los
-cuatro tamaños y vuelve al normal, el rótulo y lo guardado cambian con él, la letra del artículo pasa de 20,8 a 31,2
+En una copia, `generar.py` y `probar-web` en Chromium, Firefox y WebKit, en escritorio y móvil: el menú se abre,
+se elige «Muy grande» y se vuelve a «Normal» de un toque, se cierra con Escape y al abrir el de idiomas, y tras
+recargar sigue el tamaño elegido; el rótulo, la marca y lo guardado cambian con él; a 320 px el menú cabe en la
+pantalla; la letra del artículo pasa de 20,8 a 31,2
 px y la de la cabecera no cambia. Sin desbordamiento a 320, 360 y 412 px con ningún tamaño. `revisar-maqueta.js` en
 siete páginas (portada en castellano y euskera, artículo, reportaje, sección, hemeroteca y semana), escritorio,
 tableta y móvil, Chromium y Firefox: con el tamaño normal, los mismos avisos que sin el cambio (todos ya conocidos);
