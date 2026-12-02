@@ -54,6 +54,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   repuestos cada mañana (`reserva.sh`). Cada mañana, antes de reponer, `reserva.py caducar` retira también la pieza de reserva
   cuyo recurso o mensaje de origen ya está publicado (ADR 0105), y se repone ese mismo día. `reserva.py usar FECHA relleno`, cada noche antes de traducir, completa
   el número hasta tres piezas y pone la viñeta y «Hace un año» si faltan; la web no lo dice.
+- **Rescatar lo descartado por error** (ADR 0114): si Juanjo pide contar un mensaje de un día ya publicado,
+  `rescatar/<FECHA del número que lo contará>.json` con `[{"mensaje": "grupo:id", "motivo": "…"}]`; `preparar.py` lo
+  mete como bloque «RESCATADO» en la entrada de la redacción. Lo de los autores del diario se valora como lo de
+  cualquiera: no se descarta por ser suyo.
 - **Siempre sale un número** (ADR 0021 y 0028): si fallan los dos intentos,
   la reserva (`reserva/`, del fondo del repositorio y de la biblioteca, alternados; que `reserva.sh` repone cada mañana; las piezas
   caducan a los 60 días y los reportajes a los 28) y reintentos cada 10

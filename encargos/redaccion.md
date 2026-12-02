@@ -23,6 +23,10 @@ pieza de reserva porque la redacción falló, y sus conversaciones no se contaro
 igual que las del día FECHA. Cuenta los dos días en este número; la fecha de las piezas sigue
 siendo la de hoy.
 
+Si un grupo lleva un bloque **«RESCATADO»**, son mensajes de días anteriores que se descartaron
+por error y Juanjo ha pedido contar (ADR 0114): son noticia como los del día FECHA, aunque sean
+de antes. Lo que no se pueda comprobar se queda fuera igual que cualquier otra cosa.
+
 ## Qué es noticia
 
 - Lo que interesa a alguien de fuera: herramientas o modelos nuevos y su utilidad en el
@@ -52,6 +56,10 @@ siendo la de hoy.
 A quién se nombra y cómo, en el libro de estilo (apartado «Personas»). Además:
 
 - **Quién es quién lo dice la marca del material, no el nombre** (ADR 0066): Juan José de Haro y Raül Torres son solo los mensajes marcados `[autor del diario: …]`; otro «Juanjo» o «Raül» sin esa marca es otra persona (el 11-11-2026 se atribuyó a Juan José de Haro una web de otro miembro que firma «Juanjo»). Si dos cuentas comparten nombre visible, `[@usuario]` o `[cuenta N de «…»]` las distinguen: no mezcles lo que dicen. Las marcas no se publican.
+- **Lo de los autores del diario se valora como lo de cualquiera** (ADR 0114): una web, una app o un
+  experimento que comparte Juan José de Haro o Raül Torres en los grupos es noticia o no por lo mismo
+  que lo de otro miembro. No se descarta por ser suyo ni por tratar de su propio trabajo (el 01-12-2026
+  se descartó así Vilamussol). Solo se mira la norma de que nadie acapare el número.
 - **Busca al autor en el recurso** (su web, su página «Acerca de», sus créditos) antes de decir que
   no consta.
 - **Nadie acapara el número.** Como norma, una pieza por persona y dos por producto o empresa en

@@ -10,6 +10,8 @@ Al final, la lista de los documentos de la Biblioteca digital de ChatGPT-IA-edu,
 que una pieza nombre aunque llegara hace meses (encargos/enlaces.md).
 Con RECUPERA=1 (el número del día anterior salió con la reserva, ADR 0021), los del anterior no
 son contexto sino noticia, como los del día: así no se pierde ninguno.
+Si existe rescatar/<fecha>.json (ADR 0114), los mensajes que lista, de días anteriores y descartados por
+error, se añaden como noticia en un bloque «RESCATADO», con las respuestas que tuvieron.
 Sin IA: solo ordena. Termina con código 3 si el día no tiene ningún mensaje en ningún grupo.
 """
 import datetime
@@ -76,6 +78,25 @@ def biblioteca_digital(base):
             "también su mensaje (encargos/enlaces.md). Del más reciente al más antiguo.\n\n" + "\n".join(lineas) + "\n")
 
 
+RESCATAR = pathlib.Path(__file__).resolve().parent.parent / "rescatar"
+
+
+def rescatados(dia):
+    """Lo que Juanjo ha pedido contar aunque sea de otro día (ADR 0114): {grupo: [(id, motivo)]}.
+
+    rescatar/<dia>.json es una lista de {"mensaje": "grupo:id", "motivo": "…"}."""
+    f = RESCATAR / f"{dia}.json"
+    if not f.exists():
+        return {}
+    r = {}
+    for e in json.loads(f.read_text()):
+        g, i = e["mensaje"].split(":")
+        if g not in NOMBRES:
+            raise SystemExit(f"rescatar/{dia}.json: grupo desconocido «{g}»")
+        r.setdefault(g, []).append((i, e.get("motivo", "")))
+    return r
+
+
 def main():
     base, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
@@ -85,6 +106,7 @@ def main():
         ant = (datetime.date.fromisoformat(dia) - datetime.timedelta(days=1)).isoformat()
         partes = [f"# Mensajes de los grupos · día {dia}\n"]
         total = 0
+        rescate = rescatados(dia)
         for g, (nom, url) in NOMBRES.items():
             hoy = [m for m in msgs[g] if m["fecha"].startswith(dia)]
             prev = [m for m in msgs[g] if m["fecha"].startswith(ant)]
@@ -97,6 +119,16 @@ def main():
                 partes.append(f"\n## Grupo {nom} ({url}) — clave {g}\n\n### Contexto: día anterior ({ant}), "
                               f"{len(prev)} mensajes (solo para entender hilos; no es noticia de hoy)\n")
             partes += [fmt(m) for m in prev]
+            for i, motivo in rescate.get(g, []):
+                orig = [m for m in msgs[g] if str(m["id"]) == i]
+                if not orig:
+                    print(f"{dia}: AVISO: no está el mensaje rescatado {g}:{i}", file=sys.stderr)
+                    continue
+                resp = [m for m in msgs[g] if str(m.get("responde_a")) == i]
+                total += 1
+                partes.append(f"\n### RESCATADO: mensaje del {orig[0]['fecha'][:10]} descartado por error "
+                              f"(es noticia como los de hoy; ADR 0114)" + (f". {motivo}" if motivo else "") + "\n")
+                partes += [fmt(m) for m in orig + resp]
             partes.append(f"\n### DÍA {dia}: {len(hoy)} mensajes\n")
             partes += [fmt(m) for m in hoy]
         partes.append(biblioteca_digital(base))
