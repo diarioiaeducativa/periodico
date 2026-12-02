@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-01",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "ine-mcp-agentes",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Datos oficiais",
+      "titular": "O INE publica unha ferramenta para que os asistentes de IA consulten as súas estatísticas",
+      "entradilla": "O Instituto Nacional de Estatística anunciou unha ferramenta que conecta asistentes de IA coas súas táboas oficiais. Polo momento hai que instalala no propio ordenador.",
+      "cuerpo": [
+        "O Instituto Nacional de Estatística (INE) [anunciou](https://www.ine.es/dyngs/masINE/noticia.htm?cid=15) o seu propio servidor MCP. MCP son as siglas de Model Context Protocol, un estándar para que un asistente de IA se conecte a un servizo externo e lle pida información. Con este servidor, o asistente consulta os datos do INE en lugar de responder de memoria.",
+        "Segundo o INE, cada cifra da resposta procede da súa API pública (a vía pola que outros programas piden os seus datos) no momento da consulta, e a resposta cita a operación estatística, a táboa de orixe coa súa ligazón e os filtros aplicados. A pregunta escríbese con palabras correntes, sen necesidade de coñecer como están organizadas as táboas, e o servidor funciona con calquera aplicación ou modelo compatible con MCP.",
+        "Por agora non hai unha versión en internet á que conectarse: o INE indica que a porá en marcha en breve e que, ata entón, hai que instalar o servidor no propio ordenador seguindo a guía do [seu repositorio](https://github.com/es-ine/mcp). [Xataka probouno](https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos) pedindo a un asistente de IA para programar que o instalase, e advirte de que convén comprobar que as cifras coinciden coa táboa ligada, porque a IA pode equivocarse.",
+        "No grupo comentouse unha pirámide de poboación de Barcelona a 1 de xaneiro de 2026 feita con esta ferramenta, que tardou un par de minutos en atopar os datos. Un docente de Ciencias Sociais sinalou que o Idescat, o instituto de estatística de Cataluña, tamén ten un servidor MCP; o diario non o comprobou na súa web. Na aula, pode ser útil nas materias que traballan con datos demográficos ou económicos, sempre que se contraste cada cifra coa súa táboa."
+      ],
+      "fuentes": [
+        {"titulo": "INE: noticia sobre o seu servidor MCP (en castelán)", "url": "https://www.ine.es/dyngs/masINE/noticia.htm?cid=15"},
+        {"titulo": "Repositorio do MCP do INE (en inglés)", "url": "https://github.com/es-ine/mcp"},
+        {"titulo": "Xataka: El INE ya permite conectar agentes IA con su MCP (en castelán)", "url": "https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54799},
+      "comprobado": "Noticia del INE (abierta): datos de la API pública, citas de tabla, lenguaje natural, compatibilidad MCP y servidor propio «pronto». Repositorio: instalación local y endpoint remoto «Available soon» sin fecha. Xataka: prueba con Antigravity, instalación local y advertencia sobre las cifras. La fecha del anuncio y «próximos días» no constan en la página del INE y se han quitado. Lo del Idescat es solo lo que dijo un miembro y se marca como no comprobado.",
+      "ilustracion": "Un asistente de IA que, en lugar de contestar de memoria, abre una tabla del INE y devuelve una gráfica con el nombre de la tabla de origen al pie.",
+      "grafico": null,
+      "ilustracion_alt": "Esquema de esquerda a dereita: un bocadillo de chat co rótulo «Pregunta», unha táboa co rótulo «Táboa do INE», un documento cunha marca de verificación e o rótulo «Cita a súa táboa», e unha lupa vermella co rótulo «Comprobar»."
+    },
+    {
+      "id": "prompt-motor-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Prompt da comunidade",
+      "titular": "Un prompt pide unha web 3D que explica como un motor converte combustible en movemento",
+      "entradilla": "Un membro do grupo compartiu o texto completo do encargo que deu a unha IA para xerar a páxina, que usa three.js e funciona sen instalar nada.",
+      "cuerpo": [
+        "O *prompt* (a instrución dada á IA) describe unha páxina interactiva sobre un motor de gasolina de catro cilindros e catro tempos, feita con [three.js](https://threejs.org/), unha biblioteca de JavaScript para gráficos 3D no navegador. Pide que todo o movemento dependa dun só ángulo do cigoñal, que o gas de cada cilindro mude de cor segundo o tempo (admisión, compresión, explosión e escape) e que haxa un taquímetro, botóns de cámara lenta e un gráfico de acendido dos catro cilindros.",
+        "O notable é o concreto do encargo: fixa a orde de acendido, a velocidade das levas, o aspecto de plano técnico, as tipografías e o comportamento en ordenador e móbil. O autor da mensaxe engade que fixo algúns cambios no resultado para obter un xemelgo dixital do motor, é dicir, unha réplica virtual que reproduce o seu funcionamento.",
+        "Como outros *prompts* deste tipo que recolleu o diario, por exemplo o de [leccións 3D interactivas](pieza:2026-10-28/everyjoule-prompt), pode servir de modelo: cámbiase o motor por outro sistema (un circuíto, unha célula, unha turbina) e mantense a estrutura. A mensaxe non di que modelo se usou nin de quen é o texto orixinal, e o diario non comprobou o resultado."
+      ],
+      "fuentes": [
+        {"titulo": "three.js", "url": "https://threejs.org/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15605},
+      "comprobado": "El contenido del prompt se ha contrastado con el propio mensaje del grupo. No se ha ejecutado ni se ha comprobado la autoría original. three.js, página oficial: biblioteca JavaScript 3D para el navegador. Se ha quitado la frase que afirmaba que la precisión del encargo garantiza un buen resultado a la primera, porque nada lo respalda.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Catro cilindros dun motor co seu pistón a distinta altura, rotulados «Admisión», «Compresión», «Explosión» (en azul, o terceiro) e «Escape», unidos por bielas a un cigoñal co rótulo «Cigoñal»."
+    },
+    {
+      "id": "clipstral-mistral",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Modelo aberto",
+      "titular": "Mistral publica Clipstral, un modelo aberto para buscar en vídeos e imaxes con texto",
+      "entradilla": "O modelo representa imaxes, vídeos e texto en varios idiomas dunha mesma forma que permite comparalos entre si, de modo que se pode buscar un clip describindo o que se ve.",
+      "cuerpo": [
+        "Mistral [presentou o 30 de novembro de 2026](https://mistral.ai/news/mistral-multimodal-embed) Clipstral (nome oficial, Mistral Multimodal Embed), un modelo de 1.240 millóns de parámetros. É aberto: os seus pesos, os valores numéricos que o fan funcionar, descárganse desde Hugging Face e pódense usar coa licenza libre Apache 2.0. É un modelo de *embeddings*: converte imaxes, vídeos e texto en listas de números que permiten comparar o seu contido.",
+        "Segundo a empresa, serve para buscar vídeos ou imaxes cunha descrición no idioma da persoa usuaria, para buscar clips a partir dunha foto e para clasificar contido sen adestrar un programa á parte. Funciona nunha soa tarxeta gráfica profesional.",
+        "Para o profesorado que arquiva material audiovisual, a idea é poder atopar un fragmento polo que mostra, non polo nome do arquivo. Por agora hai que construír o sistema de busca arredor do modelo, así que interesa sobre todo ás persoas que saben programar."
+      ],
+      "fuentes": [
+        {"titulo": "Mistral: Mistral Multimodal Embed (Clipstral) (en inglés)", "url": "https://mistral.ai/news/mistral-multimodal-embed"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12491},
+      "comprobado": "Página oficial de Mistral abierta: nombre, fecha (30-11-2026), 1,24B parámetros, Apache 2.0, Hugging Face, usos y una sola GPU (H100/H200). La valoración sobre su uso docente es de la redacción.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Tres iconas, unha cinta de vídeo co rótulo «Vídeo», unha imaxe co rótulo «Imaxe» e un bocadillo co rótulo «Texto», levan a un círculo azul con puntos e o rótulo «Mesmo espazo», e de aí a unha lupa vermella co rótulo «Clip atopado»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, autor de [Traces](pieza:2026-11-29/traces-proceso-escritura), anunciou que a extensión xa está dispoñible en varios idiomas, entre eles castelán, inglés, francés, éuscaro e portugués, tras unha petición do grupo.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15602}
+    },
+    {
+      "texto": "Un membro comparte un libro interactivo de electricidade en 3D en Eduvers, a plataforma de simulacións que o diario [presentou o 11 de novembro](pieza:2026-11-11/eduvers-simulaciones); a páxina non indica o seu autor.",
+      "url": "https://eduvers.org/es/fisica-quimica/simulaciones/libro-electricidad/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15600}
+    }
+  ],
+  "hay_edicion": true
+}

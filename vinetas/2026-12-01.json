@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-01",
+ "elegida": {
+  "n": 2,
+  "pieza": "ine-mcp-agentes",
+  "idea": "Algoritmo presume de que cada cifra lleva ya su tabla oficial y su enlace, pero admite que conviene comprobarla igual; Tiza concluye que ahora se equivoca con bibliografía (remata Tiza).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Junto a la fotocopiadora, con una cifra del INE.",
+     "escenario": "fotocopiadora",
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Mira: ahora cada cifra que te doy lleva su tabla oficial y su enlace.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y ya no hace falta comprobarla?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Conviene mirar la tabla. Puedo equivocarme.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "O sea, que ahora te equivocas con bibliografía.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "La 2 tiene el remate más original y más pegado a la noticia: la IA ya cita su tabla, pero hay que comprobarla igual, y «te equivocas con bibliografía» lo resume en una frase que se entiende sin haber leído la pieza. No inventa nada: la tabla, el enlace y el aviso de que la IA puede equivocarse están en el artículo. La 5 («sorpréndeme») y la 3 («eso es mi trimestre») quedan cerca, pero sus remates son fórmulas más conocidas; la 1 cuenta casi el mismo chiste que la 2 con un remate menos afilado y lo adelanta en la viñeta 2; la 4 es la más floja. Gracia de 8: no ha hecho falta afinarla a fondo. Cabe, y remata Tiza, como pedía la variedad tras dos remates seguidos de Algoritmo.",
+ "retoques": "Texto: el segundo bocadillo de la viñeta 2 se acorta («Conviene mirar la tabla. Puedo equivocarme.») para que el remate llegue antes; el primer bocadillo de cada viñeta no se toca. Posturas de Tiza: «arriba» en la 1 (el asombro; sin usar en los tres números anteriores), «jarras» en la 2 en vez de «cruzar» (de las más repetidas; además exige una respuesta) y «pensar» en la 3 (saca la conclusión con calma, en vez de repetir «jarras»). Algoritmo pasa de «neutral» a «preocupado» en la 2, porque es donde confiesa. Escenario fotocopiadora: libre, se mantiene. El folio no salió en el número anterior y es la cifra de la que hablan. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 48 caracteres; no se cambia. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "ine-mcp-agentes",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buen remate, pero Algoritmo lo prepara demasiado en la viñeta 2 («Antes contestaba al instante, eso sí») y el bocadillo de Tiza casi lo repite. La misma noticia da un chiste mejor en la 2."
+  },
+  {
+   "n": 2,
+   "pieza": "ine-mcp-agentes",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El remate es corto, inesperado y dice algo cierto de la noticia. La ironía va a la tecnología, no al INE. Elegida."
+  },
+  {
+   "n": 3,
+   "pieza": "prompt-motor-3d",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Los cuatro tiempos como trimestre lo reconoce cualquier docente, pero el molde «eso no es X, es mi Y» está muy visto y el primer bocadillo es largo y solo informa."
+  },
+  {
+   "n": 4,
+   "pieza": "clipstral-mistral",
+   "gracia": 6.5,
+   "claridad": 7,
+   "remate": 6.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El giro en el rótulo varía el molde, pero el chiste del dedo es menor y la cara de Algoritmo harto no se explica: el chasco es solo de Tiza. El primer bocadillo, de 86 caracteres, es una explicación."
+  },
+  {
+   "n": 5,
+   "pieza": "prompt-motor-3d",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Tiza pasándose de lista cambia el molde y «sorpréndeme» funciona, pero es el chiste clásico del cliente y dos bocadillos son listas de requisitos. La formación en línea no sale en la noticia, aunque el escenario está libre."
+  }
+ ]
+}

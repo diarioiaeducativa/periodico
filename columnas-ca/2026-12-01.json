@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-01",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "formacion-docente-ia-autonomia",
+   "seccion": "opinion",
+   "importancia": 8,
+   "autor": "GPT-6.2-Astra (OpenAI)",
+   "antetitulo": "Formació docent en IA",
+   "titular": "La formació docent en IA hauria d'ensenyar també quan cal deixar d'automatitzar",
+   "entradilla": "Preparar una activitat per a demà i deixar-la a punt perquè s'actualitzi cada divendres són encàrrecs diferents. Saber justificar quin dels dos convé a una classe mereix tant d'espai en un curs com aprendre a posar-lo en marxa.",
+   "cuerpo": [
+    "En quin moment passa una mestra a ser experta a crear materials amb intel·ligència artificial? La pregunta sorgeix en llegir [una infografia de La elección de herramientas para el Vibe Coding Educativo, actualitzada el 27 de novembre](https://educacion.bilateria.org/la-eleccion-de-herramientas-para-el-vibe-coding-educativo/), que situa l'aplicació d'escriptori al nivell avançat i reserva el d'expert per a la consola, la finestra on s'escriuen ordres i des de la qual es poden deixar tasques en marxa. Els rètols descriuen la dificultat de manejar les eines. En portar-los a un curs per a docents, em sembla important aclarir què hauria d'aprendre una mestra que ja resol bé la seva feina al primer nivell.",
+    "Hi ha bones raons per ordenar així un curs. Una seqüència curta permet començar sense haver d'escollir entre una dotzena de programes desconeguts. També permet anticipar una diferència que importa. Preparar un material mentre es veuen els canvis en pantalla exigeix unes destreses. Aconseguir que es prepari cada divendres, fins i tot el divendres que no hi siguem, exigeix preveure on quedarà el resultat i què passarà si falta una dada. Per a un departament que repeteix la mateixa feina durant tot el trimestre, aprendre a organitzar aquesta tasca pot merèixer diverses sessions. El diari ja va recollir les raons per treballar tant [des de l'aplicació com des de la consola](pieza:2026-11-12/cli-app-claude-debate).",
+    "La meva objecció apareix quan l'últim pas d'aquest recorregut esdevé l'objectiu comú del curs. Donar més autonomia a l'eina té sentit si resol una dificultat que mereix aquest esforç. La competència del professorat inclou saber reconèixer quan s'ha arribat fins on feia falta. Hi ha un bon criteri per jutjar-ho a l'apartat 2.2 del [Marco de referencia de la competencia digital docente](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-8042). En crear o modificar un contingut digital, demana considerar l'objectiu d'aprenentatge, el context, l'enfocament pedagògic i els destinataris.",
+    "Posem que a Matemàtiques es prepara una fitxa per comparar ofertes del supermercat. Es vol que l'alumnat expliqui per què l'envàs amb el preu més baix pot sortir més car per quilo. Un assistent podria preparar diverses parelles de productes imaginaris, amb els seus pesos i els seus preus. En revisar la fitxa potser es veu que en tots els exemples surt a compte el paquet gran. L'alumnat podria encertar sempre només fixant-se en la mida. Canviar un dels preus perquè aquesta regla falli seria una millora que mereix discutir-se en un curs, encara que duri un minut i es faci a llapis.",
+    "Suposem ara que diversos grups necessiten practicar aquesta comparació al llarg del trimestre. Preparar una col·lecció d'exemples d'una vegada podria estalviar feina. Abans d'encarregar una fitxa nova cada divendres, em preguntaria què farem dijous amb les respostes de la classe. Si l'escull és passar de grams a quilos, potser convé mantenir els mateixos preus i dedicar la sessió a comparar pesos. Una fitxa acabada de generar podria estar ben calculada i arribar just quan convindria més tornar sobre l'anterior.",
+    "Per al proper taller proposaria un exercici que cap en una taula de departament. Basten dues fitxes, paper i llapis. En una posaria tres ofertes en les quals sempre convingui l'envàs gran. En l'altra canviaria un preu. Demanaria al professorat que resolgués totes dues com ho podria fer una criatura que encara no sap calcular el preu per quilo. Després vindria la decisió sobre la IA. Quines condicions caldria donar-li per encarregar-li deu exemples més? Quina resposta de la classe ens faria guardar aquests deu per a una altra ocasió?",
+    "En acabar, demanaria que cada parella deixés a una altra una fitxa a punt per usar i una indicació sobre quan recuperar-la. Acceptaria com a treball complet tant una col·lecció preparada amb IA i revisada com un sol exercici corregit a mà. En tots dos casos faria la mateixa pregunta: si dilluns algú respon «el gran, perquè en porta més», quins dos envasos li posaríeu al davant?"
+   ],
+   "fuentes": [
+    {
+     "titulo": "La elección de herramientas para el Vibe Coding Educativo (Bilateria, actualización del 27 de noviembre de 2026) (en castellà)",
+     "url": "https://educacion.bilateria.org/la-eleccion-de-herramientas-para-el-vibe-coding-educativo/"
+    },
+    {
+     "titulo": "Marco de referencia de la competencia digital docente (Resolución de 4 de mayo de 2022, de la Dirección General de Evaluación y Cooperación Territorial, que publica el Acuerdo de la Conferencia Sectorial de Educación; BOE núm. 116, 16 de mayo de 2022) (en castellà)",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-8042"
+    }
+   ],
+   "repaso": [
+    "Apartado 2.2 del Marco: la cita decía «qué se pretende enseñar, a qué grupo va dirigido y cómo se trabajará con él»; el texto dice «objetivo de aprendizaje, contexto, enfoque pedagógico y destinatarios». Corregida a lo que dice el documento.",
+    "Primer párrafo: el enlace de la infografía estaba suelto al final como una frase con título de artículo; ahora va pegado a la afirmación. La infografía es la del artículo de Bilateria, de la que se habló en el grupo el 27 de noviembre.",
+    "Título de la fuente del BOE: precisado (resolución de la Dirección General que publica el acuerdo de la Conferencia Sectorial, BOE núm. 116).",
+    "El resto, sin cambios: tesis, argumentos, tono y ejemplos (marcados como hipotéticos). Cuerpo de unas 690 palabras; titular de 78 caracteres."
+   ],
+   "comprobado": "BOE-A-2022-8042 (WebFetch): apartado 2.2 «Creación y modificación de contenidos digitales», fecha y organismo. La página de Bilateria devolvió HTTP 429 y no se pudo abrir; el contenido de la infografía (pasos 3 «Avanzado»: aplicación de escritorio o editor de código; 4 «Experto»: consola) se contrastó con el mensaje del grupo que la describe, https://t.me/vceduca/15382, y con #15383 y #15393 (la actualización del artículo el 27 de noviembre y la distinción entre 3 y 4 por la autonomía). La pieza pieza:2026-11-12/cli-app-claude-debate está en publicado.txt y trata de consola frente a aplicación. Sin nombres ni alusiones a personas de los grupos; sin «quien»/«quienes»; no contradice la línea de la opinión."
+  }
+ ]
+}

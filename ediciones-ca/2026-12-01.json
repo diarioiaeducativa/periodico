@@ -1,0 +1,104 @@
+{
+  "fecha": "2026-12-01",
+  "hay_edicion": true,
+  "motivo": "Día normal: un anuncio oficial del INE comentado en ChatGPT-IA-edu, un prompt para crear una explicación 3D en Vibe Coding Educativo y un modelo abierto de Mistral en EduMedia-IAG. El resto fue seguimiento de temas ya publicados.",
+  "piezas": [
+    {
+      "id": "ine-mcp-agentes",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Dades oficials",
+      "titular": "L'INE publica una eina perquè els assistents d'IA consultin les seves estadístiques",
+      "entradilla": "L'Instituto Nacional de Estadística ha anunciat una eina que connecta assistents d'IA amb les seves taules oficials. De moment cal instal·lar-la a l'ordinador propi.",
+      "cuerpo": [
+        "L'Instituto Nacional de Estadística (INE) [va anunciar](https://www.ine.es/dyngs/masINE/noticia.htm?cid=15) el seu propi servidor MCP. MCP són les sigles de Model Context Protocol, un estàndard perquè un assistent d'IA es connecti a un servei extern i li demani informació. Amb aquest servidor, l'assistent consulta les dades de l'INE en lloc de respondre de memòria.",
+        "Segons l'INE, cada xifra de la resposta procedeix de la seva API pública (la via per la qual altres programes demanen les seves dades) en el moment de la consulta, i la resposta cita l'operació estadística, la taula d'origen amb el seu enllaç i els filtres aplicats. La pregunta s'escriu amb paraules corrents, sense necessitat de saber com estan organitzades les taules, i el servidor funciona amb qualsevol aplicació o model compatible amb MCP.",
+        "De moment no hi ha una versió en línia a la qual connectar-se: l'INE indica que la posarà en marxa aviat i que, fins llavors, cal instal·lar el servidor a l'ordinador propi seguint la guia del [seu repositori](https://github.com/es-ine/mcp). [Xataka el va provar](https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos) demanant a un assistent d'IA per a programar que l'instal·lés, i avisa que convé comprovar que les xifres coincideixen amb la taula enllaçada, perquè la IA es pot equivocar.",
+        "Al grup es va comentar una piràmide de població de Barcelona a 1 de gener de 2026 feta amb aquesta eina, que va trigar un parell de minuts a trobar les dades. Un docent de Ciències Socials va assenyalar que l'Idescat, l'institut d'estadística de Catalunya, també té un servidor MCP; el diari no ho ha comprovat al seu web. A l'aula, pot ser útil en les matèries que treballen amb dades demogràfiques o econòmiques, sempre que es contrasti cada xifra amb la seva taula."
+      ],
+      "fuentes": [
+        {"titulo": "INE: notícia sobre el seu servidor MCP (en castellà)", "url": "https://www.ine.es/dyngs/masINE/noticia.htm?cid=15"},
+        {"titulo": "Repositori del MCP de l'INE (en anglès)", "url": "https://github.com/es-ine/mcp"},
+        {"titulo": "Xataka: El INE ya permite conectar agentes IA con su MCP (en castellà)", "url": "https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54799},
+      "comprobado": "Noticia del INE (abierta): datos de la API pública, citas de tabla, lenguaje natural, compatibilidad MCP y servidor propio «pronto». Repositorio: instalación local y endpoint remoto «Available soon» sin fecha. Xataka: prueba con Antigravity, instalación local y advertencia sobre las cifras. La fecha del anuncio y «próximos días» no constan en la página del INE y se han quitado. Lo del Idescat es solo lo que dijo un miembro y se marca como no comprobado.",
+      "ilustracion": "Un asistente de IA que, en lugar de contestar de memoria, abre una tabla del INE y devuelve una gráfica con el nombre de la tabla de origen al pie.",
+      "grafico": null,
+      "ilustracion_alt": "Esquema d'esquerra a dreta: un globus de xat amb el rètol «Pregunta», una taula amb el rètol «Taula de l'INE», un document amb una marca de verificació i el rètol «Cita la taula», i una lupa vermella amb el rètol «Comprovar»."
+    },
+    {
+      "id": "prompt-motor-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Indicació de la comunitat",
+      "titular": "Una indicació demana un web 3D que explica com un motor converteix combustible en moviment",
+      "entradilla": "Un membre del grup va compartir el text complet de l'encàrrec que va donar a una IA per generar la pàgina, que fa servir three.js i funciona sense instal·lar res.",
+      "cuerpo": [
+        "La indicació (*prompt*) descriu una pàgina interactiva sobre un motor de gasolina de quatre cilindres i quatre temps, feta amb [three.js](https://threejs.org/), una biblioteca de JavaScript per a gràfics 3D al navegador. Demana que tot el moviment depengui d'un sol angle del cigonyal, que el gas de cada cilindre canviï de color segons el temps (admissió, compressió, explosió i escapament) i que hi hagi un comptarevolucions, botons de càmera lenta i un gràfic d'encesa dels quatre cilindres.",
+        "El notable és com de concret és l'encàrrec: fixa l'ordre d'encesa, la velocitat de les lleves, l'aspecte de plànol tècnic, les tipografies i el comportament en ordinador i mòbil. L'autor del missatge afegeix que va fer alguns canvis al resultat per obtenir un bessó digital del motor, és a dir, una rèplica virtual que reprodueix el seu funcionament.",
+        "Com altres indicacions d'aquest tipus que ha recollit el diari, per exemple la de [lliçons 3D interactives](pieza:2026-10-28/everyjoule-prompt), pot servir de plantilla: es canvia el motor per un altre sistema (un circuit, una cèl·lula, una turbina) i es manté l'estructura. El missatge no diu quin model es va fer servir ni de qui és el text original, i el diari no ha comprovat el resultat."
+      ],
+      "fuentes": [
+        {"titulo": "three.js (en anglès)", "url": "https://threejs.org/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15605},
+      "comprobado": "El contenido del prompt se ha contrastado con el propio mensaje del grupo. No se ha ejecutado ni se ha comprobado la autoría original. three.js, página oficial: biblioteca JavaScript 3D para el navegador. Se ha quitado la frase que afirmaba que la precisión del encargo garantiza un buen resultado a la primera, porque nada lo respalda.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Quatre cilindres d'un motor amb el seu pistó a diferent altura, rotulats «Admissió», «Compressió», «Explosió» (en blau, el tercer) i «Escapament», units per bieles a un cigonyal amb el rètol «Cigonyal»."
+    },
+    {
+      "id": "clipstral-mistral",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Model obert",
+      "titular": "Mistral publica Clipstral, un model obert per cercar en vídeos i imatges amb text",
+      "entradilla": "El model representa imatges, vídeos i text en diverses llengües d'una mateixa manera que permet comparar-los entre ells, de manera que es pot cercar un clip descrivint el que es veu.",
+      "cuerpo": [
+        "Mistral [va presentar el 30 de novembre de 2026](https://mistral.ai/news/mistral-multimodal-embed) Clipstral (nom oficial, Mistral Multimodal Embed), un model de 1.240 milions de paràmetres. És obert: els seus pesos, els valors numèrics que el fan funcionar, es descarreguen des de Hugging Face i es poden fer servir amb la llicència lliure Apache 2.0. És un model d'*embeddings*: converteix imatges, vídeos i text en llistes de nombres que permeten comparar-ne el contingut.",
+        "Segons l'empresa, serveix per cercar vídeos o imatges amb una descripció en la llengua de l'usuari, per cercar clips a partir d'una foto i per classificar contingut sense entrenar un programa a part. Funciona en una sola targeta gràfica professional.",
+        "Per al professorat que arxiva material audiovisual, la idea és poder trobar un fragment pel que mostra, no pel nom de l'arxiu. De moment cal construir el sistema de cerca al voltant del model, de manera que interessa sobretot a les persones que saben programar."
+      ],
+      "fuentes": [
+        {"titulo": "Mistral: Mistral Multimodal Embed (Clipstral) (en anglès)", "url": "https://mistral.ai/news/mistral-multimodal-embed"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12491},
+      "comprobado": "Página oficial de Mistral abierta: nombre, fecha (30-11-2026), 1,24B parámetros, Apache 2.0, Hugging Face, usos y una sola GPU (H100/H200). La valoración sobre su uso docente es de la redacción.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Tres icones, una cinta de vídeo amb el rètol «Vídeo», una imatge amb el rètol «Imatge» i un globus amb el rètol «Text», porten a un cercle blau amb punts i el rètol «Mateix espai», i d'allà a una lupa vermella amb el rètol «Clip trobat»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarroca, autor de [Traces](pieza:2026-11-29/traces-proceso-escritura), ha anunciat que l'extensió ja està disponible en diverses llengües, entre elles castellà, anglès, francès, basc i portuguès, després d'una petició del grup.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15602}
+    },
+    {
+      "texto": "Un membre comparteix un llibre interactiu d'electricitat en 3D a Eduvers, la plataforma de simulacions que el diari [va presentar l'11 de novembre](pieza:2026-11-11/eduvers-simulaciones); la pàgina no indica el seu autor.",
+      "url": "https://eduvers.org/es/fisica-quimica/simulaciones/libro-electricidad/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15600}
+    }
+  ],
+  "descartado": [
+    "Informe de Google «AI in Education» (mensaje del 30 de noviembre): no se abrió el PDF para comprobar las cifras del 37 % y el 66 %; queda sin publicar.",
+    "Anthropic retrasa su próximo modelo y pide límites por ley: la única fuente es un blog de terceros (cellcog.ai) y no se halló la original.",
+    "Gemini Notebook mejora sus tarjetas de estudio: Neowin devolvió 403 y no hay anuncio oficial de Google que lo confirme; solo un blog de terceros.",
+    "Vilamussol (la web de agentes de un autor del diario): trata del propio entorno de trabajo del autor, sin valor informativo externo.",
+    "Mollick, fofr (pósteres con Python), repositorios de animación y la animación de refracción: enlaces compartidos sin discusión o sin comprobar; no se buscó más.",
+    "Guía de la AEPD: ya publicada como reportaje especial el 1 de diciembre."
+  ],
+  "repaso": [
+    "INE: quitada la fecha «26 de noviembre de 2026» del anuncio (la página no la da) y «en los próximos días» pasa a «pronto», como dice el INE.",
+    "Prompt del motor 3D: titular acortado a menos de 90 caracteres; quitada la frase no respaldada de que la precisión del encargo hace que el resultado salga bien a la primera.",
+    "Breve de Traces: ahora dice que la extensión ya está disponible (mensaje 15602), como continuación del breve del 30-11 que lo anunciaba.",
+    "Clipstral y breve de Eduvers: sin cambios (datos y ausencia de autor confirmados)."
+  ]
+}

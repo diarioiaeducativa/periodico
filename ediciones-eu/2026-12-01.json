@@ -1,0 +1,120 @@
+{
+  "fecha": "2026-12-01",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "ine-mcp-agentes",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Datu ofizialak",
+      "titular": "INEk AA laguntzaileek bere estatistikak kontsultatzeko tresna bat argitaratu du",
+      "entradilla": "Estatistika Institutu Nazionalak AA laguntzaileak bere taula ofizialekin lotzen dituen tresna bat iragarri du. Oraingoz, ordenagailuan bertan instalatu behar da.",
+      "cuerpo": [
+        "Estatistika Institutu Nazionalak (INE) bere MCP zerbitzaria [iragarri du](https://www.ine.es/dyngs/masINE/noticia.htm?cid=15). MCP Model Context Protocol-en sigla da, AA laguntzaile bat kanpoko zerbitzu batekin konektatzeko eta informazioa eskatzeko estandar bat. Zerbitzari honekin, laguntzaileak INEren datuak kontsultatzen ditu, buruz erantzun beharrean.",
+        "INEren arabera, erantzuneko zifra bakoitza bere API publikotik datorkio (beste programa batzuek datuak eskatzeko bidea) kontsultaren unean, eta erantzunak eragiketa estatistikoa, jatorrizko taula bere estekarekin eta aplikatutako iragazkiak aipatzen ditu. Galdera hitz arruntekin idazten da, taulak nola antolatuta dauden jakin beharrik gabe, eta zerbitzariak MCPrekin bateragarria den edozein aplikaziorekin edo ereduarekin funtzionatzen du.",
+        "Oraingoz ez dago internetera konektatzeko bertsiorik: INEk dio laster jarriko duela martxan eta ordura arte, zerbitzaria ordenagailuan bertan instalatu behar dela, [bere biltegiko](https://github.com/es-ine/mcp) gidari jarraituz. [Xatakak probatu zuen](https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos), programatzeko AA laguntzaile bati instalatzeko eskatuta, eta ohartarazten du komeni dela zifrak estekatutako taularekin bat datozela egiaztatzea, AAk akats egin dezakeelako.",
+        "Taldean, tresna honekin egindako Bartzelonako biztanleria-piramide bat komentatu zen, 2026ko urtarrilaren 1ekoa, eta datuak aurkitzeko pare bat minutu behar izan zituela esan zen. Gizarte Zientzietako irakasle batek adierazi zuen Idescatek, Kataluniako estatistika-institutuak, MCP zerbitzari bat ere baduela; egunkariak ez du bere webgunean egiaztatu. Ikasgelan, datu demografikoekin edo ekonomikoekin lan egiten duten irakasgaietan baliagarria izan daiteke, betiere zifra bakoitza bere taularekin alderatzen bada."
+      ],
+      "fuentes": [
+        {
+          "titulo": "INE: MCP zerbitzariari buruzko albistea (gaztelaniaz)",
+          "url": "https://www.ine.es/dyngs/masINE/noticia.htm?cid=15"
+        },
+        {
+          "titulo": "INEren MCParen biltegia (ingelesez)",
+          "url": "https://github.com/es-ine/mcp"
+        },
+        {
+          "titulo": "Xataka: INEk AA agenteak bere MCP ofizialarekin konektatzeko aukera ematen du (gaztelaniaz)",
+          "url": "https://xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 54799
+      },
+      "comprobado": "Noticia del INE (abierta): datos de la API pública, citas de tabla, lenguaje natural, compatibilidad MCP y servidor propio «pronto». Repositorio: instalación local y endpoint remoto «Available soon» sin fecha. Xataka: prueba con Antigravity, instalación local y advertencia sobre las cifras. La fecha del anuncio y «próximos días» no constan en la página del INE y se han quitado. Lo del Idescat es solo lo que dijo un miembro y se marca como no comprobado.",
+      "ilustracion": "Un asistente de IA que, en lugar de contestar de memoria, abre una tabla del INE y devuelve una gráfica con el nombre de la tabla de origen al pie.",
+      "grafico": null,
+      "ilustracion_alt": "Ezkerretik eskuinera doan eskema: «Galdera» etiketa duen txat-biluzki bat, «INEren taula» etiketa duen taula bat, egiaztapen-marka duen eta «Bere taula aipatzen du» etiketa duen dokumentu bat, eta «Egiaztatu» etiketa duen lupa gorri bat."
+    },
+    {
+      "id": "prompt-motor-3d",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen prompta",
+      "titular": "Prompt batek motor batek erregaia mugimendu bihurtzen duen modua azaltzen duen 3D webgune bat eskatzen du",
+      "entradilla": "Taldeko kide batek AA bati orria sortzeko eman zion eskaeraren testu osoa partekatu zuen; three.js erabiltzen du eta ezer instalatu gabe funtzionatzen du.",
+      "cuerpo": [
+        "*Prompt*-ak lau zilindroko eta lau denborako gasolina-motor bati buruzko orri interaktibo bat deskribatzen du, [three.js](https://threejs.org/)-ekin egina, nabigatzailean 3D grafikoak egiteko JavaScript liburutegi batekin. Mugimendu osoa bihurkinaren angelu bakar baten araberakoa izatea eskatzen du, zilindro bakoitzeko gasak denboraren arabera kolorea aldatzea (sarrera, konpresioa, eztanda eta ihesa) eta bira-kontagailu bat, mugimendu geldoko botoiak eta lau zilindroen pizte-grafiko bat egotea.",
+        "Eskaeraren zehaztasuna nabarmentzekoa da: pizte-ordena, kamen abiadura, plano teknikoaren itxura, letra-tipoak eta ordenagailuan zein mugikorrean jokatzeko modua finkatzen ditu. Mezuaren egileak gaineratzen du emaitzari aldaketa batzuk egin zizkiola motorraren bikote digitala lortzeko, hau da, bere funtzionamendua erreproduzitzen duen erreplika birtuala.",
+        "Egunkariak bildu dituen beste *prompt* batzuk bezala, adibidez [3D ikasgai interaktiboena](pieza:2026-10-28/everyjoule-prompt), txantiloi gisa balia daiteke: motorra beste sistema batengatik aldatzen da (zirkuitu bat, zelula bat, turbina bat) eta egitura mantentzen da. Mezuak ez du esaten zein eredu erabili zen, ezta jatorrizko testua noren den ere, eta egunkariak ez du emaitza egiaztatu."
+      ],
+      "fuentes": [
+        {
+          "titulo": "three.js (ingelesez)",
+          "url": "https://threejs.org/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15605
+      },
+      "comprobado": "El contenido del prompt se ha contrastado con el propio mensaje del grupo. No se ha ejecutado ni se ha comprobado la autoría original. three.js, página oficial: biblioteca JavaScript 3D para el navegador. Se ha quitado la frase que afirmaba que la precisión del encargo garantiza un buen resultado a la primera, porque nada lo respalda.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Motor baten lau zilindro, pistoia altuera desberdinean dutenak, «Sarrera», «Konpresioa», «Eztanda» (hirugarrena, urdinez) eta «Ihesa» etiketekin, bielen bidez «Bihurkina» etiketa duen bihurkin batera lotuta."
+    },
+    {
+      "id": "clipstral-mistral",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Eredu irekia",
+      "titular": "Mistralek Clipstral argitaratu du, bideoetan eta irudietan testuaz bilatzeko eredu ireki bat",
+      "entradilla": "Ereduak irudiak, bideoak eta hainbat hizkuntzatako testuak modu berean irudikatzen ditu, elkarren artean alderatu ahal izateko; horrela, klip bat bilatzeko nahikoa da ikusten dena deskribatzea.",
+      "cuerpo": [
+        "Mistralek [2026ko azaroaren 30ean aurkeztu zuen](https://mistral.ai/news/mistral-multimodal-embed) Clipstral (izen ofiziala, Mistral Multimodal Embed), 1 240 milioi parametroko eredu bat. Irekia da: bere pisuak, funtzionarazten duten balio numerikoak, Hugging Face-tik deskarga daitezke eta Apache 2.0 lizentzia librearekin erabil daitezke. *Embedding*-en eredu bat da: irudiak, bideoak eta testuak zenbaki-zerrenda bihurtzen ditu, haien edukia alderatzeko.",
+        "Enpresaren arabera, bideoak edo irudiak erabiltzailearen hizkuntzako deskribapen batekin bilatzeko balio du, argazki batetik abiatuta klipak bilatzeko eta edukia sailkatzeko, beste programa bat entrenatu gabe. Txartel grafiko profesional bakar batean funtzionatzen du.",
+        "Material audiobisuala artxibatzen duten irakasleentzat, ideia da zati bat erakusten duenagatik aurkitzeko aukera izatea, ez fitxategiaren izenagatik. Oraingoz, bilaketa-sistema eredua ardatz hartuta eraiki behar da, beraz programatzen dakitenentzat interesatzen da batez ere."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Mistral: Mistral Multimodal Embed (Clipstral) (ingelesez)",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12491
+      },
+      "comprobado": "Página oficial de Mistral abierta: nombre, fecha (30-11-2026), 1,24B parámetros, Apache 2.0, Hugging Face, usos y una sola GPU (H100/H200). La valoración sobre su uso docente es de la redacción.",
+      "ilustracion": null,
+      "grafico": null,
+      "ilustracion_alt": "Hiru ikono, «Bideoa» etiketa duen zinta bat, «Irudia» etiketa duen irudi bat eta «Testua» etiketa duen biluzki bat, «Espazio bera» etiketa duen puntudun zirkulu urdin batera doaz, eta handik «Klipa aurkitu da» etiketa duen lupa gorri batera."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarrocak, [Traces](pieza:2026-11-29/traces-proceso-escritura) luzapenaren egileak, jakinarazi du luzapena jada hainbat hizkuntzatan eskuragarri dagoela, tartean gaztelaniaz, ingelesez, frantsesez, euskaraz eta portugesez, taldeko eskaera baten ondoren.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15602
+      }
+    },
+    {
+      "texto": "Kide batek elektrizitateari buruzko 3D liburu interaktibo bat partekatu du Eduvers-en, egunkariak [azaroaren 11n aurkeztu zuen](pieza:2026-11-11/eduvers-simulaciones) simulazio-plataforman; orriak ez du egilea adierazten.",
+      "url": "https://eduvers.org/es/fisica-quimica/simulaciones/libro-electricidad/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15600
+      }
+    }
+  ],
+  "hay_edicion": true
+}

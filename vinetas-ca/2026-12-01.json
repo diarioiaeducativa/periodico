@@ -1,0 +1,42 @@
+{
+ "fecha": "2026-12-01",
+ "elegida": {
+  "n": 2,
+  "pieza": "ine-mcp-agentes",
+  "idea": "Algorisme presumeix que cada xifra porta ja la seva taula oficial i el seu enllaç, però admet que convé comprovar-la igualment; Guix conclou que ara s'equivoca amb bibliografia (remata Guix).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Vora la fotocopiadora, amb una xifra de l'INE.",
+     "escenario": "fotocopiadora",
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "tiza": {"expresion": "sorprendido", "postura": "arriba", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "orgulloso", "postura": "sostener", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Mira: ara cada xifra que et dono porta la seva taula oficial i el seu enllaç.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {"expresion": "pensativo", "postura": "jarras", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "preocupado", "postura": "encoger", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "I ja no cal comprovar-la?", "tipo": "habla"},
+      {"quien": "algoritmo", "texto": "Convé mirar la taula. Em puc equivocar.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {"expresion": "contento", "postura": "pensar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "enfadado", "postura": "cruzar", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "O sigui, que ara t'equivoques amb bibliografia.", "tipo": "habla"}
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "automàtica amb IA"
+}

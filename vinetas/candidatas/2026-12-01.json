@@ -1,0 +1,409 @@
+{
+ "fecha": "2026-12-01",
+ "candidatas": [
+  {
+   "pieza": "ine-mcp-agentes",
+   "idea": "Algoritmo ya no responde de memoria: consulta el INE, tarda un par de minutos y echa de menos contestar al instante; Tiza le recuerda que al instante se lo inventaba (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, estrenando la conexión con el INE.",
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Cuánta gente vive en Barcelona?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Un momento: ya no respondo de memoria, lo consulto en el INE.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Un par de minutos después",
+      "escenario": "despacho",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Aquí está, con su tabla y su enlace. Antes contestaba al instante, eso sí.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Antes te lo inventabas al instante.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "ine-mcp-agentes",
+   "idea": "Algoritmo presume de que cada cifra lleva ya su tabla oficial y su enlace, pero admite que conviene comprobarla igual; Tiza concluye que ahora se equivoca con bibliografía (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Junto a la fotocopiadora, con una cifra del INE.",
+      "escenario": "fotocopiadora",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Mira: ahora cada cifra que te doy lleva su tabla oficial y su enlace.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y ya no hace falta comprobarla?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Conviene mirar que coincide con la tabla. Puedo equivocarme.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "O sea, que ahora te equivocas con bibliografía.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "prompt-motor-3d",
+   "idea": "Algoritmo explica los cuatro tiempos del motor en 3D (admisión, compresión, explosión y escape) y Tiza, agotada en el claustro de diciembre, reconoce en ellos su trimestre (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro de diciembre, con un motor en 3D.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Han compartido un prompt para una web 3D que explica un motor de cuatro tiempos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Cuatro tiempos?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Admisión, compresión, explosión y escape.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Eso no es un motor. Eso es mi trimestre.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "clipstral-mistral",
+   "idea": "Con un modelo que busca vídeos por lo que se ve, Tiza pide la excursión en la que sale un dedo tapando media pantalla; el rótulo final dice que salen todos los vídeos (remate mudo, el chasco es de Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, ordenando los vídeos del centro.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Hay un modelo nuevo que busca un vídeo por lo que se ve, no por el nombre del archivo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "A ver: la excursión en la que sale un dedo tapando media pantalla.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Resultado: todos los vídeos.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "prompt-motor-3d",
+   "idea": "Tiza se pasa de lista con un prompt que lo fija todo, del orden de encendido a las tipografías, y cuando Algoritmo pregunta si falta algún detalle, responde: «Sorpréndeme» (remata Tiza, el chasco es de Algoritmo).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una formación en línea sobre cómo escribir prompts.",
+      "escenario": "videollamada",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Quiero un motor en 3D. Orden de encendido, velocidad de las levas, tipografías...",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "...cuentarrevoluciones, cámara lenta y un color para cada tiempo del motor.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Apuntado todo. ¿Algún detalle más?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Sí: sorpréndeme.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

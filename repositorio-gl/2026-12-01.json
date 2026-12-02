@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-01",
+  "piezas": [
+    {
+      "id": "resolucion-de-sistemas-de-ecuaciones",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "Unha aplicación resolve sistemas de ecuacións de 2x2 e 3x3 e xera exercicios ao chou",
+      "entradilla": "«Resolución de Sistemas de Ecuaciones» permite escribir os coeficientes a man ou pedir un sistema aleatorio determinado, indeterminado ou incompatible. Ábrese no navegador, sen conta, en castelán, catalán e inglés.",
+      "cuerpo": [
+        "«Resolución de Sistemas de Ecuaciones» é unha aplicación web creada por Juanjo de Haro, con licenza Creative Commons BY-SA, que entrou no Repositorio de recursos de Vibe Coding Educativo en xuño de 2025. Segundo a ficha, fíxose con Claude e serve para secundaria, bacharelato e universidade, dentro da área de pensamento loxicomatemático.",
+        "Ao abrila vese unha soa pantalla, sinxela e sen distraccións. Arriba, dous despregables: un para elixir o tamaño do sistema, de 2x2 ou de 3x3, e outro para elixir o tipo (determinado, indeterminado ou incompatible). Debaixo, as filas da ecuación con caselas baleiras para os coeficientes e o termo independente, e un botón «Resolver». Hai tamén un botón «Generar aleatorio» e outro, «Restaurar», para comezar de cero.",
+        "O máis útil para a aula está nesa elección de tipo. Un docente pode pedir un sistema incompatible e proxectalo para que a clase intente resolvelo e descubra por que non ten solución, ou un indeterminado para falar de infinitas solucións. A ficha engade que a aplicación mostra a análise baseada en rangos e a solución; ese resultado non aparece na captura inicial, cos campos aínda baleiros, así que é un dato da ficha e non algo comprobado en pantalla.",
+        "Tamén serve para o traballo individual: o alumnado pode xerar sistemas novos, resolvelos primeiro no caderno e comparar o seu resultado co da aplicación. Se se prefiren exercicios propios, por exemplo os dun exame ou dun libro de texto, abonda con escribir os números nas caselas.",
+        "Na esquina superior dereita, tres botóns (CA, ES e EN) cambian a interface ao catalán, ao castelán ou ao inglés, algo cómodo en centros con alumnado de linguas distintas. Non pide rexistro, e a páxina non menciona ningún servizo externo, clave nin pagamento. Pode reutilizarse e adaptarse citando a autoría e compartindo as obras derivadas coa mesma licenza."
+      ],
+      "recursos": [
+        {
+          "id": "resolucion-de-sistemas-de-ecuaciones",
+          "titulo": "Resolución de Sistemas de Ecuaciones",
+          "autoria": "Juanjo de Haro",
+          "url": "https://bilateria.org/app/mat/sistemes_app.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://bilateria.org/app/mat/sistemes_app.html",
+          "licencia": "Creative Commons BY-SA (Reconocimiento-CompartirIgual)",
+          "captura": "2026-12-01-resolucion-de-sistemas-de-ecuaciones.jpg",
+          "captura_alt": "Pantalla co título «Resolución de Sistemas de Ecuaciones», despregables de tamaño e tipo, botóns de xerar aleatorio e restaurar, dúas filas de caselas baleiras para x e y e o botón Resolver.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Resolución de Sistemas de Ecuaciones (en castelán)", "url": "https://bilateria.org/app/mat/sistemes_app.html"}
+      ],
+      "comprobado": "Se miró la captura y el texto visible de la página (selectores de tamaño y de tipo, botones Generar aleatorio, Restaurar y Resolver, botones CA/ES/EN, autoría y licencia CC BY-SA 4.0 al pie) y se abrió con WebFetch, que confirmó selectores, botones, tres idiomas, autoría y licencia. No se vio el resultado de una resolución: lo del análisis por rangos es de la ficha. La entrada no trae mensaje de presentación, así que la autoría va como en la ficha."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado el relativo «quien» («Quien prefiera…» → «Si se prefieren…»).",
+    "Recortado el cuerpo (de unas 420 a unas 330 palabras) fundiendo el párrafo del idioma con el de la licencia y quitando repeticiones.",
+    "Autoría mantenida como en la ficha («Juanjo de Haro»): la entrada no trae mensaje con la marca de autor del diario.",
+    "Comprobados con la captura y WebFetch: selectores, botones, idiomas CA/ES/EN, licencia; el campo «Idiomas» de la ficha coincide. Sin otras URL ni enlaces a lo publicado que comprobar."
+  ]
+}
