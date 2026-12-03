@@ -1,6 +1,6 @@
 # 117. Las felicitaciones de las fiestas, con su dibujo
 
-Fecha: 2026-12-03 · Estado: aceptado (pendiente de que Juanjo vea los dibujos)
+Fecha: 2026-12-03 · Estado: aceptado (Juanjo vio los dibujos y el espumillón el 03-12-2026: «todo bien»)
 
 ## Contexto
 
@@ -43,4 +43,4 @@ enseñados antes, y una franja de felicitación arriba de la portada esos tres d
   personajes, en cada lengua (Guix, Xiz, Klarion, Chalk) en las descripciones para quien no ve el dibujo.
 - El 03-12-2026, el espumillón en una copia con las fechas de Navidad adelantadas: en el ordenador (1.280 px) y el
   móvil (390 px), en tema claro y oscuro, sin errores ni desbordamiento, y sin tapar la fecha, el número ni los botones.
-- Pendiente: que Juanjo vea los dibujos, y los números reales del 25-12-2026, el 01-01-2027 y el 06-01-2027.
+- Visto por Juanjo el 03-12-2026 («todo bien»). Pendiente: los números reales del 25-12-2026, el 01-01-2027 y el 06-01-2027.

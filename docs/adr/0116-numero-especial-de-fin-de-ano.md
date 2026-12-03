@@ -1,6 +1,6 @@
 # 116. El número especial de fin de año
 
-Fecha: 2026-12-03 · Estado: aceptado (pendiente de que Juanjo vea la portada en local)
+Fecha: 2026-12-03 · Estado: aceptado (Juanjo vio la prueba con sus agentes el 03-12-2026: «todo bien»)
 
 ## Contexto
 
@@ -58,7 +58,7 @@ antes de que salga.
 - El 03-12-2026, el especial entero con sus agentes en una copia (datos hasta el 2-12 y el balance de EduMedia-IAG de
   la prueba): material, viñeta del año («pieza»: «ano»), reportaje con sus doce meses, traducciones y portada. La
   comprobación de los meses, pasada después sobre ese resultado, encuentra el fallo de marzo.
-- Pendiente: que Juanjo vea la portada en local con un especial escrito de verdad por sus agentes, y la primera
+- Visto por Juanjo el 03-12-2026 («todo bien»). Pendiente: la prueba con los tres balances (27-12-2026) y la primera
   noche real, la del 30-12-2026.
 
 ## Consecuencias
