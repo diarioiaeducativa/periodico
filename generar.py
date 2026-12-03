@@ -2730,16 +2730,20 @@ def grafico(g):
     if not series:
         return ""
     alto_max = techo(max(max(s["valores"]) for s in series), unidad)
-    leyenda, y0 = "", 0
-    if len(series) > 1:
-        x = 0
-        for k, s in enumerate(series):
-            leyenda += (f'<rect x="{x}" y="2" width="14" height="14" rx="2" style="fill:{COLOR_SERIE[k % 4]}"/>'
-                        f'<text x="{x + 20}" y="14" style="fill:{TINTA};font-size:14px">{e(s.get("nombre", ""))}</text>')
-            x += 34 + 8 * len(s.get("nombre", ""))
-        y0 = 34
     # Estrecho, para que en el móvil las letras no se encojan: en el ordenador se ve a su tamaño, sin estirarse
     ancho, partes = 420, []
+    leyenda, y0 = "", 0
+    if len(series) > 1:   # la leyenda pasa a otra línea cuando no cabe (03-12-2026: con tres grupos se cortaba)
+        x, fila = 0, 0
+        for k, s in enumerate(series):
+            largo = 34 + 8 * len(s.get("nombre", ""))
+            if x and x + largo - 14 > ancho:
+                x, fila = 0, fila + 1
+            yl = 22 * fila
+            leyenda += (f'<rect x="{x}" y="{yl + 2}" width="14" height="14" rx="2" style="fill:{COLOR_SERIE[k % 4]}"/>'
+                        f'<text x="{x + 20}" y="{yl + 14}" style="fill:{TINTA};font-size:14px">{e(s.get("nombre", ""))}</text>')
+            x += largo
+        y0 = 34 + 22 * fila
     if tipo == "barras":
         fila = 30 + 18 * len(series)
         for i, nombre in enumerate(et):
@@ -2755,31 +2759,48 @@ def grafico(g):
                               f'<text x="{total + 8}" y="{yb + 12}" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, unidad))}</text>')
         alto = y0 + len(et) * fila
     else:
-        base, arriba, izq = y0 + 250, y0 + 20, 8
+        # Si las cifras no caben encima de cada punto o columna (muchos puntos, varias líneas que se cruzan, cifras
+        # largas), no se pintan allí: el eje lleva sus números y cada punto dice su cifra al pasar por encima (<title>).
+        # El 03-12-2026, el especial pintaba 36 cifras con «mensajes» sobre tres líneas y no se leía nada.
+        u_col = unidad if len(et) * len(series) <= 6 or unidad == "%" else ""
+        cifra_max = max(len(cifra_grafico(v, u_col if tipo == "columnas" else unidad)) for s in series for v in s["valores"])
+        sitio = (ancho - 8) / len(et) / (len(series) if tipo == "columnas" else 1)
+        densa = cifra_max * 8.5 > sitio - 4 or (tipo == "lineas" and len(series) > 1 and len(et) > 4)
+        if densa and not (unidad == "%" and alto_max == 100):   # el eje, en cuatro pasos redondos (250, 500, 750, 1.000)
+            m, paso = max(max(s["valores"]) for s in series), 1
+            while paso * 4 < m:
+                paso = next(paso * f for f in (2, 2.5, 5, 10) if paso * f * 4 >= m) if any(paso * f * 4 >= m for f in (2, 2.5, 5)) else paso * 10
+            alto_max = paso * 4
+        base, arriba, izq = y0 + 250, y0 + 20, (46 if densa else 8)
         largo = ancho - izq
         rejilla = "".join(f'<line x1="{izq}" x2="{ancho}" y1="{base - (base - arriba) * f:.1f}" y2="{base - (base - arriba) * f:.1f}" style="stroke:{FILETE};stroke-width:1"/>'
+                          + (f'<text x="{izq - 6}" y="{base - (base - arriba) * f + 5:.1f}" text-anchor="end" style="fill:{TINTA};font-size:13px;opacity:.75">'
+                             f'{e(cifra_grafico(alto_max * f if (alto_max * f) % 1 else int(alto_max * f), ""))}</text>' if densa else "")
                           for f in (0.25, 0.5, 0.75, 1))
-        partes.append(rejilla + f'<line x1="{izq}" x2="{ancho}" y1="{base}" y2="{base}" style="stroke:{TINTA};stroke-width:1.5"/>')
+        partes.append(rejilla + f'<line x1="{izq}" x2="{ancho}" y1="{base}" y2="{base}" style="stroke:{TINTA};stroke-width:1.5"/>'
+                      + (f'<text x="{izq - 6}" y="{base + 5}" text-anchor="end" style="fill:{TINTA};font-size:13px;opacity:.75">0</text>' if densa else ""))
         hueco = largo / len(et)
         for i, nombre in enumerate(et):
             partes.append(f'<text x="{izq + hueco * (i + 0.5):.1f}" y="{base + 22}" text-anchor="middle" style="fill:{TINTA};font-size:15px">{e(nombre)}</text>')
         # Con muchas columnas (los doce meses de un balance, ADR 0116), la cifra sin la unidad, que ya dice el título:
-        # «855 mensajes» no cabe en una columna de 30 píxeles y pisaba la de al lado
-        u_col = unidad if len(et) * len(series) <= 6 or unidad == "%" else ""
+        # «855 mensajes» no cabe en una columna de 30 píxeles y pisaba la de al lado (u_col, arriba)
+        nombre_s = lambda s: f'{s.get("nombre")}, ' if len(series) > 1 and s.get("nombre") else ""
         for k, s in enumerate(series):
             if tipo == "columnas":
                 w = min(56, hueco * 0.7 / len(series))
                 for i, v in enumerate(s["valores"]):
                     h = (base - arriba) * v / alto_max
                     x = izq + hueco * (i + 0.5) - w * len(series) / 2 + w * k
-                    partes.append(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{w - 3:.1f}" height="{h:.1f}" rx="2" style="fill:{COLOR_SERIE[k % 4]}"/>'
-                                  f'<text x="{x + (w - 3) / 2:.1f}" y="{base - h - 6:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, u_col))}</text>')
+                    partes.append(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{w - 3:.1f}" height="{h:.1f}" rx="2" style="fill:{COLOR_SERIE[k % 4]}">'
+                                  f'<title>{e(nombre_s(s) + et[i] + ": " + cifra_grafico(v, unidad))}</title></rect>'
+                                  + ("" if densa else f'<text x="{x + (w - 3) / 2:.1f}" y="{base - h - 6:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, u_col))}</text>'))
             else:
                 puntos = [(izq + hueco * (i + 0.5), base - (base - arriba) * v / alto_max) for i, v in enumerate(s["valores"])]
                 partes.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in puntos)}" style="fill:none;stroke:{COLOR_SERIE[k % 4]};stroke-width:3"/>')
-                for (x, y), v in zip(puntos, s["valores"]):
-                    partes.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" style="fill:{COLOR_SERIE[k % 4]}"/>'
-                                  f'<text x="{x:.1f}" y="{y - 10:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, unidad))}</text>')
+                for i, ((x, y), v) in enumerate(zip(puntos, s["valores"])):
+                    partes.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{5.5 if densa else 4.5}" style="fill:{COLOR_SERIE[k % 4]}">'
+                                  f'<title>{e(nombre_s(s) + et[i] + ": " + cifra_grafico(v, unidad))}</title></circle>'
+                                  + ("" if densa else f'<text x="{x:.1f}" y="{y - 10:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, unidad))}</text>'))
         alto = base + 34
     datos = "; ".join(", ".join(f"{nombre}: {cifra_grafico(s['valores'][i], unidad)}" for i, nombre in enumerate(et))
                       if len(series) == 1 else f"{s.get('nombre', '')}: " + ", ".join(f"{nombre} {cifra_grafico(s['valores'][i], unidad)}" for i, nombre in enumerate(et))

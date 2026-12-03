@@ -27,6 +27,12 @@ reportajes, la noticia de Scribe v3 y la de Fable 5.2).
 - Las traducciones traducen el título, las etiquetas, las series y la nota; `scripts/idiomas.py` comprueba que el
   tipo, la unidad y los valores son los mismos que en castellano. El corrector de estilo no puede tocarlo (ADR 0083).
 
+- **Las cifras, encima de cada punto solo si caben** (03-12-2026). El programa calcula si la cifra más larga cabe en
+  el sitio de cada punto o columna; en un gráfico de líneas con varias series y más de cuatro puntos no las pinta
+  nunca, porque las líneas se cruzan. Si no caben, el eje vertical lleva sus números en cuatro pasos redondos
+  (250, 500, 750, 1.000) y cada punto o columna dice su cifra al pasar el ratón (`<title>`); quien no ve el gráfico
+  sigue teniendo todos los datos en su descripción. La leyenda pasa a otra línea si no cabe en una.
+
 ## Consecuencias
 
 - Los datos de un gráfico se comprueban como cualquier cifra y se dibujan siempre igual y a escala.
@@ -37,3 +43,9 @@ reportajes, la noticia de Scribe v3 y la de Fable 5.2).
 Dibujados en local, en Chromium y Firefox, en escritorio y móvil, en tema claro y oscuro (16-11-2026): barras con los
 tres porcentajes del estudio de Stanford del reportaje del 14-11-2026, y columnas con dos series y líneas con datos de
 prueba.
+
+El 03-12-2026, la prueba del especial de fin de año (ADR 0116) sacó un gráfico de líneas con tres series y doce
+meses que no se leía: 36 cifras con su unidad, unas encima de otras, y la leyenda cortada. Ni el verificador (que
+mira los datos) ni la revisión de dibujos (que mira las ilustraciones) ven cómo se pinta un gráfico, así que el
+arreglo va en el programa. Comprobado en ese gráfico, en el ordenador (tema claro y oscuro) y en el móvil (390 px),
+y con todos los gráficos ya publicados, que no cambian.
