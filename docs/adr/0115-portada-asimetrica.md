@@ -18,7 +18,7 @@ fila, el resto es con los que hay que mirar de cuadrarlo». Ese primer arreglo s
 
 1. **La apertura no cambia.** Sin anuncio, va sola a todo el ancho, como antes; la pieza que sobra no sube a su
    lado (se probó y deja huecos bajo la entradilla de la apertura).
-2. **Filas de destacadas asimétricas.** `en_filas(..., asimetrica=True)` marca las filas de destacadas: en el
+2. **Filas de destacadas asimétricas.** `en_filas(..., asimetrica="izda"|"dcha")` marca las filas de destacadas: en el
    ordenador, la primera pieza de cada fila (la más reciente o importante) va en una columna del doble de ancho
    (`2fr 1fr 1fr` o `2fr 1fr`), con el titular más grande, y la columna ancha alterna de lado de una fila a la
    siguiente. En la primera fila va a la izquierda si la apertura va sola, y a la derecha si la apertura lleva su
