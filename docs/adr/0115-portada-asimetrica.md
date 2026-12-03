@@ -1,4 +1,4 @@
-# 115. Portada asimétrica: la pieza de más junto a la apertura y filas con una columna ancha
+# 115. Portada asimétrica: filas de destacadas con una columna ancha
 
 Fecha: 2026-12-03 · Estado: aceptado
 
@@ -8,20 +8,21 @@ El número del 03-12-2026, un jueves, traía cinco piezas del día. Sin columna 
 la semana (lunes), la apertura iba sola a todo el ancho, y las cuatro destacadas se repartían, por la regla de no
 dejar ninguna sola en una fila (ADR 0045), en dos filas de dos, con dibujos de media página. En la vista previa
 de las 5:00 Juanjo escribió: «la maquetacion de hoy del diario es muy mala, por que hay una noticia por fila?».
-Al ver el primer arreglo (la pieza de más junto a la apertura y una fila de tres iguales) añadió: «está mejor
+Al ver un primer arreglo (la pieza de más junto a la apertura y una fila de tres iguales) añadió: «está mejor
 pero sigue sin gustarme, por que no haces que una noticia sea mas grande (columna más ancha) y otra mas pequeña
-en la misma fila? el problema es que tanta simetria no queda bien en un diario».
+en la misma fila? el problema es que tanta simetria no queda bien en un diario». Y al ver la pieza al lado de la
+apertura: «no, así no, quedan huecos y desordenado. La primera noticia que es la principal puede ir en una sola
+fila, el resto es con los que hay que mirar de cuadrarlo». Ese primer arreglo se descartó.
 
 ## Decisión
 
-1. **La pieza que sobra, junto a la apertura.** En `cuerpo_portada`, si al lado de la apertura no hay anuncio
-   (columna o resumen) y las destacadas dejan una de más (1, 4, 7…), esa pieza va en el sitio del anuncio, con su
-   dibujo, su titular y su entradilla (`destacada junto-apertura`). Vale para la portada y para la página de un
-   número, que se componen igual.
+1. **La apertura no cambia.** Sin anuncio, va sola a todo el ancho, como antes; la pieza que sobra no sube a su
+   lado (se probó y deja huecos bajo la entradilla de la apertura).
 2. **Filas de destacadas asimétricas.** `en_filas(..., asimetrica=True)` marca las filas de destacadas: en el
    ordenador, la primera pieza de cada fila (la más reciente o importante) va en una columna del doble de ancho
-   (`2fr 1fr 1fr` o `2fr 1fr`), con el titular más grande, y la columna ancha alterna de lado: a la derecha en la
-   primera fila, en zigzag con la apertura, que ocupa la izquierda. El dibujo de la ancha tiene el mismo alto que
+   (`2fr 1fr 1fr` o `2fr 1fr`), con el titular más grande, y la columna ancha alterna de lado de una fila a la
+   siguiente. En la primera fila va a la izquierda si la apertura va sola, y a la derecha si la apertura lleva su
+   anuncio a la derecha. Con cuatro destacadas: ancha y estrecha, y debajo estrecha y ancha. El dibujo de la ancha tiene el mismo alto que
    los de su lado (proporción 1200/340 frente a 600/340: `fr` reparte el ancho que dejan los huecos, así que la
    columna ancha mide justo dos estrechas).
 3. **Solo donde cabe.** La asimetría se aplica desde 80rem y con la letra normal. Por debajo, o con cualquiera de
@@ -35,7 +36,7 @@ en la misma fila? el problema es que tanta simetria no queda bien en un diario»
 
 En una copia del número del 03-12 tomada del NAS, `revisar-maqueta.js` (Chromium, Firefox y WebKit; escritorio,
 tableta y móvil) y `revisar-anchos.js` (nueve anchuras, Chromium y Firefox) en la portada de los cinco idiomas y
-en la página del número del 02-12, también con `diario.letra` 2 y 4. Los únicos avisos que quedan ya salían sin el
+en la página del número del 02-12 (con columna de opinión y tres destacadas), y a 1280, 1440, 1600 y 1920 px, también con `diario.letra` 2 y 4. Los únicos avisos que quedan ya salían sin el
 cambio (la fecha de «Hace un año» y de algunas piezas compactas en euskera, y los de la letra más grande a 1100 px).
 
 ## Pendiente

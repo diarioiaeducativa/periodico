@@ -142,12 +142,6 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
   :root:not([data-letra]) .fila.asimetrica > :first-child .titular { font-size: calc(1.85rem * var(--letra-t)); line-height: 1.15; }
   :root:not([data-letra]) .fila.asimetrica > :first-child .entradilla { font-size: calc(1.08rem * var(--letra)); }
 }
-/* La destacada que sube junto a la apertura cuando no hay anuncio (ADR 0115): su filete de sección arriba, como
-   la apertura, y el dibujo con la misma proporción que en las filas */
-.destacada.junto-apertura { border-top: 4px solid var(--sec, var(--tinta)); padding-top: 0.8rem; }
-.junto-apertura .ilu, .junto-apertura .ilu.captura { box-sizing: border-box; aspect-ratio: 600 / 340; display: grid; place-items: center; overflow: hidden; }
-.junto-apertura .ilu svg, .junto-apertura .ilu img { width: 100%; height: 100%; object-fit: contain; }
-.junto-apertura .ilu.captura img { object-fit: cover; object-position: top; }
 /* La captura de un recurso llena su hueco, recortada por abajo, como en el resto de miniaturas */
 .fila:not(.sola) .destacada .ilu.captura img, .alt-fila .ilu.captura img, .alt-compacta .ilu.captura img { object-fit: cover; object-position: top; }
 /* Una destacada sola (un día de archivo con dos piezas) se compone como la apertura, no a todo el ancho */
