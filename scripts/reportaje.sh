@@ -142,6 +142,16 @@ if ! hay "reportajes/$FECHA.json"; then   # una segunda vuelta: el reportero lo 
   hay "reportajes/$FECHA.json" || sin "el verificador no lo da por bueno ni a la segunda: $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("motivo",""))' "reportajes/$FECHA.json" 2>/dev/null)"
 fi
 
+# El especial de fin de año: los doce meses, contra su enlace, por programa (ADR 0116). Si algo no cuadra, el
+# verificador lo corrige con lo que ha encontrado el programa; si sigue sin cuadrar, se avisa y sale igual.
+if [ -n "${ESPECIAL:-}" ] && python3 scripts/cifras_ano.py especial "$FECHA" > /dev/null 2>&1 \
+   && ! fallos=$(python3 scripts/cifras_ano.py comprobar-meses "$FECHA" 2>&1); then
+  log "los meses del especial no cuadran: $(echo "$fallos" | tr '\n' ' ')"
+  cp "reportajes/$FECHA.json" "reportajes-borrador/$FECHA-verificado-meses.json"
+  agente "$SONNET" 9-reportaje-repaso 30 "ESTA VEZ SOLO TIENES QUE CORREGIR EL CAMPO «meses» de reportajes/{FECHA}.json, que ya está verificado: no toques nada más ni vuelvas a partir del borrador. Un programa ha encontrado esto: $fallos. Abre el enlace de cada mes señalado (mcp__diario__contexto_mensaje o la pieza) y corrige el texto para que diga lo que muestra el enlace, o cambia el enlace por el del mensaje que lo dice."
+  json_ok "reportajes/$FECHA.json" || { log "la corrección de los meses rompió el reportaje: vuelve el verificado"; cp "reportajes-borrador/$FECHA-verificado-meses.json" "reportajes/$FECHA.json" 2>/dev/null; }
+  m=$(python3 scripts/cifras_ano.py comprobar-meses "$FECHA" 2>&1) || log "AVISO: los meses del especial siguen sin cuadrar: $(echo "$m" | tr '\n' ' ')"
+fi
 cp "reportajes/$FECHA.json" "reportajes-borrador/$FECHA-verificado.json"
 agente "$SONNET" 10-reportaje-ilustracion 30
 json_ok "reportajes/$FECHA.json" || { log "el ilustrador estropeó el JSON del reportaje: sale el verificado, sin infografía"; cp "reportajes-borrador/$FECHA-verificado.json" "reportajes/$FECHA.json"; }

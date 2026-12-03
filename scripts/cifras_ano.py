@@ -9,6 +9,7 @@ especial del 31 de diciembre (ADR 0108).
     python3 scripts/cifras_ano.py material 2026-12-12         el material del balance para los agentes, en semanas/
     python3 scripts/cifras_ano.py especial 2026-12-30         el año del número especial que se prepara esa noche, o nada (sale con 1)
     python3 scripts/cifras_ano.py material-especial 2026-12-30  el material del especial (semanas/) y sus cifras fijas (especiales/)
+    python3 scripts/cifras_ano.py comprobar-meses 2026-12-30    los doce meses del reportaje especial, contra su enlace (sale con 1 si fallan)
 
 Deja en `cifras/AÑO/` un JSON y un Markdown por grupo (`chatgpt`, `vce`, `edumedia`) y los de los tres juntos
 (`conjunto`). El Markdown es lo que lee el agente que escribe: cada cifra, con lo que mide y hasta qué día.
@@ -386,7 +387,47 @@ def material_especial(fecha):
     print(f"semanas/{fecha}.md y especiales/{ano}.json: el especial de {ano}")
 
 
+def comprobar_meses(fecha):
+    """Lo que un programa puede comprobar de los doce meses del reportaje especial (ADR 0116): que estén los doce, en
+    orden, con un texto de largo razonable y un enlace que exista (un mensaje de los grupos o una pieza publicada), y
+    que si el texto nombra un solo grupo, el enlace sea de ese grupo. El 03-12-2026, en la prueba, marzo decía que la
+    pregunta salió en ChatGPT-IA-edu y su enlace era de Vibe Coding Educativo, y el verificador no lo vio."""
+    r = json.loads((RAIZ / "reportajes" / f"{fecha}.json").read_text(encoding="utf-8"))
+    meses = r.get("meses") or []
+    fallos = []
+    if [m.get("mes") for m in meses if isinstance(m, dict)] != list(range(1, 13)):
+        fallos.append("tienen que ser doce entradas, con «mes» del 1 al 12 en orden")
+    publicado = (RAIZ / "publicado.txt").read_text(encoding="utf-8") if (RAIZ / "publicado.txt").exists() else ""
+    alias_grupo = {a.lower(): g for g, a in ALIAS.items()}
+    for m in meses:
+        if not isinstance(m, dict):
+            continue
+        n, texto, u = m.get("mes"), (m.get("texto") or "").strip(), (m.get("enlace") or "").strip()
+        nombre = MESES[n - 1] if isinstance(n, int) and 1 <= n <= 12 else f"mes {n}"
+        if not 40 <= len(texto) <= 130:
+            fallos.append(f"{nombre}: el texto tiene {len(texto)} caracteres (de 60 a 110)")
+        t = re.fullmatch(r"https://t\.me/([A-Za-z0-9_]+)/\d+(?:/\d+)?", u)
+        pz = re.fullmatch(r"pieza:(\d{4}-\d{2}-\d{2})/([\w-]+)", u)
+        if t:
+            g_enlace = alias_grupo.get(t.group(1).lower())
+            if not g_enlace:
+                fallos.append(f"{nombre}: el enlace {u} no es de ninguno de los tres grupos")
+            nombrados = [g for g, n_ in GRUPOS.items() if n_.lower() in texto.lower()]
+            if g_enlace and len(nombrados) == 1 and nombrados[0] != g_enlace:
+                fallos.append(f"{nombre}: el texto habla de {GRUPOS[nombrados[0]]}, pero el enlace {u} es de {GRUPOS[g_enlace]}")
+        elif pz:
+            if f"{pz.group(1)}/{pz.group(2)}" not in publicado:
+                fallos.append(f"{nombre}: la pieza {u} no está en publicado.txt")
+        else:
+            fallos.append(f"{nombre}: el enlace «{u}» no es un mensaje de los grupos ni una pieza del diario")
+    for f in fallos:
+        print(f)
+    return not fallos
+
+
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] == "comprobar-meses":
+        sys.exit(0 if comprobar_meses(sys.argv[2]) else 1)
     if len(sys.argv) == 3 and sys.argv[1] in ("especial", "material-especial"):
         fecha = sys.argv[2]
         if fecha not in ESPECIALES:

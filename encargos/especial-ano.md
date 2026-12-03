@@ -61,6 +61,10 @@ Y un campo más, **`meses`**, que pinta la cuadrícula de la portada: doce entra
 Cada `texto`, un hecho del mes (no una valoración) que el reportaje cuenta o que está en lo publicado ese mes; cada
 `enlace`, a donde se comprueba. Diciembre llega hasta el día del material.
 
+**Para el verificador**: cada mes se comprueba abriendo su enlace (`mcp__diario__contexto_mensaje` o la pieza): que
+el hecho esté allí, que el grupo que nombra el texto sea el del enlace y que pasara ese mes. Después lo repasa un
+programa (`scripts/cifras_ano.py comprobar-meses`), y lo que encuentre se le devuelve para que lo corrija.
+
 ## La viñeta del año
 
 La noche del especial, la viñeta no sale de una pieza del día: es **la del año en los grupos**. Para el guionista: los
