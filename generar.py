@@ -1779,11 +1779,15 @@ def reparto(n):
     return [3] * (n // 3 - 1) + [2, 2]
 
 
-def en_filas(htmls, clase):
-    """Las piezas ya compuestas, en filas seguidas según `reparto`, cada una con sus columnas."""
+def en_filas(htmls, clase, asimetrica=False):
+    """Las piezas ya compuestas, en filas seguidas según `reparto`, cada una con sus columnas. Con `asimetrica`, en
+    el ordenador la primera de cada fila va en una columna del doble de ancho, a la derecha en la primera fila y a la
+    izquierda en la siguiente, en zigzag con la apertura: tanta simetría no parece un diario (ADR 0115)."""
     html_, i = "", 0
     for k, t in enumerate(reparto(len(htmls))):
         sola = " sola" if t == 1 else ""
+        if asimetrica and t > 1:
+            sola = " asimetrica" + (" ancha-dcha" if k % 2 == 0 else "")
         sigue = " fila-sigue" if k else ""
         html_ += f'<div class="fila {clase}{sola}{sigue}" style="--n:{t}">{"".join(htmls[i:i + t])}</div>'
         i += t
@@ -1839,9 +1843,14 @@ def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira="", eds=()):
         destacadas.append(mas_hoy.pop())
     # El día que sale la columna, su anuncio junto a la apertura (ADR 0092); el lunes, el del resumen de la semana (ADR 0100)
     anuncio = anuncio_opinion(prof, opinion) if opinion else anuncio_semana(prof, p0["fecha"], eds, p0)
+    # Sin anuncio, si las destacadas dejan una de más (1, 4, 7…), esa sube junto a la apertura, en el sitio de la
+    # columna: así debajo quedan filas de tres y no dos filas de dos con dibujos de media página (ADR 0115)
+    if not anuncio and len(destacadas) % 3 == 1:
+        anuncio = pieza(prof, destacadas.pop(), "destacada junto-apertura", 2, True, mostrar_fecha, relleno=True)
     html_ = apertura_portada(prof, p0, anuncio, mostrar_fecha)
     if destacadas:
-        html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas")
+        html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas",
+                          asimetrica=True)
     if mas_hoy:
         # Sin título: cada pieza lleva su sección, y van en las columnas de las destacadas
         html_ += en_filas([pieza(prof, p, "menor", 3, False, mostrar_fecha) for p in mas_hoy], "fila-menores mas-dia")
@@ -2144,8 +2153,9 @@ def firma_opinion(p):
 
 
 def apertura_portada(prof, p0, anuncio, mostrar_fecha):
-    """La pieza de apertura y, a su derecha, un anuncio: el de la columna de opinión el día que sale (ADR 0092) o el
-    del resumen de la semana los lunes (ADR 0100), como la columna de un periódico junto a la noticia principal: el
+    """La pieza de apertura y, a su derecha, un anuncio: el de la columna de opinión el día que sale (ADR 0092), el
+    del resumen de la semana los lunes (ADR 0100) o, si no hay ninguno, la destacada que sobraría en las filas
+    (ADR 0115), como la columna de un periódico junto a la noticia principal: el
     titular de la apertura a lo ancho y, debajo, la entradilla y el dibujo. En la tableta y el móvil, el anuncio va
     debajo de la apertura."""
     if not anuncio:

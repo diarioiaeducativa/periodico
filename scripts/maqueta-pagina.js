@@ -43,8 +43,13 @@
         const fondos = fila.map(fondoTexto); const d = Math.max(...fondos) - Math.min(...fondos);
         if (d > 90) g.dataset.maquetaFallo = '1';
         if (d > 90) fallos.push(`hueco de ${Math.round(d)} px en ${nombre(g)} (${g.className.toString().slice(0, 30)})`);
-        const ilus = fila.map(c => c.querySelector(':scope > .ilu, :scope > figure')).filter(x => x && vis(x)).map(x => Math.round(x.getBoundingClientRect().height));
-        if (ilus.length > 1 && Math.max(...ilus) - Math.min(...ilus) > 4) fallos.push(`miniaturas de ${ilus.join('/')} px en ${nombre(g)}`);
+        // Solo los dibujos que empiezan a la misma altura forman fila: el de la apertura, debajo de su titular, no se
+        // compara con el de la pieza que va a su lado (ADR 0115)
+        const porAltura = {};
+        for (const x of fila.map(c => c.querySelector(':scope > .ilu, :scope > figure')).filter(x => x && vis(x))) {
+          const r = x.getBoundingClientRect(); (porAltura[Math.round(r.top / 8)] = porAltura[Math.round(r.top / 8)] || []).push(Math.round(r.height)); }
+        for (const ilus of Object.values(porAltura))
+          if (ilus.length > 1 && Math.max(...ilus) - Math.min(...ilus) > 4) fallos.push(`miniaturas de ${ilus.join('/')} px en ${nombre(g)}`);
       }
     }
     // Fechas solas en su línea o pisando otro texto
