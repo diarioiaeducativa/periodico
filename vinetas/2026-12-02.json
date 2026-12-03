@@ -1,0 +1,146 @@
+{
+ "fecha": "2026-12-02",
+ "elegida": {
+  "n": 1,
+  "pieza": "cache-claude-coste-agentes",
+  "idea": "Si Tiza para más de cinco minutos, a Algoritmo se le borra lo leído y hay que pagarlo otra vez: el recreo entero diciéndole «hola» cada cuatro minutos (remata Tiza; el giro está en el rótulo de la tercera viñeta).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, programando con IA a medias.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Paro cinco minutos y me tomo un café.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¡Cinco no! A los cinco se me borra lo leído y hay que pagarlo otra vez.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y qué propones?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Que me digas algo antes de los cinco. Lo que sea.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Cada cuatro minutos, todo el recreo.",
+     "escenario": "sala_profes",
+     "objeto": "taza",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hola.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (7): sale del dato central de la noticia (el caché de cinco minutos que caduca en las pausas y la recomendación de mandar una petición de mantenimiento), se entiende sin haberla leído porque Algoritmo lo explica en una frase, y el remate es una sola palabra apoyada en el rótulo de la tercera viñeta y en la taza: el descanso convertido en guardia. No nombra a ninguna empresa ni se ríe de nadie. La 2 (el claustro reinventado) le sigue de cerca, pero la frase final es una sentencia que casi explica el chiste, Algoritmo acaba «agotado» sin motivo y bromea con el proyecto de una persona con nombre, autora del diario. La 3 tiene un remate reconocible pero forzado: un grupo de mensajería no es «un agente que sugiere». La 4 se apoya en un juego de palabras con «negro» y la 5 cierra con una frase larga y poco natural.",
+ "retoques": "Texto: acortado el segundo bocadillo de la viñeta 2 («antes de que pasen los cinco» pasa a «antes de los cinco»), para que el ritmo llegue más rápido al remate; el primer bocadillo de cada viñeta no se toca. Rótulo de la primera viñeta: está, sitúa (sala de profes, programando con IA) sin adelantar el chiste y tiene 50 caracteres; se deja. Ningún bocadillo pasa de 90 caracteres (el más largo, 71). Variedad: sala_profes es un escenario libre; la taza no ha salido en los tres números anteriores; las caras (harto en Tiza, preocupado y contento en Algoritmo) y las posturas (sostener en Tiza, cabeza y arriba en Algoritmo) son de las no usadas o poco repetidas, así que no se cambian. Molde: los dos últimos remates fueron de personajes distintos, y aquí remata Tiza con el giro en el rótulo, no Algoritmo con literalidad. Cabe.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "cache-claude-coste-agentes",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Fiel a la noticia (cinco minutos, se paga de nuevo, petición de mantenimiento). Remate de una palabra, con el giro en el rótulo y la taza."
+  },
+  {
+   "n": 2,
+   "pieza": "vilamussol-pueblo-agentes",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 6.5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena idea (la IA reinventa el claustro) y datos correctos (reunión de los lunes, actas y ordenanzas), pero el remate es una sentencia que roza explicar el chiste, la cara final de Algoritmo no se justifica y bromea con el proyecto de una persona identificable, en el límite de la prohibición."
+  },
+  {
+   "n": 3,
+   "pieza": "dots-chatgpt-espana",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Datos correctos (tareas largas en la nube, sugiere lo no pedido). El paso de «agente» a «grupo del claustro» es forzado y las dos primeras viñetas son el mismo golpe repetido."
+  },
+  {
+   "n": 4,
+   "pieza": "kling-dolby-vision",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Fiel al anuncio (sin fecha, precio ni países), pero el remate es un juego de palabras con «negro», en el límite de lo prohibido, y quien no conoce el anuncio no sabe de qué se habla en la primera viñeta."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 5.5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Idea simpática (para septiembre de 2027 Algoritmo será la versión antigua) y dato correcto, pero el remate va en dos frases torpes y la primera viñeta es un titular recitado."
+  }
+ ]
+}

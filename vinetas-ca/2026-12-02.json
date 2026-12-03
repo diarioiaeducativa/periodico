@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-02",
+ "elegida": {
+  "n": 1,
+  "pieza": "cache-claude-coste-agentes",
+  "idea": "Si Guix para més de cinc minuts, a Algorisme se li esborra el que ha llegit i cal pagar-ho una altra vegada: tota l'estona del pati dient-li «hola» cada quatre minuts (remata Guix; el gir és al rètol de la tercera vinyeta).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la sala de professorat, programant amb IA a mitges.",
+     "escenario": "sala_profes",
+     "tiza": {"expresion": "neutral", "postura": "abajo", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "preocupado", "postura": "cabeza", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Paro cinc minuts i prenc un cafè.", "tipo": "habla"},
+      {"quien": "algoritmo", "texto": "Cinc no! Als cinc se m'esborra el que he llegit i cal pagar-ho una altra vegada.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {"expresion": "pensativo", "postura": "cruzar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "orgulloso", "postura": "senalar", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "I què proposes?", "tipo": "habla"},
+      {"quien": "algoritmo", "texto": "Que em diguis alguna cosa abans dels cinc. El que sigui.", "tipo": "habla"}
+     ]
+    },
+    {
+     "cartela": "Cada quatre minuts, tot el pati.",
+     "escenario": "sala_profes",
+     "objeto": "taza",
+     "lleva": "tiza",
+     "tiza": {"expresion": "harto", "postura": "sostener", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "contento", "postura": "arriba", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Hola.", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

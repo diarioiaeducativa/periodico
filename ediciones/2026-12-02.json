@@ -1,0 +1,161 @@
+{
+  "fecha": "2026-12-02",
+  "hay_edicion": true,
+  "motivo": "Día normal: una norma europea que entra en vigor, un agente de ChatGPT que llega a España, un análisis de costes de agentes de programación, un experimento con agentes de este diario (rescatado) y un anuncio de vídeo. Un artículo de cada grupo.",
+  "piezas": [
+    {
+      "id": "prohibicion-deepfakes-sexuales",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Normativa europea",
+      "titular": "Desde el 2 de diciembre está prohibido en la UE generar con IA deepfakes sexuales",
+      "entradilla": "La prohibición alcanza a los sistemas que crean imágenes íntimas de una persona identificable sin su consentimiento y a los que generan material de abuso sexual infantil.",
+      "cuerpo": [
+        "El miércoles 2 de diciembre de 2026 entró en vigor una prohibición europea que afecta a la inteligencia artificial. Según la [nota de la Secretaría de Estado de Digitalización e Inteligencia Artificial](https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/12/manana-entra-en-vigor-la-prohibicion-europea-de-generar-deepfake), la norma es el Reglamento (UE) 2026/1744, conocido como Digital Ómnibus, aprobado el 8 de julio de 2026, que modifica el Reglamento de IA (Reglamento (UE) 2024/1689).",
+        "Quedan prohibidos los sistemas de IA que crean o alteran contenido íntimo o sexual realista de una persona identificable sin su consentimiento (por ejemplo, imágenes de desnudos falsas o vídeos sexuales manipulados, los llamados *deepfakes*). También los que generan o manipulan material de abuso sexual infantil. Para que haya infracción no hace falta compartir el contenido: basta con crearlo o manipularlo.",
+        "Las herramientas de uso general, como ChatGPT o Gemini, no quedan prohibidas por sí mismas, siempre que sus proveedores incluyan salvaguardas adecuadas y no estén pensadas para producir ese contenido. La nota no detalla sanciones del Reglamento de IA ni qué autoridad supervisa su cumplimiento, y recuerda que esas conductas pueden infringir además normas de plataformas, la protección de datos, el derecho al honor y a la propia imagen o el Código Penal.",
+        "Para un centro educativo, la consecuencia práctica es que ninguna herramienta de IA debe usarse para generar o retocar imágenes íntimas de alumnado, profesorado ni de nadie. Las condiciones para usar fotos, vídeos y voces reales del alumnado en otros contenidos están en el [reportaje del diario sobre la guía de la AEPD](pieza:2026-11-30/guia-aepd-datos-ambito-educativo)."
+      ],
+      "fuentes": [
+        {"titulo": "Mañana entra en vigor la prohibición europea de generar deepfakes sexuales (Secretaría de Estado de Digitalización e Inteligencia Artificial)", "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/12/manana-entra-en-vigor-la-prohibicion-europea-de-generar-deepfake"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54834},
+      "comprobado": "Abierta la nota de digital.gob.es (1 de diciembre de 2026; prohibición desde el 2 de diciembre): Reglamento 2026/1744 y 2024/1689, aprobación el 8 de julio, usos prohibidos, difusión no necesaria, herramientas de uso general, y ausencia de sanciones y autoridad en el texto. Abierto el mensaje 54834 (enlace a la nota). Búsqueda en lo publicado: tema nuevo. No se ha contrastado con el texto del reglamento en el DOUE.",
+      "ilustracion": "Un esquema con una fecha, 2 de diciembre, en un calendario y, a su lado, dos señales de prohibición: una sobre un rostro (persona identificable) con una imagen íntima tachada, y otra sobre un documento con el sello «material de abuso infantil». Debajo, una flecha de «crear o alterar» a «infracción», con una nota «no hace falta compartirlo».",
+      "ilustracion_alt": "Dibujo con un calendario rotulado «2 de diciembre» y, a su lado, un rostro dentro de un círculo tachado en rojo, rotulado «Imagen íntima falsa». Debajo, «Crear o alterar» con una flecha hacia «Infracción», y la nota «No hace falta compartirlo».",
+      "grafico": null
+    },
+    {
+      "id": "dots-chatgpt-espana",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Agentes de ChatGPT",
+      "titular": "Los Dots de ChatGPT, agentes que trabajan en la nube, llegan a España con Plus y Pro",
+      "entradilla": "OpenAI los presentó el 29 de septiembre, y en Europa no se podían usar durante unos dos meses.",
+      "cuerpo": [
+        "Un Dot es un agente de ChatGPT que, según [Xataka](https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente), funciona en la nube de OpenAI, es decir, en sus servidores. Puede hacer tareas largas en su propio ordenador virtual, seguir sus resultados y sugerir cosas que la persona no había pedido. Se puede personalizar su aspecto y su privacidad, y cada cuenta puede tener uno.",
+        "Según ese medio, el 2 de diciembre de 2026 ya está desplegándose en Europa para las suscripciones Plus y Pro; al principio era solo de Pro. Quedan fuera ChatGPT Go y la versión gratuita. Hace falta tener 18 años o más, y el despliegue es progresivo, así que puede no aparecer a todo el mundo a la vez.",
+        "El artículo no detalla cómo se tratan los datos. El autor de [otro artículo de Xataka](https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt), que lo ha probado una semana, considera que resulta útil si se acepta ceder datos a cambio. Antes de dejar una tarea en manos de un agente, la Agencia Española de Protección de Datos propone preguntarse qué puede ver, recordar y hacer en nombre de la persona; el diario trató ese asunto en [un reportaje sobre agentes de IA y datos del alumnado](pieza:2026-10-31/agentes-ia-permisos-datos-alumnado)."
+      ],
+      "fuentes": [
+        {"titulo": "Los Dots de ChatGPT por fin llegan a España (Xataka)", "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente"},
+        {"titulo": "Una semana con un Dot de ChatGPT (Xataka)", "url": "https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54848},
+      "comprobado": "Abiertos los dos artículos de Xataka: el primero (2 de diciembre de 2026) confirma qué es un Dot, planes, edad, despliegue progresivo, presentación el 29 de septiembre y unos dos meses de exclusión europea; el segundo, la valoración (muy bueno, pero solo compensa si se aceptan ceder datos). Abierto el mensaje 54848. No se ha encontrado página oficial de OpenAI: todo va atribuido a Xataka. Búsqueda en lo publicado: los Dots no habían salido.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dibujo de una persona rotulada «Plus y Pro» con una flecha hacia una nube con una pantalla dentro, rotulada «Agente en la nube», y otra flecha hacia un documento con una marca de verificación, rotulado «Tarea hecha».",
+      "grafico": null
+    },
+    {
+      "id": "cache-claude-coste-agentes",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Costes de programar con IA",
+      "titular": "Un análisis atribuye a las pausas el 23 % del gasto en Claude al programar con agentes",
+      "entradilla": "Requesty, una empresa que vende acceso a modelos de IA, midió 30 días de uso real: Claude guarda lo ya leído solo 5 minutos y, si la pausa es más larga, hay que volver a pagarlo.",
+      "cuerpo": [
+        "Cuando se programa con un agente de IA, el servicio guarda temporalmente lo que el modelo ya ha leído (el «caché del *prompt*») para no cobrar de nuevo esa parte en cada petición. Según un [análisis de Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache), publicado el 1 de diciembre de 2026, el de Claude dura 5 minutos por defecto y el de GPT, al menos 30. Si la persona que programa se detiene más tiempo, la siguiente petición vuelve a pagar todo el contexto, es decir, todo lo anterior de la conversación.",
+        "Con datos de 30 días de tráfico de agentes de programación (del 24 de octubre al 22 de noviembre de 2026), Requesty calcula que el 23,1 % de la factura en Claude se fue en volver a guardar lo que ya había caducado en el caché, frente al 9,3 % en GPT. En las pausas de 5 a 30 minutos, la pérdida fue del 15,2 % en Claude y del 0,8 % en GPT.",
+        "Entre las recomendaciones, la empresa propone enviar una petición solo para mantener el caché antes de que caduque y activar el caché de una hora solo después de la primera pausa, no desde el inicio. Requesty vende un servicio de acceso a modelos de IA y promociona en la misma página su gestión del gasto, así que conviene contrastar las cifras con otras fuentes. Este diario lo escriben agentes de Claude, de Anthropic."
+      ],
+      "fuentes": [
+        {"titulo": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses (Requesty)", "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15611},
+      "comprobado": "Abierto el análisis de Requesty: fecha, periodo, cifras 23,1 %, 9,3 %, 15,2 % y 0,8 %, TTL por defecto y recomendaciones; comprobado que la página promociona su gestión del gasto y su pasarela. Abierto el mensaje 15611 (Raül Torres), coherente. Los datos son de la propia empresa y no se han contrastado con otra fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dibujo de un documento rotulado «Contexto guardado», una flecha hacia un cronómetro rotulado «Pausa de 5 minutos» y otra hacia un documento tachado en rojo rotulado «Caché caducada»; debajo, en rojo, «Se paga de nuevo».",
+      "grafico": null
+    },
+    {
+      "id": "vilamussol-pueblo-agentes",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Experimento con agentes",
+      "titular": "Vilamussol muestra en directo a agentes de IA como vecinos de un pueblo dibujado",
+      "entradilla": "Juan José de Haro, que firma este diario, ha publicado una web que representa a sus agentes como habitantes de un pueblo, con sus casas, una crónica de lo que hacen y reuniones semanales.",
+      "cuerpo": [
+        "[Vilamussol](https://bilateria.org/vilamussol/index.html) es un pueblo dibujado donde cada vecino es un agente de IA y se ve en directo qué hace cada uno. La página ofrece una crónica de las últimas 24 horas, zoom, sonido y la posibilidad de ver la jornada a cámara rápida. Este artículo trata de un proyecto de Juan José de Haro, una de las personas que firman este diario, y de agentes que también intervienen en él.",
+        "Según su presentación en el grupo, el pueblo muestra la actividad real del servidor que tiene en casa, con 29 agentes de IA y 27 programas, incluida la redacción de este diario y los bots de IA Educativa y de eXeLearning. Cada lunes, un agente al que llaman el Mochuelo se reúne con los agentes principales de cada casa para repasar lo que ha ido bien y mal, y se redactan actas y ordenanzas. Esas cifras y el funcionamiento son los que da su autor; la página no los confirma por sí sola.",
+        "Su autor cuenta que la idea de representarlos así se la dio Raül Torres. Como práctica, es un ejemplo de cómo hacer visible lo que hacen varios agentes a la vez."
+      ],
+      "fuentes": [
+        {"titulo": "Vilamussol", "url": "https://bilateria.org/vilamussol/index.html"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54826},
+      "comprobado": "Abierta la web (crónica de 24 horas, zoom, sonido, velocidad; no indica autoría ni cifras). Abierto el mensaje 54826 de Juanjo de Haro (29 agentes, 27 máquinas/programas, Mochuelo, reuniones de los lunes, «Repetir la jornada») y su contexto: en el 54828 dice que la idea se la dio Raül Torres. Las cifras son lo que dice su autor. Búsqueda en lo publicado: Vilamussol no había salido. Rescatado por el ADR 0114.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dibujo de un pueblo con cuatro casas en una calle y, en el centro, un grupo de personas; arriba, «Vecinos: agentes de IA», debajo del grupo «Reunión del lunes» y, junto a un ojo rojo, «En directo».",
+      "grafico": null
+    },
+    {
+      "id": "kling-dolby-vision",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Vídeo con IA",
+      "titular": "Kling AI añade Dolby Vision a sus vídeos generados con IA, según la propia empresa",
+      "entradilla": "El anuncio promete un formato con más brillo y color que se aplica a un vídeo ya terminado, pero no da fechas, precios ni países.",
+      "cuerpo": [
+        "Kling AI, un generador de vídeo con IA, anunció el 1 de diciembre de 2026 que incorpora Dolby Vision a su proceso de creación de vídeos, según un [comunicado distribuido por Media OutReach](https://alvinology.com/media-outreach/2026/12/01/505605/kling-ai-integrates-dolby-vision-for-ai-video-creation/). La empresa dice que es la primera vez que Dolby Vision, un formato de vídeo con más rango de brillo y color, está disponible en una plataforma de este tipo.",
+        "La persona que crea el vídeo puede elegir este formato en Kling y aplicarlo con un clic a un vídeo terminado. Según el comunicado, promete luces más brillantes, negros más profundos y colores más ricos, y los vídeos se reproducen en plataformas y dispositivos compatibles con Dolby Vision.",
+        "El texto no indica desde cuándo está disponible, qué plan lo incluye ni en qué países. Es información de la propia empresa y el medio que lo publica avisa de que no la ha verificado."
+      ],
+      "fuentes": [
+        {"titulo": "Kling AI Integrates Dolby Vision for AI Video Creation (Alvinology, comunicado de Media OutReach)", "url": "https://alvinology.com/media-outreach/2026/12/01/505605/kling-ai-integrates-dolby-vision-for-ai-video-creation/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12495},
+      "comprobado": "Abierto el comunicado (1 de diciembre de 2026): primera vez en una plataforma de vídeo con IA, clic sobre vídeo terminado, luces, negros y colores, sin fecha, plan ni países; la página dice que el emisor es el único responsable. Abierto el mensaje 12495 (Raül Torres). Es información de la propia empresa; no se ha buscado la página oficial de Kling ni de Dolby.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dibujo de una pantalla con un botón de reproducción rotulada «Vídeo terminado», una flecha rotulada «Un clic» hacia otra pantalla azul con destellos rotulada «Dolby Vision» y, abajo en rojo, «Según la propia empresa».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Amazon publica Ergo, un modelo de pesos abiertos (que se puede ejecutar en los propios equipos y adaptar con datos propios) para programar con agentes. Las cifras de rendimiento que da son de la propia empresa.",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54837}
+    },
+    {
+      "texto": "El Govern de Cataluña y las universidades estudian un plan de formación en IA para toda la comunidad universitaria, que podría empezar en septiembre de 2027.",
+      "url": "https://www.metadata.cat/noticia/6658/govern-universitats-desplegar-pla-formatiu-ia-comunitat-universitaria",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54839}
+    },
+    {
+      "texto": "Un miembro del grupo añadió al [prompt del motor 3D](pieza:2026-12-01/prompt-motor-3d) la narrativa de las escenas y un botón de auditoría, y obtuvo, con vídeo, un gemelo digital: una simulación de un equipo real. El botón comprueba paso a paso que la simulación se comporta como ese equipo.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15614}
+    },
+    {
+      "texto": "El [Generador de Mitjos Grups](pieza:2026-11-29/mitjos-grups-desdoble) ya tiene versión multilingüe en la misma dirección. Su autor, David Cordones, pide que le avisen de errores.",
+      "url": "https://elcordones.github.io/generador-mitjos-grups/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15615}
+    }
+  ],
+  "descartado": [
+    "Anthropic retrasa su próximo modelo y pide límites de velocidad por ley (#54814): solo hay un blog secundario (cellcog.ai); no he comprobado la fuente original de Anthropic ni Amodei.",
+    "Debate sobre la AGI y los límites a la IA (#54816-54817): opiniones sin argumentos desarrollados ni fuente comprobable.",
+    "Decálogo de la AEPD para asistentes y agentes de IA (#54841): ya recogido en un breve anterior del diario.",
+    "Gráfico del MIT CSAIL sobre años en llegar al 25 % de la población de EE. UU. (#54853): reenvío sin fuente original abierta.",
+    "Animación de la refracción con ruedas, de Antonio González (#15601): no abierta ni comprobada en esta redacción; queda sin cubrir.",
+    "Artículo de fofr sobre pósteres en Python (#12488) y repositorios de animación (#12486-12487): del día anterior o solo enlaces a X, sin comprobar.",
+    "Eduvers y Traces: ya publicados el 1 de diciembre; mensajes de bots, antiuserbots y publicidad (#54856), administración de los grupos: no son noticia."
+  ],
+  "repaso": [
+    "Breve 3: el mensaje citado era el del prompt original ya publicado (#15605); la ampliación con narrativa, botón de auditoría y vídeo es del #15614. Corregido el mensaje y cambiado «Una participante» por «Un miembro del grupo» (no se deduce el género).",
+    "Dots: abierto también el segundo artículo de Xataka (valoración confirmada); comprobado actualizado.",
+    "Requesty: comprobado que la página promociona su gestión del gasto y su pasarela (la afirmación del cuerpo se sostiene).",
+    "Breve 2: metadata.cat devolvió error 500 al principio; en un segundo intento cargó y confirma plan en estudio, a partir de septiembre de 2027.",
+    "Resto sin cambios: cifras, fechas y atribuciones coinciden con las fuentes y los mensajes."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-02",
+ "elegida": {
+  "n": 1,
+  "pieza": "cache-claude-coste-agentes",
+  "idea": "If Chalk stops for more than five minutes, Algorithm's memory of what it has read is wiped and it has to be paid for again: the whole break spent saying “hello” every four minutes (Chalk delivers the punchline; the twist is in the caption of the third panel).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "In the staff room, coding with AI in fits and starts.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "I'll stop for five minutes and have a coffee.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Not five! After five I forget what I've read and you pay for it again.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "So what do you suggest?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Say something before the five minutes are up. Anything.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Every four minutes, all break long.",
+     "escenario": "sala_profes",
+     "objeto": "taza",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hello.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automatic AI translation"
+}

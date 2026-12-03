@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-02",
+ "elegida": {
+  "n": 1,
+  "pieza": "cache-claude-coste-agentes",
+  "idea": "Se Xiz para máis de cinco minutos, a Algoritmo bórraselle o que leu e hai que pagalo outra vez: o recreo enteiro dicíndolle «Ola» cada catro minutos (remata Xiz; o xiro está no rótulo da terceira viñeta).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na sala do profesorado, programando con IA a medias.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Paro cinco minutos e tomo un café.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Cinco non! Aos cinco bórraseme o que leín e hai que pagalo outra vez.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "E que propós?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Que me digas algo antes dos cinco. O que sexa.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Cada catro minutos, todo o recreo.",
+     "escenario": "sala_profes",
+     "objeto": "taza",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Ola.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

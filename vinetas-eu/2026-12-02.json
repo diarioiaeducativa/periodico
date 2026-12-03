@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-02",
+ "elegida": {
+  "n": 1,
+  "pieza": "cache-claude-coste-agentes",
+  "idea": "Klarionek bost minutu baino gehiago pausatzen badu, Algoritmok irakurritakoa ezabatzen zaio eta berriz ordaindu behar da: jolas-ordu osoa lau minuturo «kaixo» esaten (Klarionek amaitzen du; bihurritzea hirugarren vinetaren kartelan dago).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Irakasle-gelan, AArekin programatzen, tarte baterako.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Bost minutuz geldituko naiz, kafe bat hartzeko.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Bost ez! Bostetan irakurritakoa ezabatzen zait eta berriz ordaindu behar da.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta zer proposatzen duzu?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Bost minutu baino lehen zerbait esatea. Edozer.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Lau minuturo, jolas-ordu osoan.",
+     "escenario": "sala_profes",
+     "objeto": "taza",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Kaixo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
