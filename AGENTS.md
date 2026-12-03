@@ -157,6 +157,8 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   `franja_especial_ano()` de `generar.py`. El 25 de diciembre, el 1 y el 6 de enero, la felicitación con su dibujo, arriba de
   la portada (ADR 0117, `fiestas.py` y `franja_fiesta()`); en las vacaciones de Navidad, el espumillón por encima de la
   cabecera (`fiestas.espumillon()`).
+  El 28 de diciembre, la inocentada (ADR 0118): una noticia falsa sobre el diario, aprobada por Juanjo, en
+  `inocentadas/AÑO.json` (fuera de `ediciones/`), y la llufa a Tiza en la cabecera.
 - **Revisión de dibujos** (ADR 0005 y 0111): `scripts/revisar-dibujos.py`; lo que
   sigue mal va a `revision/FECHA/retirados/` (con lo que dijo el revisor en `motivos.json`) y el reparador lo
   corrige y lo vuelve a poner: ninguna pieza sale sin dibujo (Juanjo, 01-12-2026). Sus rótulos en cada idioma,

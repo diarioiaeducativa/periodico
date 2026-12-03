@@ -1380,7 +1380,7 @@ ALGORITMO_OREJA = (
     '<path class="a" d="M-28 264 L-44 234 M28 264 L44 234"/>')
 
 
-def orejas(prof, con_gorro=False):
+def orejas(prof, con_gorro=False, llufa=False):
     """Los dos personajes a los lados de la cabecera, de pie sobre el filete doble: Tiza a la izquierda y
     Algoritmo a la derecha, como en la viñeta (ADR 0022). Cada uno dice su nombre al pasar por encima y lleva
     a «La viñeta», donde salen cada día. En las vacaciones de Navidad, con gorro (vineta.navidad)."""
@@ -1392,6 +1392,8 @@ def orejas(prof, con_gorro=False):
     if con_gorro:   # el SVG deja ver lo que sale por arriba (overflow: visible), así que la caja no cambia
         tiza += vineta.gorro(1, 190, 52, -8, "var(--k)")
         algo += vineta.gorro(0, 223, 64, -8, "var(--k)")
+    if llufa:   # el 28 de diciembre, Tiza lleva la llufa colgada (ADR 0118)
+        tiza += fiestas.LLUFA
     return (f'<div class="orejas">{una("izq", L["nombre_tiza"], (-36, 162, 72, 172), tiza)}'
             f'{una("der", L["nombre_algoritmo"], (-50, 162, 100, 172), algo)}</div>')
 
@@ -1419,7 +1421,7 @@ def cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True, activa=None, ant=""
   </div>
   <{etiqueta} class="mancheta">{nombre}</{etiqueta}>
   <p class="lema">{L["lema"]}</p>
-  {orejas(prof, navidad)}
+  {orejas(prof, navidad, fiestas.inocentes(sale))}
   {barra_secciones(prof, activa, ant, sig, dia if dia and dia.get("fecha") != ULTIMA else None)}
 </header>"""
 
@@ -2300,6 +2302,52 @@ def franja_fiesta(d):
 </section>"""
 
 
+def inocentada(d):
+    """La inocentada del número que sale el 28 de diciembre (ADR 0118), en la lengua de la edición, si hay una aprobada
+    para ese año en `inocentadas/AÑO.json`. No es una pieza del número: no va al bot, a las redes, al buscador ni al
+    papel, que salen de las piezas."""
+    if not d or not d.get("fecha") or not fiestas.inocentes(publicacion(d["fecha"])):
+        return None
+    f = RAIZ / "inocentadas" / f'{publicacion(d["fecha"])[:4]}.json'
+    if not f.exists():
+        return None
+    datos = json.loads(f.read_text(encoding="utf-8"))
+    x = datos.get(L["codigo"]) or datos["es"]
+    # Desde el día siguiente, en la hemeroteca, lleva su rótulo, para que quien la encuentre después sepa qué es
+    return dict(x, id=datos["id"], fecha=d["fecha"], pasada=d["fecha"] != ULTIMA)
+
+
+def dibujo_inocentada(x):
+    return f'<figure class="vineta fiesta-ilu" role="img" aria-label="{e(x["alt"])}">{fiestas.escena("pizarra", rotulo=e(L["titulo"]))}</figure>'
+
+
+def franja_inocentada(prof, d):
+    """La inocentada en la portada: una noticia más, a todo el ancho, con su dibujo (ADR 0118)."""
+    x = inocentada(d)
+    if not x:
+        return ""
+    marca = f'<p class="inocentada-marca">{e(x["marca"])}</p>' if x["pasada"] else ""
+    return f"""<section class="editorial inocentada" aria-labelledby="ino-{e(x["id"])}">
+  <div class="texto">
+    {marca}<p class="antetitulo">{e(x["antetitulo"])}</p>
+    <h2 id="ino-{e(x["id"])}" class="titular"><a href="{href(prof, x)}">{e(x["titular"])}</a></h2>
+    <p class="entradilla">{e(x["entradilla"])}</p>
+    <p class="leer"><a href="{href(prof, x)}">{e(x["leer"])}</a></p>
+  </div>
+  {dibujo_inocentada(x)}
+</section>"""
+
+
+def pagina_inocentada(prof, d, eds):
+    """La página de la inocentada: la de una noticia, con su dibujo, fuera del buscador y de los índices (ADR 0118)."""
+    x = inocentada(d)
+    h = articulo(prof, f'{d["fecha"]}/{x["id"]}.html', d, x, eds, dibujo=dibujo_inocentada(x))
+    h = h.replace(" data-pagefind-body", "", 1).replace("<head>", '<head>\n<meta name="robots" content="noindex">', 1)
+    if x["pasada"]:
+        h = h.replace('<h1 class="titular">', f'<p class="inocentada-marca">{e(x["marca"])}</p><h1 class="titular">', 1)
+    return h
+
+
 def especial_ano(d):
     """Las cifras fijas del número especial de fin de año (ADR 0116), si este número es el especial y su reportaje ha
     salido: especiales/AÑO.json, que deja scripts/cifras_ano.py la noche en que se prepara."""
@@ -2439,6 +2487,7 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 {franja_fiesta(dia)}
 {franja_reserva(dia)}
 {franja_editorial(prof, dia)}
+{franja_inocentada(prof, dia)}
 {franja_especial_ano(prof, eds, dia, esp) if esp else franja_reportaje(prof, rep) if arriba else ""}
 {cuerpo_portada(prof, piezas, breves, es_portada, ("" if esp else bloque_vineta(prof, eds, fecha)) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
 </main>
@@ -2523,7 +2572,7 @@ def bloque_recurso(prof, pid, r):
             f'<div class="recurso-texto">{texto}<p class="recurso-enlaces" data-pagefind-ignore>{enlaces_recurso(r)}</p></div></div></section>')
 
 
-def articulo(prof, ruta, d, p, eds):
+def articulo(prof, ruta, d, p, eds, dibujo=None):
     parrafos = [enlaces_biblioteca(prof, x, eds, p) for x in p.get("cuerpo", [])]
     # La capitular solo cuando el primer párrafo empieza por letra: con comillas o cifras queda rara
     cap = ' class="capitular"' if parrafos and parrafos[0][:1].isalpha() else ""
@@ -2567,7 +2616,7 @@ def articulo(prof, ruta, d, p, eds):
     cab = cabeza_pieza(f"""{firma}{ante}
     <h1 class="titular">{sin_viuda(e(p["titular"]))}</h1>
     <p class="entradilla">{e(p.get("entradilla"))}</p>
-    {serie}""", "" if len(p.get("recursos") or []) > 1 else ilustracion(d["fecha"], p, prof, ampliable=True))
+    {serie}""", dibujo if dibujo is not None else "" if len(p.get("recursos") or []) > 1 else ilustracion(d["fecha"], p, prof, ampliable=True))
     return cabeza(f'{p["titular"]} | {L["titulo"]}', prof, p.get("entradilla", ""), ruta,
                   datos=datos_noticia(p["titular"], ruta, d["fecha"], imagen_pieza(d["fecha"], p)[0], p.get("corregido"))) + f"""<body class="pag-articulo">
 {cabecera(prof, ruta, d["fecha"], d["numero"], False, h1=False, dia=d)}
@@ -5497,6 +5546,8 @@ def generar_idioma(codigo):
         if d.get("editorial"):
             ed = dict(d["editorial"], fecha=d["fecha"])
             escribir(dia / f'{ed["id"]}.html', articulo("../", f'{d["fecha"]}/{ed["id"]}.html', d, ed, eds))
+        if inocentada(d):
+            escribir(dia / f'{inocentada(d)["id"]}.html', pagina_inocentada("../", d, eds))
         if d["piezas"]:
             escribir(dia / "papel.html", pagina_papel(d, eds))
     print(f"{codigo}: {len(eds)} días, {sum(len(d['piezas']) for d in eds)} piezas; portada con {len(piezas)} piezas y {len(breves)} breves")

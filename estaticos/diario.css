@@ -1383,3 +1383,6 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .espumillon .guirnalda { display: block; width: 100%; height: 2.4rem; overflow: visible; }
 .espumillon .bola-cabecera { position: absolute; overflow: visible; transform-origin: 50% 0; }
 @media (max-width: 40rem) { .cabecera.navidad { padding-top: 3.5rem; } }
+/* La inocentada del 28 de diciembre (ADR 0118): una noticia más; desde el día siguiente, con su rótulo discreto */
+.inocentada .fiesta-ilu { align-self: center; }
+.inocentada-marca { margin: 0 0 0.3rem; font-size: 0.85rem; font-style: italic; color: var(--tinta-2); }

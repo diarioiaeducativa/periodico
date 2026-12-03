@@ -119,5 +119,6 @@
 | [0115](0115-pieza-junto-a-la-apertura.md) | Portada: la noticia que sobra, en un recuadro junto a la apertura |
 | [0116](0116-numero-especial-de-fin-de-ano.md) | El número especial de fin de año: el año en los tres grupos, con portada propia |
 | [0117](0117-felicitaciones-de-las-fiestas.md) | Las felicitaciones de las fiestas (25-12, 1-1 y 6-1), con su dibujo |
+| [0118](0118-inocentada-del-28-de-diciembre.md) | La inocentada del 28 de diciembre |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

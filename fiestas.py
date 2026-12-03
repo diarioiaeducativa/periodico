@@ -124,6 +124,24 @@ def confeti(sitios):
     return "".join(out)
 
 
+# ---------- La inocentada del 28 de diciembre (ADR 0118) ----------
+
+INOCENTES = "12-28"
+
+
+def inocentes(publica):
+    """¿El número que sale ese día (AAAA-MM-DD) es el del día de los Santos Inocentes?"""
+    return publica[5:10] == INOCENTES
+
+
+# La llufa, el muñequito de papel que se cuelga a escondidas en la espalda: a Tiza, en la cabecera, ese día. En las
+# coordenadas de su dibujo de la cabecera (generar.TIZA_OREJA), pegada a su costado izquierdo con un trozo de celo.
+LLUFA = ('<g transform="translate(-29 256) rotate(-9) scale(1.45)" style="stroke:var(--tinta);stroke-width:calc(1.2px * var(--k));stroke-linejoin:round">'
+         '<path fill="#ffffff" d="M0 -14 C-4 -14 -5 -10 -4 -8 C-6 -7 -11 -6 -11 -3 C-11 -1 -8 0 -5 -1 L-5 4 L-8 13 C-8 15 -5 16 -4 14 '
+         'L0 7 L4 14 C5 16 8 15 8 13 L5 4 L5 -1 C8 0 11 -1 11 -3 C11 -6 6 -7 4 -8 C5 -10 4 -14 0 -14 Z"/>'
+         '<rect x="-4" y="-18" width="8" height="5" fill="#e9dfa8" opacity=".9" style="stroke:none"/></g>')
+
+
 # ---------- El espumillón de la cabecera ----------
 
 # Las bolas que cuelgan del espumillón: (sitio en % del ancho, color, radio, giro, hilo). Con hilo largo cuelgan de un
@@ -165,8 +183,9 @@ def espumillon():
     return f'<div class="espumillon" aria-hidden="true">{guirnalda}{bolas}</div>'
 
 
-def escena(nombre, ano=None):
-    """El dibujo de una fiesta (`navidad`, `ano`, `reyes`) o de las uvas del especial del 31 (`uvas`), en SVG."""
+def escena(nombre, ano=None, rotulo="Diario de IA Educativa"):
+    """El dibujo de una fiesta (`navidad`, `ano`, `reyes`), de las uvas del especial del 31 (`uvas`) o de la inocentada
+    del 28 de diciembre (`pizarra`), en SVG."""
     p = []
     suelo = f'<path class="t fino" d="M14 {SUELO} L386 {SUELO}"/>'
     if nombre == "navidad":   # adornando el árbol: Tiza celebra, Algoritmo cuelga una bola
@@ -200,6 +219,21 @@ def escena(nombre, ano=None):
         for quien, cx in (("tiza", 64), ("borrador", 184), ("algoritmo", 298)):
             x, y, w = _cabeza(quien, cx)
             p.append(corona(x, y, w))
+    elif nombre == "pizarra":   # la inocentada del 28-12 (ADR 0118): Tiza escribe el diario a mano, Algoritmo lo borra
+        pizarra = (f'<rect class="mueble" x="52" y="96" width="300" height="168" rx="4" style="stroke:var(--tinta);stroke-width:2.5"/>'
+                   f'<rect x="62" y="106" width="280" height="148" fill="#2f4a3a" style="stroke:var(--tinta);stroke-width:1.5"/>'
+                   f'<text x="76" y="138" textLength="{min(262, 11 * len(rotulo))}" lengthAdjust="spacingAndGlyphs" style="fill:#f1f1ec;font:italic 600 21px Newsreader, Georgia, serif">{rotulo}</text>'
+                   f'<path d="M76 160 Q90 154 104 160 T132 160 T160 160 T188 160 M76 178 Q88 172 100 178 T124 178 T148 178" '
+                   f'style="fill:none;stroke:#f1f1ec;stroke-width:2;stroke-linecap:round;opacity:.85"/>'
+                   # lo que ya ha borrado Algoritmo: manchas de polvo de tiza
+                   f'<path d="M232 150 Q262 142 292 152 Q318 160 330 150 M236 170 Q266 162 300 172 Q320 178 332 168 M240 188 Q270 182 306 192" '
+                   f'style="fill:none;stroke:#f1f1ec;stroke-width:10;stroke-linecap:round;opacity:.16"/>'
+                   f'<path d="M62 264 L342 264" style="stroke:var(--tinta);stroke-width:5;stroke-linecap:round"/>')
+        p += [suelo, pizarra]
+        t, mt = V.tiza(112, "derecha", "orgulloso", "senalar")
+        a, ma = V.algoritmo(300, "izquierda", "agotado", "senalar")
+        p += [t, a, f'<g transform="translate({ma[0] - 4:.1f} {ma[1] - 2:.1f}) rotate(-24)" style="{TINTA};stroke-width:1.6">'
+                    f'<rect x="-16" y="-9" width="32" height="12" rx="3" fill="#c98d55"/><rect x="-17" y="3" width="34" height="6" rx="2" fill="#5d6472"/></g>']
     elif nombre == "uvas":   # el 31: las doce uvas delante del reloj del campanario, a punto de dar las doce
         torre = (f'<path class="mueble" d="M160 332 L160 150 L200 112 L240 150 L240 332 Z" style="stroke:var(--tinta-2);stroke-width:1.8"/>'
                  f'<circle class="fa" cx="200" cy="176" r="24" style="{TINTA}"/>'
@@ -220,5 +254,5 @@ def escena(nombre, ano=None):
 
 if __name__ == "__main__":   # una página para verlos: python3 fiestas.py > prueba.html
     print("<!doctype html><meta charset=utf-8><link rel=stylesheet href=comun.css><link rel=stylesheet href=diario.css><body>")
-    for n in ("uvas", "navidad", "ano", "reyes"):
+    for n in ("uvas", "navidad", "ano", "reyes", "pizarra"):
         print(f'<figure class="vineta fiesta-ilu" style="max-width:28rem">{escena(n, 2027)}<figcaption>{n}</figcaption></figure>')
