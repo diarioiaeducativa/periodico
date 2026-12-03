@@ -17,7 +17,9 @@ enseñados antes, y una franja de felicitación arriba de la portada esos tres d
   del árbol, el dorado, las uvas, el cava) lleva su color fijo y el contorno con la tinta del tema, como el gorro.
   - El 25: los dos, con gorro, adornan el árbol de Navidad.
   - El 1 de enero: brindan con cava bajo una guirnalda con el año nuevo, que pone el programa.
-  - El 6 de enero: con corona de Reyes Magos (sin gorro), la estrella de Oriente y los regalos.
+  - El 6 de enero: los tres Reyes Magos en desfile hacia la estrella de Oriente, con corona y sin gorro: Tiza, el borrador
+    de la pizarra (un personaje que solo sale aquí, compañero de la tiza) y Algoritmo, con el oro, el incienso y la mirra.
+    Juanjo pidió los tres Reyes al ver el primer dibujo, que solo tenía a los dos, y dejó la forma al agente.
   - El 31, en la cabecera del especial (ADR 0116), junto a «2026 en los grupos»: las doce uvas delante del reloj de un
     campanario a punto de dar las doce.
 - **La franja de felicitación** (`franja_fiesta()` en `generar.py`): arriba de la portada y de la página del número
