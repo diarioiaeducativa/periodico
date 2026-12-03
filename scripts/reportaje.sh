@@ -19,7 +19,8 @@
 # el material son las cifras del año y su mapa, y cada agente recibe además lo propio del balance.
 #
 # Con ESPECIAL="el encargo" escribe un reportaje especial sobre el tema que se le da, para el número de cualquier día
-# (ADR 0110). Lo lanza noche.sh cuando existe estado/FECHA.reportaje-especial, con ese archivo como encargo. El tema
+# (ADR 0110). La noche del especial de fin de año (ESPECIALES de scripts/cifras_ano.py, ADR 0116), el material es el
+# del año, que noche.sh ya ha dejado en semanas/FECHA.md. Lo lanza noche.sh cuando existe estado/FECHA.reportaje-especial, con ese archivo como encargo. El tema
 # no lo elige el jefe de reportajes, el juez no lo cambia por uno de reserva y, si no sale, no se pone ninguno de reserva.
 #
 # Con RESERVA=1 y una clave 2099-02-NN escribe un reportaje de reserva, sobre un tema que no caduque:
@@ -77,6 +78,10 @@ elif BALANCE=$(python3 scripts/cifras_ano.py balance "$FECHA" 2>/dev/null); then
   log "el reportaje de este domingo es el balance del año de $BALANCE"
   { python3 scripts/cifras_ano.py "${FECHA:0:4}" --hasta "$FECHA" && python3 scripts/cifras_ano.py material "$FECHA"; } >> "$REG" 2>&1 \
     || sin "no se pudo preparar el material del balance de $BALANCE"
+elif [ -n "${ESPECIAL:-}" ] && python3 scripts/cifras_ano.py especial "$FECHA" > /dev/null 2>&1; then   # el de fin de año (ADR 0116)
+  log "reportaje especial: el año en los tres grupos"
+  [ -s "semanas/$FECHA.md" ] || python3 scripts/cifras_ano.py material-especial "$FECHA" >> "$REG" 2>&1 \
+    || sin "no se pudo preparar el material del especial de fin de año"
 elif [ -n "${ESPECIAL:-}" ]; then   # un especial: la semana es solo contexto; sin ella, sale igual (ADR 0110)
   log "reportaje especial por encargo de la dirección"
   python3 scripts/semana.py "$DATOS" semanas "$FECHA" >> "$REG" 2>&1 || printf '# Reportaje especial\n\nNo hay mensajes de la semana: el tema lo fija el encargo.\n' > "semanas/$FECHA.md"
@@ -95,7 +100,7 @@ if [ -n "${ESPECIAL:-}" ]; then   # el tema lo fija la dirección del diario (AD
   EXTRA_TEMA="Es un REPORTAJE ESPECIAL, encargado por la dirección del diario, y sale con el número del $PUBLICA. El tema ya está decidido y no se cambia; tu trabajo es el enfoque, las preguntas, los actores y los mensajes de los grupos que lo tocan (búscalos con mcp__diario__buscar_mensajes, también de semanas anteriores). Donde el encargo de la sección hable de «la semana» o «el domingo», entiende «este número». Pon \"hay_reportaje\": true. El encargo de la dirección: $ESPECIAL"
   EXTRA_REDACCION="Es un REPORTAJE ESPECIAL encargado por la dirección del diario, que sale con el número del $PUBLICA: no escribas «el reportaje del domingo» ni hables de «esta semana» como marco. Si el encargo trata de un documento, léelo entero antes de escribir y deja en \"comprobado\" que lo has leído entero y de dónde. El encargo: $ESPECIAL"
   EXTRA_REPASO="Es un REPORTAJE ESPECIAL encargado por la dirección del diario (no es el del domingo). Comprueba que responde a su encargo: $ESPECIAL"
-  MIN_REDACCION=90
+  MIN_TEMA=30 MIN_REDACCION=90
 fi
 rm -f "reportajes-borrador/$FECHA-tema.json" "reportajes-borrador/$FECHA.json" "reportajes/$FECHA.json" $(traducidos reportajes)
 

@@ -73,7 +73,10 @@ agente() {
     json_ok "$f" && { mkdir -p "$copia/$(dirname "$f")"; cp -p "$f" "$copia/$f"; }
   done
   log "empieza $paso ($modelo)"
-  salida=$(sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md" \
+  # Un añadido al encargo de un paso para esta noche, si lo hay (estado/FECHA.PASO.extra): la viñeta del especial
+  # de fin de año (ADR 0116)
+  salida=$({ sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"
+             if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" --session-id "$sesion" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
         --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" \
@@ -221,6 +224,22 @@ fi
 
 # Lo publicado, con las piezas de hoy: la Biblioteca, el Repositorio y el reportaje las enlazan (encargos/enlaces.md)
 python3 scripts/publicado.py >> "$REG" 2>&1
+
+# 1 bis. El número especial de fin de año (ADR 0116), la noche de ESPECIALES (scripts/cifras_ano.py): antes de la
+# viñeta, el material del año (semanas/FECHA.md) y las cifras fijas de su portada (especiales/AÑO.json); el encargo
+# del reportaje especial, si la dirección no ha puesto otro (ADR 0110), y lo que se añade a la viñeta, que esa noche
+# es la del año. Si algo falla, el número sale como uno normal.
+if ANO_ESPECIAL=$(python3 scripts/cifras_ano.py especial "$FECHA" 2>/dev/null); then
+  if python3 scripts/cifras_ano.py material-especial "$FECHA" >> "$REG" 2>&1; then
+    [ -s "estado/$FECHA.reportaje-especial" ] || printf '%s\n' "El número especial de fin de año: $ANO_ESPECIAL en los tres grupos. Sigue encargos/especial-ano.md, que manda sobre encargos/reportaje.md donde no coinciden. El material, con las cifras (solo esas), los tres balances ya publicados y el mapa del año, está en semanas/$FECHA.md." > "estado/$FECHA.reportaje-especial"
+    for paso in 3-guiones 4-juez; do
+      printf '%s\n' "ESTA NOCHE LA VIÑETA ES LA DEL AÑO: el número de mañana es el especial de fin de año de $ANO_ESPECIAL. Lee el apartado «La viñeta del año» de encargos/especial-ano.md, que manda sobre lo de arriba donde no coincide." > "estado/$FECHA.$paso.extra"
+    done
+    log "número especial de $ANO_ESPECIAL: material, encargo del reportaje y viñeta del año preparados"
+  else
+    incidencia "No se pudo preparar el material del número especial de fin de año (noche del $FECHA): el número sale como uno normal. Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log"
+  fi
+fi
 
 # 2. Ilustraciones y guiones, a la vez. Antes, lo que salió en las viñetas de los tres números
 # anteriores, para que el guionista y el juez no repitan escenario ni caras (ADR 0024).

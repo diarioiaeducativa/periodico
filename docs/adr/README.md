@@ -117,5 +117,6 @@
 | [0113](0113-tamano-de-la-letra.md) | Tamaño de la letra elegido por quien lee, con el menú «AA» de la cabecera |
 | [0114](0114-lo-de-los-autores-como-lo-de-cualquiera.md) | Lo de los autores del diario, como lo de cualquiera; rescate de lo descartado por error (`rescatar/`) |
 | [0115](0115-pieza-junto-a-la-apertura.md) | Portada: la noticia que sobra, en un recuadro junto a la apertura |
+| [0116](0116-numero-especial-de-fin-de-ano.md) | El número especial de fin de año: el año en los tres grupos, con portada propia |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

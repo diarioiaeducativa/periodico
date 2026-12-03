@@ -86,6 +86,7 @@ IDIOMAS = {
         "breves": "Breves", "breves_antes": "Breves anteriores", "vineta": "La viñeta", "vineta_titulo": "La viñeta de Tiza y Algoritmo", "nombre_tiza": "Tiza", "nombre_algoritmo": "Algoritmo", "vin_panel": "Viñeta", "vin_pensando": "pensando", "y": "y",
         "a_partir": "A partir de",
         "a_partir_dia": "A partir de las noticias del día.",
+        "esp_rotulo": "Número especial de fin de año", "esp_titulo": "{ano} en los grupos", "esp_mensajes": "mensajes en los tres grupos", "esp_personas": "personas han escrito en alguno", "esp_varios": "escriben en más de un grupo", "esp_miembros": "personas forman parte de alguno", "esp_nota": "Contado por el diario del 1 de enero al {hasta}, sin los mensajes de los bots. Los miembros, a {miembros}.", "esp_meses": "El año, mes a mes", "esp_mensajes_mes": "{n} mensajes", "esp_balances": "Los balances del año, grupo a grupo", "esp_leer_balance": "Leer el balance", "esp_hoy": "Las noticias del día", "a_partir_ano": "A partir del año en los grupos.",
         "unete": "Únete a la conversación",
         "grupos_desc": {"chatgpt": "uso general de la inteligencia artificial en educación: experiencias, herramientas y recursos.",
                         "vce": "creación de recursos digitales educativos usando el lenguaje natural.",
@@ -227,6 +228,7 @@ IDIOMAS = {
         "breves": "Breus", "breves_antes": "Breus anteriors", "vineta": "La vinyeta", "vineta_titulo": "La vinyeta de Guix i Algorisme", "nombre_tiza": "Guix", "nombre_algoritmo": "Algorisme", "vin_panel": "Vinyeta", "vin_pensando": "pensant", "y": "i",
         "a_partir": "A partir de",
         "a_partir_dia": "A partir de les notícies del dia.",
+        "esp_rotulo": "Número especial de final d'any", "esp_titulo": "{ano} als grups", "esp_mensajes": "missatges als tres grups", "esp_personas": "persones hi han escrit en algun", "esp_varios": "escriuen en més d'un grup", "esp_miembros": "persones en formen part d'algun", "esp_nota": "Comptat pel diari de l'1 de gener al {hasta}, sense els missatges dels bots. Els membres, a {miembros}.", "esp_meses": "L'any, mes a mes", "esp_mensajes_mes": "{n} missatges", "esp_balances": "Els balanços de l'any, grup a grup", "esp_leer_balance": "Llegeix el balanç", "esp_hoy": "Les notícies del dia", "a_partir_ano": "A partir de l'any als grups.",
         "unete": "Uneix-te a la conversa",
         "grupos_desc": {"chatgpt": "ús general de la intel·ligència artificial a l'educació: experiències, eines i recursos.",
                         "vce": "creació de recursos digitals educatius fent servir el llenguatge natural.",
@@ -1920,6 +1922,8 @@ def bloque_vineta(prof, eds, fecha, en_archivo=False, pieza=None, compartir=True
         origen_txt = f'{L["a_partir"]} <a href="{href(prof, p)}">{e(p["titular"])}</a>.'
     elif b:
         origen_txt = f'{L["a_partir"]} <a href="{prof}{ruta_breve(b)}">{e(titulo_breve(b))}</a>.'
+    elif elegida.get("pieza") == "ano":   # la del número especial de fin de año (ADR 0116): del año, no de una noticia
+        origen_txt = L["a_partir_ano"]
     elif datos_vineta.get("reserva"):   # la de reserva no sale de ninguna noticia (ADR 0068): sin origen
         origen_txt = ""
     else:
@@ -2265,6 +2269,85 @@ def breves_y_hace_un_ano(prof, breves_html, hu, pocos=False):
     return f'<div class="fila-breves-hu{" breves-pocos" if pocos else ""}">{breves_html}{recuadro_hace_un_ano(prof, hu)}</div>'
 
 
+def especial_ano(d):
+    """Las cifras fijas del número especial de fin de año (ADR 0116), si este número es el especial y su reportaje ha
+    salido: especiales/AÑO.json, que deja scripts/cifras_ano.py la noche en que se prepara."""
+    if not d or not d.get("reportaje"):
+        return None
+    f = RAIZ / "especiales" / f'{d["fecha"][:4]}.json'
+    try:
+        c = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    except ValueError:
+        return None
+    return c if c and c.get("fecha") == d["fecha"] else None
+
+
+def enlace_mes(prof, u):
+    """El enlace de un mes de la cuadrícula: a un mensaje de los grupos o a una pieza del diario (pieza:AAAA-MM-DD/id)."""
+    m = re.fullmatch(r"pieza:(\d{4}-\d{2}-\d{2})/([\w-]+)", u or "")
+    if m:
+        return f'{prof}{m.group(1)}/{m.group(2)}.html' if (m.group(1), m.group(2)) in PIEZAS else ""
+    return u if (u or "").startswith("https://") else ""
+
+
+def franja_especial_ano(prof, eds, d, c):
+    """La portada propia del número especial del 31 de diciembre (ADR 0116), arriba de todo: «AÑO en los grupos» con
+    el reportaje del año y la viñeta del año; la franja de cifras de los tres grupos; los doce meses en una cuadrícula
+    (lo que marcó cada mes, del reportaje, y los mensajes de ese mes, del programa); y los tres balances en tarjetas.
+    Debajo siguen las noticias del día, como cualquier número. Las cifras son las de esa noche, fijas."""
+    r = d["reportaje"]
+    cj = c["conjunto"]
+    mb = cj.get("miembros") or {}
+    cifras = [(cj["mensajes"], L["esp_mensajes"]), (cj["personas_que_escriben"], L["esp_personas"]),
+              (cj["personas_que_escriben_en_dos_grupos_o_mas"], L["esp_varios"])]
+    if mb.get("total"):
+        cifras.append((mb["total"], L["esp_miembros"]))
+    franja = "".join(f'<li><span class="esp-cifra">{cifra_grafico(n)}</span> <span class="esp-que">{e(t)}</span></li>' for n, t in cifras)
+    nota = L["esp_nota"].format(hasta=fecha_corta(c["hasta"], dia=False),
+                                miembros=fecha_corta(mb["fecha"], dia=False) if mb.get("fecha") else "—")
+    if not mb.get("total"):
+        nota = nota.split(". ")[0] + "."
+    # Los mensajes de cada mes, de los tres grupos juntos; la barra, en proporción al mes con más
+    por_mes = [sum(v[i] for v in c["por_mes"].values() if i < len(v)) for i in range(12)]
+    tope = max(por_mes) or 1
+    textos = {int(m.get("mes", 0)): m for m in r.get("meses", []) if isinstance(m, dict)}
+    celdas = []
+    for i in range(12):
+        m = textos.get(i + 1, {})
+        u = enlace_mes(prof, m.get("enlace"))
+        texto = e(m.get("texto", ""))
+        texto = f'<a href="{e(u)}">{texto}</a>' if texto and u else texto
+        n = por_mes[i]
+        celdas.append(f'<li><h4>{e(mayus(L["meses"][i]))}</h4>'
+                      f'<p class="esp-barra" aria-hidden="true"><span style="width:{100 * n / tope:.0f}%"></span></p>'
+                      f'<p class="esp-n">{L["esp_mensajes_mes"].format(n=cifra_grafico(n))}</p>'
+                      + (f'<p class="esp-mes">{texto}</p>' if texto else "") + "</li>")
+    tarjetas = []
+    for b in c.get("balances", []):
+        bd = next((x for x in eds if x["fecha"] == b["fecha"]), {})
+        br = bd.get("reportaje")
+        if not br:
+            continue
+        nombre, alias = GRUPOS.get(b["grupo"], ("", ""))
+        tarjetas.append(f'<li class="esp-balance"><p class="seccion">{e(nombre)}</p>'
+                        f'<h4 class="titular"><a href="{href(prof, br)}">{e(br["titular"])}</a></h4>'
+                        f'<p class="entradilla">{e(br["entradilla"])}</p>'
+                        f'<p class="leer"><a href="{href(prof, br)}">{L["esp_leer_balance"]}</a></p></li>')
+    titulo = L["esp_titulo"].format(ano=c["ano"])
+    return f"""<section class="especial-ano" aria-labelledby="esp-{c["ano"]}">
+  <header class="esp-cabeza">
+    <p class="esp-rotulo">{L["esp_rotulo"]}</p>
+    <h2 id="esp-{c["ano"]}" class="esp-titulo">{e(titulo)}</h2>
+  </header>
+  {franja_reportaje(prof, r)}
+  {bloque_vineta(prof, eds, d["fecha"])}
+  <div class="esp-cifras"><ul>{franja}</ul><p class="esp-nota">{e(nota)}</p></div>
+  <section class="esp-meses" aria-labelledby="esp-meses-{c["ano"]}"><h3 id="esp-meses-{c["ano"]}">{L["esp_meses"]}</h3><ol>{"".join(celdas)}</ol></section>
+  {f'<section class="esp-balances" aria-labelledby="esp-bal-{c["ano"]}"><h3 id="esp-bal-{c["ano"]}">{L["esp_balances"]}</h3><ul>{"".join(tarjetas)}</ul></section>' if tarjetas else ""}
+  <h3 class="esp-hoy">{L["esp_hoy"]}</h3>
+</section>"""
+
+
 def reportaje_reciente(eds, fecha):
     """El último reportaje de la semana que acaba en `fecha`: el domingo abre la portada y, los
     días siguientes, sigue en ella tras las destacadas hasta que sale el siguiente."""
@@ -2312,6 +2395,9 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
     op = op if op and op["fecha"] != fecha else None
     # La portada se describe con el lema del diario; la página de cada día, con lo que trae ese número
     descripcion = L["lema"] if es_portada else descripcion_dia(dia, piezas)
+    # El número especial de fin de año (ADR 0116): su portada propia arriba, con el reportaje y la viñeta del año;
+    # debajo, las noticias del día sin la viñeta, que ya va arriba
+    esp = especial_ano(dia) if arriba else None
     return cabeza(titulo, prof, descripcion, ruta, portada=es_portada) + f"""<body class="pag-portada">
 {cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True if es_portada else "dia", activa="portada" if es_portada else "dia", ant=ant, sig=sig, dia=None if es_portada else dia,
           papel=f'{prof}{fecha}/papel.html?imprimir=1' if dia.get("piezas") else "")}
@@ -2320,8 +2406,8 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 {franja_avisos(dia) if es_portada else ""}
 {franja_reserva(dia)}
 {franja_editorial(prof, dia)}
-{franja_reportaje(prof, rep) if arriba else ""}
-{cuerpo_portada(prof, piezas, breves, es_portada, bloque_vineta(prof, eds, fecha) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
+{franja_especial_ano(prof, eds, dia, esp) if esp else franja_reportaje(prof, rep) if arriba else ""}
+{cuerpo_portada(prof, piezas, breves, es_portada, ("" if esp else bloque_vineta(prof, eds, fecha)) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
 </main>
 {pie(prof, eds, None if es_portada else fecha)}
 {SCRIPT_TEMA}

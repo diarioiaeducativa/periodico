@@ -151,6 +151,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   Los sábados de `BALANCES` (`scripts/cifras_ano.py`; en 2026, el 12, el 19 y el 26 de diciembre) es el balance del
   año de un grupo (ADR 0108, `encargos/balance.md`), con las cifras del año calculadas sin IA en `cifras/AÑO/`; los
   miembros los sube el crontab del portátil de Juanjo (`scripts/miembros-grupos.sh`).
+  La noche del 30 de diciembre (`ESPECIALES`) es el **número especial de fin de año** (ADR 0116, `encargos/especial-ano.md`):
+  `noche.sh` prepara el material del año y las cifras fijas de su portada (`especiales/AÑO.json`, que sí va a git), el
+  encargo del reportaje especial (ADR 0110) y la viñeta del año (`estado/FECHA.PASO.extra`); la portada propia, en
+  `franja_especial_ano()` de `generar.py`.
 - **Revisión de dibujos** (ADR 0005 y 0111): `scripts/revisar-dibujos.py`; lo que
   sigue mal va a `revision/FECHA/retirados/` (con lo que dijo el revisor en `motivos.json`) y el reparador lo
   corrige y lo vuelve a poner: ninguna pieza sale sin dibujo (Juanjo, 01-12-2026). Sus rótulos en cada idioma,

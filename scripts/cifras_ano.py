@@ -7,12 +7,16 @@ especial del 31 de diciembre (ADR 0108).
     python3 scripts/cifras_ano.py 2026 --hasta 2026-12-12    hasta ese día (el sábado de un balance)
     python3 scripts/cifras_ano.py balance 2026-12-12          el grupo del balance de ese sábado, o nada (sale con 1)
     python3 scripts/cifras_ano.py material 2026-12-12         el material del balance para los agentes, en semanas/
+    python3 scripts/cifras_ano.py especial 2026-12-30         el año del número especial que se prepara esa noche, o nada (sale con 1)
+    python3 scripts/cifras_ano.py material-especial 2026-12-30  el material del especial (semanas/) y sus cifras fijas (especiales/)
 
 Deja en `cifras/AÑO/` un JSON y un Markdown por grupo (`chatgpt`, `vce`, `edumedia`) y los de los tres juntos
 (`conjunto`). El Markdown es lo que lee el agente que escribe: cada cifra, con lo que mide y hasta qué día.
 `material` junta en `semanas/FECHA.md` (donde el reportaje busca su material) las cifras del grupo y un mapa del año:
 las conversaciones que reunieron a más personas, mes a mes, con su enlace. Lo demás lo busca el agente en el
-historial con los buscadores del diario.
+historial con los buscadores del diario. `material-especial` hace lo mismo para el número especial del 31 de diciembre
+(ADR 0116): lo de los tres juntos, lo esencial de cada grupo y los tres balances, y deja en `especiales/AÑO.json` las
+cifras que pinta su portada, fijas desde esa noche (esas sí van a git).
 
 Lee los mensajes que guarda el Bot de IA Educativa (`$DATOS_BOT`, por omisión /bot-datos). Los miembros no están
 ahí: salen del recuento que hace `scripts/miembros_grupos.py` con la cuenta de Juanjo (`cifras/AÑO/miembros.json`,
@@ -39,6 +43,9 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
 # Los balances del año, uno por grupo, en lugar del reportaje del domingo (Juanjo, 21-11-2026): la fecha es la del
 # sábado en que se escribe, como la de cualquier reportaje. El orden lo eligió él: el grupo más grande, el último.
 BALANCES = {"2026-12-12": "edumedia", "2026-12-19": "vce", "2026-12-26": "chatgpt"}
+# El número especial de fin de año (ADR 0116): la fecha es la de la noche en que se prepara, la víspera del 31.
+ESPECIALES = {"2026-12-30": "2026"}
+ALIAS = {"chatgpt": "ChatGPTedu", "vce": "vceduca", "edumedia": "EduMediaIAG"}
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 URL = re.compile(r"https?://[^\s<>()\"'«»]+")
 # Dominios que no son una herramienta o una web que se recomienda: Telegram, acortadores y lo del propio diario.
@@ -297,7 +304,98 @@ def material(fecha):
     print(f"semanas/{fecha}.md: balance de {GRUPOS[grupo]}")
 
 
+def calcular(ano, hasta):
+    """Las cifras del año hasta `hasta`, en cifras/AÑO/ (JSON y Markdown por grupo y de los tres juntos)."""
+    hasta = min(hasta, f"{ano}-12-31")
+    sal = RAIZ / "cifras" / ano
+    sal.mkdir(parents=True, exist_ok=True)
+    mb = miembros(ano)
+    cg = {g: cifras_grupo(g, ano, hasta) for g in GRUPOS}
+    todo = dict(cg, conjunto=conjunto(cg, ano, hasta, mb))
+    for clave, c in todo.items():
+        c = {k: v for k, v in c.items() if not k.startswith("_")}
+        if clave != "conjunto" and mb and clave in mb.get("grupos", {}):
+            c["miembros"] = dict(mb["grupos"][clave], fecha=mb["fecha"])
+        (sal / f"{clave}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (sal / f"{clave}.md").write_text(markdown(c, mb), encoding="utf-8")
+        todo[clave] = c
+    print(f"cifras/{ano}/: {', '.join(todo)} (hasta el {hasta}" + ("" if mb else "; sin miembros") + ")")
+    return todo
+
+
+def resumen_balance(fecha):
+    """Lo publicado de un balance (reportajes/FECHA.json), para quien escribe el especial: lo que ya se contó."""
+    f = RAIZ / "reportajes" / f"{fecha}.json"
+    if not f.exists():
+        return None
+    try:
+        r = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    return r if r.get("hay_reportaje") and r.get("id") else None
+
+
+def material_especial(fecha):
+    """El material del número especial del 31 (ADR 0116): para los agentes, en semanas/FECHA.md; para la portada,
+    las cifras en especiales/AÑO.json, calculadas esta noche y que ya no cambian."""
+    ano = ESPECIALES[fecha]
+    todo = calcular(ano, fecha)
+    c = todo["conjunto"]
+    l = [f"# El año {ano} en los tres grupos: material del número especial del 31 de diciembre", "",
+         "Este número es el especial de fin de año (encargos/especial-ano.md). Aquí tienes las cifras del año, "
+         "calculadas por programa, de los tres grupos juntos y de cada uno; los tres balances del año ya publicados, "
+         "uno por grupo (lo que cuentan no se repite: se cita en una línea con su enlace); y un mapa del año de los "
+         "tres grupos, mes a mes. Lo demás, búscalo con mcp__diario__buscar_mensajes y mcp__diario__buscar.", "",
+         markdown(c).replace("# Cifras", "## Cifras", 1), "## Cada grupo, en dos líneas", ""]
+    for g in GRUPOS:
+        x = todo[g]
+        l.append(f"- **{x['grupo']}** (https://t.me/{ALIAS[g]}): {x['mensajes']} mensajes; {x['personas_que_escriben']} "
+                 f"personas han escrito; mes más activo, {x['mes_mas_activo']}"
+                 + (f"; {x['miembros']['total']} miembros el {x['miembros']['fecha']}" if x.get("miembros") else "")
+                 + ". Por mes: " + ", ".join(f"{m} {n}" for m, n in x["por_mes"].items()))
+    l += ["", "## Los tres balances del año, ya publicados", ""]
+    balances = []
+    for bf, g in sorted(BALANCES.items()):
+        if bf[:4] != ano:
+            continue
+        r = resumen_balance(bf)
+        if not r:
+            l.append(f"- {GRUPOS[g]}: su balance (reportajes/{bf}.json) no está; no lo cites.")
+            continue
+        balances.append({"fecha": bf, "grupo": g, "id": r["id"]})
+        l.append(f"- {GRUPOS[g]}, publicado el {(datetime.date.fromisoformat(bf) + datetime.timedelta(days=1)).isoformat()}: "
+                 f"«{r.get('titular', '')}». {r.get('entradilla', '')} Archivo: reportajes/{bf}.json (id «{r['id']}»); "
+                 "sus claves: " + " / ".join(r.get("claves", [])))
+    l += ["", "## Mapa del año: las conversaciones con más personas, mes a mes, en cada grupo", ""]
+    for g in GRUPOS:
+        l += [f"### {GRUPOS[g]}", mapa_del_ano(g, ano, fecha, por_mes=2).replace("\n### ", "\n#### "), ""]
+    sal = RAIZ / "semanas" / f"{fecha}.md"
+    sal.parent.mkdir(exist_ok=True)
+    sal.write_text("\n".join(l) + "\n", encoding="utf-8")
+    fijas = {"ano": int(ano), "fecha": fecha, "hasta": c["hasta"],
+             "conjunto": {k: c[k] for k in ("mensajes", "personas_que_escriben", "personas_que_escriben_en_dos_grupos_o_mas",
+                                           "personas_que_escriben_en_los_tres", "miembros")},
+             "por_mes": {g: list(todo[g]["por_mes"].values()) for g in GRUPOS},
+             "grupos": {g: {"nombre": GRUPOS[g], "url": f"https://t.me/{ALIAS[g]}", "mensajes": todo[g]["mensajes"],
+                            "personas": todo[g]["personas_que_escriben"],
+                            "miembros": (todo[g].get("miembros") or {}).get("total")} for g in GRUPOS},
+             "balances": balances}
+    esp = RAIZ / "especiales"
+    esp.mkdir(exist_ok=True)
+    (esp / f"{ano}.json").write_text(json.dumps(fijas, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"semanas/{fecha}.md y especiales/{ano}.json: el especial de {ano}")
+
+
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] in ("especial", "material-especial"):
+        fecha = sys.argv[2]
+        if fecha not in ESPECIALES:
+            sys.exit(1)
+        if sys.argv[1] == "especial":
+            print(ESPECIALES[fecha])
+        else:
+            material_especial(fecha)
+        return
     if len(sys.argv) == 3 and sys.argv[1] in ("balance", "material"):
         fecha = sys.argv[2]
         if fecha not in BALANCES:
@@ -311,19 +409,7 @@ def main():
     ap.add_argument("ano")
     ap.add_argument("--hasta", default=datetime.date.today().isoformat())
     a = ap.parse_args()
-    hasta = min(a.hasta, f"{a.ano}-12-31")
-    sal = RAIZ / "cifras" / a.ano
-    sal.mkdir(parents=True, exist_ok=True)
-    mb = miembros(a.ano)
-    cg = {g: cifras_grupo(g, a.ano, hasta) for g in GRUPOS}
-    todo = dict(cg, conjunto=conjunto(cg, a.ano, hasta, mb))
-    for clave, c in todo.items():
-        c = {k: v for k, v in c.items() if not k.startswith("_")}
-        if clave != "conjunto" and mb and clave in mb.get("grupos", {}):
-            c["miembros"] = dict(mb["grupos"][clave], fecha=mb["fecha"])
-        (sal / f"{clave}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        (sal / f"{clave}.md").write_text(markdown(c, mb), encoding="utf-8")
-    print(f"cifras/{a.ano}/: {', '.join(todo)} (hasta el {hasta}" + ("" if mb else "; sin miembros") + ")")
+    calcular(a.ano, a.hasta)
 
 
 if __name__ == "__main__":
