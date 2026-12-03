@@ -31,7 +31,7 @@ antes de que salga.
   material, y la elegida lleva `"pieza": "ano"`. Debajo de la tira dice «A partir del año en los grupos».
 - **La portada propia** (`franja_especial_ano()` en `generar.py`) sale arriba de la portada del 31 y de la página de
   ese número cuando hay `especiales/AÑO.json` para ese número y su reportaje ha salido. Lleva el rótulo «Número
-  especial de fin de año», el título «2026 en los grupos», el reportaje especial, la viñeta del año, la franja de
+  especial de fin de año», el título «2026 en los grupos» con el dibujo de las doce uvas (ADR 0117), el reportaje especial, la viñeta del año, la franja de
   cifras (mensajes, personas que han escrito, personas que escriben en más de un grupo y miembros, con hasta qué día
   llegan), la cuadrícula de los meses (cuatro columnas en el ordenador, dos en el móvil) y los tres balances en
   tarjetas. Debajo, las noticias del día, como cualquier número, sin la viñeta, que ya va arriba. Los días

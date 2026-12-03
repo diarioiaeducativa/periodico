@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""Las fiestas del diario (ADR 0117): la felicitación de Navidad (el 25 de diciembre), de año nuevo (el 1 de enero) y
+de Reyes (el 6 de enero), cada una con su dibujo, y el dibujo de las uvas del número especial del 31 (ADR 0116).
+
+Los dibujos son de Tiza y Algoritmo, con las piezas de la viñeta (vineta.py) y sus mismas clases de color, para que
+se vean igual en tema claro y oscuro. Son fijos: no los hace un agente cada noche. Lo que no tiene clase (el verde
+del árbol, el dorado de la estrella y las coronas, las uvas) lleva su color fijo, como el gorro, y el contorno con la
+tinta del tema. La fecha que cuenta es la de publicación del número (`publicacion()` en generar.py)."""
+import vineta as V
+from vineta import SUELO, ESCALA
+
+FIESTAS = {"12-25": "navidad", "01-01": "ano", "01-06": "reyes"}
+TINTA = "stroke:var(--tinta);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"
+ORO, VERDE, UVA, CAVA = "#f2c230", "#2f8a3c", "#9cc34a", "#f6dc7a"
+
+
+def fiesta(publica):
+    """La fiesta del número que sale ese día (AAAA-MM-DD), o None."""
+    return FIESTAS.get(publica[5:10])
+
+
+def _cabeza(quien, cx):
+    """Dónde va lo que se pone en la cabeza (el centro del borde de abajo), en el dibujo, y su ancho."""
+    if quien == "tiza":
+        return cx + 1 * ESCALA, SUELO - 145 * ESCALA, 50
+    return cx, SUELO - 111 * ESCALA, 60
+
+
+def corona(x, y, ancho):
+    s = ancho / 60
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})" style="{TINTA}">'
+            f'<path fill="{ORO}" d="M-30 0 L-30 -26 L-18 -12 L-8 -34 L0 -14 L8 -34 L18 -12 L30 -26 L30 0 Z"/>'
+            '<circle class="fr" cx="0" cy="-6" r="4" style="stroke:none"/>'
+            '<circle class="fz" cx="-17" cy="-6" r="3.2" style="stroke:none"/><circle class="fz" cx="17" cy="-6" r="3.2" style="stroke:none"/></g>')
+
+
+def estrella(x, y, r, cola=False):
+    puntas = []
+    import math
+    for i in range(10):
+        a = -math.pi / 2 + i * math.pi / 5
+        rr = r if i % 2 == 0 else r * 0.45
+        puntas.append(f"{x + rr * math.cos(a):.1f},{y + rr * math.sin(a):.1f}")
+    estela = (f'<path d="M{x - r * 0.6:.1f} {y + r * 0.3:.1f} Q{x - r * 3:.1f} {y + r * 1.2:.1f} {x - r * 5.5:.1f} {y + r * 3.4:.1f} '
+              f'M{x - r * 0.3:.1f} {y + r * 0.7:.1f} Q{x - r * 2.2:.1f} {y + r * 2.4:.1f} {x - r * 4:.1f} {y + r * 4.6:.1f}" '
+              f'style="fill:none;stroke:{ORO};stroke-width:3;stroke-linecap:round"/>') if cola else ""
+    return f'{estela}<polygon points="{" ".join(puntas)}" fill="{ORO}" style="{TINTA}"/>'
+
+
+def regalo(x, y, ancho, alto, clase):
+    return (f'<g transform="translate({x} {y})"><rect class="{clase}" x="{-ancho / 2}" y="{-alto}" width="{ancho}" height="{alto}" rx="2" style="{TINTA}"/>'
+            f'<path d="M0 {-alto} L0 0 M{-ancho / 2} {-alto / 2} L{ancho / 2} {-alto / 2}" style="fill:none;stroke:{ORO};stroke-width:4"/>'
+            f'<path d="M0 {-alto} Q-12 {-alto - 12} -4 {-alto - 2} M0 {-alto} Q12 {-alto - 12} 4 {-alto - 2}" style="fill:none;{TINTA}"/></g>')
+
+
+def racimo(x, y):
+    """Las doce uvas, en un cuenco pequeño en la mano."""
+    granos = [(-9, -4), (0, -4), (9, -4), (-13, -12), (-4, -12), (5, -12), (14, -12), (-9, -20), (0, -20), (9, -20), (-4, -28), (5, -28)]
+    uvas = "".join(f'<circle cx="{dx}" cy="{dy}" r="4.6" fill="{UVA}" style="stroke:var(--tinta);stroke-width:1.6"/>' for dx, dy in granos)
+    return (f'<g transform="translate({x:.1f} {y:.1f})">{uvas}'
+            f'<path class="fa" d="M-18 -2 L18 -2 Q16 12 0 12 Q-16 12 -18 -2 Z" style="{TINTA}"/></g>')
+
+
+def copa(x, y, giro):
+    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({giro})" style="{TINTA}">'
+            f'<path fill="{CAVA}" d="M-7 -40 L7 -40 L5 -14 Q0 -8 -5 -14 Z"/><path d="M0 -10 L0 6 M-8 6 L8 6" style="fill:none"/>'
+            '<circle cx="-1" cy="-30" r="1.4" style="fill:var(--papel);stroke:none"/><circle cx="2" cy="-22" r="1.1" style="fill:var(--papel);stroke:none"/></g>')
+
+
+def bola(x, y, clase):
+    return (f'<g transform="translate({x:.1f} {y:.1f})"><path d="M0 -14 L0 -9" style="fill:none;{TINTA}"/>'
+            f'<circle class="{clase}" cx="0" cy="0" r="9" style="{TINTA}"/><path d="M-4 -3 Q-2 -6 2 -6" style="fill:none;stroke:var(--papel);stroke-width:1.8;stroke-linecap:round"/></g>')
+
+
+def confeti(sitios):
+    colores = ["fr", "fz", None]
+    out = []
+    for i, (x, y, a) in enumerate(sitios):
+        c = colores[i % 3]
+        estilo = f'fill:{ORO}' if c is None else ""
+        clase = f' class="{c}"' if c else ""
+        out.append(f'<rect{clase} x="{x}" y="{y}" width="7" height="3.4" rx="1" transform="rotate({a} {x} {y})" style="{estilo}"/>')
+    return "".join(out)
+
+
+def escena(nombre, ano=None):
+    """El dibujo de una fiesta (`navidad`, `ano`, `reyes`) o de las uvas del especial del 31 (`uvas`), en SVG."""
+    p = []
+    suelo = f'<path class="t fino" d="M14 {SUELO} L386 {SUELO}"/>'
+    if nombre == "navidad":   # adornando el árbol: Tiza celebra, Algoritmo cuelga una bola
+        arbol = (f'<path d="M200 118 L150 196 L170 196 L136 252 L160 252 L122 318 L278 318 L240 252 L264 252 L230 196 L250 196 Z" '
+                 f'fill="{VERDE}" style="{TINTA}"/><rect class="mueble" x="190" y="318" width="20" height="14" style="{TINTA}"/>')
+        p += [suelo, arbol, bola(178, 214, "fr"), bola(222, 236, "fz"), bola(168, 280, "fz"), bola(232, 292, "fr"),
+              f'<circle cx="206" cy="174" r="6" fill="{ORO}" style="{TINTA}"/>', estrella(200, 112, 17),
+              regalo(140, SUELO, 34, 26, "fr"), regalo(258, SUELO, 30, 22, "fz")]
+        t, _ = V.tiza(78, "derecha", "riendo", "arriba", True)
+        a, mano = V.algoritmo(316, "izquierda", "contento", "sostener", True)
+        p += [t, a, bola(mano[0], mano[1] + 10, "fr")]
+    elif nombre == "ano":   # el brindis, con el año nuevo en una guirnalda
+        guirnalda = (f'<path d="M40 64 Q200 100 360 64" style="fill:none;stroke:var(--tinta-2);stroke-width:1.8"/>'
+                     + "".join(f'<path class="{"fr" if i % 2 else "fz"}" d="M{x - 13} {y} L{x + 13} {y} L{x} {y + 30} Z" style="{TINTA};stroke-width:1.6"/>'
+                               f'<text x="{x}" y="{y + 15}" text-anchor="middle" style="fill:var(--papel);font:700 14px Newsreader, Georgia, serif">{ch}</text>'
+                               for i, (x, y, ch) in enumerate(zip((122, 174, 226, 278), (78, 86, 86, 78), str(ano or "")))))
+        p += [suelo, guirnalda, confeti([(40, 190, 20), (90, 230, -30), (352, 200, 40), (316, 248, -15), (60, 286, 60), (344, 296, 10),
+                                         (110, 176, -50), (296, 180, 25)])]
+        t, mt = V.tiza(146, "derecha", "riendo", "sostener", True)
+        a, ma = V.algoritmo(256, "izquierda", "contento", "sostener", True)
+        p += [t, a, copa(mt[0] + 2, mt[1] + 6, 14), copa(ma[0] - 2, ma[1] + 6, -14),
+              f'<path class="r" d="M196 {mt[1] - 46} L190 {mt[1] - 58} M204 {mt[1] - 48} L210 {mt[1] - 60} M200 {mt[1] - 50} L200 {mt[1] - 64}"/>']
+    elif nombre == "reyes":   # con corona, la estrella y los regalos
+        p += [suelo, estrella(250, 126, 16, cola=True), regalo(200, SUELO, 40, 34, "fr"), regalo(176, SUELO, 26, 20, "fz"),
+              regalo(226, SUELO, 24, 26, "fz")]
+        t, mt = V.tiza(92, "derecha", "contento", "sostener")
+        a, _ = V.algoritmo(312, "izquierda", "riendo", "arriba")
+        p += [t, a, regalo(mt[0] + 4, mt[1] + 14, 22, 18, "fr")]
+        for quien, cx in (("tiza", 92), ("algoritmo", 312)):
+            x, y, w = _cabeza(quien, cx)
+            p.append(corona(x, y, w))
+    elif nombre == "uvas":   # el 31: las doce uvas delante del reloj del campanario, a punto de dar las doce
+        torre = (f'<path class="mueble" d="M160 332 L160 150 L200 112 L240 150 L240 332 Z" style="stroke:var(--tinta-2);stroke-width:1.8"/>'
+                 f'<circle class="fa" cx="200" cy="176" r="24" style="{TINTA}"/>'
+                 + "".join(f'<path d="M{200 + 20 * c:.1f} {176 + 20 * s:.1f} L{200 + 17 * c:.1f} {176 + 17 * s:.1f}" style="fill:none;stroke:var(--tinta);stroke-width:1.6"/>'
+                           for c, s in ((0, -1), (1, 0), (0, 1), (-1, 0)))
+                 + f'<path d="M200 176 L200 162 M200 176 L197 158" style="fill:none;{TINTA}"/>'
+                 f'<path class="fondo" d="M184 214 L184 250 Q200 236 216 250 L216 214 Z"/>')
+        estrellas = "".join(f'<circle cx="{x}" cy="{y}" r="1.8" style="fill:var(--tinta-2)"/>' for x, y in ((60, 132), (110, 112), (300, 118), (348, 140), (270, 98)))
+        p += [suelo, estrellas, torre]
+        t, mt = V.tiza(96, "derecha", "contento", "sostener", True)
+        a, ma = V.algoritmo(306, "izquierda", "sorprendido", "sostener", True)
+        p += [t, a, racimo(mt[0] + 4, mt[1] + 8), racimo(ma[0] - 4, ma[1] + 8)]
+    else:
+        return ""
+    arriba = 50 if nombre == "ano" else 88   # el año nuevo lleva la guirnalda por encima de los gorros
+    return f'<svg class="fiesta-svg" viewBox="0 {arriba} 400 {348 - arriba}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"".join(p)}</svg>'
+
+
+if __name__ == "__main__":   # una página para verlos: python3 fiestas.py > prueba.html
+    print("<!doctype html><meta charset=utf-8><link rel=stylesheet href=comun.css><link rel=stylesheet href=diario.css><body>")
+    for n in ("uvas", "navidad", "ano", "reyes"):
+        print(f'<figure class="vineta fiesta-ilu" style="max-width:28rem">{escena(n, 2027)}<figcaption>{n}</figcaption></figure>')

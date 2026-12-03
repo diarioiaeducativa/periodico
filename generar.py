@@ -18,6 +18,7 @@ import urllib.parse
 from email.utils import format_datetime
 from zoneinfo import ZoneInfo
 
+import fiestas
 import vineta
 
 RAIZ = pathlib.Path(__file__).resolve().parent
@@ -87,6 +88,7 @@ IDIOMAS = {
         "a_partir": "A partir de",
         "a_partir_dia": "A partir de las noticias del día.",
         "esp_rotulo": "Número especial de fin de año", "esp_titulo": "{ano} en los grupos", "esp_mensajes": "mensajes en los tres grupos", "esp_personas": "personas han escrito en alguno", "esp_varios": "escriben en más de un grupo", "esp_miembros": "personas forman parte de alguno", "esp_nota": "Contado por el diario del 1 de enero al {hasta}, sin los mensajes de los bots. Los miembros, a {miembros}.", "esp_meses": "El año, mes a mes", "esp_mensajes_mes": "{n} mensajes", "esp_balances": "Los balances del año, grupo a grupo", "esp_leer_balance": "Leer el balance", "esp_hoy": "Las noticias del día", "a_partir_ano": "A partir del año en los grupos.",
+        "fiesta_navidad_t": "¡Feliz Navidad!", "fiesta_navidad_p": "La redacción del {diario} os desea unas felices fiestas.", "fiesta_ano_t": "¡Feliz {ano}!", "fiesta_ano_p": "Gracias por leernos en {antes}. Seguimos contando lo que pasa en los grupos.", "fiesta_reyes_t": "¡Feliz día de Reyes!", "fiesta_reyes_p": "Que los Reyes os traigan todo lo que habéis pedido.", "fiesta_navidad_alt": "Tiza y Algoritmo, con gorro de Papá Noel, adornan un árbol de Navidad.", "fiesta_ano_alt": "Tiza y Algoritmo, con gorro de Papá Noel, brindan con cava bajo una guirnalda con el año {ano}.", "fiesta_reyes_alt": "Tiza y Algoritmo, con corona de Reyes Magos, junto a unos regalos y la estrella de Oriente.", "fiesta_uvas_alt": "Tiza y Algoritmo, con gorro de Papá Noel, con las doce uvas delante del reloj de un campanario a punto de dar las doce.",
         "unete": "Únete a la conversación",
         "grupos_desc": {"chatgpt": "uso general de la inteligencia artificial en educación: experiencias, herramientas y recursos.",
                         "vce": "creación de recursos digitales educativos usando el lenguaje natural.",
@@ -229,6 +231,7 @@ IDIOMAS = {
         "a_partir": "A partir de",
         "a_partir_dia": "A partir de les notícies del dia.",
         "esp_rotulo": "Número especial de final d'any", "esp_titulo": "{ano} als grups", "esp_mensajes": "missatges als tres grups", "esp_personas": "persones hi han escrit en algun", "esp_varios": "escriuen en més d'un grup", "esp_miembros": "persones en formen part d'algun", "esp_nota": "Comptat pel diari de l'1 de gener al {hasta}, sense els missatges dels bots. Els membres, a {miembros}.", "esp_meses": "L'any, mes a mes", "esp_mensajes_mes": "{n} missatges", "esp_balances": "Els balanços de l'any, grup a grup", "esp_leer_balance": "Llegeix el balanç", "esp_hoy": "Les notícies del dia", "a_partir_ano": "A partir de l'any als grups.",
+        "fiesta_navidad_t": "Bon Nadal!", "fiesta_navidad_p": "La redacció del {diario} us desitja bones festes.", "fiesta_ano_t": "Bon any {ano}!", "fiesta_ano_p": "Gràcies per llegir-nos el {antes}. Continuem explicant el que passa als grups.", "fiesta_reyes_t": "Bon dia de Reis!", "fiesta_reyes_p": "Que els Reis us portin tot el que heu demanat.", "fiesta_navidad_alt": "Guix i Algorisme, amb barret de Pare Noel, guarneixen un arbre de Nadal.", "fiesta_ano_alt": "Guix i Algorisme, amb barret de Pare Noel, brinden amb cava sota una garlanda amb l'any {ano}.", "fiesta_reyes_alt": "Guix i Algorisme, amb corona de Reis d'Orient, al costat d'uns regals i l'estel d'Orient.", "fiesta_uvas_alt": "Guix i Algorisme, amb barret de Pare Noel, amb els dotze grans de raïm davant del rellotge d'un campanar a punt de tocar les dotze.",
         "unete": "Uneix-te a la conversa",
         "grupos_desc": {"chatgpt": "ús general de la intel·ligència artificial a l'educació: experiències, eines i recursos.",
                         "vce": "creació de recursos digitals educatius fent servir el llenguatge natural.",
@@ -2269,6 +2272,32 @@ def breves_y_hace_un_ano(prof, breves_html, hu, pocos=False):
     return f'<div class="fila-breves-hu{" breves-pocos" if pocos else ""}">{breves_html}{recuadro_hace_un_ano(prof, hu)}</div>'
 
 
+def dibujo_fiesta(nombre, ano=None):
+    """Un dibujo de las fiestas (fiestas.py, ADR 0117), con su descripción en el idioma de la edición."""
+    return (f'<figure class="vineta fiesta-ilu" role="img" aria-label="{e(L["fiesta_" + nombre + "_alt"].format(ano=ano))}">'
+            f'{fiestas.escena(nombre, ano)}</figure>')
+
+
+def franja_fiesta(d):
+    """La felicitación del número que sale el 25 de diciembre, el 1 de enero o el 6 de enero (ADR 0117): arriba de
+    todo, con su dibujo. Solo en ese número: en la portada de los días siguientes ya no sale."""
+    if not d or not d.get("fecha"):
+        return ""
+    publica = publicacion(d["fecha"])
+    nombre = fiestas.fiesta(publica)
+    if not nombre:
+        return ""
+    ano = int(publica[:4])
+    datos = {"ano": ano, "antes": ano - 1, "diario": L["titulo"]}
+    return f"""<section class="fiesta-franja" aria-labelledby="fiesta-{publica}">
+  {dibujo_fiesta(nombre, ano)}
+  <div class="texto">
+    <h2 id="fiesta-{publica}" class="fiesta-titulo">{e(L["fiesta_" + nombre + "_t"].format(**datos))}</h2>
+    <p class="fiesta-texto">{e(L["fiesta_" + nombre + "_p"].format(**datos))}</p>
+  </div>
+</section>"""
+
+
 def especial_ano(d):
     """Las cifras fijas del número especial de fin de año (ADR 0116), si este número es el especial y su reportaje ha
     salido: especiales/AÑO.json, que deja scripts/cifras_ano.py la noche en que se prepara."""
@@ -2336,8 +2365,9 @@ def franja_especial_ano(prof, eds, d, c):
     titulo = L["esp_titulo"].format(ano=c["ano"])
     return f"""<section class="especial-ano" aria-labelledby="esp-{c["ano"]}">
   <header class="esp-cabeza">
-    <p class="esp-rotulo">{L["esp_rotulo"]}</p>
-    <h2 id="esp-{c["ano"]}" class="esp-titulo">{e(titulo)}</h2>
+    <div class="texto"><p class="esp-rotulo">{L["esp_rotulo"]}</p>
+    <h2 id="esp-{c["ano"]}" class="esp-titulo">{e(titulo)}</h2></div>
+    {dibujo_fiesta("uvas")}
   </header>
   {franja_reportaje(prof, r)}
   {bloque_vineta(prof, eds, d["fecha"])}
@@ -2404,6 +2434,7 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 <main class="portada">
 {franja_app(dia) if es_portada else ""}
 {franja_avisos(dia) if es_portada else ""}
+{franja_fiesta(dia)}
 {franja_reserva(dia)}
 {franja_editorial(prof, dia)}
 {franja_especial_ano(prof, eds, dia, esp) if esp else franja_reportaje(prof, rep) if arriba else ""}

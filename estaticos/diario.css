@@ -1361,3 +1361,18 @@ html.con-lector body { padding-bottom: 4.5rem; }
   .esp-balances ul { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 26rem) { .esp-meses ol { grid-template-columns: minmax(0, 1fr); } }
+
+/* Las fiestas (ADR 0117): la felicitación del 25 de diciembre, el 1 y el 6 de enero, con su dibujo, y el de las uvas
+   en la cabecera del especial del 31. Los dibujos usan las clases de la viñeta, sin su filete ni su margen */
+.vineta.fiesta-ilu { margin: 0; padding: 0; border: 0; }
+.fiesta-ilu svg { display: block; width: 100%; height: auto; }
+.fiesta-franja { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 1rem 2.4rem; align-items: center;
+  margin-bottom: 1.8rem; padding: 1rem 1.6rem; background: var(--papel-2); border-left: 5px solid var(--rojo); }
+.fiesta-titulo { margin: 0 0 0.4rem; font-size: calc(clamp(2rem, 5vw, 3rem) * var(--letra-t)); line-height: 1.1; color: var(--rojo); }
+.fiesta-texto { margin: 0; font-size: calc(1.2rem * var(--letra)); line-height: 1.5; }
+.esp-cabeza { display: flex; align-items: center; justify-content: center; gap: 0.5rem 2rem; flex-wrap: wrap; }
+.esp-cabeza .fiesta-ilu { width: min(16rem, 70%); }
+@media (max-width: 52rem) {
+  .fiesta-franja { grid-template-columns: minmax(0, 1fr); padding: 1rem 1.1rem; text-align: center; }
+  .fiesta-franja .fiesta-ilu { max-width: 20rem; margin: 0 auto; }
+}
