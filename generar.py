@@ -1408,8 +1408,10 @@ def cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True, activa=None, ant=""
     cuando = f'<time datetime="{sale}">{mayus(fecha_larga(sale))}</time>'
     numero = (f'<span class="edicion-num"><span class="anyo">{(anyo_edicion(sale) + ". " + L["anyo"]) if L["codigo"] == "eu" else (L["anyo"] + " " + anyo_edicion(sale))}</span>'
               f'<span class="numero"><span class="solo-lector">{L["numero_largo"]} </span><span aria-hidden="true">{L["num"]}&nbsp;</span><b>{cuenta}</b></span></span>')
+    navidad = vineta.navidad(sale)
     return f"""<a class="saltar" href="#contenido">{L["saltar"]}</a>
-<header class="cabecera">
+<header class="cabecera{' navidad' if navidad else ''}">
+  {fiestas.espumillon() if navidad else ""}
   <div class="cabecera-fila">
     <span class="cuando">{cuando}</span>
     {numero if cuenta else '<span></span>'}
@@ -1417,7 +1419,7 @@ def cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True, activa=None, ant=""
   </div>
   <{etiqueta} class="mancheta">{nombre}</{etiqueta}>
   <p class="lema">{L["lema"]}</p>
-  {orejas(prof, vineta.navidad(sale))}
+  {orejas(prof, navidad)}
   {barra_secciones(prof, activa, ant, sig, dia if dia and dia.get("fecha") != ULTIMA else None)}
 </header>"""
 

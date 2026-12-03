@@ -1376,3 +1376,10 @@ html.con-lector body { padding-bottom: 4.5rem; }
   .fiesta-franja { grid-template-columns: minmax(0, 1fr); padding: 1rem 1.1rem; text-align: center; }
   .fiesta-franja .fiesta-ilu { max-width: 20rem; margin: 0 auto; }
 }
+/* El espumillón de la cabecera en las vacaciones de Navidad (ADR 0117): la guirnalda se estira a lo ancho por encima
+   de la fecha y los botones, y de ella cuelgan las bolas; no se puede pulsar ni tapa nada */
+.cabecera.navidad { position: relative; padding-top: 3.7rem; }
+.espumillon { position: absolute; top: 0.15rem; left: 0; right: 0; height: 3.4rem; pointer-events: none; }
+.espumillon .guirnalda { display: block; width: 100%; height: 2.4rem; overflow: visible; }
+.espumillon .bola-cabecera { position: absolute; overflow: visible; transform-origin: 50% 0; }
+@media (max-width: 40rem) { .cabecera.navidad { padding-top: 3.5rem; } }

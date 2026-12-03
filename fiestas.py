@@ -124,6 +124,47 @@ def confeti(sitios):
     return "".join(out)
 
 
+# ---------- El espumillón de la cabecera ----------
+
+# Las bolas que cuelgan del espumillón: (sitio en % del ancho, color, radio, giro, hilo). Con hilo largo cuelgan de un
+# clavo; con hilo corto, del punto más bajo de una guirnalda. Tamaños, colores y giros distintos, para que parezca
+# puesto a mano.
+BOLAS_CABECERA = ((1.5, "#2e8b3e", 7, 6, 14, "clavo"), (12.5, "#2c4fb8", 8, 6, 3, "fondo"), (25, ORO, 9, -4, 16, "clavo"),
+                  (37.5, "#d62f2f", 7, 9, 3, "fondo"), (50, "#2e8b3e", 9, 3, 8, "clavo"), (62.5, "#2c4fb8", 8, -7, 3, "fondo"),
+                  (75, "#d62f2f", 9, 5, 16, "clavo"), (87.5, ORO, 7, -6, 3, "fondo"), (98.5, "#d62f2f", 8, -8, 14, "clavo"))
+
+
+def _bola_colgada(x, color, r, giro, hilo, arriba):
+    """Una bola con su enganche y su hilo, colgada desde `arriba` (una medida CSS desde lo alto de la franja)."""
+    alto = hilo + 4 + 2 * r + 2
+    return (f'<svg class="bola-cabecera" style="left:{x}%;top:{arriba};width:{2 * r + 6}px;height:{alto}px;transform:translateX(-50%) rotate({giro}deg)" '
+            f'viewBox="{-r - 3} 0 {2 * r + 6} {alto}" aria-hidden="true" focusable="false">'
+            f'<path d="M0 0 L0 {hilo}" style="fill:none;stroke:var(--tinta-2);stroke-width:1"/>'
+            f'<rect x="-2.6" y="{hilo}" width="5.2" height="4" rx="1" fill="#b9bcc4" style="stroke:var(--tinta);stroke-width:1"/>'
+            f'<circle cx="0" cy="{hilo + 4 + r}" r="{r}" fill="{color}" style="stroke:var(--tinta);stroke-width:1.3"/>'
+            f'<path d="M{-r * 0.55:.1f} {hilo + 4 + r * 0.7:.1f} Q{-r * 0.4:.1f} {hilo + 4 + r * 0.3:.1f} {-r * 0.05:.1f} {hilo + 4 + r * 0.25:.1f}" '
+            f'style="fill:none;stroke:#ffffff;stroke-width:1.6;stroke-linecap:round;opacity:.8"/></svg>')
+
+
+def espumillon():
+    """La guirnalda de espumillón, con sus bolas, que cuelga por encima de la cabecera en las vacaciones de Navidad
+    (las mismas fechas que el gorro, vineta.navidad; ADR 0117). La guirnalda se estira a lo ancho; las bolas no, para
+    que no se deformen."""
+    # cuatro guirnaldas de clavo a clavo (0, 25, 50, 75 y 100 %): el espumillón dorado y, más corto, uno rojo
+    oro = "M0 3 " + " ".join(f"Q{50 + 100 * k} 58 {100 + 100 * k} 3" for k in range(4))
+    rojo = "M0 3 " + " ".join(f"Q{50 + 100 * k} 40 {100 + 100 * k} 3" for k in range(4))
+    tira = lambda d, color, oscuro: (
+        f'<path d="{d}" style="fill:none;stroke:{color};stroke-width:9;stroke-linecap:round;opacity:.45" vector-effect="non-scaling-stroke"/>'
+        f'<path d="{d}" style="fill:none;stroke:{color};stroke-width:11;stroke-dasharray:1.4 2.6" vector-effect="non-scaling-stroke"/>'
+        f'<path d="{d}" style="fill:none;stroke:{oscuro};stroke-width:2" vector-effect="non-scaling-stroke"/>')
+    guirnalda = ('<svg class="guirnalda" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true" focusable="false">'
+                 f'{tira(oro, ORO, "#b8860b")}{tira(rojo, "#d62f2f", "#a81f24")}</svg>')
+    # el punto más bajo de cada guirnalda dorada, a medio camino entre el clavo (3) y el control (58): 30,5 de 48, que
+    # en los 2,4rem de alto de la guirnalda son 0,64 de su alto
+    bolas = "".join(_bola_colgada(x, c, r, g, h, "0.1rem" if donde == "clavo" else "1.45rem") for x, c, r, g, h, donde in BOLAS_CABECERA)
+    return f'<div class="espumillon" aria-hidden="true">{guirnalda}{bolas}</div>'
+
+
 def escena(nombre, ano=None):
     """El dibujo de una fiesta (`navidad`, `ano`, `reyes`) o de las uvas del especial del 31 (`uvas`), en SVG."""
     p = []
