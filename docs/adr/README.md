@@ -116,6 +116,6 @@
 | [0112](0112-suplencia-de-fable-en-la-vineta.md) | Suplencia: si Fable llega a su tope semanal, la viñeta la hace Opus |
 | [0113](0113-tamano-de-la-letra.md) | Tamaño de la letra elegido por quien lee, con el menú «AA» de la cabecera |
 | [0114](0114-lo-de-los-autores-como-lo-de-cualquiera.md) | Lo de los autores del diario, como lo de cualquiera; rescate de lo descartado por error (`rescatar/`) |
-| [0115](0115-portada-asimetrica.md) | Portada asimétrica: filas de destacadas con una columna ancha que cambia de lado |
+| [0115](0115-portada-asimetrica.md) | Portada asimétrica: filas de destacadas con una columna ancha a la izquierda |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

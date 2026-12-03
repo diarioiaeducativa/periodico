@@ -1780,15 +1780,14 @@ def reparto(n):
 
 
 def en_filas(htmls, clase, asimetrica=False):
-    """Las piezas ya compuestas, en filas seguidas según `reparto`, cada una con sus columnas. Con `asimetrica`
-    ("izda" o "dcha", el lado de la columna ancha en la primera fila), en el ordenador la primera de cada fila va en
-    una columna del doble de ancho, que cambia de lado de una fila a la siguiente: tanta simetría no parece un
-    diario (ADR 0115)."""
+    """Las piezas ya compuestas, en filas seguidas según `reparto`, cada una con sus columnas. Con `asimetrica`, en
+    el ordenador la primera de cada fila va a la izquierda en una columna del doble de ancho: tanta simetría no
+    parece un diario (ADR 0115)."""
     html_, i = "", 0
     for k, t in enumerate(reparto(len(htmls))):
         sola = " sola" if t == 1 else ""
         if asimetrica and t > 1:
-            sola = " asimetrica" + (" ancha-dcha" if (k % 2 == 0) == (asimetrica == "dcha") else "")
+            sola = " asimetrica"
         sigue = " fila-sigue" if k else ""
         html_ += f'<div class="fila {clase}{sola}{sigue}" style="--n:{t}">{"".join(htmls[i:i + t])}</div>'
         i += t
@@ -1846,10 +1845,8 @@ def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira="", eds=()):
     anuncio = anuncio_opinion(prof, opinion) if opinion else anuncio_semana(prof, p0["fecha"], eds, p0)
     html_ = apertura_portada(prof, p0, anuncio, mostrar_fecha)
     if destacadas:
-        # Asimétricas (ADR 0115); la columna ancha de la primera fila, al otro lado que la de arriba: a la derecha si
-        # la apertura lleva su anuncio a la derecha; a la izquierda si la apertura va sola a todo el ancho
         html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas",
-                          asimetrica="dcha" if anuncio else "izda")
+                          asimetrica=True)
     if mas_hoy:
         # Sin título: cada pieza lleva su sección, y van en las columnas de las destacadas
         html_ += en_filas([pieza(prof, p, "menor", 3, False, mostrar_fecha) for p in mas_hoy], "fila-menores mas-dia")
