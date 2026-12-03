@@ -129,23 +129,6 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
    es más alto) */
 .fila:not(.sola) .destacada .ilu, .fila:not(.sola) .destacada .ilu.captura { box-sizing: border-box; aspect-ratio: 600 / 340; display: grid; place-items: center; overflow: hidden; }
 .fila:not(.sola) .destacada .ilu svg, .fila:not(.sola) .destacada .ilu img { width: 100%; height: 100%; object-fit: contain; }
-/* Filas asimétricas de destacadas (ADR 0115): en el ordenador, la primera pieza en una columna del doble de ancho,
-   con el titular más grande; el dibujo, del mismo alto que los de su lado (la columna ancha mide justo dos estrechas,
-   porque fr reparte lo que dejan los huecos); siempre a la izquierda, sin zigzag, para que las columnas de las
-   filas coincidan y la pieza grande se lea primero. Solo
-   donde la columna estrecha deja la sección y la fecha en una línea: desde 80rem y con la letra normal (las demás la parten);
-   si no, las columnas iguales de siempre */
-@media (min-width: 80rem) {
-  :root:not([data-letra]) .fila.asimetrica { grid-template-columns: minmax(0, 2fr) repeat(calc(var(--n, 3) - 1), minmax(0, 1fr)); }
-  :root:not([data-letra]) .fila.asimetrica > :first-child .ilu { aspect-ratio: 1200 / 340; }
-  :root:not([data-letra]) .fila.asimetrica > :first-child .titular { font-size: calc(1.85rem * var(--letra-t)); line-height: 1.15; }
-  :root:not([data-letra]) .fila.asimetrica > :first-child .entradilla { font-size: calc(1.08rem * var(--letra)); }
-  /* La ancha, con el dibujo debajo del texto y al pie de la fila; las estrechas, con el suyo arriba (Juanjo) */
-  :root:not([data-letra]) .fila.asimetrica > :first-child { display: flex; flex-direction: column; }
-  /* el recuadro del dibujo crece hasta el pie de la fila, para no dejar un blanco entre el texto y el dibujo */
-  :root:not([data-letra]) .fila.asimetrica > :first-child > .ilu { order: 2; margin: 0; flex: 1 0 auto; }
-  :root:not([data-letra]) .fila.asimetrica > :first-child > .texto { margin-bottom: 0.9rem; }
-}
 /* La captura de un recurso llena su hueco, recortada por abajo, como en el resto de miniaturas */
 .fila:not(.sola) .destacada .ilu.captura img, .alt-fila .ilu.captura img, .alt-compacta .ilu.captura img { object-fit: cover; object-position: top; }
 /* Una destacada sola (un día de archivo con dos piezas) se compone como la apertura, no a todo el ancho */
@@ -576,6 +559,11 @@ main.portada :is(.pieza, .editorial) .ilu { cursor: pointer; }
 /* Los lunes, el mismo hueco anuncia el resumen de la semana (ADR 0100), con los colores del comentario de la semana */
 .semana-anuncio { background: var(--papel-2); border-left-color: var(--azul); }
 .semana-anuncio .seccion a { color: var(--azul); }
+/* Una noticia en el recuadro de junto a la apertura (ADR 0115): el filete de su sección, el dibujo debajo */
+.pieza-anuncio { background: var(--papel-2); border-left-color: var(--sec, var(--azul)); justify-content: flex-start; }
+.pieza-anuncio .antetitulo { margin: 0 0 0.2rem; }
+.pieza-anuncio .ilu { margin: 1rem 0 0; background: var(--sec-tinte, var(--papel)); padding: 0.5rem; }
+.pieza-anuncio .ilu svg { display: block; width: 100%; height: auto; }
 /* Su texto es corto y fijo: junto a una apertura alta, el rótulo, el titular y la línea arriba y «Leer el resumen» al
    pie del recuadro, para que su texto acabe a la altura de la apertura (ADR 0041) */
 @media (min-width: 64rem) {
