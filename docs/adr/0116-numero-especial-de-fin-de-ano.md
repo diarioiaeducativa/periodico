@@ -45,6 +45,9 @@ antes de que salga.
   prueba, y tres reportajes de noviembre como si fueran los balances: la portada propia sale en la página del número en
   las cinco lenguas, sin errores de JavaScript ni desbordamiento, en el ordenador (1.280 px, tema claro) y en el móvil
   (390 px, tema oscuro, en euskera). Las cifras de la franja y de los meses cuadran con `semanas/FECHA.md`.
+- El 03-12-2026, la prueba completa de un balance (ADR 0108) en una copia, con sus agentes, sacó a la luz un fallo de
+  los gráficos de columnas: con los doce meses, cada cifra llevaba la unidad («855 mensajes») y se pisaban. Desde
+  entonces, con más de seis columnas la cifra va sin la unidad, que ya dice el título (`grafico()` en `generar.py`).
 - Pendiente: que Juanjo vea la portada en local con un especial escrito de verdad por sus agentes, y la primera
   noche real, la del 30-12-2026.
 

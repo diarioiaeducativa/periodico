@@ -2732,6 +2732,9 @@ def grafico(g):
         hueco = largo / len(et)
         for i, nombre in enumerate(et):
             partes.append(f'<text x="{izq + hueco * (i + 0.5):.1f}" y="{base + 22}" text-anchor="middle" style="fill:{TINTA};font-size:15px">{e(nombre)}</text>')
+        # Con muchas columnas (los doce meses de un balance, ADR 0116), la cifra sin la unidad, que ya dice el título:
+        # «855 mensajes» no cabe en una columna de 30 píxeles y pisaba la de al lado
+        u_col = unidad if len(et) * len(series) <= 6 or unidad == "%" else ""
         for k, s in enumerate(series):
             if tipo == "columnas":
                 w = min(56, hueco * 0.7 / len(series))
@@ -2739,7 +2742,7 @@ def grafico(g):
                     h = (base - arriba) * v / alto_max
                     x = izq + hueco * (i + 0.5) - w * len(series) / 2 + w * k
                     partes.append(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{w - 3:.1f}" height="{h:.1f}" rx="2" style="fill:{COLOR_SERIE[k % 4]}"/>'
-                                  f'<text x="{x + (w - 3) / 2:.1f}" y="{base - h - 6:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, unidad))}</text>')
+                                  f'<text x="{x + (w - 3) / 2:.1f}" y="{base - h - 6:.1f}" text-anchor="middle" style="fill:{TINTA};font-size:14px;font-weight:700">{e(cifra_grafico(v, u_col))}</text>')
             else:
                 puntos = [(izq + hueco * (i + 0.5), base - (base - arriba) * v / alto_max) for i, v in enumerate(s["valores"])]
                 partes.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in puntos)}" style="fill:none;stroke:{COLOR_SERIE[k % 4]};stroke-width:3"/>')
