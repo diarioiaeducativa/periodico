@@ -64,7 +64,8 @@ FUERA = re.compile(
     r"|<(\w+)\b[^>]*\blang=\"es\"[^>]*>.*?</\3>"
     r"|<(\w+)\b[^>]*\bhreflang=\"es\"[^>]*>.*?</\4>",
     re.S)
-COMILLAS = re.compile(r"«[^»]{0,400}»|“[^”]{0,400}”|\"[^\"]{0,200}\"")
+# Una cita recortada al final de un titular («“Enseñar en la era… del consumo a la…») ha perdido su comilla de cierre
+COMILLAS = re.compile(r"«[^»]{0,400}(?:»|…\s*$)|“[^”]{0,400}(?:”|…\s*$)|\"[^\"]{0,200}\"")
 ENLACE = re.compile(r"<a\b[^>]*>.*?</a>", re.S)   # el texto de un enlace suele ser un título ajeno
 BLOQUE = re.compile(r"<(p|li|h[1-6]|dd|dt|figcaption|caption|td|th|button|summary|label)\b[^>]*>(.*?)</\1>", re.S)
 ATRIBUTO = re.compile(r"\b(?:aria-label|alt|title|placeholder)=\"([^\"]{12,})\"")
