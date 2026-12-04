@@ -71,6 +71,12 @@ directa de que un sitio publica noticias y de cuáles son las nuevas. Juanjo apr
   El informe de Páginas da 4 indexadas y 3 «Rastreada: actualmente sin indexar». Google Noticias
   muestra cuatro páginas del diario, aún con «GitHub» como fuente. El mapa de Temps a Montflorit, igual
   (sin leer; 2 páginas indexadas). Se vuelve a mirar el 11-12.
+- Estadísticas de rastreo del 04-12-2026: en un mes Google no ha pedido los mapas ni una vez (solo páginas,
+  recursos y archivos que busca por la app, como `app-ads.txt`). No es un retraso que se arregle esperando: es un
+  problema conocido de los sitios en `*.github.io`, sin explicación de Google, que a la mayoría se les resolvió al
+  servir la web con un dominio propio. La conclusión del 28-11 («no hace falta un dominio propio») era inexacta.
+  Se propuso `diario.bilateria.org` y Juanjo lo descartó: el diario sigue entero en GitHub con su dirección. Mientras
+  Google no lea los mapas, la vía es pedir a mano la indexación de lo importante.
 
 ## Validación
 
