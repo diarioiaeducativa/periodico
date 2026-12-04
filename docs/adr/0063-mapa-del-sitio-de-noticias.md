@@ -66,6 +66,11 @@ directa de que un sitio publica noticias y de cuáles son las nuevas. Juanjo apr
   («Google no reconoce esta URL») y los mapas, aún sin leer («No se ha podido obtener»). Google indexa lo
   que se le pide y no ve problema en el sitio: es prioridad de rastreo de un sitio nuevo en github.io, no
   un juicio sobre el diario. No hace falta un dominio propio por esto; se espera a que lea los mapas.
+- Comprobación del 04-12-2026: los dos mapas siguen «No se ha podido obtener», sin fecha de lectura y
+  con 0 páginas descubiertas (los dos responden 200 con `application/xml`, y `robots.txt` los anuncia).
+  El informe de Páginas da 4 indexadas y 3 «Rastreada: actualmente sin indexar». Google Noticias
+  muestra cuatro páginas del diario, aún con «GitHub» como fuente. El mapa de Temps a Montflorit, igual
+  (sin leer; 2 páginas indexadas). Se vuelve a mirar el 11-12.
 
 ## Validación
 
