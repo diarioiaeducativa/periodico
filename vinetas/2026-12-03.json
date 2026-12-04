@@ -1,0 +1,150 @@
+{
+ "fecha": "2026-12-03",
+ "elegida": {
+  "n": 2,
+  "pieza": "gemini4-live-translate",
+  "idea": "Algoritmo presume de traducir la voz en directo en más de 70 idiomas, pero Tiza le lee una frase de la jerga administrativa y resulta que solo traduce idiomas que alguien habla (remata Algoritmo, los dos contra la burocracia).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En dirección, probando la traducción en directo.",
+     "escenario": "despacho",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Traduzco la voz en directo. Más de 70 idiomas.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "¿Setenta? A ver con este.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "«Se implementarán sinergias competenciales de carácter transversal».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Lo siento. Solo traduzco idiomas que alguien habla.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "Elegida por Juanjo el 04-12-2026 antes de salir el número, en lugar de la 1 (la del acta), que no le hacía gracia: «ese es mucho mejor». La 2 se había descartado solo porque los globos de la primera viñeta no cabían.",
+ "retoques": "Texto: en la viñeta 1, Tiza dice «¿Setenta? A ver con este.» en lugar de «¿Más de setenta? Pues a ver con este.», para que los dos globos quepan en escalera; lo demás, como la candidata.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "gemini4-live-translate",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "El silencio ante el acta es universal y contradice la chulería de la viñeta 2. Remate mudo con el giro en el rótulo. Dato de la pieza correcto (0,39 s)."
+  },
+  {
+   "n": 2,
+   "pieza": "gemini4-live-translate",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": false,
+   "comentario": "Buen remate («solo traduzco idiomas que alguien habla») y dato correcto (más de 70 idiomas), pero el chiste de la jerga administrativa es más visto, la viñeta 1 no cabe y acaba con las mismas caras que el 30 de noviembre."
+  },
+  {
+   "n": 3,
+   "pieza": "breve-1",
+   "gracia": 6,
+   "claridad": 6.5,
+   "remate": 6.5,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "Datos del breve correctos (cinco módulos, insignia sin horas). Amable más que gracioso; la primera viñeta es expositiva y el remate exige saber qué es un sexenio. Seis bocadillos: mucha letra."
+  },
+  {
+   "n": 4,
+   "pieza": "gemini4-live-translate",
+   "gracia": 6.5,
+   "claridad": 6.5,
+   "remate": 5.5,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "La viñeta 2 es lo mejor («la de explicar y la de no lo pienso repetir»), pero el remate mudo pide oír una voz y el dibujo solo puede enseñar una cara de enfado: se desinfla. Dato correcto (más de 2.000 voces)."
+  },
+  {
+   "n": 5,
+   "pieza": "gemini4-live-translate",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 6.5,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "Fiel a la pieza (no dice qué se hace con los datos de voz) y pertinente, pero el «procesando» eterno es recurso previsible y acaba en el molde gastado: Tiza harta de brazos cruzados."
+  }
+ ]
+}

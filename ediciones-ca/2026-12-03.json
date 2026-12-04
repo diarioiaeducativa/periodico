@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-03",
+  "hay_edicion": true,
+  "motivo": "Dia fluix: només EduMedia-IAG aporta alguna cosa publicable (Gemini 4 Live i un curs de l'INTEF). ChatGPT-IA-edu i Vibe Coding Educativo no tenen res comprovable que no estigui ja publicat. · 1 peça(es) de reserva (2099-01-04; per completar)",
+  "piezas": [
+    {
+      "id": "gemini4-live-translate",
+      "seccion": "multimedia",
+      "importancia": 1,
+      "grupo": "edumedia",
+      "antetitulo": "Veu i traducció",
+      "titular": "Google presenta Gemini 4 Live i Live Translate, models de veu i de traducció en directe",
+      "entradilla": "Google va anunciar el 2 de desembre dos models d'àudio en temps real, un per conversar amb veu i un altre per traduir mentre es parla. Es poden provar a Google AI Studio i a l'aplicació Google Translate.",
+      "cuerpo": [
+        "Google ha presentat, al seu [blog oficial](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), Gemini 4 Live i Gemini 4 Live Translate. El primer està pensat per conversar amb veu i encarregar tasques; el segon, per traduir la veu en directe. Les xifres de velocitat que dona l'article són de la mateixa Google: segons l'empresa, Gemini 4 Live triga uns 0,39 segons a començar a respondre, més de tres vegades menys que Gemini 3.8 Live, i la traducció en directe passa de més de tres segons d'espera inicial a menys de dos.",
+        "Per al professorat que treballa amb àudio a l'aula, el més pràctic és que la traducció en directe cobreix més de 70 idiomes i arriba a l'aplicació Google Translate, a Android i iOS, amb qualsevol auricular. També ofereix més de 2.000 veus predefinides per a les persones que desenvolupen aplicacions, i a l'aplicació Gemini hi ha veus noves amb accents dels EUA, el Regne Unit, l'Índia, Indonèsia, Corea del Sud i el Brasil.",
+        "Gemini 4 Live ja és a l'aplicació Gemini i arriba a Search Live de manera global en les properes setmanes; per crear aplicacions és a [Google AI Studio](https://aistudio.google.com/prompts/new_chat). Les ulleres intel·ligents amb traducció començaran el 10 de desembre als EUA i a Corea, i la traducció a Google Meet és per als subscriptors de Google AI i els clients de Workspace que compleixin les condicions. L'article no dona preus ni detalla les condicions per pla ni per país, i no parla de l'ús amb alumnat ni de què es fa amb les dades de veu: convé mirar aquestes condicions abans d'utilitzar-ho a classe."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Introducing Gemini 4 Live and Gemini 4 Live Translate (Google) (en anglès)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "titulo": "Google AI Studio",
+          "url": "https://aistudio.google.com/prompts/new_chat"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12503
+      },
+      "comprobado": "Obert l'article oficial del blog de Google (2 de desembre de 2026): models, latència (0,39 s; més de 3 vegades menys que Gemini 3.8 Live; traducció de més de 3 s a menys de 2, xifres de l'empresa), més de 70 idiomes, més de 2.000 veus, accents nous, Search Live global en les properes setmanes, ulleres el 10 de desembre als EUA i a Corea, Meet per a subscriptors i clients elegibles, i absència de preus. AI Studio exigeix iniciar sessió: és la pàgina que va compartir el grup i l'article la cita. Missatge 12503 d'EduMedia-IAG comprovat: enllaça aquest article.",
+      "ilustracion": "Un esquema con dos flujos de voz: una persona habla en un idioma, una onda sonora pasa por un cuadro «Live Translate» y sale como voz en otro idioma por un auricular; debajo, otra onda entra en «Live» y vuelve como respuesta hablada.",
+      "grafico": null,
+      "ilustracion_alt": "Esquema en dues files. A dalt, una persona parla, la seva veu passa per Live Translate i arriba a uns auriculars; rètols: «Live Translate» i «Més de 70 idiomes». A baix, un micròfon envia la veu a Gemini 4 Live, que respon per un altaveu; rètols: «Gemini 4 Live» i «Respon amb veu»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "El curs en línia massiu i obert de l'INTEF «Enseñar en la era de la imagen audiovisual: del consumo a la creación» acaba el 4 de desembre. Són cinc mòduls per al professorat i altres persones interessades en l'alfabetització audiovisual, amb insígnia digital però sense certificació d'hores.",
+      "url": "https://formacion.intef.es/abierta/",
+      "grupo": "edumedia",
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12506
+      }
+    }
+  ],
+  "descartado": [
+    "Antigravity CLI en Google Colab (ChatGPT-IA-edu): busqué el anuncio oficial y solo encontré la CLI de Colab (5 de junio de 2026) que Antigravity puede usar desde un ordenador; no confirmé que Antigravity CLI funcione dentro de Colab, así que no se publica.",
+    "Pillowfort, de Google Labs (EduMedia-IAG): el mensaje solo enlaza a X y la lista de espera; busqué la fuente oficial y no encontré nada comprobable sobre Pillowfort.",
+    "Amazon Ergo, plan de formación en IA del Govern y decálogo de la AEPD: ya publicados (breves del 3 de diciembre y del 28 de octubre) y del día anterior.",
+    "Vibe Coding Educativo: ese día solo hubo avisos del bot y publicidad; lo demás ya salió en el número anterior.",
+    "Mensajes de venta de acceso a modelos y avisos de bots: spam o administración."
+  ],
+  "repaso": [
+    "Gemini 4 Live: la comparación de velocidad se concreta con la fuente (más de tres veces menos que Gemini 3.8 Live; traducción de más de tres segundos a menos de dos) en lugar de «casi la mitad».",
+    "Añadidas condiciones de la fuente: Search Live global en las próximas semanas, gafas el 10 de diciembre, Meet también para clientes elegibles de Workspace.",
+    "Quitado «vista previa» de AI Studio, que el artículo no dice; enlazado AI Studio en su mención.",
+    "Breve del INTEF: destinatarios corregidos según la página (profesorado y otras personas interesadas, no «enseñanzas no universitarias»)."
+  ],
+  "piezas_reserva": [
+    "2099-01-04"
+  ],
+  "titulares_reserva": [
+    "El Banco Mundial propone sustituir el límite de horas de pantalla por hábitos familiares concretos en la primera infancia"
+  ]
+}

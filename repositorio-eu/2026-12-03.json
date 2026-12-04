@@ -1,0 +1,48 @@
+{
+  "fecha": "2026-12-03",
+  "piezas": [
+    {
+      "id": "gestor-de-proyectos",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "Proiektu eta zeregin kudeatzaile batek datuak gailuaren beraren fitxategietan gordetzen ditu",
+      "entradilla": "Pablo G. Guízarrek Gemini-ren laguntzaz sortutako «Gestor de Proyectos» aplikazioak proiektuak, zereginak eta oharrak biltzen ditu nabigatzailean irekitzen den web batean, eta bost hizkuntzatan dago eskuragarri.",
+      "cuerpo": [
+        "Pablo G. Guízarrek «Gestor de Proyectos» sortu zuen Gemini-ren laguntzaz eta Creative Commons Aitortu (CC BY) lizentziarekin partekatzen du. Ideiak, proiektuak eta zereginak toki bakar batean antolatzeko web-aplikazio bat da, eta erabilgarria da programazioak, ikasgelako lanak, ikastetxeko proiektuak edo norberaren prestakuntza batera daramatzaten irakasleentzat. Biltegiaren fitxak Bigarren Hezkuntzako, Batxilergoko eta Lanbide Heziketako ikasleei eta helduei ere gomendatzen die.",
+        "Irekitzean, proiektu baten izena idazteko eremu bat eta hura gehitzeko botoi bat ageri dira. Azpian, izenaren edo deskribapenaren arabera bilatzeko bilatzailea dago, iragazkiekin, eta eskuinean «Próximas tareas (7 días)» panela, astean epea betetzen den guztia erakusten duena. Fitxaren arabera, proiektu bakoitzak zereginak, oharrak eta xehetasunak onartzen ditu, Markdown formatuko testu aberastuarekin, eta sortu, editatu eta ezabatu daiteke. Goiko aldean hizkuntza aukeratzen da gaztelania, katalana, ingelesa, euskara eta galiziera artean, edo sistemarena uzten da.",
+        "Bereizgarriena informazioa non gordetzen duen da. Egilearen arabera, biltegiratzea «% 100 lokala» da: datuak ez dira proiektuaren inongo zerbitzaritatik igarotzen. «Abrir» eta «Guardar» botoiek proiektuak gailuaren beraren .json fitxategi batera isurtzeko eta geroago berreskuratzeko aukera ematen dute, eta fitxak babeskopiaz hitz egiten du. Egileak taldean azaldu zuenez, aplikazioa aplikazio web progresibo gisa instala daiteke eta konexiorik gabe funtzionatzen du.",
+        "Goiko izkinan, gainera, botoi berde bat ageri da, «Iniciar sesión con Solid», hornitzailearen helbidea jada beteta duena. Kodearen README fitxategiaren arabera, proiektuak Solid Pod batekin sinkronizatzeko balio du, erabiltzaile bakoitzak kontrolatzen duen biltegi pertsonal batekin, eta horrela beste gailu batzuetatik berreskuratzeko. Aukerakoa da: ez da konturik behar erabiltzen hasteko, eta fitxategi lokalekin soilik lan egin daiteke.",
+        "Ikasgelarako, zentzuzkoa da irakaslearen antolaketa pertsonalerako tresna gisa, edo ikasleekin proiektu baten plangintza lantzeko adibide gisa, inongo zerbitzutan izena eman beharrik gabe. Eskola-bizitzako zerbait zehatzagorako, [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac) dago, biltegiko beste aplikazio bat, patioko txandak banatzen dituena. «Gestor de Proyectos» aplikazioaren kodea [GitHub](https://github.com/PabloGGuizar/gestor-proyectos)-en dago."
+      ],
+      "recursos": [
+        {
+          "id": "gestor-de-proyectos",
+          "titulo": "Gestor de Proyectos",
+          "autoria": "Pablo G. Guízar",
+          "url": "https://pablogguizar.github.io/gestor-proyectos/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://pablogguizar.github.io/gestor-proyectos/",
+          "licencia": "Creative Commons BY (Aitortu)",
+          "captura": "",
+          "captura_alt": "Kudeatzailearen hasierako pantaila: proiektu bat gehitzeko eremua, iragazkidun bilatzailea eta zazpi egunetarako hurrengo zereginen panela.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Gestor de Proyectos (gaztelaniaz)", "url": "https://pablogguizar.github.io/gestor-proyectos/"},
+        {"titulo": "Kodea GitHuben (ingelesez)", "url": "https://github.com/PabloGGuizar/gestor-proyectos"},
+        {"titulo": "Aurkezpena Vibe Coding Educativon (2025-07-15, gaztelaniaz)", "url": "https://t.me/vceduca/2700"},
+        {"titulo": "Eguneratzea Vibe Coding Educativon (2025-07-22, gaztelaniaz)", "url": "https://t.me/vceduca/3076"}
+      ],
+      "comprobado": "Vista la captura de la página al abrirla y el texto visible (selector de idiomas, Abrir/Guardar, panel de próximas tareas, botón de Solid, créditos y licencia CC BY). WebFetch de la web no devolvió contenido (necesita JavaScript); WebFetch del repositorio de GitHub (repaso) confirmó Solid Pods, caché local, PWA, funcionamiento sin conexión, Markdown, exportación .json y licencia CC BY 4.0. Comprobado que el enlace a Gestor de Patis (2026-11-30) existe en publicado.txt y trata de otra aplicación del repositorio. Lo de «100 % local» y el funcionamiento sin conexión, según los mensajes de su autor; no probado el uso."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular: quitado el «quien» relativo y reducido a menos de 90 caracteres; ya no afirma «en manos de quien lo usa» (hay sincronización opcional con Solid).",
+    "Cuerpo: «avisa de lo que vence» pasa a «muestra» (el panel solo lista tareas); quitado el segundo «quien» relativo del párrafo de Solid y el del último párrafo.",
+    "Comprobados título, autoría, licencia, ficha, idiomas (cinco en el selector, aunque la ficha dice solo Español), captura_alt y el enlace a lo ya publicado; sin más cambios."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "fecha": "2026-12-03",
+  "piezas": [
+    {
+      "id": "gestor-de-proyectos",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "Un xestor de proxectos e tarefas garda os datos en arquivos do propio dispositivo",
+      "entradilla": "«Gestor de Proyectos», creado por Pablo G. Guízar coa axuda de Gemini, reúne proxectos, tarefas e notas nunha web que se abre no navegador e está dispoñible en cinco linguas.",
+      "cuerpo": [
+        "Pablo G. Guízar creou «Gestor de Proyectos» coa axuda de Gemini e compártea con licenza Creative Commons Recoñecemento (CC BY). É unha aplicación web para ordenar ideas, proxectos e tarefas nun só lugar, útil para o profesorado que leva á vez programacións, traballos de aula, proxectos de centro ou a súa propia formación. A ficha do repositorio recomendaa tamén para alumnado de secundaria, bacharelato, formación profesional e persoas adultas.",
+        "Ao abrila aparece un campo para escribir o nome dun proxecto e un botón para engadilo. Debaixo hai un buscador por nome ou descrición con filtros, e á dereita un panel de «Próximas tareas (7 días)» que amosa o que vence na semana. Segundo a ficha, cada proxecto admite tarefas, notas e detalles, con texto enriquecido en Markdown, e pódese crear, editar e eliminar. Na parte superior elíxese o idioma entre castelán, catalán, inglés, éuscaro e galego, ou déixase o do sistema.",
+        "O máis característico é onde garda a información. Segundo o seu autor, o almacenamento é «100 % local»: os datos non pasan por ningún servidor do proxecto. Os botóns «Abrir» e «Guardar» permiten volcar os proxectos nun arquivo .json do propio dispositivo e recuperalos despois, e a ficha fala de copia de seguridade. O autor explicou no grupo que a aplicación se pode instalar como aplicación web progresiva e que funciona sen conexión.",
+        "Na esquina superior aparece ademais un botón verde, «Iniciar sesión con Solid», cun enderezo de provedor xa cuberto. Segundo o README do código, serve para sincronizar os proxectos cun Solid Pod, un almacén persoal que controla cada usuario, e así recuperalos desde outros dispositivos. É opcional: non fai falta conta para comezar a usala e pódese traballar só con arquivos locais.",
+        "Para a aula, ten sentido como ferramenta de organización persoal do docente, ou como exemplo para traballar coa clase a planificación dun proxecto sen ter que rexistrarse en ningún servizo. Para algo máis específico da vida escolar está [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), outra aplicación do repositorio que reparte os turnos de recreo. O código de «Gestor de Proyectos» está en [GitHub](https://github.com/PabloGGuizar/gestor-proyectos)."
+      ],
+      "recursos": [
+        {
+          "id": "gestor-de-proyectos",
+          "titulo": "Gestor de Proyectos",
+          "autoria": "Pablo G. Guízar",
+          "url": "https://pablogguizar.github.io/gestor-proyectos/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://pablogguizar.github.io/gestor-proyectos/",
+          "licencia": "Creative Commons BY (Recoñecemento)",
+          "captura": "",
+          "captura_alt": "Pantalla de inicio do xestor: campo para engadir un proxecto, buscador con filtros e panel de próximas tarefas a sete días.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Gestor de Proyectos (en castelán)", "url": "https://pablogguizar.github.io/gestor-proyectos/"},
+        {"titulo": "Código en GitHub (en inglés)", "url": "https://github.com/PabloGGuizar/gestor-proyectos"},
+        {"titulo": "Presentación en Vibe Coding Educativo (15-07-2025) (en castelán)", "url": "https://t.me/vceduca/2700"},
+        {"titulo": "Actualización en Vibe Coding Educativo (22-07-2025) (en castelán)", "url": "https://t.me/vceduca/3076"}
+      ],
+      "comprobado": "Vista la captura de la página al abrirla y el texto visible (selector de idiomas, Abrir/Guardar, panel de próximas tareas, botón de Solid, créditos y licencia CC BY). WebFetch de la web no devolvió contenido (necesita JavaScript); WebFetch del repositorio de GitHub (repaso) confirmó Solid Pods, caché local, PWA, funcionamiento sin conexión, Markdown, exportación .json y licencia CC BY 4.0. Comprobado que el enlace a Gestor de Patis (2026-11-30) existe en publicado.txt y trata de otra aplicación del repositorio. Lo de «100 % local» y el funcionamiento sin conexión, según los mensajes de su autor; no probado el uso."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular: quitado el «quien» relativo y reducido a menos de 90 caracteres; ya no afirma «en manos de quien lo usa» (hay sincronización opcional con Solid).",
+    "Cuerpo: «avisa de lo que vence» pasa a «muestra» (el panel solo lista tareas); quitado el segundo «quien» relativo del párrafo de Solid y el del último párrafo.",
+    "Comprobados título, autoría, licencia, ficha, idiomas (cinco en el selector, aunque la ficha dice solo Español), captura_alt y el enlace a lo ya publicado; sin más cambios."
+  ]
+}

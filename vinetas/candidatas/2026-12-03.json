@@ -1,0 +1,413 @@
+{
+ "fecha": "2026-12-03",
+ "candidatas": [
+  {
+   "pieza": "gemini4-live-translate",
+   "idea": "Algoritmo presume de empezar a responder en 0,39 segundos, hasta que en el claustro piden a alguien para levantar el acta: los dos miran hacia otro lado (remate mudo; el giro está en el rótulo de la tercera viñeta).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, estrenando modelo de voz.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Con el modelo nuevo empiezo a responder en 0,39 segundos. Pregúntame algo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Ahora no, que empieza el claustro.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Lo que sea. Aquí nadie contesta más rápido que yo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "«¿Alguien se ofrece para levantar el acta?»",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "izquierda"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "derecha"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gemini4-live-translate",
+   "idea": "Algoritmo traduce la voz en directo en más de 70 idiomas, pero Tiza le lee una frase de la jerga administrativa y resulta que solo traduce idiomas que alguien habla (remata Algoritmo, los dos contra la burocracia).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En dirección, probando la traducción en directo.",
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "folio",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Traduzco la voz en directo. Más de 70 idiomas.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Más de setenta? Pues a ver con este.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "folio",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "«Se implementarán sinergias competenciales de carácter transversal».",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "folio",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Lo siento. Solo traduzco idiomas que alguien habla.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": false,
+   "no_cabe": [
+    "viñeta 1: habla primero quien está a la derecha, pero uno encima del otro los globos no caben ni con el de arriba a todo el ancho (sobran 13 px)"
+   ]
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "Tiza acaba de noche un curso en línea que da insignia digital, pero no certifica horas; lo hace para aprender, y Algoritmo no encuentra en qué casilla del sexenio se pone eso (remata Algoritmo, contra la burocracia de las horas).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con un curso en línea a medias.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Cinco módulos de alfabetización audiovisual, y el curso se acaba ya.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y qué te dan al terminar?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Una insignia digital. Horas certificadas, ninguna.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Ninguna? ¿Y entonces para qué lo haces?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Para aprender.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "«Aprender»… ¿Y eso en qué casilla del sexenio se pone?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gemini4-live-translate",
+   "idea": "El modelo nuevo ofrece más de 2.000 voces; a Tiza le bastan dos, la de explicar y la de «no lo pienso repetir», y Algoritmo pide oír la segunda (remate mudo: Tiza en jarras y Algoritmo con el susto; el giro está en el rótulo).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca del centro, hablando de voces.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "El modelo nuevo ofrece más de 2.000 voces. ¿Tú cuántas tienes?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Dos. La de explicar y la de «no lo pienso repetir».",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Solo dos? A ver la segunda.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "La segunda.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gemini4-live-translate",
+   "idea": "En una formación en línea, Algoritmo conversa y traduce al instante y pide que le pregunten lo que sea; Tiza pregunta qué se hace con la voz grabada del alumnado y diez minutos después sigue «procesando» (remate mudo, con el reloj al fondo).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una formación en línea sobre la IA que habla.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Converso con voz y traduzco en directo. Pregunta lo que quieras: respondo al instante.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Qué se hace con la voz grabada de mi alumnado?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Diez minutos después.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}
