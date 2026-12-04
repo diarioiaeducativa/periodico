@@ -25,7 +25,8 @@ Dos programas corrientes, sin IA, que no impiden nunca que el número salga:
   parecen castellano. Un texto corto (hasta 20 palabras: un rótulo, un dato de una ficha) basta que lleve
   una palabra que no existe en esa lengua («y», «con», «los», «las» en catalán); uno largo necesita tres
   distintas y una de cada doce. No cuenta lo marcado con `lang="es"`, los títulos en cursiva o entre
-  comillas, las fuentes de «Comprobado en», el título de la ficha de un documento o un recurso (desde el
+  comillas (también una cita recortada con «…» al final de un titular, que pierde la comilla de cierre: desde el
+  04-12-2026, por un falso aviso con el título de un curso del INTEF en la edición inglesa), las fuentes de «Comprobado en», el título de la ficha de un documento o un recurso (desde el
   23-11-2026: «Editor Musical Interactivo con Audio» y el título de un manual de la Biblioteca daban falsas
   alarmas; la ficha lo marca con `class="titulo-original"` y, si se sabe, con el `lang` de su idioma), el
   texto de los enlaces en la regla de una sola palabra, ni una lista de nombres propios. Lo que encuentra va a `registro/FECHA-idiomas.txt` y a un aviso a quien
@@ -84,3 +85,5 @@ Dos programas corrientes, sin IA, que no impiden nunca que el número salga:
 - `revisar-idiomas.py` sin argumentos y con `--dia 2026-11-12` sobre el sitio generado el 13-11: sin
   hallazgos y salida 0. `bash -n scripts/noche.sh`, correcto.
 - `revisar-enlaces.py` ejecutado entero en local el 13-11-2026.
+- El 04-12-2026, tras el arreglo de la cita recortada, `--dia 2026-12-03`: sin hallazgos; una comilla sin cerrar
+  en mitad del texto sigue sin contar como cita.
