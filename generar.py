@@ -1850,8 +1850,12 @@ def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira="", eds=()):
     anuncio = anuncio_opinion(prof, opinion) if opinion else anuncio_semana(prof, p0["fecha"], eds, p0)
     # Sin anuncio, si las destacadas dejan una de más (1, 4, 7…), esa va junto a la apertura en un recuadro como el del
     # resumen de la semana: así debajo quedan filas de tres y no dos filas de dos con dibujos de media página (ADR 0115)
-    if not anuncio and len(destacadas) % 3 == 1:
-        anuncio = anuncio_pieza(prof, destacadas.pop(), mostrar_fecha)
+    # Solo una con dibujo (o captura): sin él, el recuadro queda más bajo que la apertura y deja un hueco («La semana
+    # del repositorio» no lleva dibujo); la última de las que lo tienen
+    con_dibujo = [p for p in destacadas if ilustracion(p["fecha"], p)]
+    if not anuncio and len(destacadas) % 3 == 1 and con_dibujo:
+        destacadas.remove(con_dibujo[-1])
+        anuncio = anuncio_pieza(prof, con_dibujo[-1], mostrar_fecha)
     html_ = apertura_portada(prof, p0, anuncio, mostrar_fecha)
     if destacadas:
         html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas")
