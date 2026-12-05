@@ -324,9 +324,10 @@ def elegir(fecha, base, pedidos):
     flojo = piezas_del_dia(fecha) < UMBRAL
     viernes = datetime.date.fromisoformat(fecha).isoweekday() == VIERNES
     ya = contados_semana(fecha, todos, hechos) if viernes or os.environ.get("REPOSITORIO_MODO") == "semana" else []
-    # El sábado sale la pieza aunque la cola esté vacía, si en la semana entró algo: es el resumen
+    # La pieza del sábado sale solo si presenta algún recurso: si todo lo de la semana ya tuvo su artículo, no
+    # hay nada que leer de verdad (Juanjo, 05-12-2026, ADR 0008)
     modo = os.environ.get("REPOSITORIO_MODO") or (
-        "semana" if viernes and (cola or ya) else
+        "semana" if viernes and cola else
         "dia" if cola else "fondo" if flojo else "")
     print(f"repositorio: {len(cola)} en la cola, {piezas_del_dia(fecha)} pieza(s) en el número, modo {modo or 'ninguno'}")
     if modo == "semana":
@@ -373,15 +374,14 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     (out / f"{fecha}.json").write_text(json.dumps({"fecha": fecha, "modo": modo, "recursos": abren, "descartes": descartes,
                                                    "ya_contados": ya}, ensure_ascii=False, indent=1))
-    if not abren and not ya:
+    if not abren:
         print("repositorio: ninguno de los elegidos abre")
         sys.exit(3)
     grupos = presentaciones(base, abren)
     rotulo = {"dia": "Nuevo en el repositorio", "semana": "La semana del repositorio", "fondo": "Del fondo del repositorio"}[modo]
     que = {"dia": f"{len(abren)} recurso(s) de la cola: un artículo por cada uno.",
            "semana": (f"los {len(abren)} recursos que quedan en la cola: una sola pieza con todos." if len(abren) > 1 else
-                      "el único recurso que queda en la cola: una sola pieza, la de la semana." if abren else
-                      "no queda ningún recurso por contar: una pieza breve, sin `recursos`, que resume la semana.")
+                      "el único recurso que queda en la cola: una sola pieza, la de la semana.")
                      if ya else
                      f"los {len(abren)} recursos que quedan en la cola: una sola pieza con todos." if len(abren) > 1 else
                      "el único recurso que queda en la cola: un artículo, como un día flojo.",

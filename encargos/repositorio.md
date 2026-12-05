@@ -18,9 +18,8 @@ La entrada (`repositorio-entrada/<FECHA>.md`) dice el **modo**:
   semana»: no lo describas otra vez, porque el programa añade al final de la pieza su lista con
   el enlace a cada artículo. La entradilla da el total de la semana y cuántos se presentan aquí
   («El Repositorio de recursos de Vibe Coding Educativo suma esta semana nueve recursos: cuatro
-  se presentan aquí y cinco ya tuvieron su artículo»). Si no queda ninguno por contar, la pieza
-  va sin `recursos`: titular, entradilla y un párrafo breve que resume la semana a partir de esa
-  lista.
+  se presentan aquí y cinco ya tuvieron su artículo»). Si no queda ninguno por contar, esa
+  semana no hay pieza: el programa no te la encarga.
 - **fondo**: un día con poco que contar y sin recursos nuevos. La entrada trae varios recursos
   antiguos del repositorio: **elige uno**, el que más pueda servir hoy a un docente y funcione
   bien, y escribe su artículo. Antetítulo «Del fondo del repositorio». Los demás no se

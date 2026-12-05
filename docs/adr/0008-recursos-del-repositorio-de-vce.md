@@ -62,9 +62,16 @@ hizo así: las secciones del diario van por temas.
   otra vez: `repositorio.py` lo busca en `ediciones/` y `repositorio/` (`ya_contados` en la
   entrada), `repositorio.sh` lo copia a la pieza tras el repaso y `generar.py` lo pone al final,
   en «Ya contados en el diario», con la fecha y el enlace a cada artículo. La entradilla da el
-  total de la semana y cuántos se presentan en la pieza. Si la cola está vacía pero en la semana
-  entró algo, la pieza sale igual, sin recursos propios. La traducción no toca esa lista: se lee
+  total de la semana y cuántos se presentan en la pieza. La traducción no toca esa lista: se lee
   del original.
+- **Sin recursos que presentar, no hay pieza** (05-12-2026). Si todo lo que entró en la semana ya
+  tuvo su artículo, la pieza del sábado no sale: `repositorio.py` solo elige el modo semana si
+  queda algo en la cola. Hasta ese día salía igual, sin recursos propios, con la lista de lo ya
+  contado (lo añadió el agente el 07-11, no Juanjo). El primer caso, el número del 04-12, la dejó
+  sin imagen (la pieza usa la captura del primer recurso que presenta) y sin nada nuevo: Juanjo
+  pidió quitarla, «porque al entrar uno se lleva una decepción, no hay nada que leer de verdad».
+  Se retiró de ese número antes de publicarse. Los recursos de la semana ya enlazan su artículo,
+  y la serie sigue con la próxima semana que traiga algo nuevo.
 - **Qué es, dicho por el programa.** Bajo la entradilla, una línea fija en los cinco idiomas dice
   que cada sábado el diario repasa lo que ha entrado en el Repositorio de recursos y qué es ese
   repositorio, con su enlace. El agente no lo repite.
