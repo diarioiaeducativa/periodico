@@ -177,7 +177,8 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   antes `ilustracion_alt`, o el ilustrador calca lo que describe.
 - **Comentarios** (ADR 0030): giscus, en las Discussions del repositorio del
   sitio (categoría «Comentarios»); un hilo por pieza, el mismo en los cinco
-  idiomas. Se cargan solo al pulsar «Ver los comentarios»: antes, la página no
+  idiomas. El botón «Comentar» va en la fila de «Compartir» y los comentarios salen
+  justo debajo (desde el 05-12-2026). giscus se carga solo al pulsarlo: antes, la página no
   se conecta con nadie, y la política de privacidad lo dice; no volver a
   cargarlos solos. Se moderan desde GitHub. Si se renombra la categoría, cambiar
   `GISCUS` en `generar.py`. El aviso de cada comentario (a Juanjo y a Raül,

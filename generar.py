@@ -869,6 +869,12 @@ GISCUS = {"repo": "diarioiaeducativa/diarioiaeducativa.github.io", "repo-id": "R
 GISCUS_IDIOMA = {"es": "es", "ca": "ca", "gl": "es", "eu": "eu", "en": "en"}   # giscus no tiene gallego
 
 
+def boton_comentar():
+    """El botón «Comentar», en la fila de «Compartir»: abre los comentarios justo debajo (ADR 0030)."""
+    return (f'<button type="button" class="compartir comentarios-ver" aria-controls="comentarios" aria-expanded="false">'
+            f'{ICONO_COMENTARIOS}<span>{L["comentarios_escribir"]}<span class="comentarios-n"></span></span></button>')
+
+
 def comentarios(ruta):
     """El bloque de comentarios de una pieza. `ruta` es la de la pieza sin idioma (AAAA-MM-DD/id.html)."""
     datos = dict(GISCUS, mapping="specific", term=ruta.removesuffix(".html"), strict="1",
@@ -886,16 +892,18 @@ def comentarios(ruta):
     # Lo ya comentado se lee de la copia que guarda el propio diario (comentarios/AAAA-MM-DD/id.json, ADR 0030),
     # sin conectarse con giscus ni con GitHub; giscus se carga solo al pulsar «Comentar», y entonces la copia se
     # oculta, porque giscus enseña el hilo entero
-    return f"""<section class="comentarios" data-pagefind-ignore aria-labelledby="t-comentarios">
+    # Va justo debajo de la fila de «Compartir», donde está su botón (boton_comentar): sin comentarios no ocupa
+    # nada; con ellos, se ven ahí, y al pulsar «Comentar» se abre ahí mismo el aviso de la cuenta y giscus
+    return f"""<section class="comentarios" id="comentarios" data-pagefind-ignore aria-labelledby="t-comentarios" hidden>
     <h2 id="t-comentarios">{L["comentarios"]}</h2>
     <ol class="comentarios-lista" hidden></ol>
-    <p class="comentarios-aviso">{aviso}</p>
-    <p class="comentarios-abrir"><button type="button" class="compartir comentarios-ver">{ICONO_COMENTARIOS}<span>{L["comentarios_escribir"]}</span></button></p>
+    <p class="comentarios-aviso" hidden>{aviso}</p>
     <div class="comentarios-caja" hidden></div>
     <script>
     (function(){{
-      var raiz=document.documentElement, caja=document.currentScript.previousElementSibling, abrir=caja.previousElementSibling,
-          lista=caja.parentNode.querySelector('.comentarios-lista'), T={textos};
+      var raiz=document.documentElement, sec=document.currentScript.parentNode, caja=sec.querySelector('.comentarios-caja'),
+          aviso=sec.querySelector('.comentarios-aviso'), lista=sec.querySelector('.comentarios-lista'),
+          boton=document.querySelector('.comentarios-ver'), T={textos};
       function tema(){{var t=raiz.dataset.theme; return (t? t==='dark' : matchMedia('(prefers-color-scheme: dark)').matches)?'transparent_dark':'light';}}
       function esc(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c];}});}}
       function fecha(iso){{
@@ -917,10 +925,12 @@ def comentarios(ruta):
         return ind&&ind.piezas&&ind.piezas.indexOf(clave)<0? null : json('/comentarios/'+clave+'.json');
       }}).then(function(d){{
         if(!d||!d.comentarios||!d.comentarios.length||!caja.hidden) return;
-        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false;
+        lista.innerHTML=d.comentarios.map(uno).join(''); lista.hidden=false; sec.hidden=false;
+        if(boton) boton.querySelector('.comentarios-n').textContent=' ('+d.comentarios.length+')';
       }}).catch(function(){{}});
-      abrir.querySelector('button').addEventListener('click',function(){{
-        abrir.hidden=true; lista.hidden=true; caja.hidden=false;
+      if(boton) boton.addEventListener('click',function(){{
+        if(!caja.hidden) return;
+        boton.setAttribute('aria-expanded','true'); sec.hidden=false; lista.hidden=true; aviso.hidden=false; caja.hidden=false;
         var s=document.createElement('script'); s.src='https://giscus.app/client.js'; s.async=true; s.crossOrigin='anonymous';
         {attrs}s.setAttribute('data-theme',tema()); caja.appendChild(s);
         // Al cambiar el tema del diario, también el de los comentarios
@@ -2635,13 +2645,13 @@ def articulo(prof, ruta, d, p, eds, dibujo=None):
     {f'<p class="correccion">{md(p["correccion"])}</p>' if p.get("correccion") else ""}
     {origen(p)}
     {compartir}
+    {comentarios(ruta)}
     {comprobado}
   </article>
   {plantilla}
   {bloque_vineta(prof, eds, d["fecha"], pieza=p["id"])}
   {otras}
   {mas_piezas(prof, eds, p)}
-  {comentarios(ruta)}
   <p class="volver"><a href="{prof or "./"}">{L["volver"]}</a></p>
 </main>
 {pie(prof, eds, d["fecha"])}
@@ -2918,11 +2928,11 @@ def articulo_reportaje(prof, ruta, d, r, eds):
     {f'<p class="correccion">{md(r["correccion"])}</p>' if r.get("correccion") else ""}
     {origen(dict(r, grupo=(r.get("mensaje") or {}).get("grupo")))}
     {compartir}
+    {comentarios(ruta)}
     {comprobado}
   </article>
   {plantilla}
   {relacionadas}
-  {comentarios(ruta)}
   <p class="volver"><a href="{prof or "./"}">{L["volver"]}</a></p>
 </main>
 {pie(prof, eds, d["fecha"])}
@@ -2965,7 +2975,7 @@ def pagina_breve(prof, d, b, eds):
     if u:
         enl.append(enlace(u, L["conversacion"]))
     compartir = (f'<p class="acciones" data-pagefind-ignore><button type="button" class="compartir" data-copiado="{e(L["copiado"])}">'
-                 f'{COMPARTIR}<span>{L["compartir"]}</span></button></p>')
+                 f'{COMPARTIR}<span>{L["compartir"]}</span></button> {boton_comentar()}</p>')
     titulo = titulo_breve(b)
     return cabeza(f'{titulo} | {L["titulo"]}', prof, texto_plano(b["texto"]), ruta_breve(b),
                   datos=datos_noticia(titulo, ruta_breve(b), d["fecha"])) + f"""<body class="pag-articulo">
@@ -2977,10 +2987,10 @@ def pagina_breve(prof, d, b, eds):
     <p class="breve-texto">{md(b["texto"])}</p>
     <p class="breve-enlaces">{" · ".join(enl)}</p>
     {compartir}
+    {comentarios(ruta_breve(b))}
   </article>
   {bloque_vineta(prof, eds, d["fecha"], pieza=f'breve-{b["n"]}')}
   {mas_piezas(prof, eds, {"id": "", "fecha": "", "seccion": None})}
-  {comentarios(ruta_breve(b))}
   <p class="volver"><a href="{prof or "./"}">{L["volver"]}</a></p>
 </main>
 {pie(prof, eds, d["fecha"])}
@@ -5154,7 +5164,7 @@ def acciones(fecha, x, ruta, d, eds, reportaje=False, llevar=True):
               f'<a class="llevar-op llevar-mas" href="{prof}para-tu-web.html">{L["llevar_mas"]}</a></span></span>')
     if not llevar:   # el editorial no entra en el widget ni en los canales: solo se comparte
         llevar = ""
-    botones = (f'<div class="acciones" data-pagefind-ignore>{menu_compartir("menu-compartir", L["compartir_enlace_d"], L["imagen_compartir_d"])}'
+    botones = (f'<div class="acciones" data-pagefind-ignore>{menu_compartir("menu-compartir", L["compartir_enlace_d"], L["imagen_compartir_d"])}{boton_comentar()}'
                f'<button type="button" class="compartir imprimir">{IMPRESORA}<span>{L["imprimir"]}</span></button>{llevar}</div>{script_compartir(prof)}')
     if not llevar:
         return botones, ""

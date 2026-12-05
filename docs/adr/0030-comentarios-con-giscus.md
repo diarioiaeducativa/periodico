@@ -24,9 +24,16 @@ no se abre al público (trabaja solo, sin que nadie se conecte a él).
 - **Un hilo por pieza, el mismo en los cinco idiomas**: `mapping=specific` con la ruta de la pieza sin
   idioma (`AAAA-MM-DD/id`, `AAAA-MM-DD/breve-N`) y `strict=1` (giscus busca por el hash del término, sin
   coincidencias aproximadas). El hilo se crea con el primer comentario.
-- **Dónde**: al pie de artículos, editoriales, reportajes y breves, tras «Más en…» y antes de «Volver a
-  la portada», fuera del `<article>` y con `data-pagefind-ignore`. Carga diferida (`loading=lazy`), caja
-  de escribir arriba, sin reacciones.
+- **Dónde** (desde el 05-12-2026): el botón «Comentar» va en la fila de «Compartir», «Imprimir» y «Para tu
+  web» de artículos, editoriales, reportajes y breves, y los comentarios salen justo debajo de esa fila,
+  dentro del `<article>` y antes de «Comprobado en», con `data-pagefind-ignore`. Sin comentarios, la sección no
+  ocupa nada; con ellos, se ven ahí y el botón dice cuántos («Comentar (2)»); al pulsarlo se abren ahí mismo el
+  aviso de la cuenta y giscus. Hasta entonces iban al pie, tras la viñeta y «Más en…», y en tres semanas nadie
+  había comentado (solo dos pruebas de Juanjo): Juanjo pidió llevarlos «a la zona de compartir» y que el
+  agente decidiera dónde. Carga diferida (`loading=lazy`), caja de escribir arriba, sin reacciones.
+  Validación: Chromium del contenedor, 1280 y 390 px, una pieza con un comentario, otra sin ninguno (al
+  pulsar salen el aviso y giscus) y un breve: sin errores de JavaScript ni desbordamiento. Firefox y WebKit no
+  están en el NAS: sin probar en ellos.
 - **Idioma y tema**: giscus en el idioma de la edición; el gallego, en castellano, porque giscus no lo
   tiene. Tema `light` o `transparent_dark` según el del diario, y cambia al momento con el botón de tema
   (un `MutationObserver` sobre `data-theme` manda `setConfig` al iframe).
@@ -72,7 +79,7 @@ no se abre al público (trabaja solo, sin que nadie se conecte a él).
     sale; uno borrado, solo si tiene respuestas («Comentario borrado»), para no dejarlas sueltas.
   - La pieza mira primero el índice de las piezas con comentarios (`comentarios/indice.json`, que escribe la copia
     en cada vuelta, también vacío) y, si está en él, pide su archivo al propio diario y enseña los comentarios con
-    sus respuestas encima del aviso y del botón, que ahora dice «Comentar» (en los cinco idiomas). Si no está, no
+    sus respuestas (desde el 05-12-2026, debajo de la fila de «Compartir»; antes, encima del aviso y del botón), que ahora dice «Comentar» (en los cinco idiomas). Si no está, no
     pide nada más y solo queda el botón. Hasta el 19-11-2026 pedía siempre su archivo, y cada pieza sin comentarios
     dejaba un 404 en la consola (Juanjo: «arregla lo del error de los comentarios»). Si falta el índice, pide el
     archivo directamente, como antes, para que un fallo del índice no esconda los comentarios. Al pulsarlo se carga giscus como antes y la copia se oculta, porque
