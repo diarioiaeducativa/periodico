@@ -1,0 +1,148 @@
+{
+ "fecha": "2026-12-04",
+ "elegida": {
+  "n": 2,
+  "pieza": "declarar-uso-ia-debate",
+  "idea": "Tiza solo pidió a la IA que le acortara un párrafo, pero con la transparencia radical la declaración de uso le sale más larga que el artículo; Algoritmo se ofrece a acortarla, y eso también habrá que declararlo (remata Algoritmo, el chasco es de Tiza).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la biblioteca, acabando un artículo para el blog.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Listo. Y solo te pedí que me acortaras un párrafo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Pues se declara. Transparencia radical.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Una hora después.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "La declaración de uso de IA ya ocupa más que el artículo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Te la acorto? Eso sí: habrá que declararlo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "La 2 es la de más gracia (8): el chiste es una espiral que se entiende sin haber leído la noticia (declarar hasta lo mínimo acaba ocupando más que el texto, y arreglarlo con IA obliga a declarar otra vez), y el remate cierra el círculo con la misma palabra, «acortar», con la que empieza la tira. No se inventa nada: la «transparencia radical» y el caso de la IA que solo acorta párrafos están en la pieza, y la ironía va contra el exceso de celo, no contra nadie. La 1 (los permisos para corregir con IA) queda muy cerca, pero su viñeta 2 es una lista de requisitos y acabaría con Algoritmo avergonzado, como ayer. La 4 tiene un buen remate con una viñeta 1 expositiva; la 3 y la 5 son más previsibles.",
+ "retoques": "Texto: el remate pasa de «¿Te la acorto? Eso sí, luego habrá que declararlo.» a «¿Te la acorto? Eso sí: habrá que declararlo.» (menos palabras, golpe más seco); el primer bocadillo no se toca. Dibujo: en la viñeta 2, Algoritmo pasa de pensativo y «pensar» a neutral y «abajo» (postura que no ha usado en los tres números anteriores): no le da vueltas a nada, espera tan tranquilo, y así su ofrecimiento de la viñeta 3 contrasta más. Variedad: la biblioteca es escenario libre, el portátil no ha salido estos días, Tiza acaba agotada (cara sin usar) con las manos a la cabeza (postura sin usar) y Algoritmo se planta en jarras (sin usar); ayer también remató Algoritmo, pero los dos últimos remates no son del mismo personaje y el chasco hoy es de Tiza, no suyo. Rótulo de la viñeta 1: está, sitúa sin adelantar el chiste y mide 52 caracteres; se deja. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "ia-corregir-examenes",
+   "gracia": 7.5,
+   "claridad": 8.5,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "Buen remate de Tiza («tú ve pidiendo los permisos») y chasco para Algoritmo. Los requisitos son los de una postura del debate, tal como los cuenta la pieza. La viñeta 2 es una enumeración de 83 caracteres, mucha letra, y acabaría con Algoritmo avergonzado, igual que ayer."
+  },
+  {
+   "n": 2,
+   "pieza": "declarar-uso-ia-debate",
+   "gracia": 8,
+   "claridad": 8.5,
+   "remate": 8.5,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "La espiral de declarar lo declarado: tres viñetas que suben y un remate que vuelve al principio. Fiel a la pieza (transparencia radical, la IA que solo acorta párrafos). Remata Algoritmo con exceso de celo, que es molde conocido, pero aquí es el chiste mismo."
+  },
+  {
+   "n": 3,
+   "pieza": "elevenlabs-cretense",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "Dato correcto (100 horas, «eso dice la empresa», sin nombrarla). El claustro eterno es chiste reconocible pero muy visto, y la noticia solo sirve de percha: la comparación con el cretense es forzada."
+  },
+  {
+   "n": 4,
+   "pieza": "codiaula-robotica",
+   "gracia": 7,
+   "claridad": 7.5,
+   "remate": 7.5,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "El robot en el armario sin llave lo reconoce cualquier centro, y el remate usa bien un dato real (de una a tres sesiones). No se ríe de la web ni de su autor. La viñeta 1 es expositiva y el chiste de verdad lo dice Tiza antes del remate."
+  },
+  {
+   "n": 5,
+   "pieza": "declarar-uso-ia-debate",
+   "gracia": 6.5,
+   "claridad": 7.5,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "descartado": false,
+   "cabe": true,
+   "comentario": "Sale de la pieza (no prohibir al alumnado lo que el profesorado usa sin decirlo) y varía el molde: Tiza se pasa de lista. Pero el giro se ve venir en la viñeta 2 y el rótulo final lo resuelve sin sorpresa: más moraleja que chiste."
+  }
+ ]
+}

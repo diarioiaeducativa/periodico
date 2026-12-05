@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-04",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "ia-corregir-examenes",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Assessment and regulation",
+      "titular": "Teachers debate whether AI can mark exams and what European regulation requires",
+      "entradilla": "A video of a Chinese machine that marks handwritten homework starts the discussion. One view holds that AI can mark closed answers, but that if it grades open answers, authorisation and human review are needed.",
+      "cuerpo": [
+        "A social media video shows a Chinese machine from the company iFlytek that, according to the video itself, collects handwritten English homework, scans it, flags the mistakes and gives a mark within seconds. That video prompts a group of teachers to ask whether AI should mark exams.",
+        "One view draws a distinction according to the type of answer. A multiple-choice test or closed answers checked against a template are already marked automatically, as Google Forms does. With open answers, however, the AI has to interpret, and the EU AI Act classes that use as high-risk: its Annex III includes “AI systems intended to be used to evaluate learning outcomes” at any level of education. According to this view, that requires the education authority to authorise the tool, a prior impact assessment, informing students and families, and genuinely reviewing every mark. It would not be possible with a personal ChatGPT or Gemini account, even with the name removed, because the answers are still personal data. To find out what the Spanish Data Protection Agency (AEPD) says about students’ data, the paper [published its guide](pieza:2026-11-30/guia-aepd-datos-ambito-educativo).",
+        "Another view defends what is possible without those requirements: that AI should not assess students, but help prepare the rubric, detect recurring mistakes or polish the teacher’s comments. It is also proposed as a preliminary filter (a first analysis with an agreed rubric, which the teacher then reviews) or as a second opinion in doubtful cases, without feeding it completed exams.",
+        "A third view sees advantages in AI marking many pieces of work objectively and with an almost immediate response, and argues that people have biases too and that an AI’s can be corrected. It sets out models that run on the computer itself, with a text reader (OCR) that sends nothing outside, or a server running an open model at a regional education ministry, with the data held as securely as the school management system. The reply is that even with local models, permission and information are required. As a complement, the paper has already [explained why AI detectors are not valid as evidence](pieza:2026-11-14/detectores-ia-evaluar-proceso)."
+      ],
+      "fuentes": [
+        {"titulo": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Annex III, point 3", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"},
+        {"titulo": "Video on the iFlytek Spark marking machine (YouTube)", "url": "https://youtube.com/shorts/ubucCMnKjAw"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15644},
+      "comprobado": "Anexo III, punto 3(b) del Reglamento (UE) 2024/1689 contrastado en la edición del anexo de artificialintelligenceact.eu (“AI systems intended to be used to evaluate learning outcomes”; EUR-Lex no devolvió el texto al abrirlo). Lo de la autorización, la evaluación de impacto y la información a familias es una postura del debate, no verificada pieza a pieza en el reglamento. Del vídeo solo consta su título (iFlytek Spark, corrección de deberes de inglés a mano) y lo que dice el mensaje del grupo; la descripción no se pudo abrir en YouTube. Mensaje 15644 abierto en t.me. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": "Una balanza: a un lado una hoja de test con casillas marcadas que pasa por una plantilla; al otro una hoja manuscrita con una lupa de docente y un sello de “revisión humana”, y entre ambos un escudo con una estrella europea.",
+      "ilustracion_alt": "Diagram in two rows. Top, a test sheet labelled “Closed answers” leads with an arrow to a verification badge labelled “Automatic”. Bottom, a written sheet labelled “Open answers” passes through a magnifying glass labelled “High risk” and reaches a person labelled “Human review”."
+    },
+    {
+      "id": "declarar-uso-ia-debate",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Transparency and authorship",
+      "titular": "Declaring AI use: two recent cases reopen the discussion among teachers",
+      "entradilla": "A blog argues that, for now, it is best to always explain how AI has been used; in a teachers’ group, people debate where the line lies.",
+      "cuerpo": [
+        "The researcher Leon Furze, co-author of the AI Assessment Scale that the paper covered in [a feature on detectors](pieza:2026-11-14/detectores-ia-evaluar-proceso), argues in [“Radical Transparency… For Now”](https://leonfurze.com/2026/12/02/radical-transparency-for-now/) that, at a stage when nobody quite knows how to use AI or whether to declare it, the best option is “radical transparency”. His central idea is that readers do not know the process: if they discover AI that had not been declared, trust is broken, even if the use was legitimate. As examples he cites an Australian lecturer’s column, written with the help of AI, on why students should be careful with it, and the resignation, at the end of October, of Dartmouth’s provost (a senior academic officer), criticised for using AI in his publications. The text includes, as an example, what his own declaration of use would look like (dictation, transcription and Claude to organise and link) and anticipates that such notes will stop being necessary once the technology becomes normal.",
+        "The group puts forward several views. One holds that AI is a tool like a spreadsheet or a design program, and that, if the person publishing verifies and takes responsibility for the result, there is no need to declare it. The reply is that they are not comparable: a spreadsheet represents the data it is given, whereas a language model generates content. An intermediate view draws the line at passing off as your own what is not: if the AI creates the content, how it was used should be stated; if it merely rewrites or shortens paragraphs, it is closer to an accessory tool and declaring it matters less.",
+        "There is also agreement that transparency helps normalise AI, that students cannot be forbidden what teachers use without saying so, and that this requires teaching them to use it with judgement (AI literacy). The paper has already published [another debate on how to declare acceptable uses](pieza:2026-11-15/declarar-uso-ia-transparencia)."
+      ],
+      "fuentes": [
+        {"titulo": "Radical Transparency… For Now, by Leon Furze", "url": "https://leonfurze.com/2026/12/02/radical-transparency-for-now/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54902},
+      "comprobado": "Abierto dos veces el artículo de Furze: tesis, ejemplos (Cath Ellis, profesora australiana; Santiago Schnell, “provost” de Dartmouth, dimisión a finales de octubre) y su declaración, que el autor presenta como ejemplo hipotético (“If I had an AI disclaimer…”), no como declaración real; corregido el borrador, que decía “rector” y “su propia declaración”. Furze coautor de la AI Assessment Scale según el reportaje del 15-11 (buscador). Las posturas son las del hilo. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Diagram in two rows. Top, a text labelled “Use declared” passes before a reading eye and ends at a verification badge labelled “Trust”. Bottom, a text labelled “Use not declared” passes before the eye and ends at a red cross labelled “Trust broken”."
+    },
+    {
+      "id": "codiaula-robotica",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "CodiAula generates robotics and programming activities with a rubric and adaptations",
+      "entradilla": "The website, in Catalan, is designed for primary school and prepares them from a few details chosen by each teacher.",
+      "cuerpo": [
+        "[CodiAula Primària](https://doblepissarra.github.io/codiaula) is a web app, in Catalan, that generates robotics and programming activities for whichever robot a school has, as well as circuits and printable materials. Each teacher chooses the robot, the cycle, the subject area, the content, the duration (from one to three 50-minute sessions), the way the group is organised and the level, and can ask for Universal Design for Learning (UDL) adaptations and an assessment rubric.",
+        "According to its page, it was created by Albert Villarroya Bustos and is published under a Creative Commons BY-NC-SA 4.0 licence. It asks for no personal data and only counts, anonymously, visits and activities created. As the content is generated by an AI, the site itself recommends reviewing it before taking it to class. The group also shares a version for secondary school, which could not be checked."
+      ],
+      "fuentes": [
+        {"titulo": "CodiAula Primària (in Catalan)", "url": "https://doblepissarra.github.io/codiaula"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15663},
+      "comprobado": "Abierta la web de CodiAula Primària: funciones, opciones, autoría (Albert Villarroya Bustos, consta en la página), licencia CC BY-NC-SA 4.0, datos anónimos y aviso de revisión. Mensaje 15663 abierto en t.me. La versión de Secundaria no se abrió y se dice así. Sin publicaciones anteriores en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "A person labelled “Teacher chooses” sends their details to some sparks labelled “CodiAula”, from which three results emerge: a document labelled “Activity”, an assessment sheet labelled “Rubric” and a group of people labelled “UDL adaptations”."
+    },
+    {
+      "id": "elevenlabs-cretense",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Voice and languages",
+      "titular": "ElevenLabs records 100 hours of Cretan so its voice AI can recognise this dialect",
+      "entradilla": "The company’s project, with a Greek research centre, aims to let Cretan speakers get help in their dialect.",
+      "cuerpo": [
+        "According to [ElevenLabs’ blog](https://elevenlabs.io/blog/cretan-language), on 2 December, the company and the Athena Research Center recorded 100 hours of Cretan speech with native speakers, so that its voice AI works with this dialect as well as with standard Greek. The work is part of the company’s memorandum of understanding with the Greek government.",
+        "The company explains that the dialect does not need to be rescued, but could lose ground if AI systems do not recognise it. It says Cretan will be available as an option in public services and that the recording data will be open source so that other teams can build tools. All of this is the company’s own claims, with no launch date."
+      ],
+      "fuentes": [
+        {"titulo": "Building Voice AI That Understands The Cretan Dialect, ElevenLabs", "url": "https://elevenlabs.io/blog/cretan-language"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12515},
+      "comprobado": "Abierto el blog de ElevenLabs: 100 horas, Centro de Investigación Athena, memorando con el Gobierno griego, servicios públicos, datos abiertos y fecha del 2 de diciembre. Mensaje 12515 abierto en t.me. Lo anunciado se atribuye a la empresa.",
+      "ilustracion": null,
+      "ilustracion_alt": "Diagram in two rows. Top, a microphone labelled “Cretan speech” leads to a sound wave labelled “100 hours” and to a languages symbol labelled “AI voice”. Bottom, a public building labelled “Public services” and an open padlock labelled “Open data”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Families in eight US states have filed a class action against Google for building its AI tools into schools. According to Fortune, Google says it will review the allegations and that its changes give schools “more options”. The matter follows the line of what the paper [already published about Chicago](pieza:2026-11-20/google-distritos-ia-buscador).",
+      "url": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54894}
+    }
+  ]
+}

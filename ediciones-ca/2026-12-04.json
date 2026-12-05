@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-04",
+  "hay_edicion": true,
+  "motivo": "Dia normal: dos debats amb arguments (correcció d'exàmens amb IA i declarar l'ús d'IA), una aplicació de la comunitat i un anunci de veu. Part del que es va compartir (Dots, llei gallega, Gemini 4 Live) ja estava publicat; la pel·lícula d'IA i la norma de Meta no es van poder comprovar a la seva font.",
+  "piezas": [
+    {
+      "id": "ia-corregir-examenes",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Avaluació i normativa",
+      "titular": "Docents debaten si la IA pot corregir exàmens i què exigeix la normativa europea",
+      "entradilla": "Un vídeo sobre una màquina xinesa que corregeix deures escrits a mà obre la discussió. Una de les postures sosté que la IA pot corregir respostes tancades, però que, si posa la nota a respostes obertes, calen autorització i revisió.",
+      "cuerpo": [
+        "Un vídeo de xarxes socials presenta una màquina xinesa de l'empresa iFlytek que, segons el mateix vídeo, recull deures d'anglès escrits a mà, els escaneja, assenyala els errors i posa nota en segons. Aquest vídeo és el que porta un grup de docents a preguntar-se si la IA hauria de corregir exàmens.",
+        "Una postura distingeix segons el tipus de resposta. Un test o unes respostes tancades que es comparen amb una plantilla ja es corregeixen de manera automàtica, com fan els formularis de Google. Amb respostes obertes, en canvi, la IA ha d'interpretar, i el Reglament europeu d'IA considera aquest ús d'alt risc: el seu annex III inclou els sistemes «destinats a avaluar resultats d'aprenentatge» en qualsevol etapa. Segons aquesta postura, això exigeix que l'administració educativa autoritzi l'eina, una avaluació d'impacte prèvia, informar l'alumnat i les famílies i revisar de debò cada nota. Amb un compte personal de ChatGPT o Gemini no seria possible, encara que se'n tregui el nom, perquè les respostes continuen sent dades personals. Per saber què diu l'Agencia Española de Protección de Datos sobre les dades de l'alumnat, el diari [va publicar la seva guia](pieza:2026-11-30/guia-aepd-datos-ambito-educativo).",
+        "Una altra postura defensa el que sí que cap sense aquests requisits: que la IA no avaluï l'alumnat, sinó que ajudi a preparar la rúbrica, detecti errors que es repeteixen o poleixi els comentaris del docent. També es proposa usar-la com a filtre previ (una primera anàlisi amb una rúbrica pactada, que el docent revisa després) o com a segona opinió en els casos dubtosos, sense passar-li exàmens resolts.",
+        "Una tercera postura veu avantatges en el fet que la IA corregeixi molts treballs, de manera objectiva i amb resposta gairebé immediata, i sosté que les persones també tenen biaixos i que els de la IA es poden corregir. Planteja models que funcionen a l'ordinador mateix, amb un lector de text (OCR) que no envia res a fora, o un servidor amb un model obert en una conselleria, amb les dades custodiades com les del sistema de gestió escolar. La rèplica és que, fins i tot amb models locals, cal permís i informar. Com a complement, el diari ja [va explicar per què els detectors d'IA no valen com a prova](pieza:2026-11-14/detectores-ia-evaluar-proceso)."
+      ],
+      "fuentes": [
+        {"titulo": "Reglamento (UE) 2024/1689 de Inteligencia Artificial, anexo III, apartado 3 (en castellà)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+        {"titulo": "Vídeo sobre la máquina de corrección iFlytek Spark (YouTube) (en castellà)", "url": "https://youtube.com/shorts/ubucCMnKjAw"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15644},
+      "ilustracion_alt": "Esquema en dues files. A dalt, un full de test amb el rètol «Resposta tancada» porta amb una fletxa a una insígnia de verificació amb el rètol «Automàtica». A baix, un full escrit amb el rètol «Resposta oberta» passa per una lupa amb el rètol «Alt risc» i arriba a una persona amb el rètol «Revisió humana»."
+    },
+    {
+      "id": "declarar-uso-ia-debate",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Transparència i autoria",
+      "titular": "Declarar l'ús d'IA: dos casos recents reobren la discussió entre docents",
+      "entradilla": "Un blog sosté que, per ara, convé explicar sempre com s'ha usat la IA; en un grup de docents es debat on és el límit.",
+      "cuerpo": [
+        "L'investigador Leon Furze, coautor de l'AI Assessment Scale que el diari va recollir en [un reportatge sobre els detectors](pieza:2026-11-14/detectores-ia-evaluar-proceso), defensa a [«Radical Transparency… For Now»](https://leonfurze.com/2026/12/02/radical-transparency-for-now/) que, en aquesta fase en què ningú sap bé com usar la IA ni si ho ha de declarar, la millor opció és la «transparència radical». La seva idea central és que el lector no coneix el procés: si descobreix IA que no s'havia declarat, la confiança es trenca, encara que l'ús fos legítim. Com a exemples cita la columna d'una professora australiana escrita amb ajuda d'IA sobre per què l'alumnat n'ha de tenir cura i la dimissió, a finals d'octubre, del provost (alt càrrec acadèmic) de Dartmouth, criticat per usar IA en les seves publicacions. El text inclou, com a exemple, com seria la seva pròpia declaració d'ús (dictat, transcripció i Claude per ordenar i enllaçar) i preveu que aquestes notes deixaran de fer falta quan la tecnologia es normalitzi.",
+        "Al grup es recullen diverses postures. Una sosté que la IA és una eina com un full de càlcul o un programa de disseny, i que, si la persona que publica verifica i assumeix el resultat, no cal declarar-la. La resposta és que no són comparables: un full de càlcul representa les dades que se li donen, mentre que un model de llenguatge genera contingut. Una postura intermèdia fixa el límit en fer passar per propi el que no ho és: si la IA crea el contingut, cal dir com s'ha usat; si només reescriu o escurça paràgrafs, s'assembla més a una eina accessòria i declarar-ho importa menys.",
+        "També hi ha acord que la transparència ajuda a normalitzar la IA, que a l'alumnat no se li pot prohibir el que el professorat usa sense dir-ho i que això exigeix ensenyar a usar-la amb criteri (alfabetització en IA). El diari ja va publicar [un altre debat sobre com declarar els usos acceptables](pieza:2026-11-15/declarar-uso-ia-transparencia)."
+      ],
+      "fuentes": [
+        {"titulo": "Radical Transparency… For Now, de Leon Furze (en anglès)", "url": "https://leonfurze.com/2026/12/02/radical-transparency-for-now/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54902},
+      "ilustracion_alt": "Esquema en dues files. A dalt, un text amb el rètol «Ús declarat» passa davant d'un ull lector i acaba en una insígnia de verificació amb el rètol «Confiança». A baix, un text amb el rètol «Ús sense declarar» passa davant de l'ull i acaba en una creu vermella amb el rètol «Confiança trencada»."
+    },
+    {
+      "id": "codiaula-robotica",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Aplicació de la comunitat",
+      "titular": "CodiAula genera activitats de robòtica i programació amb la seva rúbrica i adaptacions",
+      "entradilla": "El web, en català, està pensat per a primària i les prepara a partir d'unes poques dades que tria cada docent.",
+      "cuerpo": [
+        "[CodiAula Primària](https://doblepissarra.github.io/codiaula) és una aplicació web, en català, que genera activitats de robòtica i programació per al robot que tingui el centre, a més de circuits i materials per imprimir. Cada docent tria el robot, el cicle, l'àrea, el contingut, la durada (d'una a tres sessions de 50 minuts), l'organització del grup i el nivell, i pot demanar adaptacions del Disseny Universal per a l'Aprenentatge (DUA) i una rúbrica d'avaluació.",
+        "Segons la seva pàgina, la va crear Albert Villarroya Bustos i es publica amb llicència Creative Commons BY-NC-SA 4.0. No demana dades personals i només compta, de manera anònima, les visites i les activitats creades. Com que el contingut el genera una IA, el mateix web recomana revisar-lo abans de portar-lo a classe. Al grup es comparteix també una versió per a secundària, que no s'ha pogut comprovar."
+      ],
+      "fuentes": [
+        {"titulo": "CodiAula Primària", "url": "https://doblepissarra.github.io/codiaula"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15663},
+      "ilustracion_alt": "Una persona amb el rètol «Docent tria» envia les seves dades a unes espurnes amb el rètol «CodiAula», de les quals surten tres resultats: un document amb el rètol «Activitat», un full d'avaluació amb el rètol «Rúbrica» i un grup de persones amb el rètol «Adaptació DUA»."
+    },
+    {
+      "id": "elevenlabs-cretense",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Veu i llengües",
+      "titular": "ElevenLabs grava 100 hores de cretenc perquè la seva IA de veu reconegui aquest dialecte",
+      "entradilla": "El projecte de l'empresa, amb un centre de recerca grec, busca que les persones que parlen cretenc puguin rebre ajuda en el seu dialecte.",
+      "cuerpo": [
+        "Segons [el blog d'ElevenLabs](https://elevenlabs.io/es/blog/cretan-language), del 2 de desembre, l'empresa i el Centre de Recerca Athena van gravar 100 hores de parla cretenca amb parlants nadius, perquè la seva IA de veu funcioni amb aquest dialecte tan bé com amb el grec estàndard. El treball forma part del memoràndum d'entesa de l'empresa amb el Govern grec.",
+        "L'empresa explica que el dialecte no necessita ser rescatat, però podria perdre terreny si els sistemes d'IA no el reconeixen. Diu que el cretenc estarà disponible com a opció en els serveis públics i que les dades de les gravacions seran de codi obert perquè altres equips creïn eines. Són tot afirmacions de la mateixa empresa, sense data de llançament."
+      ],
+      "fuentes": [
+        {"titulo": "Crear una voz IA que entienda el dialecto cretense, ElevenLabs (en castellà)", "url": "https://elevenlabs.io/es/blog/cretan-language"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12515},
+      "ilustracion_alt": "Esquema en dues files. A dalt, un micròfon amb el rètol «Parla cretenca» porta a una ona de so amb el rètol «100 hores» i a un símbol d'idiomes amb el rètol «Veu d'IA». A baix, un edifici públic amb el rètol «Serveis públics» i un cadenat obert amb el rètol «Dades obertes»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Famílies de vuit estats dels EUA han presentat una demanda col·lectiva contra Google per integrar les seves eines d'IA a les escoles. Segons Fortune, Google diu que revisarà les al·legacions i que els seus canvis donen «més opcions» als centres. L'afer segueix la línia del que ja [va publicar el diari sobre Chicago](pieza:2026-11-20/google-distritos-ia-buscador).",
+      "url": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54894}
+    }
+  ]
+}

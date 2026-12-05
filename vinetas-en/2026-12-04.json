@@ -1,0 +1,90 @@
+{
+ "fecha": "2026-12-04",
+ "elegida": {
+  "n": 2,
+  "pieza": "declarar-uso-ia-debate",
+  "idea": "Chalk only asked the AI to shorten a paragraph, but with radical transparency the AI-use declaration ends up longer than the article; Algorithm offers to shorten it, and that will have to be declared too (Algorithm delivers the punchline, Chalk takes the blow).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "In the library, finishing a blog post.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Done. And I only asked you to shorten one paragraph.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Then it gets declared. Radical transparency.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "An hour later.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "The AI-use declaration is now longer than the article.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Shall I shorten it? Mind you: that will have to be declared.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "automatic AI translation"
+}

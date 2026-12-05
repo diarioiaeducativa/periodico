@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-12-04",
+  "hay_edicion": true,
+  "motivo": "Día normal: dos debates con argumentos (corrección de exámenes con IA y declarar el uso de IA), una app de la comunidad y un anuncio de voz. Parte de lo compartido (Dots, ley gallega, Gemini 4 Live) ya estaba publicado; la película de IA y la norma de Meta no se pudieron comprobar en su fuente.",
+  "piezas": [
+    {
+      "id": "ia-corregir-examenes",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Evaluación y normativa",
+      "titular": "Docentes debaten si la IA puede corregir exámenes y qué exige la normativa europea",
+      "entradilla": "Un vídeo sobre una máquina china que corrige deberes escritos a mano abre la discusión. Una de las posturas sostiene que la IA puede corregir respuestas cerradas, pero que, si pone la nota a respuestas abiertas, hacen falta autorización y revisión.",
+      "cuerpo": [
+        "Un vídeo de redes sociales presenta una máquina china de la empresa iFlytek que, según el propio vídeo, recoge deberes de inglés escritos a mano, los escanea, señala los errores y pone nota en segundos. Ese vídeo es lo que lleva a un grupo de docentes a preguntarse si la IA debería corregir exámenes.",
+        "Una postura distingue según el tipo de respuesta. Un test o unas respuestas cerradas que se comparan con una plantilla ya se corrigen de forma automática, como hacen los formularios de Google. Con respuestas abiertas, en cambio, la IA tiene que interpretar, y el Reglamento europeo de IA considera ese uso de alto riesgo: su anexo III incluye los sistemas «destinados a evaluar resultados de aprendizaje» en cualquier etapa. Según esta postura, eso exige que la administración educativa autorice la herramienta, una evaluación de impacto previa, informar al alumnado y a las familias y revisar de verdad cada nota. Con una cuenta personal de ChatGPT o Gemini no sería posible, aunque se quite el nombre, porque las respuestas siguen siendo datos personales. Para saber qué dice la Agencia Española de Protección de Datos sobre los datos del alumnado, el diario [publicó su guía](pieza:2026-11-30/guia-aepd-datos-ambito-educativo).",
+        "Otra postura defiende lo que sí cabe sin esos requisitos: que la IA no evalúe al alumnado, sino que ayude a preparar la rúbrica, detecte errores que se repiten o pula los comentarios del docente. También se propone usarla como filtro previo (un primer análisis con una rúbrica pactada, que el docente revisa después) o como segunda opinión en los casos dudosos, sin pasarle exámenes resueltos.",
+        "Una tercera postura ve ventajas en que la IA corrija muchos trabajos, de forma objetiva y con respuesta casi inmediata, y sostiene que las personas también tienen sesgos y que los de la IA se pueden corregir. Plantea modelos que funcionan en el propio ordenador, con un lector de texto (OCR) que no envía nada fuera, o un servidor con un modelo abierto en una consejería, con los datos custodiados como los del sistema de gestión escolar. La réplica es que, incluso con modelos locales, hace falta permiso e informar. Como complemento, el diario ya [explicó por qué los detectores de IA no valen como prueba](pieza:2026-11-14/detectores-ia-evaluar-proceso)."
+      ],
+      "fuentes": [
+        {"titulo": "Reglamento (UE) 2024/1689 de Inteligencia Artificial, anexo III, apartado 3", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+        {"titulo": "Vídeo sobre la máquina de corrección iFlytek Spark (YouTube)", "url": "https://youtube.com/shorts/ubucCMnKjAw"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15644},
+      "comprobado": "Anexo III, punto 3(b) del Reglamento (UE) 2024/1689 contrastado en la edición del anexo de artificialintelligenceact.eu («AI systems intended to be used to evaluate learning outcomes»; EUR-Lex no devolvió el texto al abrirlo). Lo de la autorización, la evaluación de impacto y la información a familias es una postura del debate, no verificada pieza a pieza en el reglamento. Del vídeo solo consta su título (iFlytek Spark, corrección de deberes de inglés a mano) y lo que dice el mensaje del grupo; la descripción no se pudo abrir en YouTube. Mensaje 15644 abierto en t.me. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": "Una balanza: a un lado una hoja de test con casillas marcadas que pasa por una plantilla; al otro una hoja manuscrita con una lupa de docente y un sello de «revisión humana», y entre ambos un escudo con una estrella europea.",
+      "ilustracion_alt": "Esquema en dos filas. Arriba, una hoja de test con la etiqueta «Respuesta cerrada» lleva con una flecha a una insignia de verificación con la etiqueta «Automática». Abajo, una hoja escrita con la etiqueta «Respuesta abierta» pasa por una lupa con la etiqueta «Alto riesgo» y llega a una persona con la etiqueta «Revisión humana»."
+    },
+    {
+      "id": "declarar-uso-ia-debate",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Transparencia y autoría",
+      "titular": "Declarar el uso de IA: dos casos recientes reabren la discusión entre docentes",
+      "entradilla": "Un blog sostiene que, por ahora, conviene explicar siempre cómo se ha usado la IA; en un grupo de docentes se debate dónde está el límite.",
+      "cuerpo": [
+        "El investigador Leon Furze, coautor de la AI Assessment Scale que el diario recogió en [un reportaje sobre los detectores](pieza:2026-11-14/detectores-ia-evaluar-proceso), defiende en [«Radical Transparency… For Now»](https://leonfurze.com/2026/12/02/radical-transparency-for-now/) que, en esta fase en la que nadie sabe bien cómo usar la IA ni si debe declararlo, la mejor opción es la «transparencia radical». Su idea central es que el lector no conoce el proceso: si descubre IA que no se había declarado, la confianza se rompe, aunque el uso fuera legítimo. Como ejemplos cita la columna de una profesora australiana escrita con ayuda de IA sobre por qué el alumnado debe tener cuidado con ella y la dimisión, a finales de octubre, del provost (alto cargo académico) de Dartmouth, criticado por usar IA en sus publicaciones. El texto incluye, como ejemplo, cómo sería su propia declaración de uso (dictado, transcripción y Claude para ordenar y enlazar) y prevé que estas notas dejarán de hacer falta cuando la tecnología se normalice.",
+        "En el grupo se recogen varias posturas. Una sostiene que la IA es una herramienta como una hoja de cálculo o un programa de diseño, y que, si la persona que publica verifica y asume el resultado, no hace falta declararla. La respuesta es que no son comparables: una hoja de cálculo representa los datos que se le dan, mientras que un modelo de lenguaje genera contenido. Una postura intermedia fija el límite en hacer pasar por propio lo que no lo es: si la IA crea el contenido, hay que decir cómo se ha usado; si solo reescribe o acorta párrafos, se parece más a una herramienta accesoria y declararlo importa menos.",
+        "También hay acuerdo en que la transparencia ayuda a normalizar la IA, que al alumnado no se le puede prohibir lo que el profesorado usa sin decirlo y que eso exige enseñar a usarla con criterio (alfabetización en IA). El diario ya publicó [otro debate sobre cómo declarar los usos aceptables](pieza:2026-11-15/declarar-uso-ia-transparencia)."
+      ],
+      "fuentes": [
+        {"titulo": "Radical Transparency… For Now, de Leon Furze", "url": "https://leonfurze.com/2026/12/02/radical-transparency-for-now/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54902},
+      "comprobado": "Abierto dos veces el artículo de Furze: tesis, ejemplos (Cath Ellis, profesora australiana; Santiago Schnell, «provost» de Dartmouth, dimisión a finales de octubre) y su declaración, que el autor presenta como ejemplo hipotético («If I had an AI disclaimer…»), no como declaración real; corregido el borrador, que decía «rector» y «su propia declaración». Furze coautor de la AI Assessment Scale según el reportaje del 15-11 (buscador). Las posturas son las del hilo. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Esquema en dos filas. Arriba, un texto con la etiqueta «Uso declarado» pasa ante un ojo lector y termina en una insignia de verificación con la etiqueta «Confianza». Abajo, un texto con la etiqueta «Uso sin declarar» pasa ante el ojo y termina en una cruz roja con la etiqueta «Confianza rota»."
+    },
+    {
+      "id": "codiaula-robotica",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Aplicación de la comunidad",
+      "titular": "CodiAula genera actividades de robótica y programación con su rúbrica y adaptaciones",
+      "entradilla": "La web, en catalán, está pensada para Primaria y las prepara a partir de unos pocos datos que elige cada docente.",
+      "cuerpo": [
+        "[CodiAula Primària](https://doblepissarra.github.io/codiaula) es una aplicación web, en catalán, que genera actividades de robótica y programación para el robot que tenga el centro, además de circuitos y materiales para imprimir. Cada docente elige el robot, el ciclo, el área, el contenido, la duración (de una a tres sesiones de 50 minutos), la organización del grupo y el nivel, y puede pedir adaptaciones del Diseño Universal para el Aprendizaje (DUA) y una rúbrica de evaluación.",
+        "Según su página, la creó Albert Villarroya Bustos y se publica con licencia Creative Commons BY-NC-SA 4.0. No pide datos personales y solo cuenta, de forma anónima, las visitas y las actividades creadas. Como el contenido lo genera una IA, la propia web recomienda revisarlo antes de llevarlo a clase. En el grupo se comparte también una versión para Secundaria, que no se ha podido comprobar."
+      ],
+      "fuentes": [
+        {"titulo": "CodiAula Primària", "url": "https://doblepissarra.github.io/codiaula"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15663},
+      "comprobado": "Abierta la web de CodiAula Primària: funciones, opciones, autoría (Albert Villarroya Bustos, consta en la página), licencia CC BY-NC-SA 4.0, datos anónimos y aviso de revisión. Mensaje 15663 abierto en t.me. La versión de Secundaria no se abrió y se dice así. Sin publicaciones anteriores en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una persona con la etiqueta «Docente elige» envía sus datos a unas chispas con la etiqueta «CodiAula», de las que salen tres resultados: un documento con la etiqueta «Actividad», una hoja de evaluación con la etiqueta «Rúbrica» y un grupo de personas con la etiqueta «Adaptación DUA»."
+    },
+    {
+      "id": "elevenlabs-cretense",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Voz y lenguas",
+      "titular": "ElevenLabs graba 100 horas de cretense para que su IA de voz reconozca este dialecto",
+      "entradilla": "El proyecto de la empresa, con un centro de investigación griego, busca que las personas que hablan cretense puedan recibir ayuda en su dialecto.",
+      "cuerpo": [
+        "Según [el blog de ElevenLabs](https://elevenlabs.io/es/blog/cretan-language), del 2 de diciembre, la empresa y el Centro de Investigación Athena grabaron 100 horas de habla cretense con hablantes nativos, para que su IA de voz funcione con este dialecto tan bien como con el griego estándar. El trabajo forma parte del memorando de entendimiento de la empresa con el Gobierno griego.",
+        "La empresa explica que el dialecto no necesita ser rescatado, pero podría perder terreno si los sistemas de IA no lo reconocen. Dice que el cretense estará disponible como opción en los servicios públicos y que los datos de las grabaciones serán de código abierto para que otros equipos creen herramientas. Todo son afirmaciones de la propia empresa, sin fecha de lanzamiento."
+      ],
+      "fuentes": [
+        {"titulo": "Crear una voz IA que entienda el dialecto cretense, ElevenLabs", "url": "https://elevenlabs.io/es/blog/cretan-language"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12515},
+      "comprobado": "Abierto el blog de ElevenLabs: 100 horas, Centro de Investigación Athena, memorando con el Gobierno griego, servicios públicos, datos abiertos y fecha del 2 de diciembre. Mensaje 12515 abierto en t.me. Lo anunciado se atribuye a la empresa.",
+      "ilustracion": null,
+      "ilustracion_alt": "Esquema en dos filas. Arriba, un micrófono con la etiqueta «Habla cretense» lleva a una onda de sonido con la etiqueta «100 horas» y a un símbolo de idiomas con la etiqueta «Voz de IA». Abajo, un edificio público con la etiqueta «Servicios públicos» y un candado abierto con la etiqueta «Datos abiertos»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Familias de ocho estados de EE. UU. han presentado una demanda colectiva contra Google por integrar sus herramientas de IA en las escuelas. Según Fortune, Google dice que revisará las alegaciones y que sus cambios dan «más opciones» a los centros. El asunto sigue la línea de lo que ya [publicó el diario sobre Chicago](pieza:2026-11-20/google-distritos-ia-buscador).",
+      "url": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54894}
+    }
+  ],
+  "descartado": [
+    "Dots de ChatGPT en Plus y Europa y ley gallega de IA en las aulas: ya publicados (2026-12-02/dots-chatgpt-espana y 2026-11-18/galicia-ley-educacion-digital), sin dato nuevo comprobado.",
+    "Amazon retira juguetes con IA, Codex retira GPT-5.6 del selector, película «Gods Don't Give Gifts» y etiquetado de Meta: solo hay titular del mensaje; las fuentes (vídeo de NBC, Hollywood Reporter con acceso de pago, página de Meta sin texto) no pudieron abrirse o contrastarse.",
+    "Spam y cartel de Vilamussol en el bot: administración interna de los grupos; Vilamussol ya publicado el 2-12.",
+    "Fable 5.2 y el vídeo de Ethan Mollick, Opus 5.5 reclutando otros agentes, Antigravity CLI en Colab: solo enlaces a X o comentarios sueltos sin fuente oficial comprobable.",
+    "Mensajes de venta de créditos de API (spam) y mensajes del bot de bienvenida: no son noticia."
+  ],
+  "repaso": [
+    "Declarar-uso-ia-debate: Dartmouth, «provost» (no «rector») según Furze; la declaración de uso de Furze es un ejemplo hipotético, no la suya real; añadido enlace al reportaje del 15-11 donde sale su AI Assessment Scale.",
+    "ia-corregir-examenes: sin cambios en el texto; comprobado el campo con lo realmente verificado (YouTube sin descripción accesible).",
+    "Resto (CodiAula, ElevenLabs, breve de Google): sin cambios."
+  ]
+}

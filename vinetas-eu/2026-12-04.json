@@ -1,0 +1,90 @@
+{
+ "fecha": "2026-12-04",
+ "elegida": {
+  "n": 2,
+  "pieza": "declarar-uso-ia-debate",
+  "idea": "Klarionek AAri paragrafo bat laburtzeko baino ez zion eskatu, baina gardentasun erradikalarekin erabilera-aitorpena artikulua baino luzeagoa ateratzen zaio; Algoritmok laburtzea eskaintzen dio, eta hori ere aitortu beharko da (Algoritmok amaitzen du, kontratenpua Klarionena da).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Liburutegian, blogerako artikulu bat amaitzen.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Prest. Eta paragrafo bat laburtzeko baino ez nizun eskatu.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Bada, aitortu egiten da. Gardentasun erradikala.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Ordu bat geroago.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "AA erabiltzeko aitorpenak artikulua baino leku gehiago hartzen du.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Laburtuko dizut? Hori bai: aitortu beharko da.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

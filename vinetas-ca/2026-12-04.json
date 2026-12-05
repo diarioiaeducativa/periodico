@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-04",
+ "elegida": {
+  "n": 2,
+  "pieza": "declarar-uso-ia-debate",
+  "idea": "Guix només va demanar a la IA que li escurcés un paràgraf, però amb la transparència radical la declaració d'ús li surt més llarga que l'article; Algorisme s'ofereix a escurçar-la, i això també caldrà declarar-ho (remata Algorisme, el xasco és de Guix).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la biblioteca, acabant un article per al blog.",
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "contento", "postura": "senalar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "neutral", "postura": "jarras", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Llest. I només et vaig demanar que m'escurcessis un paràgraf.", "tipo": "habla"},
+      {"quien": "algoritmo", "texto": "Doncs es declara. Transparència radical.", "tipo": "habla"}
+     ]
+    },
+    {
+     "cartela": "Una hora després.",
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "preocupado", "postura": "encoger", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "neutral", "postura": "abajo", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "tiza", "texto": "La declaració d'ús d'IA ja ocupa més que l'article.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "agotado", "postura": "cabeza", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "contento", "postura": "senalar", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "portatil",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Vols que te l'escurci? Això sí: caldrà declarar-ho.", "tipo": "habla"}
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "automàtica amb IA"
+}

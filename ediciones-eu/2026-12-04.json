@@ -1,0 +1,111 @@
+{
+  "fecha": "2026-12-04",
+  "hay_edicion": true,
+  "motivo": "Día normal: dos debates con argumentos (corrección de exámenes con IA y declarar el uso de IA), una app de la comunidad y un anuncio de voz. Parte de lo compartido (Dots, ley gallega, Gemini 4 Live) ya estaba publicado; la película de IA y la norma de Meta no se pudieron comprobar en su fuente.",
+  "piezas": [
+    {
+      "id": "ia-corregir-examenes",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Ebaluazioa eta araudia",
+      "titular": "Irakasleek eztabaidatzen dute AAk azterketak zuzendu ditzakeen eta Europako araudiak zer eskatzen duen",
+      "entradilla": "Eskuz idatzitako etxeko lanak zuzentzen dituen Txinako makina bati buruzko bideo batek eztabaida ireki du. Jarrera batek dio AAk erantzun itxiak zuzendu ditzakeela, baina erantzun irekiei nota jartzen badie, baimena eta berrikuspena behar direla.",
+      "cuerpo": [
+        "Sare sozialetako bideo batean, iFlytek enpresaren Txinako makina bat agertzen da; bideoak berak dioenez, eskuz idatzitako ingeles-lanak jasotzen ditu, eskaneatu egiten ditu, akatsak adierazten ditu eta segundo gutxitan nota jartzen du. Bideo hori da irakasle talde bat galdetzera eramaten duena ea AAk azterketak zuzendu behar lituzkeen.",
+        "Jarrera batek erantzun-motaren arabera bereizten du. Test bat edo txantiloi batekin alderatzen diren erantzun itxiak jada automatikoki zuzentzen dira, Google-ren inprimakiek egiten duten bezala. Erantzun irekiekin, aldiz, AAk interpretatu egin behar du, eta Europako AA Erregelamenduak erabilera hori arrisku handikotzat jotzen du: III. eranskinak etapa guztietan «ikaskuntza-emaitzak ebaluatzeko» diren sistemak sartzen ditu. Jarrera horren arabera, horrek eskatzen du hezkuntza-administrazioak tresna baimentzea, aldez aurretik eragin-ebaluazioa egitea, ikasleei eta familiei jakinaraztea eta nota bakoitza benetan berrikustea. ChatGPT-ren edo Gemini-ren kontu pertsonal batekin ezin litzateke egin, izena kenduta ere, erantzunak datu pertsonalak izaten jarraitzen baitute. Datuen Babeserako Espainiako Agentziak ikasleen datuei buruz zer dioen jakiteko, egunkariak [bere gida argitaratu zuen](pieza:2026-11-30/guia-aepd-datos-ambito-educativo).",
+        "Beste jarrera batek eskakizun horiek gabe egin daitekeena defendatzen du: AAk ikasleak ebaluatu ez, baizik eta errubrika prestatzen laguntzea, errepikatzen diren akatsak detektatzea edo irakaslearen iruzkinak txukuntzea. Aldez aurreko iragazki gisa erabiltzea ere proposatzen da (adostutako errubrika batekin egindako lehen azterketa, irakasleak gero berrikusten duena), edo bigarren iritzi gisa kasu zalantzagarrietan, ebatzitako azterketarik eman gabe.",
+        "Hirugarren jarrerak abantailak ikusten ditu AAk lan asko zuzentzean, modu objektiboan eta ia berehalako erantzunarekin, eta defendatzen du pertsonek ere alborapenak dituztela eta AAren alborapenak zuzendu daitezkeela. Ordenagailu berean funtzionatzen duten ereduak planteatzen ditu, ezer kanpora bidaltzen ez duen testu-irakurgailu (OCR) batekin, edo kontseilaritza batean eredu ireki bat duen zerbitzari bat, datuak eskola-kudeaketako sistemaren datuak bezala zainduta. Erantzuna da eredu lokalekin ere baimena behar dela eta jakinarazi egin behar dela. Osagarri gisa, egunkariak jada [azaldu zuen zergatik ez diren AA detektagailuak froga baliagarriak](pieza:2026-11-14/detectores-ia-evaluar-proceso)."
+      ],
+      "fuentes": [
+        {"titulo": "Reglamento (UE) 2024/1689 de Inteligencia Artificial, anexo III, apartado 3 (gaztelaniaz)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/spa"},
+        {"titulo": "Vídeo sobre la máquina de corrección iFlytek Spark (YouTube)", "url": "https://youtube.com/shorts/ubucCMnKjAw"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15644},
+      "comprobado": "Anexo III, punto 3(b) del Reglamento (UE) 2024/1689 contrastado en la edición del anexo de artificialintelligenceact.eu («AI systems intended to be used to evaluate learning outcomes»; EUR-Lex no devolvió el texto al abrirlo). Lo de la autorización, la evaluación de impacto y la información a familias es una postura del debate, no verificada pieza a pieza en el reglamento. Del vídeo solo consta su título (iFlytek Spark, corrección de deberes de inglés a mano) y lo que dice el mensaje del grupo; la descripción no se pudo abrir en YouTube. Mensaje 15644 abierto en t.me. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": "Una balanza: a un lado una hoja de test con casillas marcadas que pasa por una plantilla; al otro una hoja manuscrita con una lupa de docente y un sello de «revisión humana», y entre ambos un escudo con una estrella europea.",
+      "ilustracion_alt": "Bi errenkadako eskema. Goian, «Erantzun itxia» etiketadun test-orri bat geziz lotuta dago «Automatikoa» etiketadun egiaztapen-intsignia batekin. Behean, «Erantzun irekia» etiketadun orri idatzi bat «Arrisku handia» etiketadun lupa batetik igarotzen da, eta «Giza berrikuspena» etiketadun pertsona batengana iristen da."
+    },
+    {
+      "id": "declarar-uso-ia-debate",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Gardentasuna eta egiletza",
+      "titular": "AAren erabilera aitortzea: azken bi kasuek eztabaida berrireki dute irakasleen artean",
+      "entradilla": "Blog batek dio, oraingoz, komeni dela beti azaltzea AA nola erabili den; irakasle talde batean, muga non dagoen eztabaidatzen da.",
+      "cuerpo": [
+        "Leon Furze ikertzaileak, egunkariak [detektagailuei buruzko erreportaje batean](pieza:2026-11-14/detectores-ia-evaluar-proceso) jaso zuen AI Assessment Scale-ren koautoreak, [«Radical Transparency… For Now»](https://leonfurze.com/2026/12/02/radical-transparency-for-now/) testuan defendatzen du, inork AA nola erabili jakin ez eta aitortu behar den ere ez dakien fase honetan, aukerarik onena «gardentasun erradikala» dela. Bere ideia nagusia da irakurleak ez duela prozesua ezagutzen: aitortu gabeko AA aurkitzen badu, konfiantza haustzen da, erabilera zilegia izan arren. Adibide gisa, Australiako irakasle baten zutabea aipatzen du, AAren laguntzaz idatzia, ikasleek AArekin kontuz ibili behar dutela azaltzen duena, eta Dartmouth-eko provost-aren (goi kargu akademikoa) dimisioa, urria amaieran, bere argitalpenetan AA erabiltzeagatik kritikatua izan ondoren. Testuak adibide gisa jasotzen du bere erabilera-aitorpena nolakoa izango litzatekeen (diktaketa, transkripzioa eta Claude ordenatzeko eta lotzeko), eta aurreikusten du ohar hauek ez direla beharrezkoak izango teknologia normalizatzen denean.",
+        "Taldean hainbat jarrera jasotzen dira. Batek dio AA tresna bat dela, kalkulu-orri bat edo diseinu-programa bat bezala, eta argitaratzen duen pertsonak emaitza egiaztatu eta bere gain hartzen badu, ez dela aitortu beharrik. Erantzuna da ez direla alderagarriak: kalkulu-orri batek ematen zaizkion datuak irudikatzen ditu, hizkuntza-eredu batek, berriz, edukia sortzen du. Tarteko jarrera batek muga jartzen du norberarena ez dena norberarena balitz bezala aurkeztean: AAk edukia sortzen badu, nola erabili den esan behar da; paragrafoak berridatzi edo laburtu baino ez badu egiten, osagarri-tresna baten antza handiagoa du eta aitortzeak garrantzi txikiagoa du.",
+        "Adostasuna ere badago gardentasunak AA normalizatzen laguntzen duela, ikasleei ezin zaiela debekatu irakasleek esan gabe erabiltzen dutena, eta horrek AA irizpidez erabiltzen irakastea eskatzen duela (AA alfabetatzea). Egunkariak jada argitaratu zuen [erabilera onargarriak nola aitortu aztertzen zuen beste eztabaida bat](pieza:2026-11-15/declarar-uso-ia-transparencia)."
+      ],
+      "fuentes": [
+        {"titulo": "Radical Transparency… For Now, Leon Furze-rena (ingelesez)", "url": "https://leonfurze.com/2026/12/02/radical-transparency-for-now/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54902},
+      "comprobado": "Abierto dos veces el artículo de Furze: tesis, ejemplos (Cath Ellis, profesora australiana; Santiago Schnell, «provost» de Dartmouth, dimisión a finales de octubre) y su declaración, que el autor presenta como ejemplo hipotético («If I had an AI disclaimer…»), no como declaración real; corregido el borrador, que decía «rector» y «su propia declaración». Furze coautor de la AI Assessment Scale según el reportaje del 15-11 (buscador). Las posturas son las del hilo. Claves enlazadas verificadas en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Bi errenkadako eskema. Goian, «Erabilera aitortua» etiketadun testu bat irakurle-begi baten aurrean igarotzen da eta «Konfiantza» etiketadun egiaztapen-intsignia batean amaitzen da. Behean, «Aitortu gabea» etiketadun testu bat begiaren aurretik igarotzen da eta «Konfiantza hautsia» etiketadun gurutze gorri batean amaitzen da."
+    },
+    {
+      "id": "codiaula-robotica",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen aplikazioa",
+      "titular": "CodiAula-k robotika- eta programazio-jarduerak sortzen ditu, errubrika eta egokitzapenekin",
+      "entradilla": "Katalanezko webgunea Lehen Hezkuntzarako pentsatuta dago, eta irakasle bakoitzak aukeratutako datu gutxi batzuetatik abiatuta prestatzen ditu jarduerak.",
+      "cuerpo": [
+        "[CodiAula Primària](https://doblepissarra.github.io/codiaula) katalanezko web-aplikazio bat da, ikastetxeak duen robotarentzat robotika- eta programazio-jarduerak sortzen dituena, baita zirkuituak eta inprimatzeko materialak ere. Irakasle bakoitzak robota, zikloa, eremua, edukia, iraupena (50 minutuko bat eta hiru saio artean), taldearen antolaketa eta maila aukeratzen ditu, eta Ikaskuntzaren Diseinu Unibertsalaren (DUA) egokitzapenak eta ebaluazio-errubrika eskatu ditzake.",
+        "Bere orriaren arabera, Albert Villarroya Bustos-ek sortu zuen eta Creative Commons BY-NC-SA 4.0 lizentziarekin argitaratzen da. Ez ditu datu pertsonalak eskatzen, eta modu anonimoan soilik zenbatzen ditu bisitak eta sortutako jarduerak. Edukia AA batek sortzen duenez, webguneak berak gomendatzen du gelara eraman aurretik berrikustea. Taldean Bigarren Hezkuntzarako bertsio bat ere partekatzen da, egiaztatu ahal izan ez dena."
+      ],
+      "fuentes": [
+        {"titulo": "CodiAula Primària (katalanez)", "url": "https://doblepissarra.github.io/codiaula"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15663},
+      "comprobado": "Abierta la web de CodiAula Primària: funciones, opciones, autoría (Albert Villarroya Bustos, consta en la página), licencia CC BY-NC-SA 4.0, datos anónimos y aviso de revisión. Mensaje 15663 abierto en t.me. La versión de Secundaria no se abrió y se dice así. Sin publicaciones anteriores en el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Irakasleak aukeratzen» etiketadun pertsona batek bere datuak «CodiAula» etiketadun txinpart batzuetara bidaltzen ditu, eta handik hiru emaitza ateratzen dira: «Jarduera» etiketadun dokumentu bat, «Errubrika» etiketadun ebaluazio-orri bat eta «DUA egokitzapena» etiketadun pertsona-talde bat."
+    },
+    {
+      "id": "elevenlabs-cretense",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Ahotsa eta hizkuntzak",
+      "titular": "ElevenLabs-ek 100 ordu grabatu ditu kretaren hizkeran, bere ahots-AAk dialekto hori ezagut dezan",
+      "entradilla": "Enpresaren proiektuak, Greziako ikerketa-zentro batekin batera, kretar hizkeran hitz egiten dutenek beren dialektoan laguntza jaso ahal izatea bilatzen du.",
+      "cuerpo": [
+        "[ElevenLabs-en blogaren](https://elevenlabs.io/es/blog/cretan-language) arabera, abenduaren 2koan, enpresak eta Athena Ikerketa Zentroak 100 ordu grabatu zituzten kretar hizkeraz, bertako hiztunekin, bere ahots-AAk dialekto horrekin ere greziera estandarrarekin bezain ondo funtziona dezan. Lana enpresak Greziako Gobernuarekin duen elkarrulertze-memorandumaren parte da.",
+        "Enpresak azaltzen du dialektoak ez duela erreskaterik behar, baina lekua gal lezakeela AA sistemek ezagutzen ez badute. Dioenez, kretarra aukera gisa egongo da zerbitzu publikoetan, eta grabazioen datuak kode irekikoak izango dira, beste talde batzuek tresnak sor ditzaten. Dena enpresaren beraren baieztapenak dira, abiarazte-datarik gabe."
+      ],
+      "fuentes": [
+        {"titulo": "Crear una voz IA que entienda el dialecto cretense, ElevenLabs (gaztelaniaz)", "url": "https://elevenlabs.io/es/blog/cretan-language"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12515},
+      "comprobado": "Abierto el blog de ElevenLabs: 100 horas, Centro de Investigación Athena, memorando con el Gobierno griego, servicios públicos, datos abiertos y fecha del 2 de diciembre. Mensaje 12515 abierto en t.me. Lo anunciado se atribuye a la empresa.",
+      "ilustracion": null,
+      "ilustracion_alt": "Bi errenkadako eskema. Goian, «Kretar hizkera» etiketadun mikrofono batek «100 ordu» etiketadun soinu-uhin batera eta «AA ahotsa» etiketadun hizkuntza-ikur batera garamatza. Behean, «Zerbitzu publikoak» etiketadun eraikin publiko bat eta «Datu irekiak» etiketadun giltzapo irekia."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "AEBetako zortzi estatutako familiek demanda kolektiboa aurkeztu dute Google-ren aurka, bere AA tresnak eskoletan txertatzeagatik. Fortune-ren arabera, Google-k dio alegazioak aztertuko dituela eta bere aldaketek ikastetxeei «aukera gehiago» ematen dizkietela. Gaiak jarraitzen du egunkariak [Chicagoz argitaratutakoaren](pieza:2026-11-20/google-distritos-ia-buscador) ildoa.",
+      "url": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54894}
+    }
+  ],
+  "descartado": [
+    "Dots de ChatGPT en Plus y Europa y ley gallega de IA en las aulas: ya publicados (2026-12-02/dots-chatgpt-espana y 2026-11-18/galicia-ley-educacion-digital), sin dato nuevo comprobado.",
+    "Amazon retira juguetes con IA, Codex retira GPT-5.6 del selector, película «Gods Don't Give Gifts» y etiquetado de Meta: solo hay titular del mensaje; las fuentes (vídeo de NBC, Hollywood Reporter con acceso de pago, página de Meta sin texto) no pudieron abrirse o contrastarse.",
+    "Spam y cartel de Vilamussol en el bot: administración interna de los grupos; Vilamussol ya publicado el 2-12.",
+    "Fable 5.2 y el vídeo de Ethan Mollick, Opus 5.5 reclutando otros agentes, Antigravity CLI en Colab: solo enlaces a X o comentarios sueltos sin fuente oficial comprobable.",
+    "Mensajes de venta de créditos de API (spam) y mensajes del bot de bienvenida: no son noticia."
+  ],
+  "repaso": [
+    "Declarar-uso-ia-debate: Dartmouth, «provost» (no «rector») según Furze; la declaración de uso de Furze es un ejemplo hipotético, no la suya real; añadido enlace al reportaje del 15-11 donde sale su AI Assessment Scale.",
+    "ia-corregir-examenes: sin cambios en el texto; comprobado el campo con lo realmente verificado (YouTube sin descripción accesible).",
+    "Resto (CodiAula, ElevenLabs, breve de Google): sin cambios."
+  ]
+}

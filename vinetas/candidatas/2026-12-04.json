@@ -1,0 +1,412 @@
+{
+ "fecha": "2026-12-04",
+ "candidatas": [
+  {
+   "pieza": "ia-corregir-examenes",
+   "idea": "Algoritmo se ofrece a corregir los exámenes en segundos, pero antes hacen falta autorización, evaluación de impacto, aviso a las familias y revisar cada nota: Tiza le deja con los permisos y se pone a corregir (remata Tiza, el chasco es de Algoritmo).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con los exámenes por corregir.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "examenes",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Te los corrijo yo. Ya hay máquinas que ponen la nota en segundos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "examenes",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿En segundos? ¿Y qué hace falta?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Autorización, evaluación de impacto, avisar a las familias y que revises cada nota.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "examenes",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Tú ve pidiendo los permisos. Yo, mientras, voy corrigiendo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "declarar-uso-ia-debate",
+   "idea": "Tiza solo pidió a la IA que le acortara un párrafo, pero con la transparencia radical la declaración de uso le sale más larga que el artículo; Algoritmo se ofrece a acortarla, y eso también habrá que declararlo (remata Algoritmo, el chasco es de Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, acabando un artículo para el blog.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Listo. Y solo te pedí que me acortaras un párrafo.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Pues se declara. Transparencia radical.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Una hora después.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La declaración de uso de IA ya ocupa más que el artículo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Te la acorto? Eso sí, luego habrá que declararlo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "elevenlabs-cretense",
+   "idea": "Con 100 horas de grabaciones una IA aprende a entender el cretense; Tiza lleva más de cien horas de claustros y todavía no sabe qué se ha acordado (remata Tiza, contra las reuniones).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, a la tercera hora de reunión.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Han grabado 100 horas de habla cretense para que una IA entienda ese dialecto.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Con cien horas escuchando ya se entiende?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Eso dice la empresa.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Pues yo llevo más de cien en claustros y aún no sé qué acordamos.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "codiaula-robotica",
+   "idea": "La web genera la actividad para el robot que tenga el centro, y el del centro está en un armario del que nadie encuentra la llave: Algoritmo elige tres sesiones, la primera para buscarla (remata Algoritmo, los dos contra el armario).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, preparando la clase de robótica.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Esta web genera la actividad. Tú eliges robot, ciclo, área y duración.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y en «robot» qué pongo?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "El que tenga el centro.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Tenemos uno. En un armario del que nadie encuentra la llave.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Duración: tres sesiones. La primera, para buscar la llave.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "declarar-uso-ia-debate",
+   "idea": "Tiza exige al alumnado declarar toda la IA que use en el trabajo, hasta que Algoritmo le recuerda quién le preparó el enunciado: al pie aparece la declaración (remate mudo, Tiza es la que se pasa de lista; el giro está en el rótulo de la tercera viñeta).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, antes de repartir el trabajo del trimestre.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Norma nueva: la IA que se use en el trabajo se declara. Toda.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Me parece bien. ¿Y el enunciado que me pediste anoche?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Al pie del enunciado: «Preparado con ayuda de IA».",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}
