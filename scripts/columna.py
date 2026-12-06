@@ -88,6 +88,16 @@ def mensajes(texto):
     return re.sub(r"### Contexto:.*?(?=\n## |\n### (?!Contexto)|\Z)", "", texto, flags=re.S)
 
 
+def aprendido():
+    """Lo aprendido por el columnista en las columnas anteriores (ADR 0119); si falla, la columna sale igual."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import experiencia
+        return experiencia.experiencia("columnista", cuaderno=False)
+    except Exception:      # noqa: BLE001
+        return ""
+
+
 def preparar(fecha, reserva):
     """El encargo con todo el material dentro (prompt.md) y la forma de la respuesta (esquema.json): el columnista
     no tiene terminal ni archivos, solo la búsqueda en la web (ADR 0092)."""
@@ -113,6 +123,8 @@ def preparar(fecha, reserva):
     modo = (MODO_RESERVA if reserva else MODO_SEMANA).replace("{FECHA}", fecha).replace("{PUBLICA}", publica)
     encargo = (RAIZ / "encargos" / "columna.md").read_text().replace("{MODO}", modo)
     claves = (RAIZ / "publicado.txt").read_text() if (RAIZ / "publicado.txt").exists() else ""
+    if lo_aprendido := aprendido():
+        encargo += "\n\n" + lo_aprendido
     prompt = (encargo + "\n\n# MATERIAL\n\n## Los mensajes de los grupos\n\n" + "\n\n".join(partes)
               + "\n\n## Lo que publicó el diario\n\n" + "\n".join(publicado)
               + "\n\n## Todo lo publicado, con su clave (solo se puede enlazar lo que está aquí)\n\n" + claves

@@ -52,3 +52,6 @@ columnas-borrador/
 # Las cifras del año (ADR 0108): solo los miembros se guardan; lo demás lo rehace scripts/cifras_ano.py
 cifras/*/*
 !cifras/*/miembros.json
+# La experiencia de los agentes (ADR 0119): los apuntes en bruto y la marca de la revisión, solo en el NAS
+experiencia/apuntes/
+experiencia/revision.json

@@ -23,13 +23,14 @@ log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
 agente() {   # el mismo de noche.sh: sin terminal y sin leer fuera de la redacción (ADR 0002)
   local modelo=$1 paso=$2 minutos=$3 nota=${4:-} salida
   log "empieza $paso ($modelo)"
-  salida=$( { sed -e "s/{FECHA}/$FECHA/g" -e "s/{DESDE}/$DESDE/g" "encargos/pasos/$paso.md"; if [ -n "$nota" ]; then printf '\n%s\n' "$nota"; fi; } \
+  salida=$( { sed -e "s/{FECHA}/$FECHA/g" -e "s/{DESDE}/$DESDE/g" "encargos/pasos/$paso.md"; if [ -n "$nota" ]; then printf '\n%s\n' "$nota"; fi; python3 scripts/experiencia.py hoja "$paso" 2>>"$REG"; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
-        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" \
+        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \
         --output-format text 2>>"$REG")
   local codigo=$?
   printf '%s\n' "$salida" >> "$REG"
+  printf '%s\n' "$salida" | python3 scripts/experiencia.py recoge "$paso" "$FECHA" 2>>"$REG"   # ADR 0119
   log "acaba $paso (código $codigo)"
   return $codigo
 }

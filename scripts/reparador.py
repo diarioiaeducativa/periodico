@@ -56,7 +56,7 @@ DESTINATARIO = "Diario de IA Educativa"
 FUERA = ("sitio", ".git", "cache", "estado", "registro", "instagram", "indice", "__pycache__", "node_modules",
          "registro-pruebas", "prototipos")
 # Lo que el agente no puede cambiar: a sí mismo, lo que publica o envía y lo que corre fuera del contenedor
-PROTEGIDO = ("scripts/reparador.py", "encargos/reparador.md", "nas/", ".github/", "ionos/", "android/",
+PROTEGIDO = ("scripts/reparador.py", "encargos/reparador.md", "scripts/experiencia.py", "experiencia/", "nas/", ".github/", "ionos/", "android/",
              "scripts/publicar-nas.sh", "scripts/publicar-web.sh", "scripts/instagram.py", "scripts/redes/",
              "scripts/vigilante.sh", "scripts/subir-videos.py", "scripts/archivar.py", "scripts/avisos-personas.py",
              "scripts/buscar-mcp.json", "LICENSE", "LICENSE-CODIGO")
@@ -383,6 +383,38 @@ def guardar_codigo(cambiados, informe):
 
 # --- el agente -----------------------------------------------------------------------------------------------
 
+def experiencia(incs):
+    """Lo aprendido y hasta tres reparaciones anteriores parecidas, por las palabras del aviso (ADR 0119): al reparador le
+    sirve lo que pasó otra vez con este mismo fallo, no una lista general. Nunca impide la reparación."""
+    def claves(t):
+        return set(re.findall(r"[a-záéíóúñü_]{5,}", re.sub(r"\S*/\S*", " ", t.lower()))) - {"registro", "número", "avisos", "errores", "volume", "docker"}
+    t = []
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+        import experiencia as exp
+        t.append(exp.experiencia("reparador-diario"))
+    except Exception:      # noqa: BLE001
+        pass
+    try:
+        ahora_ = claves(" ".join(i["mensaje"] for i in incs))
+        casos = []
+        for linea in REGISTRO.read_text(encoding="utf-8").splitlines():
+            r = json.loads(linea)
+            inf, suyas = r.get("informe") or {}, claves(" ".join(r.get("incidencias") or []))
+            if inf.get("que_fallaba") and suyas:
+                casos.append((len(ahora_ & suyas) / len(ahora_ | suyas), r["hora"][:10], inf))
+        casos = sorted((c for c in casos if c[0] >= 0.2), key=lambda c: (c[0], c[1]), reverse=True)[:3]
+        if casos:
+            t.append("## Reparaciones anteriores parecidas\n\nComprueba si es lo mismo antes de darlo por hecho; si ha vuelto, aquel "
+                     "arreglo no llegó a la causa.\n\n"
+                     + "\n".join(f"- {d}, {inf.get('resultado', '')}. {str(inf['que_fallaba'])[:350]} Se hizo: {str(inf.get('que_he_hecho', ''))[:350]}"
+                                 f" Causa: {str(inf.get('causa', ''))[:350]}" for _, d, inf in casos))
+    except Exception:      # noqa: BLE001
+        pass
+    t = [x for x in t if x]
+    return "\n\n" + "\n\n".join(t) + "\n" if t else ""
+
+
 def lanzar_agente(copia, incs, fecha, fase, minutos, medidas, ident):
     publica = (datetime.date.fromisoformat(fecha) + datetime.timedelta(days=1)).isoformat()
     encargo = (copia / "encargos" / "reparador.md").read_text()
@@ -396,7 +428,7 @@ def lanzar_agente(copia, incs, fecha, fase, minutos, medidas, ident):
              "- Cómo está el número según las comprobaciones (cuanto más bajo, mejor): "
              + json.dumps({k: v for k, v in medidas.items() if k != "generador_error"}, ensure_ascii=False) + "\n"
              + ("- El generador falla así:\n```\n" + medidas["generador_error"] + "\n```\n" if medidas.get("generador_error") else "")
-             + "\n### Lo que ha fallado\n\n" + "\n".join(f"- ({i['hora']}) {i['mensaje']}" for i in incs) + "\n")
+             + "\n### Lo que ha fallado\n\n" + "\n".join(f"- ({i['hora']}) {i['mensaje']}" for i in incs) + "\n" + experiencia(incs))
     casa = copia.parent / "casa"   # sin las claves de despliegue ni los permisos de las redes a mano
     (casa / "bin").mkdir(parents=True, exist_ok=True)
     mudo = casa / "bin" / "avisar-juanjo"   # lo que el agente ponga en marcha no avisa a nadie: avisa este programa

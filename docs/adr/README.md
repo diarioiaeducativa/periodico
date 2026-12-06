@@ -120,5 +120,6 @@
 | [0116](0116-numero-especial-de-fin-de-ano.md) | El número especial de fin de año: el año en los tres grupos, con portada propia |
 | [0117](0117-felicitaciones-de-las-fiestas.md) | Las felicitaciones de las fiestas (25-12, 1-1 y 6-1), con su dibujo |
 | [0118](0118-inocentada-del-28-de-diciembre.md) | La inocentada del 28 de diciembre |
+| [0119](0119-la-experiencia-de-los-agentes.md) | La experiencia de los agentes: una hoja corta, un cuaderno de consulta y una revisión semanal |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

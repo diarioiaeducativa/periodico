@@ -35,7 +35,7 @@ _ronda_dibujos() {   # deja revision/FECHA/rehacer.json con lo que no pasa; vacÃ
     python3 scripts/recuentos.py comprobar "$FECHA" > /dev/null 2>> "$REG"
   fi
   python3 - "$FECHA" <<'PY'
-import json, pathlib, sys
+import json, pathlib, subprocess, sys
 d = pathlib.Path("revision") / sys.argv[1]
 prog = json.loads((d / "es.json").read_text())["dibujos"]
 try:
@@ -49,6 +49,8 @@ except Exception:
 rehacer = []
 for x in prog:
     motivos = list(x.get("problemas") or [])
+    for m in motivos:   # lo que ve el programa; lo que ve el revisor lo apunta Ã©l (ADR 0119)
+        subprocess.run([sys.executable, "scripts/experiencia.py", "apunta", "ilustrador", "no-pasa-el-programa", str(m)], check=False)
     v = vis.get(x["id"])
     if v and v.get("veredicto") == "rehacer" and v.get("motivo"):
         motivos.append(v["motivo"])

@@ -76,13 +76,14 @@ agente() {
   # Un añadido al encargo de un paso para esta noche, si lo hay (estado/FECHA.PASO.extra): la viñeta del especial
   # de fin de año (ADR 0116)
   salida=$({ sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"
-             if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; } \
+             if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; python3 scripts/experiencia.py hoja "$paso" 2>>"$REG"; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" --session-id "$sesion" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
-        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" \
+        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \
         --output-format text 2>>"$REG")
   local codigo=$?
   printf '%s\n' "$salida" >> "$REG"
+  printf '%s\n' "$salida" | python3 scripts/experiencia.py recoge "$paso" "$FECHA" 2>>"$REG"   # ADR 0119
   log "acaba $paso (código $codigo)"
   for f in $(cd "$copia" && find . -name '*.json' | sed 's|^\./||'); do
     json_ok "$f" || { cp -p "$copia/$f" "$f"; rotos="$rotos $f"; }
@@ -90,6 +91,7 @@ agente() {
   rm -rf "$copia"
   if [ -n "$rotos" ]; then
     log "AVISO: $paso dejó JSON roto:$rotos; vuelven a como estaban antes del agente"
+    python3 scripts/experiencia.py fallo "$paso" json-roto "Dejó un JSON que no se puede leer:$rotos" 2>>"$REG"
     if [ -z "${AGENTE_REPITE:-}" ]; then
       AGENTE_REPITE=1 agente "$@"
       return $?
@@ -402,6 +404,7 @@ corregir_estilo() {
   fi
   n=$(python3 -c 'import json,sys; c=json.load(open(sys.argv[1])); print(len(c), sum(1 for x in c if x.get("descartado")))' "$cambios" 2>/dev/null)
   n=${n:-"? ?"}
+  case $rc in 0|3) python3 scripts/experiencia.py corrector "$FECHA" 2>>"$REG" ;; esac   # lo que le corrige al redactor (ADR 0119)
   case $rc in
     0) log "corrector de estilo: ${n%% *} cambios" ;;
     3) log "corrector de estilo: ${n%% *} cambios, ${n##* } descartados por tocar datos (esos textos, con la redacción del revisor)" ;;

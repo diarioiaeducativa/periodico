@@ -37,6 +37,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 
 ## Lo que no se puede olvidar
 
+- **La experiencia de los agentes** (ADR 0119): `scripts/experiencia.py` añade a cada encargo las lecciones de ese agente
+  y guarda lo que se le corrige. Lo que Juanjo corrija del trabajo de un agente se apunta, en el NAS, con
+  `experiencia.py juanjo AGENTE "qué"`. Las lecciones no se editan a mano. Un `agente()` nuevo lleva las dos llamadas
+  (`hoja` y `recoge`) y las dos prohibiciones de `experiencia/`; un paso nuevo, su línea en `AGENTE`.
 - **El libro de estilo es `encargos/estilo.md`** (ADR 0078): lo común de todo lo que lee el público. Las guías de
   `encargos/` solo llevan lo propio de su tarea y empiezan remitiendo a él. Una norma de estilo nueva se escribe allí,
   no en cada guía. Cada guía sale además como página del diario (`guia-<nombre>.html`, solo en castellano, ADR 0093),

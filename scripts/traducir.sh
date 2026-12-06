@@ -35,6 +35,7 @@ _traducir_uno() {
       return
     fi
     log "$m"
+    python3 scripts/experiencia.py apunta "traductor-$c" no-pasa-la-comprobacion "$tipo: $(printf '%s' "$m" | tr '\n' ' ')" 2>>"$REG"   # ADR 0119
     [ "$intento" = 1 ] && log "traducción ($tipo, $c): no vale o no está; se repite una vez"
   done
   mkdir -p registro && printf '%s\n' "$m" >> "registro/$FECHA-traduccion.txt"
