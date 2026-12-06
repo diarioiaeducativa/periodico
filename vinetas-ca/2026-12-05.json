@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-05",
+ "elegida": {
+  "n": 1,
+  "pieza": "moodle-libro-calificaciones",
+  "idea": "L'aplicació que passa les notes de Moodle al full demana que els noms estiguin escrits igual als dos llocs, i al full de Guix hi diu «Paco, el de la finestra» (remata Guix, que és qui queda en evidència; a la fotocopiadora).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Vora la fotocopiadora, en setmana de notes.",
+     "escenario": "fotocopiadora",
+     "tiza": {"expresion": "sorprendido", "postura": "arriba", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "orgulloso", "postura": "sostener", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Hi ha una aplicació que passa les teves notes de Moodle al teu full de càlcul.", "tipo": "habla"},
+      {"quien": "tiza", "texto": "Sense copiar-les una a una?", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {"expresion": "preocupado", "postura": "pensar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "pensativo", "postura": "sostener", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Això sí: cada nom, escrit igual als dos llocs.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {"expresion": "avergonzado", "postura": "encoger", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "sorprendido", "postura": "cabeza", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Al meu full hi diu «Paco, el de la finestra».", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

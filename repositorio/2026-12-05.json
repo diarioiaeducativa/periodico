@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-05",
+  "piezas": [
+    {
+      "id": "mision-terra-viva-escape-room-digital",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fondo del repositorio",
+      "titular": "Un escape room digital reta al alumnado de secundaria a salvar el planeta en 15 minutos",
+      "entradilla": "«Missió TERRA VIVA», de Raül Torres, propone cuatro enigmas sobre sostenibilidad dentro de una historia de ciencia ficción. Se juega en el navegador y está en catalán, castellano e inglés.",
+      "cuerpo": [
+        "«Missió TERRA VIVA» es un escape room digital creado por Raül Torres, con ayuda de Gemini según la ficha, y compartido en el Repositorio de recursos de Vibe Coding Educativo en julio de 2025. Está pensado para secundaria y se puede usar en materias como ciencias, ciencias sociales o pensamiento lógico-matemático.",
+        "La pantalla inicial plantea la historia: el alumnado debe infiltrarse en el sistema de GAIA y activar el protocolo de emergencia «TERRA VIVA». Dispone de 15 minutos para resolver cuatro enigmas y obtener la contraseña final «antes de que el futuro se pierda para siempre». Un botón, «Començar Missió», inicia la partida.",
+        "Según la ficha, cada reto se vincula a un ámbito de la sostenibilidad ambiental: la energía, el agua, el reciclaje y la biodiversidad. Según la página, cada enigma tiene su propio botón de inicio y un último paso activa el protocolo cuando se han resuelto todos.",
+        "Para un docente, lo más útil es que se abre en el navegador y la página no pide cuenta ni registro, de modo que se puede proyectar en la pizarra para jugar en gran grupo o dejar que lo resuelvan equipos con sus dispositivos. Por su formato de escape room, con tiempo limitado y una narrativa, encaja como actividad de cierre de una unidad sobre medio ambiente o como propuesta gamificada para una sesión especial.",
+        "Tiene un selector de idioma con tres opciones, catalán, castellano e inglés, que coinciden con los idiomas de la ficha. Esto permite usarlo tal cual en centros de distintas lenguas o aprovecharlo en una clase de inglés. La propia página lo firma Raül Torres y, según se indica allí, Raquel Otal, y lleva una licencia Creative Commons BY-SA 4.0, que permite reutilizarlo y adaptarlo si se mantiene la misma licencia."
+      ],
+      "recursos": [
+        {
+          "id": "mision-terra-viva-escape-room-digital",
+          "titulo": "Misión Terra Viva -Escape Room Digital-",
+          "autoria": "Raül Torres",
+          "url": "https://raultorres-ia.github.io/apps/escape_room_abj/index.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://raultorres-ia.github.io/apps/escape_room_abj/index.html",
+          "licencia": "Creative Commons BY-SA (Reconocimiento-CompartirIgual)",
+          "captura": "2026-12-05-mision-terra-viva-escape-room-digital.jpg",
+          "captura_alt": "Pantalla inicial sobre fondo azul oscuro con el título luminoso «Missió Terra Viva», el texto de la misión en catalán y el botón «Començar Missió».",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Misión Terra Viva -Escape Room Digital-", "url": "https://raultorres-ia.github.io/apps/escape_room_abj/index.html"},
+        {"titulo": "Presentación en Vibe Coding Educativo", "url": "https://t.me/vceduca/2578"}
+      ],
+      "comprobado": "Se abrió la captura (pantalla inicial: título, texto de la misión en catalán y botón de inicio) y la web con WebFetch, que mostró el selector CAT/CAST/EN, cuatro enigmas con su botón, un contador de 15 minutos, la firma de Raül Torres y Raquel Otal, la licencia CC BY-SA 4.0 y ninguna petición de cuenta. No se jugó la partida: los temas de los enigmas (energía, agua, reciclaje, biodiversidad) son los de la ficha. Título, autoría, licencia, ficha y captura cuadran con la entrada; el mensaje del grupo es solo el enlace. Lo ya publicado más parecido no trata de este recurso: sin enlaces nuevos."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitada la frase final sobre el mensaje de origen (cómo trabaja el diario, no sirve al lector).",
+    "Tercer párrafo: lo que solo se veía en la web (botones por enigma, paso final) pasa a «según la página»; quitado «contador y lista de enigmas al abrir», que la captura no muestra.",
+    "«Sin cuenta ni registro» se matiza: la página no pide cuenta."
+  ]
+}

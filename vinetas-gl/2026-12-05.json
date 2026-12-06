@@ -1,0 +1,92 @@
+{
+ "fecha": "2026-12-05",
+ "elegida": {
+  "n": 1,
+  "pieza": "moodle-libro-calificaciones",
+  "idea": "A aplicación que pasa as notas de Moodle á folla pide que os nomes estean escritos igual nos dous sitios, e na folla de Xiz pon «Paco, o da fiestra» (remata Xiz, que é quen queda en evidencia; na fotocopiadora).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Xunto á fotocopiadora, en semana de notas.",
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Hai unha aplicación que pasa as túas notas de Moodle á túa folla de cálculo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Sen copialas unha a unha?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Iso si: cada nome, escrito igual nos dous sitios.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Na miña folla pon «Paco, o da fiestra».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (8): el remate es concreto, breve y lo reconoce cualquier docente que haya apuntado a alguien por dónde se sienta; se entiende sin leer la noticia y el dato es de la pieza. La que queda en evidencia es Tiza, no el alumnado.",
+ "retoques": "",
+ "puntuaciones": [],
+ "traduccion": "automática con IA"
+}

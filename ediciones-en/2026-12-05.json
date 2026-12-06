@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-05",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "moodle-libro-calificaciones",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "A teacher’s app",
+      "titular": "A free app moves Moodle’s criteria-based grades into a teacher’s own spreadsheet",
+      "entradilla": "Teacher Joaquín Mesa has built, with the help of AI, a web app that transfers grades exported from Moodle into each teacher’s gradebook without the data ever leaving the browser.",
+      "cuerpo": [
+        "Teachers who grade by assessment criteria in Moodle, the online learning platform, may have to move those grades into their own spreadsheet. Joaquín Mesa, a language and literature teacher who writes the Educaptic blog, published on 5 December 2026 [De Moodle al libro de calificaciones](https://jmesa65.github.io/moodle-libro-calificaciones/), a web app that automates that step. According to his post, the app and the post itself were made with the help of AI.",
+        "The teacher uploads two files: the grade sheet exported from Moodle and their own gradebook, both in .xlsx or .ods format. The app writes each grade into the tab for the corresponding criterion and saves the result as a new file, so the original is not modified. It also converts the dashes that Moodle puts where there is no grade into zeros and flags any student names that do not match between the two files.",
+        "For it to work, the Moodle export must have the columns “Nombre” and “Apellido(s)” (first name and surname) and one column per criterion whose heading starts with its number (for example, 1.1 or 9.3). The gradebook needs tabs whose names start with “CE”, the students in column A with their names written exactly as in Moodle and, for each criterion, a block of five merged columns with its number as the heading. It is a specific structure, so a teacher who has a different one will have to adapt it.",
+        "According to the website, the files are processed only in the browser: neither names nor grades are sent to any server. It is free software under the GNU AGPL v3 licence. The page itself recommends using only fictitious or anonymised data to test it, share examples or report errors. As grades are students’ personal data, it is wise to check the result before replacing the original gradebook; according to the author, styles may be lost, especially in .ods files."
+      ],
+      "fuentes": [
+        {"titulo": "De Moodle al libro de calificaciones (app) (in Spanish)", "url": "https://jmesa65.github.io/moodle-libro-calificaciones/"},
+        {"titulo": "Educaptic post about the app (in Spanish)", "url": "https://educaptic.wordpress.com/2026/12/05/de-moodle-al-libro-de-calificaciones-una-aplicacion-libre-para-volcar-notas-por-criterios/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54978},
+      "comprobado": "Abiertas la página de la aplicación (formatos, requisitos, privacidad, licencia) y la entrada del blog (autor, fecha 5-12-2026, hecha con IA, aviso de estilos en .ods) y el mensaje 54978. No se ha probado la aplicación.",
+      "ilustracion": "Esquema de dos hojas de cálculo unidas por una flecha: a la izquierda una exportación de Moodle con columnas de criterios (1.1, 1.2…), a la derecha un libro con bloques de cinco columnas por criterio, y en medio un navegador con un candado que indica que los datos no salen del equipo.",
+      "ilustracion_alt": "A spreadsheet labelled “Moodle grades” on the left and another labelled “Your gradebook” on the right, joined by arrows through a browser window with a blue padlock, labelled “Only in your browser”."
+    },
+    {
+      "id": "bloops-blocks",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "A game by an Argentine teacher",
+      "titular": "Bloops Blocks, a block-based programming game, can be played without signing up",
+      "entradilla": "Tomás Brunstein, an Argentine teacher of computing and technology education, has shared a game in Spanish and English with a classroom mode in which students join with a code and an alias.",
+      "cuerpo": [
+        "[Bloops Blocks](https://bloopsblocks.com/) is a video game in which missions are solved by arranging blocks of instructions, and the character, Bloop, follows them exactly. It is made by Repta Webs, the name under which Tomás Brunstein, a teacher of computing and technology education in Argentina, works; he presented it in Vibe Coding Educativo. It is available in Spanish and English.",
+        "The game moves through three stages: basic movements, loops and conditions (“if”, “else” and “while”) and, finally, functions. It includes a workshop where anyone can create their own levels. According to its author, it has 168 levels and is aimed at ages 5 to 12; the website gives no age or price.",
+        "No account or personal details are needed to play. There is also Aulas (“Classrooms”), a dashboard for teachers that opens with a Google account: students join with a class code and a numbered alias, and the teacher sees attempts, results and times. According to the privacy policy, neither names nor the programs students build are stored, and no use of data to train models is mentioned. If statistics are accepted, Google Analytics is used with cookies; for minors, the cookie notice must be accepted by an adult. The Aulas policy is linked from the website but not detailed there.",
+        "In the group, another member asked where the data is hosted and suggested a demonstration of Aulas and the option of trying out the activities before assigning them. The author replied that he uses an external hosting service, that the official levels can already be tried without signing up and that he will consider both ideas."
+      ],
+      "fuentes": [
+        {"titulo": "Bloops Blocks", "url": "https://bloopsblocks.com/"},
+        {"titulo": "Bloops Blocks privacy policy (in Spanish)", "url": "https://bloopsblocks.com/privacidad"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15685},
+      "comprobado": "Abierta la web (etapas, idiomas, taller, autoría Repta Webs; no dice niveles, edades ni precio) y su política de privacidad (responsable Tomás Brunstein, datos, Aulas con cuenta de Google solo para docentes, Google Analytics con consentimiento). La cifra de 168 niveles y las edades son de la presentación del autor (mensaje 15685); la respuesta sobre alojamiento y pruebas, del mensaje 15687.",
+      "ilustracion": null,
+      "ilustracion_alt": "Three stacked blocks of instructions, labelled “Blocks”, with an arrow towards a game controller; on the right, a group of people, a box labelled “Code” and the text “No sign-up”."
+    },
+    {
+      "id": "youtube-musica-ia-premium",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Music and AI",
+      "titular": "YouTube stops paying out subscription revenue for music made entirely with AI",
+      "entradilla": "The move, announced on 4 December, affects only songs that are entirely AI-made and, according to the press, does not remove them; YouTube will also label songs in which AI plays a significant role.",
+      "cuerpo": [
+        "YouTube announced on its blog on 4 December 2026 that it is making changes to exclude “fully AI” tracks from the sharing of subscription revenue, that is, the money paid by people who subscribe to YouTube Premium or YouTube Music. The company says it wants more of the subscription money to reach human artists. It is not a ban: according to the press that has covered the announcement, those songs remain on the platform and their creators can still earn money from advertising.",
+        "The measure covers only music generated entirely with AI. In its announcement YouTube does not explain what proportion of AI makes a song count as “fully AI”, or when the change takes effect. Songs in which AI plays a significant role will be labelled on YouTube and YouTube Music; the announcement does not say they will stop being paid from subscriptions.",
+        "The announcement also includes an optional tool for artists and their representatives: it detects AI-generated content that imitates a singing voice, and the person decides whether to request its removal or leave it up. The company also says its recommendations will aim to steer audiences towards music made by people and reduce the spread of low-quality AI tracks.",
+        "In EduMedia-IAG, where the news was shared, it was suggested that this decision could set a precedent for other AI-made content, and that mass-produced low-quality videos wear down public trust and harm people who use generative AI creatively and responsibly. For the classroom, the change is a reminder that platforms are setting their own rules on AI content, including on labelling it."
+      ],
+      "fuentes": [
+        {"titulo": "YouTube: announcement on AI music and artist protections (YouTube blog)", "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"},
+        {"titulo": "Dexerto: YouTube blocks AI-generated songs from earning subscription revenue", "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12527},
+      "comprobado": "Abierto el blog oficial de YouTube (exclusión de pistas totalmente de IA de los pagos por suscripción, etiquetas para las de papel significativo, herramienta de detección de voz opt-in, recomendaciones; sin criterios de definición ni fecha). Que pueden cobrar publicidad, según Dexerto (abierto); que siguen en la plataforma es deducción de la prensa, no del blog. Lo del grupo, de los mensajes 12527-12531.",
+      "ilustracion": null,
+      "ilustracion_alt": "At the top, a coin labelled “Subscription” with an arrow towards a musical note and another arrow towards a person labelled “Artists”. Below, a sparkles icon labelled “AI music”, a line to a prohibition symbol labelled “No payout” and a tag labelled “Label”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Mercè Feu has updated her [Rube Goldberg machine simulator](pieza:2026-11-21/maquina-rube-goldberg-simple) with more screens of guided activities and worksheets for secondary school.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15679}
+    },
+    {
+      "texto": "Joaquín Mesa has updated the EducaAnd Adultos style for eXeLearning 4.06, a free program for creating interactive educational resources, which is used by teachers in adult education in Andalusia.",
+      "url": "https://educaptic.wordpress.com/2026/11/26/descarga-del-estilo-educaand-adultos-actualizado-para-exelearning-4-06/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54977}
+    }
+  ]
+}

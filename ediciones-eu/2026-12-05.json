@@ -1,0 +1,108 @@
+{
+  "fecha": "2026-12-05",
+  "hay_edicion": true,
+  "motivo": "Día normal: los grupos retomaron temas ya publicados (evaluación, declarar la IA, Dots, Galicia) y dejaron tres asuntos nuevos, uno por grupo: una aplicación para pasar notas de Moodle, un videojuego de programación por bloques y el cambio de YouTube con la música hecha por IA.",
+  "piezas": [
+    {
+      "id": "moodle-libro-calificaciones",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Irakasle baten aplikazioa",
+      "titular": "Aplikazio libre batek Moodle-ko irizpideen araberako notak irakaslearen kalkulu-orrira pasatzen ditu",
+      "entradilla": "Joaquín Mesa irakasleak, AAren laguntzaz, Moodle-tik esportatutako kalifikazioak irakasle bakoitzaren kalifikazio-liburura eramaten dituen web bat sortu du, daturik nabigatzailetik atera gabe.",
+      "cuerpo": [
+        "Moodle-n, lineako hezkuntza-plataforman, ebaluazio-irizpideen arabera puntuatzen duten irakasleek nota horiek beren kalkulu-orrira pasatu beharra izan dezakete. Joaquín Mesak, Educaptic blogaren egile den hizkuntza eta literatura irakasleak, 2026ko abenduaren 5ean argitaratu du [De Moodle al libro de calificaciones](https://jmesa65.github.io/moodle-libro-calificaciones/), urrats hori automatizatzen duen web-aplikazio bat. Bere sarreraren arabera, aplikazioa eta testua bera AAren laguntzaz egin dira.",
+        "Irakasleak bi fitxategi kargatzen ditu: Moodle-tik esportatutako kalifikazio-orria eta bere kalifikazio-liburua, biak .xlsx edo .ods formatuan. Aplikazioak nota bakoitza dagokion irizpidearen fitxan idazten du eta emaitza fitxategi berri gisa gordetzen du, beraz jatorrizkoa ez da aldatzen. Gainera, Moodle-k notarik ez dagoen lekuan jartzen dituen marratxoak zero bihurtzen ditu, eta bi fitxategien artean bat ez datozen ikasleen izenen berri ematen du.",
+        "Funtziona dezan, Moodle-ren esportazioak «Nombre» eta «Apellido(s)» zutabeak izan behar ditu, eta irizpide bakoitzeko zutabe bat, goiburua bere zenbakiarekin hasten dena (adibidez, 1.1 edo 9.3). Kalifikazio-liburuak izena «CE»-rekin hasten den fitxak behar ditu, ikasleak A zutabean, Moodle-n bezala idatzitako izenekin, eta irizpide bakoitzeko, bere zenbakia goiburu duen bost zutabe konbinatuko bloke bat. Egitura zehatza da, beraz beste bat duen irakasleak egokitu egin beharko du.",
+        "Webaren arabera, fitxategiak nabigatzailean soilik prozesatzen dira: ez izenak, ez notak ez dira inolako zerbitzaritara bidaltzen. Software librea da, GNU AGPL v3 lizentziarekin. Orriak berak gomendatzen du datu fikziozkoak edo anonimizatuak soilik erabiltzea probatzeko, adibideak partekatzeko edo akatsen berri emateko. Notak ikasleen datu pertsonalak direnez, komeni da emaitza berrikustea jatorrizko liburua ordezkatu aurretik; egilearen arabera, estiloak gal daitezke, batez ere .ods formatuan."
+      ],
+      "fuentes": [
+        {"titulo": "De Moodle al libro de calificaciones (aplikazioa) (gaztelaniaz)", "url": "https://jmesa65.github.io/moodle-libro-calificaciones/"},
+        {"titulo": "Educapticen sarrera aplikazioari buruz (gaztelaniaz)", "url": "https://educaptic.wordpress.com/2026/12/05/de-moodle-al-libro-de-calificaciones-una-aplicacion-libre-para-volcar-notas-por-criterios/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54978},
+      "comprobado": "Abiertas la página de la aplicación (formatos, requisitos, privacidad, licencia) y la entrada del blog (autor, fecha 5-12-2026, hecha con IA, aviso de estilos en .ods) y el mensaje 54978. No se ha probado la aplicación.",
+      "ilustracion": "Esquema de dos hojas de cálculo unidas por una flecha: a la izquierda una exportación de Moodle con columnas de criterios (1.1, 1.2…), a la derecha un libro con bloques de cinco columnas por criterio, y en medio un navegador con un candado que indica que los datos no salen del equipo.",
+      "ilustracion_alt": "«Moodle-ko notak» etiketadun kalkulu-orri bat ezkerrean eta «Zure liburua» etiketadun beste bat eskuinean, geziz lotuta, «Zure nabigatzailean soilik» etiketadun nabigatzaile-leiho baten bidez, giltzapo urdin batekin."
+    },
+    {
+      "id": "bloops-blocks",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Argentinako irakasle baten jokoa",
+      "titular": "Bloops Blocks, blokeen bidezko programazio-bideojoko bat, izena eman gabe jokatzen da",
+      "entradilla": "Tomás Brunstein-ek, Argentinako Informatika eta Hezkuntza Teknologikoko irakasleak, gaztelaniaz eta ingelesez dagoen joko bat partekatu du, ikasgelarako modu batekin: ikasleak kode eta ezizen batekin sartzen dira.",
+      "cuerpo": [
+        "[Bloops Blocks](https://bloopsblocks.com/) bideojoko bat da, non misioak argibide-blokeak ordenatuz ebazten diren, eta pertsonaiak, Bloop-ek, zehazki jarraitzen ditu. Repta Webs-ek egin du, Tomás Brunstein-ek erabiltzen duen izenak, Argentinako Informatika eta Hezkuntza Teknologikoko irakasleak, eta Vibe Coding Educativo taldean aurkeztu zuen. Gaztelaniaz eta ingelesez dago.",
+        "Jokoak hiru etapatan aurrera egiten du: oinarrizko mugimenduak, errepikapenak eta baldintzak («baldin», «bestela» eta «bitartean») eta, azkenik, funtzioak. Tailer bat barne hartzen du, bakoitzak bere mailak sor ditzan. Egilearen arabera, 168 maila ditu eta 5 eta 12 urte arteko adinetarako pentsatuta dago; webak ez du adinik ez prezioa adierazten.",
+        "Jokatzeko ez da konturik behar, ezta datu pertsonalik eman ere. Gainera, Aulas dago, irakasleentzako panel bat, Google kontu batekin irekitzen dena: ikasleak klase-kode batekin eta zenbakidun ezizen batekin sartzen dira, eta irakasleak saiakerak, emaitzak eta denborak ikusten ditu. Pribatutasun-politikaren arabera, ez dira gordetzen izenak ez ikasleek eraikitzen dituzten programak, eta ez da aipatzen datuak ereduak entrenatzeko erabiltzea. Estatistikak onartzen badira, Google Analytics erabiltzen da cookieekin; adingabeen kasuan, cookieen oharra pertsona heldu batek onartu behar du. Aulas-en politika webetik estekatuta dago, baina han ez da zehazten.",
+        "Taldean, beste kide batek datuak non ostatatzen diren galdetu zuen, eta Aulas-en demo bat eta jarduerak esleitu aurretik probatzeko aukera proposatu zituen. Egileak erantzun zuen kanpoko ostatatze-zerbitzu bat erabiltzen duela, maila ofizialak jada izena eman gabe probatu daitezkeela eta bi ideiak aztertuko dituela."
+      ],
+      "fuentes": [
+        {"titulo": "Bloops Blocks (gaztelaniaz)", "url": "https://bloopsblocks.com/"},
+        {"titulo": "Bloops Blocks-en pribatutasun-politika (gaztelaniaz)", "url": "https://bloopsblocks.com/privacidad"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15685},
+      "comprobado": "Abierta la web (etapas, idiomas, taller, autoría Repta Webs; no dice niveles, edades ni precio) y su política de privacidad (responsable Tomás Brunstein, datos, Aulas con cuenta de Google solo para docentes, Google Analytics con consentimiento). La cifra de 168 niveles y las edades son de la presentación del autor (mensaje 15685); la respuesta sobre alojamiento y pruebas, del mensaje 15687.",
+      "ilustracion": null,
+      "ilustracion_alt": "Pilatutako hiru argibide-bloke, «Blokeak» etiketadunak, bideo-joko baten agintea duen gezi batekin; eskuinean, pertsona-talde bat, «Kodea» etiketadun koadro bat eta «Izena eman gabe» testua."
+    },
+    {
+      "id": "youtube-musica-ia-premium",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Musika eta AA",
+      "titular": "YouTube-k ez du ordainduko harpidetza-diru-sarrerekin guztiz AAz egindako musika",
+      "entradilla": "Abenduaren 4an iragarritako neurriak guztiz AAz egindako abestiei soilik eragiten die eta, prentsaren arabera, ez ditu kentzen; gainera, YouTube-k AAk rol garrantzitsua duen abestiak etiketatuko ditu.",
+      "cuerpo": [
+        "YouTube-k bere blogean iragarri du, 2026ko abenduaren 4an, aldaketak ari dela aplikatzen «guztiz AAz egindako» pistak harpidetza-diru-sarreren banaketatik kanpo uzteko, hau da, YouTube Premium edo YouTube Music-eko harpidedunek ordaintzen duten diruatik. Enpresak dio harpidetzetako diru gehiago giza artistengana iristea bilatzen duela. Ez da debekua: iragarpena jaso duen prentsaren arabera, abesti horiek plataforman jarraitzen dute eta egileek publizitatearekin diru-sarrerak izaten jarrai dezakete.",
+        "Neurriak guztiz AAz sortutako musikari soilik eragiten dio. YouTube-k ez du bere iragarpenean azaltzen AAren zer ehunekok egiten duen abesti bat «guztiz AAz egina» izatea, ezta noiz jartzen den indarrean ere. AAk zeregin esanguratsua duen abestiak YouTube-n eta YouTube Music-en etiketatuko dira; iragarpenak ez du esaten harpidetzagatik kobratzeari utziko dioten.",
+        "Iragarpenak artistentzako eta haien ordezkarientzako aukerazko tresna bat ere sartzen du: kantatutako ahots bat imitatzen duen AAz sortutako edukia detektatzen du, eta pertsonak erabakitzen du kentzea eskatu ala argitaratuta uztea. Gainera, enpresak dio bere gomendioek publikoa pertsonek egindako musikara hurbiltzen saiatuko direla eta kalitate txikiko AA pistak hedatzea murriztuko dutela.",
+        "EduMedia-IAG taldean, albistea partekatu zen tokian, esan zen erabaki hau beste AA edukietarako aurrekari bat izan daitekeela, eta masiboki ekoitzitako kalitate txikiko bideoek publikoaren konfiantza higatzen dutela eta AA sortzailea modu sortzaile eta arduratsuan erabiltzen dutenei kalte egiten dietela. Ikasgelarako, aldaketa gogorarazpen bat da: plataformak ari dira beren arauak jartzen AA edukiari buruz, baita hura etiketatzeari dagokionez ere."
+      ],
+      "fuentes": [
+        {"titulo": "YouTube: musika eta AAri buruzko iragarpena eta artisten babesa (YouTube-ren blogaren) (ingelesez)", "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"},
+        {"titulo": "Dexerto: YouTube-k AAz egindako abestiek harpidetza-diru-sarrerak jasotzea blokeatzen du (ingelesez)", "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12527},
+      "comprobado": "Abierto el blog oficial de YouTube (exclusión de pistas totalmente de IA de los pagos por suscripción, etiquetas para las de papel significativo, herramienta de detección de voz opt-in, recomendaciones; sin criterios de definición ni fecha). Que pueden cobrar publicidad, según Dexerto (abierto); que siguen en la plataforma es deducción de la prensa, no del blog. Lo del grupo, de los mensajes 12527-12531.",
+      "ilustracion": null,
+      "ilustracion_alt": "Goian, «Harpidetza» etiketadun txanpon bat, musika-nota baterako gezi batekin eta «Artistak» etiketadun pertsona baterako beste gezi batekin. Behean, «AA musika» etiketadun dirdira-ikono bat, «Banaketarik ez» etiketadun debeku-ikur batera doan marra bat eta «Etiketa» etiketadun etiketa bat."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Mercè Feuk eguneratu du bere [Rube Goldberg makinen simulagailua](pieza:2026-11-21/maquina-rube-goldberg-simple), jarduera gidatu gehiagorekin eta Bigarren Hezkuntzarako lan-dokumentuekin.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15679}
+    },
+    {
+      "texto": "Joaquín Mesak eXeLearning 4.06-rako eguneratu du, hezkuntza-baliabide interaktiboak sortzeko programa libre eta doako horretarako, EducaAnd Adultos estiloa, Andaluziako Helduen Hezkuntzako irakasleek erabiltzen dutena.",
+      "url": "https://educaptic.wordpress.com/2026/11/26/descarga-del-estilo-educaand-adultos-actualizado-para-exelearning-4-06/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54977}
+    }
+  ],
+  "descartado": [
+    "Gemini y desactivar el entrenamiento sin perder conversaciones: ya publicado el 20 y el 25 de noviembre (pieza gemini-historial-entrenamiento y breve); el mensaje solo enlaza a X y no se encontró la página oficial con los nuevos controles.",
+    "Dots de ChatGPT en Plus y en Europa: ya publicado el 3 de diciembre (dots-chatgpt-espana).",
+    "Galicia aprueba la ley de IA en las aulas: ya publicado el 18 de noviembre (galicia-ley-educacion-digital); el mensaje de hoy no aporta nada nuevo comprobado.",
+    "Demanda de familias contra Google, evaluación con IA y declarar el uso de IA: ya publicados el 5 de diciembre.",
+    "Anthropic y su curva de pérdida de preentrenamiento: asunto técnico sin relación clara con el aula; sin comentario en el grupo.",
+    "Amazon retira juguetes con IA, cuentas de Google bloqueadas por Antigravity y Gemini, noticia de novios con IA: solo enlaces con una línea del mensaje; no se buscó una fuente oficial que sostuviera los datos y no se debatió en el grupo.",
+    "Conversación sobre agentes, Cyberciudad de Agentes y Jefe Nas: experiencia personal de un autor del diario, difícil de comprobar en fuente; Vilamussol ya está publicado (vilamussol-pueblo-agentes).",
+    "Spam en los grupos y cartel de Vilamussol: administración interna de los grupos.",
+    "Gossip Goblin y «Gods Don't Give Gifts»: mensaje del 4 de diciembre, sin novedad ese día.",
+    "Fable 5.2 y el vídeo de la historia del universo: mensaje del 4 de diciembre, solo enlace a X sin fuente original."
+  ],
+  "repaso": [
+    "Bloops Blocks: titular acortado de 95 a 85 caracteres (antes pasaba de 90).",
+    "Moodle: «Muchos docentes… tienen que copiar» pasa a «Quien puntúa… puede tener que pasar»; la recomendación de la página se limita a lo que dice (datos ficticios o anonimizados para probar, compartir ejemplos o informar de errores) y se añade el aviso de estilos perdidos en .ods; quitado «ni se publican».",
+    "YouTube: quitado «solo que el cambio se está desplegando» y «si cumple las demás normas de monetización» (no constan); lo de que las canciones con IA significativa «seguirán cobrando» pasa a que el anuncio no dice que dejen de cobrar.",
+    "Resto sin cambios; descartes revisados."
+  ]
+}

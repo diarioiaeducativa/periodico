@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-05",
+  "piezas": [
+    {
+      "id": "mision-terra-viva-escape-room-digital",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "A digital escape room challenges secondary students to save the planet in 15 minutes",
+      "entradilla": "“Missió TERRA VIVA”, by Raül Torres, sets four sustainability puzzles inside a science-fiction story. It is played in the browser and is available in Catalan, Spanish and English.",
+      "cuerpo": [
+        "“Missió TERRA VIVA” is a digital escape room created by Raül Torres, with help from Gemini according to the repository entry, and shared in the Vibe Coding Educativo resource repository in July 2025. It is designed for secondary school and can be used in subjects such as science, social sciences or logical-mathematical thinking.",
+        "The opening screen sets out the story: students must break into GAIA's system and activate the “TERRA VIVA” emergency protocol. They have 15 minutes to solve four puzzles and obtain the final password “before the future is lost for ever”. A button, “Començar Missió” (start mission), begins the game.",
+        "According to the entry, each challenge is tied to an area of environmental sustainability: energy, water, recycling and biodiversity. According to the page, each puzzle has its own start button, and a final step activates the protocol once all of them have been solved.",
+        "For teachers, the most useful thing is that it opens in the browser and the page asks for no account or registration, so it can be projected on the board for the whole class to play together, or left for teams to solve on their own devices. With its escape-room format, a time limit and a narrative, it works as a closing activity for a unit on the environment or as a gamified proposal for a special session.",
+        "It has a language selector with three options, Catalan, Spanish and English, which match the languages in the entry. This means it can be used as it is in schools with different languages, or exploited in an English class. The page itself is signed by Raül Torres and, as it states there, Raquel Otal, and carries a Creative Commons BY-SA 4.0 licence, which allows it to be reused and adapted as long as the same licence is kept."
+      ],
+      "recursos": [
+        {
+          "id": "mision-terra-viva-escape-room-digital",
+          "titulo": "Misión Terra Viva -Escape Room Digital-",
+          "autoria": "Raül Torres",
+          "url": "https://raultorres-ia.github.io/apps/escape_room_abj/index.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://raultorres-ia.github.io/apps/escape_room_abj/index.html",
+          "licencia": "Creative Commons BY-SA (Attribution-ShareAlike)",
+          "captura": "2026-12-05-mision-terra-viva-escape-room-digital.jpg",
+          "captura_alt": "Opening screen on a dark blue background with the glowing title “Missió Terra Viva”, the mission text in Catalan and the “Començar Missió” button.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Misión Terra Viva -Escape Room Digital- (the resource's website) (in Spanish)", "url": "https://raultorres-ia.github.io/apps/escape_room_abj/index.html"},
+        {"titulo": "Presentation in Vibe Coding Educativo (in Spanish)", "url": "https://t.me/vceduca/2578"}
+      ],
+      "comprobado": "Se abrió la captura (pantalla inicial: título, texto de la misión en catalán y botón de inicio) y la web con WebFetch, que mostró el selector CAT/CAST/EN, cuatro enigmas con su botón, un contador de 15 minutos, la firma de Raül Torres y Raquel Otal, la licencia CC BY-SA 4.0 y ninguna petición de cuenta. No se jugó la partida: los temas de los enigmas (energía, agua, reciclaje, biodiversidad) son los de la ficha. Título, autoría, licencia, ficha y captura cuadran con la entrada; el mensaje del grupo es solo el enlace. Lo ya publicado más parecido no trata de este recurso: sin enlaces nuevos."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitada la frase final sobre el mensaje de origen (cómo trabaja el diario, no sirve al lector).",
+    "Tercer párrafo: lo que solo se veía en la web (botones por enigma, paso final) pasa a “según la página”; quitado “contador y lista de enigmas al abrir”, que la captura no muestra.",
+    "“Sin cuenta ni registro” se matiza: la página no pide cuenta."
+  ]
+}

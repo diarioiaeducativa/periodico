@@ -1,0 +1,108 @@
+{
+  "fecha": "2026-12-05",
+  "hay_edicion": true,
+  "motivo": "Día normal: os grupos retomaron temas xa publicados (avaliación, declarar a IA, Dots, Galicia) e deixaron tres asuntos novos, un por grupo: unha aplicación para pasar notas de Moodle, un videoxogo de programación por bloques e o cambio de YouTube coa música feita por IA.",
+  "piezas": [
+    {
+      "id": "moodle-libro-calificaciones",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Aplicación dun docente",
+      "titular": "Unha aplicación libre pasa as notas por criterios de Moodle a unha folla de cálculo propia",
+      "entradilla": "O profesor Joaquín Mesa creou, con axuda de IA, unha web que traslada as cualificacións exportadas de Moodle ao libro de cualificacións de cada docente sen que os datos saian do navegador.",
+      "cuerpo": [
+        "O profesorado que puntúa por criterios de avaliación en Moodle, a plataforma educativa en liña, pode ter que pasar esas notas á súa propia folla de cálculo. Joaquín Mesa, profesor de lingua e literatura que escribe o blog Educaptic, publicou o 5 de decembro de 2026 [De Moodle al libro de calificaciones](https://jmesa65.github.io/moodle-libro-calificaciones/), unha aplicación web que automatiza ese paso. Segundo a súa entrada, a aplicación e o propio texto fixéronse con axuda de IA.",
+        "O docente carga dous ficheiros: a folla de cualificacións exportada de Moodle e o seu libro de cualificacións, ambos en formato .xlsx ou .ods. A aplicación escribe cada nota na lapela do criterio correspondente e garda o resultado como un ficheiro novo, de modo que o orixinal non se modifica. Converte ademais en ceros os guións que Moodle pon onde non hai nota e avisa dos nomes do alumnado que non coinciden entre os dous ficheiros.",
+        "Para que funcione, a exportación de Moodle debe ter as columnas «Nombre» e «Apellido(s)» e unha columna por criterio cuxo cabeceiro comece polo seu número (por exemplo, 1.1 ou 9.3). O libro de cualificacións necesita lapelas cuxo nome comece por «CE», o alumnado na columna A cos nomes escritos igual ca en Moodle e, para cada criterio, un bloque de cinco columnas combinadas co seu número como cabeceiro. É unha estrutura concreta, así que o docente que teña outra terá que adaptala.",
+        "Segundo a web, os ficheiros procésanse só no navegador: nin os nomes nin as notas se envían a ningún servidor. É software libre con licenza GNU AGPL v3. A propia páxina recomenda usar só datos ficticios ou anonimizados para probala, compartir exemplos ou informar de erros. Como as notas son datos persoais do alumnado, convén revisar o resultado antes de substituír o libro orixinal; segundo o autor, poden perderse estilos, sobre todo en .ods."
+      ],
+      "fuentes": [
+        {"titulo": "De Moodle al libro de calificaciones (aplicación) (en castelán)", "url": "https://jmesa65.github.io/moodle-libro-calificaciones/"},
+        {"titulo": "Entrada de Educaptic sobre a aplicación (en castelán)", "url": "https://educaptic.wordpress.com/2026/12/05/de-moodle-al-libro-de-calificaciones-una-aplicacion-libre-para-volcar-notas-por-criterios/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54978},
+      "comprobado": "Abiertas la página de la aplicación (formatos, requisitos, privacidad, licencia) y la entrada del blog (autor, fecha 5-12-2026, hecha con IA, aviso de estilos en .ods) y el mensaje 54978. No se ha probado la aplicación.",
+      "ilustracion": "Esquema de dos hojas de cálculo unidas por una flecha: a la izquierda una exportación de Moodle con columnas de criterios (1.1, 1.2…), a la derecha un libro con bloques de cinco columnas por criterio, y en medio un navegador con un candado que indica que los datos no salen del equipo.",
+      "ilustracion_alt": "Unha folla de cálculo coa etiqueta «Notas de Moodle» á esquerda e outra coa etiqueta «O teu libro» á dereita, unidas por frechas a través dunha xanela de navegador cun cadeado azul, coa etiqueta «Só no teu navegador»."
+    },
+    {
+      "id": "bloops-blocks",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Xogo dun docente arxentino",
+      "titular": "Bloops Blocks, un videoxogo de programación por bloques, xógase sen rexistro",
+      "entradilla": "Tomás Brunstein, docente de Informática e Educación Tecnolóxica na Arxentina, compartiu un xogo en español e inglés cun modo para clases no que o alumnado entra cun código e un alcume.",
+      "cuerpo": [
+        "[Bloops Blocks](https://bloopsblocks.com/) é un videoxogo no que se resolven misións ordenando bloques de instrucións, e o personaxe, Bloop, séguinas exactamente. Faino Repta Webs, o nome baixo o que traballa Tomás Brunstein, docente de Informática e Educación Tecnolóxica na Arxentina, que o presentou en Vibe Coding Educativo. Está en español e en inglés.",
+        "O xogo avanza en tres etapas: movementos básicos, repeticións e condicións («se», «se non» e «mentres») e, por último, funcións. Inclúe un taller para que cada persoa cree os seus propios niveis. Segundo o seu autor, ten 168 niveis e está pensado para idades de 5 a 12 anos; a web non indica ningunha idade nin prezo.",
+        "Para xogar non fai falta conta nin dar datos persoais. Existe ademais Aulas, un panel para docentes que se abre cunha conta de Google: o alumnado entra cun código de clase e un alcume numerado, e o docente ve intentos, resultados e tempos. Segundo a política de privacidade, non se gardan nomes nin os programas que constrúe o alumnado, e non se menciona o uso de datos para adestrar modelos. Se se aceptan as estatísticas, úsase Google Analytics con cookies; nos menores, o aviso de cookies debe aceptalo unha persoa adulta. A política de Aulas enlázase desde a web, pero non se detalla alí.",
+        "No grupo, outro membro preguntou onde se alollan os datos e propuxo unha demostración de Aulas e a posibilidade de probar as actividades antes de asignalas. O autor respondeu que usa un servizo de aloxamento externo, que os niveis oficiais xa se poden probar sen rexistro e que valorará ambas as dúas ideas."
+      ],
+      "fuentes": [
+        {"titulo": "Bloops Blocks (en castelán)", "url": "https://bloopsblocks.com/"},
+        {"titulo": "Política de privacidade de Bloops Blocks (en castelán)", "url": "https://bloopsblocks.com/privacidad"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15685},
+      "comprobado": "Abierta la web (etapas, idiomas, taller, autoría Repta Webs; no dice niveles, edades ni precio) y su política de privacidad (responsable Tomás Brunstein, datos, Aulas con cuenta de Google solo para docentes, Google Analytics con consentimiento). La cifra de 168 niveles y las edades son de la presentación del autor (mensaje 15685); la respuesta sobre alojamiento y pruebas, del mensaje 15687.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres bloques de instrucións apilados, coa etiqueta «Bloques», cunha frecha cara a un mando de videoxogo; á dereita, un grupo de persoas, un cadro coa etiqueta «Código» e o texto «Sen rexistro»."
+    },
+    {
+      "id": "youtube-musica-ia-premium",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Música e IA",
+      "titular": "YouTube deixa de pagar cos ingresos de subscrición a música feita integramente con IA",
+      "entradilla": "A medida, anunciada o 4 de decembro, afecta só ás cancións que son totalmente de IA e, segundo a prensa, non as retira; ademais, YouTube etiquetará as cancións nas que a IA teña un papel importante.",
+      "cuerpo": [
+        "YouTube anunciou no seu blog, o 4 de decembro de 2026, que está aplicando cambios para excluír as pistas «totalmente de IA» do reparto dos ingresos por subscrición, é dicir, os cartos que pagan as persoas subscritas a YouTube Premium ou YouTube Music. A empresa di que busca que máis cartos das subscricións cheguen a artistas humanos. Non é unha prohibición: segundo a prensa que recolleu o anuncio, esas cancións seguen na plataforma e os seus autores poden seguir gañando cartos coa publicidade.",
+        "A medida só alcanza a música totalmente xerada con IA. YouTube non explica no seu anuncio que porcentaxe de IA fai que unha canción conte como «totalmente de IA» nin cando entra en vigor. As cancións nas que a IA ten un papel significativo etiquetaranse en YouTube e YouTube Music; o anuncio non di que deixen de cobrar por subscrición.",
+        "O anuncio inclúe tamén unha ferramenta opcional para artistas e os seus representantes: detecta contido xerado con IA que imita unha voz cantada, e a persoa decide se pide a súa retirada ou o deixa publicado. Ademais, a empresa di que as súas recomendacións buscarán achegar o público á música feita por persoas e reducir a difusión de pistas de IA de baixa calidade.",
+        "En EduMedia-IAG, onde se compartiu a noticia, comentouse que esta decisión pode ser un precedente para outro contido feito con IA e que os vídeos de baixa calidade producidos en masa desgastan a confianza do público e prexudican as persoas que usan a IA xerativa de forma creativa e responsable. Para a aula, o cambio é un recordatorio de que as plataformas están fixando as súas propias regras sobre contido de IA, tamén no que se refire a etiquetalo."
+      ],
+      "fuentes": [
+        {"titulo": "YouTube: anuncio sobre música con IA e protección de artistas (blog de YouTube) (en inglés)", "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"},
+        {"titulo": "Dexerto: YouTube bloquea que as cancións de IA cobren ingresos de subscrición (en inglés)", "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12527},
+      "comprobado": "Abierto el blog oficial de YouTube (exclusión de pistas totalmente de IA de los pagos por suscripción, etiquetas para las de papel significativo, herramienta de detección de voz opt-in, recomendaciones; sin criterios de definición ni fecha). Que pueden cobrar publicidad, según Dexerto (abierto); que siguen en la plataforma es deducción de la prensa, no del blog. Lo del grupo, de los mensajes 12527-12531.",
+      "ilustracion": null,
+      "ilustracion_alt": "Arriba, unha moeda coa etiqueta «Subscrición» cunha frecha cara a unha nota musical e outra frecha cara a unha persoa coa etiqueta «Artistas». Abaixo, unha icona de chispas coa etiqueta «Música de IA», unha liña ata un símbolo de prohibido coa etiqueta «Sen reparto» e unha etiqueta rotulada «Etiqueta»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Mercè Feu actualizou o seu [simulador de máquinas de Rube Goldberg](pieza:2026-11-21/maquina-rube-goldberg-simple) con máis pantallas de actividades guiadas e documentos de traballo para secundaria.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15679}
+    },
+    {
+      "texto": "Joaquín Mesa actualizou para eXeLearning 4.06, un programa libre e gratuíto para crear recursos educativos interactivos, o estilo EducaAnd Adultos, que usa o profesorado de Educación Permanente de Andalucía.",
+      "url": "https://educaptic.wordpress.com/2026/11/26/descarga-del-estilo-educaand-adultos-actualizado-para-exelearning-4-06/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54977}
+    }
+  ],
+  "descartado": [
+    "Gemini y desactivar el entrenamiento sin perder conversaciones: ya publicado el 20 y el 25 de noviembre (pieza gemini-historial-entrenamiento y breve); el mensaje solo enlaza a X y no se encontró la página oficial con los nuevos controles.",
+    "Dots de ChatGPT en Plus y en Europa: ya publicado el 3 de diciembre (dots-chatgpt-espana).",
+    "Galicia aprueba la ley de IA en las aulas: ya publicado el 18 de noviembre (galicia-ley-educacion-digital); el mensaje de hoy no aporta nada nuevo comprobado.",
+    "Demanda de familias contra Google, evaluación con IA y declarar el uso de IA: ya publicados el 5 de diciembre.",
+    "Anthropic y su curva de pérdida de preentrenamiento: asunto técnico sin relación clara con el aula; sin comentario en el grupo.",
+    "Amazon retira juguetes con IA, cuentas de Google bloqueadas por Antigravity y Gemini, noticia de novios con IA: solo enlaces con una línea del mensaje; no se buscó una fuente oficial que sostuviera los datos y no se debatió en el grupo.",
+    "Conversación sobre agentes, Cyberciudad de Agentes y Jefe Nas: experiencia personal de un autor del diario, difícil de comprobar en fuente; Vilamussol ya está publicado (vilamussol-pueblo-agentes).",
+    "Spam en los grupos y cartel de Vilamussol: administración interna de los grupos.",
+    "Gossip Goblin y «Gods Don't Give Gifts»: mensaje del 4 de diciembre, sin novedad ese día.",
+    "Fable 5.2 y el vídeo de la historia del universo: mensaje del 4 de diciembre, solo enlace a X sin fuente original."
+  ],
+  "repaso": [
+    "Bloops Blocks: titular acortado de 95 a 85 caracteres (antes pasaba de 90).",
+    "Moodle: «Muchos docentes… tienen que copiar» pasa a «Quien puntúa… puede tener que pasar»; la recomendación de la página se limita a lo que dice (datos ficticios o anonimizados para probar, compartir ejemplos o informar de errores) y se añade el aviso de estilos perdidos en .ods; quitado «ni se publican».",
+    "YouTube: quitado «solo que el cambio se está desplegando» y «si cumple las demás normas de monetización» (no constan); lo de que las canciones con IA significativa «seguirán cobrando» pasa a que el anuncio no dice que dejen de cobrar.",
+    "Resto sin cambios; descartes revisados."
+  ]
+}

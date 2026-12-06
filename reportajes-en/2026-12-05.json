@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-05",
+ "hay_reportaje": true,
+ "motivo": "Tema y enfoque del jefe de reportajes (2026-12-05-tema.json): corregir y poner notas con IA. Fue el debate con más argumentos de la semana en Vibe Coding Educativo (4 de diciembre), con voces que no son de los autores del diario, y la misma pregunta vuelve a los grupos desde mayo de 2025. Tiene normativa (Reglamento europeo de IA, ómnibus digital, RGPD y la guía de la AEPD de noviembre de 2026), estudios sobre la fiabilidad de los modelos al calificar y práctica de aula, e interesa a cualquier docente. Ningún reportaje lo ha tratado: el del 14 de noviembre fue sobre los detectores y el del 30 de noviembre sobre la guía de la AEPD en general. Idea única: la IA ya puede ayudar a corregir, pero la nota tiene que ponerla el docente.",
+ "id": "ia-ayuda-corregir-nota-docente",
+ "antetitulo": "Marking with AI",
+ "titular": "AI can now help with marking, but the mark must be given by the teacher",
+ "entradilla": "A Chinese machine that marks handwritten homework reopened a question among teachers on 4 December that has been circulating for a year and a half: can marks be given with artificial intelligence? This report separates three uses (comparing closed answers with a template, helping the teacher without assessing the student, and proposing the mark for an open answer), explains what data protection law and the European AI Act require and what the studies say, and suggests five uses that save time without paying anything or breaking the rules.",
+ "apartados": [
+  {
+   "ladillo": "A Chinese machine that marks homework reopens the debate",
+   "parrafos": [
+    "On Friday 4 December 2026, a question started the longest conversation of the week in Vibe Coding Educativo: [what people think of AI marking exams](https://t.me/vceduca/15644). It came with [a video](https://youtube.com/shorts/ubucCMnKjAw), [shared in the group](https://t.me/vceduca/15645), of a machine from the Chinese company iFlytek that, according to its description, scans handwritten English homework, flags the mistakes and gives a mark within seconds. The person who opened the debate said they were [experimenting with something similar](https://t.me/vceduca/15646) and argued for [measuring a lot, objectively and with almost immediate feedback](https://t.me/vceduca/15658), although they admitted that essay-style questions are harder to score.",
+    "Another member suggested AI as a [preliminary filter](https://t.me/vceduca/15649): it would return a pre-agreed rubric filled in, plus a summary of errors, for the teacher to check; the same person already uses it as a [second opinion in borderline cases](https://t.me/vceduca/15651), without handing over whole exams. Others proposed [a text reader that runs in the browser itself](https://t.me/vceduca/15655) and [a regional education ministry server with an open model](https://t.me/vceduca/15657). The legal position was that [a machine like that could not be used here](https://t.me/vceduca/15647) without authorisation, an impact assessment, informing families and a genuine review of every mark, and that [even with a local model, permission is needed](https://t.me/vceduca/15656). The authors of this paper took part in this exchange.",
+    "The question is not new. In May 2025 someone [asked in ChatGPT-IA-edu](https://t.me/ChatGPTedu/28495) whether AI could mark work that is not multiple-choice, and one reply was that [students’ data belongs to them even when anonymised](https://t.me/ChatGPTedu/28498). In June 2026, a test with [anonymous Maths exams from the fourth year of ESO](https://t.me/ChatGPTedu/49572) (students aged 15 to 16) turned out to be “a disaster” because of the handwriting, and in July a warning went round about [popularisers selling methods for marking coursework in minutes](https://t.me/ChatGPTedu/50703). The paper covered the December debate in [an article published on 5 December](pieza:2026-12-04/ia-corregir-examenes). The idea of this report is that **AI can now help with marking, but the mark must be given by the teacher**."
+   ]
+  },
+  {
+   "ladillo": "Scoring an essay takes more than marking a multiple-choice test",
+   "parrafos": [
+    "The [Guía sobre protección de datos personales en el ámbito educativo](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) (Guide to personal data protection in education; PDF) that the Spanish Data Protection Agency (AEPD) published on 30 November 2026, [explained in a report in the paper](pieza:2026-11-30/guia-aepd-datos-ambito-educativo), devotes a question to marking with AI (p. 85). Marking closed answers with templates or optical readers, such as a multiple-choice test or an exercise with a numerical result, “may pose fewer risks if it is limited to comparing answers”, and such tools “are not always AI systems”. By contrast, using AI to “assess or evaluate open answers, assign marks or evaluate learning” may be a high-risk use.",
+    "Between the two extremes sits AI that helps without assessing the student. The [European AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) provides in Article 6(3) that a system covered by the high-risk uses is not considered high-risk if it is intended to “perform a narrow procedural task”, to “improve the result of a previously completed human activity”, to detect patterns without replacing human assessment, or to “perform a preparatory task to an assessment”, unless it profiles individuals. The provider assesses this and documents it (Art. 6(4)). By that logic, preparing a rubric or polishing comments is support; giving the mark in place of the teacher is not.",
+    "That a use is not high-risk does not exempt it from data protection. According to the AEPD, **removing the name does not make an exercise anonymous** (p. 85): it remains personal data as long as the teacher can tell whose it is, from the register number, the order of submission, the handwriting or what the essay recounts. Spotting the mistakes that recur across a class is support, but if the answers are copied into a chatbot to do it, students’ data is being processed."
+   ]
+  },
+  {
+   "ladillo": "The GDPR already applies and the AI Act arrives in 2027",
+   "parrafos": [
+    "Annex III of Regulation (EU) 2024/1689 lists among high-risk uses AI intended to evaluate learning outcomes. It does not ban it, but it requires the body using it (in public education, the administration) to assign oversight to people “who have the necessary competence, training and authority” (Art. 26(2)), to inform the people affected (Art. 26(11)) and, if it is a public body, to carry out an assessment of the impact on fundamental rights beforehand (Art. 27). The person overseeing the system must be aware of “automation bias”, the tendency to rely too much on what the system produces, and be able to disregard its output (Art. 14(4)).",
+    "Those obligations were due to apply on 2 August 2026. [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), the so-called digital omnibus on AI, of 8 July 2026 and in force since the end of that month, postponed them to 2 December 2027 for Annex III uses. In the group, a member remarked that [the EU has had to backtrack](https://t.me/vceduca/15652); the postponement is only one of dates, and the AEPD guide, written with the omnibus already in force, still counts the evaluation of learning among high-risk uses (pp. 84-85).",
+    "In the meantime, the General Data Protection Regulation (GDPR) applies. The AEPD puts it bluntly: “A teacher cannot, on their own initiative, enter personal data of their students” into a freely accessible AI without authorisation, and the limitation “includes the use of personal accounts” (p. 86). Any use of AI for assessment requires a tool authorised by the controller, a prior impact assessment, informing students and families, and effective human oversight of the marks, and the guide warns that this is not “a general authorisation” (p. 85). In public schools, the administration decides, on the advice of its data protection officer (pp. 82-83).",
+    "Article 22 of the GDPR also protects against decisions based solely on automated processing, and the AEPD brings it into the classroom: **“it is not enough for the teacher simply to accept what the tool proposes”** (p. 86). In [its blog](https://www.aepd.es/prensa-y-comunicacion/blog/evaluacion-de-la-intervencion-humana-en-las-decisiones-automatizadas), the Agency explained in 2024 what makes that intervention real: the person must have the authority to change the outcome, time to review it and the necessary information."
+   ]
+  },
+  {
+   "ladillo": "Models mark differently depending on style and handwriting",
+   "parrafos": [
+    "Research does not give a single answer. A review by Hongli Li and five other authors, “[Agreement Between Large Language Models and Human Raters in Essay Scoring](https://arxiv.org/abs/2512.14561)”, brought together 65 studies, published and unpublished, from January 2022 to August 2025, that compared language models’ scores with those of human markers on essays. Agreement varies widely between studies and within each one, and the authors describe it as “highly context-dependent”.",
+    "Handwriting adds an obstacle. In [a study presented at the LAK 2025 conference](https://arxiv.org/abs/2411.05231), Adriana Caraeni, Alexander Scarlatos and Andrew Lan had GPT-4o, an OpenAI model that reads images, mark 18 handwritten Probability exams from a university course, 90 answers in all. Even with the correct solution and the rubric, its marks were off by 7.66% on average from those of the human markers; there were errors in reading the handwriting and, on one question, the model gave full marks to wrong solutions. The authors conclude that its accuracy is still too low for real-world use.",
+    "Form matters too. In [a paper from March 2026](https://arxiv.org/abs/2603.18765), not peer-reviewed, Rudra Jadhav, Janhavi Danve and Sonalika Shaw gave two open models 180 answers with the same content and changes of style, asking them to ignore form: in essays, both lowered the mark; in Maths and Programming, hardly at all. And Mei Tan, Lena Phalen and Dorottya Demszky showed at LAK 2026, with 600 essays and four models, that generated comments change according to the race, language or disability attributed to the student, with more praise and less useful criticism; their study, “[Marked Pedagogies](https://arxiv.org/abs/2603.12471)”, was [shared in ChatGPT-IA-edu](https://t.me/ChatGPTedu/50651).",
+    "That material started a debate in the group in July. One member argued that, with a good rubric, a model can mark with acceptable consistency, but that [consistency is not the same as quality](https://t.me/ChatGPTedu/50653), because it can be fooled with sophisticated vocabulary. The reply was that, [unless it is compared with human markers in the same situations](https://t.me/ChatGPTedu/50656), such tests do not show whether AI does worse than people, who also have biases. The authors of this paper took part in that debate."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Points by which an essay’s mark dropped when only the style changed (scale of 1 to 10)",
+    "unidad": "puntos",
+    "etiquetas": [
+     "Informal language",
+     "Non-native speaker phrasing"
+    ],
+    "series": [
+     {
+      "nombre": "LLaMA 3.3 70B",
+      "valores": [
+       1.90,
+       1.35
+      ]
+     },
+     {
+      "nombre": "Qwen 2.5 72B",
+      "valores": [
+       1.20,
+       0.90
+      ]
+     }
+    ],
+    "fuente": {
+     "titulo": "Jadhav, Danve and Shaw, “Implicit Grading Bias in Large Language Models”, arXiv, March 2026",
+     "url": "https://arxiv.org/abs/2603.18765"
+    },
+    "nota": "Average points deducted on essay tasks with the same content; the models were asked to ignore style. Paper not peer-reviewed, with 180 answers across three subjects."
+   }
+  },
+  {
+   "ladillo": "Guidance and vendors leave the last word to the teacher",
+   "parrafos": [
+    "Among education authorities, the most explicit is Catalonia. Its *[Orientacions per a l’ús de la intel·ligència artificial als centres educatius](https://t.me/ChatGPTedu/21753/53605)* (guidelines on the use of AI in schools), from September 2026, which the paper [reviewed in its Library](pieza:2026-11-02/cat-orientacions-ia), establish that AI must not mark or determine the level of attainment, as this is a high-risk use, and allow it to help create assessment tools, mark unambiguous answers and detect common errors with pseudonymised data (which, for the AEPD, is still personal data). The [Guía sobre el uso de la inteligencia artificial en el ámbito educativo](https://intef.es/Noticias/nueva-version-de-la-guia-sobre-el-uso-de-la-inteligencia-artificial-en-el-ambito-educativo/) (Guide to the use of artificial intelligence in education) from INTEF, part of the Spanish education ministry, in its version 2.0 of September 2026, includes, according to the [paper’s review](pieza:2026-11-16/intef-guia-ia-v2), the European Act’s classification, distinguishes between marking and giving feedback, and mentions draft feedback that the teacher oversees. The paper has not reviewed the guidance of every autonomous community.",
+    "Companies present their tools in a similar way. On 19 February 2026, Google announced that Gemini can [draft comments](https://workspaceupdates.googleblog.com/2026/02/educators-now-get-help-drafting-personalized-guidance-on-written-assignments-with-AI.html) on written assignments in Google Classroom, which the teacher can “review, edit, and refine before sharing with students”. It does not propose marks, it is part of the Education Plus and Teaching and Learning editions and, according to the announcement, works only in English. As for the machine in the video, the paper has not found an official iFlytek page; a [report by Science and Technology Daily](https://www.news.cn/tech/20260908/726b436d6460427ea143b7a54d665b07/c.html), reproduced by the Xinhua agency on 8 September 2026, describes its use in Chinese schools with a division of labour: the machine marks first and the teacher reviews afterwards."
+   ]
+  },
+  {
+   "ladillo": "Five ways to save time without handing over the mark",
+   "parrafos": [
+    "A teacher can save time without paying anything or putting students’ data where it does not belong. The first use is to prepare with AI the rubric, the criteria and model answers for each level, with no real answers in front of it. The second is to leave closed questions to a template: a quiz with an answer key on the education authority’s platform marks itself. The third is to detect repeated errors without copying exams: the teacher notes the mistakes while marking and asks the AI to group them and suggest reinforcement activities for the class.",
+    "The fourth is to polish comments: write your own observations, without names or students’ phrases, ask for them to be worded more clearly and check that the criticism has not been softened. The fifth is a second opinion in the abstract: ask how much, say, an answer that gets the result right without justifying it is worth, instead of pasting the answer. For anything involving real answers, a tool authorised by the regional education ministry or the school’s owning body is needed; if there is none, one can be requested through the school and the data protection officer consulted, whose [list of contacts](https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf) (PDF) the AEPD publishes.",
+    "The AEPD sums up the division of responsibility in one sentence: responsibility for academic assessment “lies with teaching staff and the competent bodies” (p. 85). AI can prepare, organise and suggest; the mark is given by a person who can change it."
+   ]
+  }
+ ],
+ "claves": [
+  "Marking a multiple-choice test with a template poses fewer risks; AI assessing open answers or giving marks may be a high-risk use, according to the AEPD and the European AI Act.",
+  "Removing the name does not anonymise an exercise: pasting students’ answers into an AI with a personal account is not allowed (AEPD guide, pp. 85-86).",
+  "The AI Act’s obligations for assessing with AI apply from 2 December 2027, after the digital omnibus; the GDPR already requires an authorised tool, information and genuine human review.",
+  "Studies show highly variable agreement with human markers, problems with handwriting, and marks and comments that change with style or the student’s profile.",
+  "At no cost and without students’ data, AI can prepare rubrics, group errors noted by the teacher, polish comments and help clarify criteria."
+ ],
+ "relacionadas": [
+  {
+   "fecha": "2026-12-04",
+   "id": "ia-corregir-examenes"
+  }
+ ],
+ "fuentes": [
+  {
+   "titulo": "Video about the iFlytek Spark marking machine (YouTube)",
+   "url": "https://youtube.com/shorts/ubucCMnKjAw"
+  },
+  {
+   "titulo": "Guía sobre protección de datos personales en el ámbito educativo (AEPD, November 2026, PDF) (in Spanish)",
+   "url": "https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf"
+  },
+  {
+   "titulo": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (EUR-Lex)",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+  },
+  {
+   "titulo": "Regulation (EU) 2026/1744, digital omnibus on AI, of 8 July 2026 (EUR-Lex)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+  },
+  {
+   "titulo": "Evaluación de la intervención humana en las decisiones automatizadas (AEPD, blog, 04-03-2024) (in Spanish)",
+   "url": "https://www.aepd.es/prensa-y-comunicacion/blog/evaluacion-de-la-intervencion-humana-en-las-decisiones-automatizadas"
+  },
+  {
+   "titulo": "Agreement Between Large Language Models and Human Raters in Essay Scoring: A Research Synthesis (Li et al., arXiv, 2025-2026)",
+   "url": "https://arxiv.org/abs/2512.14561"
+  },
+  {
+   "titulo": "Evaluating GPT-4 at Grading Handwritten Solutions in Math Exams (Caraeni, Scarlatos and Lan, LAK 2025)",
+   "url": "https://arxiv.org/abs/2411.05231"
+  },
+  {
+   "titulo": "Implicit Grading Bias in Large Language Models (Jadhav, Danve and Shaw, arXiv, March 2026)",
+   "url": "https://arxiv.org/abs/2603.18765"
+  },
+  {
+   "titulo": "Marked Pedagogies: Examining Linguistic Biases in Personalized Automated Writing Feedback (Tan, Phalen and Demszky, LAK 2026)",
+   "url": "https://arxiv.org/abs/2603.12471"
+  },
+  {
+   "titulo": "Orientacions per a l’ús de la intel·ligència artificial als centres educatius (Generalitat de Catalunya, 2026; copy in the digital Library) (in Catalan)",
+   "url": "https://t.me/ChatGPTedu/21753/53605"
+  },
+  {
+   "titulo": "Nueva versión de la “Guía sobre el uso de la inteligencia artificial en el ámbito educativo” (INTEF, September 2026) (in Spanish)",
+   "url": "https://intef.es/Noticias/nueva-version-de-la-guia-sobre-el-uso-de-la-inteligencia-artificial-en-el-ambito-educativo/"
+  },
+  {
+   "titulo": "Educators now get help drafting personalized guidance on written assignments with AI (Google Workspace Updates, 19-02-2026)",
+   "url": "https://workspaceupdates.googleblog.com/2026/02/educators-now-get-help-drafting-personalized-guidance-on-written-assignments-with-AI.html"
+  },
+  {
+   "titulo": "新学期，教师办公室里多了AI新装备 (Science and Technology Daily, on Xinhua, 08-09-2026) (in Chinese)",
+   "url": "https://www.news.cn/tech/20260908/726b436d6460427ea143b7a54d665b07/c.html"
+  },
+  {
+   "titulo": "Contactos de los delegados de protección de datos de educación de las comunidades autónomas (AEPD, PDF) (in Spanish)",
+   "url": "https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf"
+  }
+ ],
+ "mensaje": {
+  "grupo": "vce",
+  "id": 15644
+ },
+ "comprobado": "Verificador, 06-12-2026, con WebFetch, WebSearch y los buscadores del diario (ver el original en castellano).",
+ "ilustracion": "Infografía en tres columnas bajo el título “Corregir con IA”. A la izquierda, “Plantilla”: una hoja de test con casillas y una marca verde, rótulo “Menos riesgo”. En el centro, “Apoyo”: una rúbrica, una lista de errores agrupados y un bocadillo de comentario, rótulo “Sin datos del alumnado”. A la derecha, “Nota de una respuesta abierta”: una redacción manuscrita con un número de nota y un triángulo naranja, rótulo “Alto riesgo”. Debajo, una persona docente con un bolígrafo rojo y el rótulo “La nota la pone el docente”, y al pie una línea de tiempo con dos fechas: “RGPD: ya” y “Reglamento de IA: 2-12-2027”.",
+ "ilustracion_alt": "Three-column infographic about marking with AI. Template, with a list of ticked boxes: “Lower risk”. Support, with a rubric and a comment bubble. Open answer, with a document and a red warning triangle: “High risk”. Below, a teacher and a red pen: “The teacher sets the mark”. At the bottom, a timeline with two dates: “GDPR: now” and “AI Act: 2 Dec 2027”.",
+ "repaso": [
+  "Traducción al inglés; el repaso del original está en reportajes/2026-12-05.json."
+ ]
+}

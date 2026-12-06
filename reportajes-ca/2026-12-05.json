@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-05",
+ "hay_reportaje": true,
+ "motivo": "Tema y enfoque del jefe de reportajes (2026-12-05-tema.json): corregir y poner notas con IA. Fue el debate con más argumentos de la semana en Vibe Coding Educativo (4 de diciembre), con voces que no son de los autores del diario, y la misma pregunta vuelve a los grupos desde mayo de 2025. Tiene normativa (Reglamento europeo de IA, ómnibus digital, RGPD y la guía de la AEPD de noviembre de 2026), estudios sobre la fiabilidad de los modelos al calificar y práctica de aula, e interesa a cualquier docente. Ningún reportaje lo ha tratado: el del 14 de noviembre fue sobre los detectores y el del 30 de noviembre sobre la guía de la AEPD en general. Idea única: la IA ya puede ayudar a corregir, pero la nota tiene que ponerla el docente.",
+ "id": "ia-ayuda-corregir-nota-docente",
+ "antetitulo": "Correcció amb IA",
+ "titular": "La IA ja pot ajudar a corregir, però la nota l'ha de posar el docent",
+ "entradilla": "Una màquina xinesa que corregeix deures escrits a mà va reobrir el 4 de desembre, entre docents, un dubte que circula des de fa any i mig: si es poden posar notes amb intel·ligència artificial. Aquest reportatge separa tres usos (comparar respostes tancades amb una plantilla, ajudar el docent sense valorar l'alumne i proposar la nota d'una resposta oberta), explica què exigeixen la protecció de dades i el Reglament europeu d'IA i què diuen els estudis, i proposa cinc usos que estalvien temps sense pagar res ni saltar-se la norma.",
+ "apartados": [
+  {
+   "ladillo": "Una màquina xinesa que corregeix deures reobre el debat",
+   "parrafos": [
+    "El divendres 4 de desembre de 2026, una pregunta va obrir a Vibe Coding Educativo la conversa més llarga de la setmana: [què es pensa que la IA corregeixi exàmens](https://t.me/vceduca/15644). L'acompanyava [un vídeo](https://youtube.com/shorts/ubucCMnKjAw), [compartit al grup](https://t.me/vceduca/15645), sobre una màquina de l'empresa xinesa iFlytek que, segons la descripció, escaneja deures d'anglès escrits a mà, marca els errors i posa nota en segons. La persona que va obrir el debat va dir que [experimenta amb alguna cosa semblant](https://t.me/vceduca/15646) i va defensar [mesurar molt, de manera objectiva i amb retroacció gairebé immediata](https://t.me/vceduca/15658), tot i que va admetre que les preguntes de desenvolupament són més difícils de puntuar.",
+    "Una altra veu va proposar la IA com a [filtre previ](https://t.me/vceduca/15649): que torni emplenada una rúbrica pactada i un resum d'errors perquè el docent ho revisi; la mateixa persona ja la fa servir com a [segona opinió en els casos dubtosos](https://t.me/vceduca/15651), sense passar-li exàmens. Es van proposar també [un lector de text que funciona al mateix navegador](https://t.me/vceduca/15655) i [un servidor de la conselleria amb un model obert](https://t.me/vceduca/15657). La postura legal va ser que [una màquina així no es podria usar aquí](https://t.me/vceduca/15647) sense autorització, avaluació d'impacte, informació a les famílies i revisió real de cada nota, i que [fins i tot amb un model local cal permís](https://t.me/vceduca/15656). En aquest intercanvi hi van participar els autors d'aquest diari.",
+    "El dubte ve de lluny. Al maig de 2025 es va [preguntar a ChatGPT-IA-edu](https://t.me/ChatGPTedu/28495) si la IA podia posar nota a treballs que no són de tipus test, i una resposta va ser que [les dades de l'alumnat li pertanyen encara que estiguin anonimitzades](https://t.me/ChatGPTedu/28498). Al juny de 2026, una prova amb [exàmens anònims de Matemàtiques de 4t d'ESO](https://t.me/ChatGPTedu/49572) va resultar «un desastre» per la lletra, i al juliol es va avisar de [divulgadors que venen mètodes per corregir treballs en minuts](https://t.me/ChatGPTedu/50703). El diari va recollir el debat de desembre en [un article publicat el 5 de desembre](pieza:2026-12-04/ia-corregir-examenes). La idea d'aquest reportatge és que **la IA ja pot ajudar a corregir, però la nota l'ha de posar el docent**."
+   ]
+  },
+  {
+   "ladillo": "Puntuar una redacció exigeix més que corregir un test",
+   "parrafos": [
+    "La [Guía sobre protección de datos personales en el ámbito educativo](https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf) (PDF) que l'Agencia Española de Protección de Datos (AEPD) va publicar el 30 de novembre de 2026, [explicada en un reportatge del diari](pieza:2026-11-30/guia-aepd-datos-ambito-educativo), dedica una pregunta a la correcció amb IA (p. 85). Corregir respostes tancades amb plantilles o lectors òptics, com un test o un exercici amb resultat numèric, «puede plantear menos riesgos si se limita a comparar respuestas», i aquestes eines «no siempre constituyen sistemas de IA». En canvi, usar IA per «valorar o evaluar respuestas abiertas, asignar calificaciones o evaluar el aprendizaje» pot ser un ús d'alt risc.",
+    "Entre els dos extrems queda la IA que ajuda sense valorar l'alumne. El [Reglament europeu d'IA](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1689) preveu a l'article 6.3 que un sistema dels usos d'alt risc no es consideri tal si està destinat a «realizar una tarea de procedimiento limitada», a «mejorar el resultado de una actividad humana previamente realizada», a detectar patrons sense substituir la valoració humana o a «realizar una tarea preparatoria para una evaluación», tret que elabori perfils de persones. Ho valora i ho documenta el proveïdor (art. 6.4). Amb aquesta lògica, preparar una rúbrica o polir uns comentaris és suport; posar la nota en lloc del docent, no.",
+    "Que un ús no sigui d'alt risc no l'allibera de la protecció de dades. Segons l'AEPD, **treure el nom no converteix un exercici en anònim** (p. 85): continua sent una dada personal mentre el docent pugui saber de qui és, pel número de llista, l'ordre de lliurament, la lletra o el que explica la redacció. Detectar els errors que es repeteixen en una classe és suport, però si per fer-ho es copien les respostes en un bot de conversa, es tracten dades de l'alumnat."
+   ]
+  },
+  {
+   "ladillo": "El RGPD ja obliga i el Reglament d'IA arriba el 2027",
+   "parrafos": [
+    "L'annex III del Reglament (UE) 2024/1689 inclou entre els usos d'alt risc la IA destinada a avaluar els resultats de l'aprenentatge. No la prohibeix, però obliga l'entitat que l'usa, a l'ensenyament públic l'administració, a encomanar la supervisió a persones «que tengan la competencia, la formación y la autoridad necesarias» (art. 26.2), a informar les persones afectades (art. 26.11) i, si és un organisme públic, a avaluar abans l'impacte sobre els drets fonamentals (art. 27). La persona que supervisa ha de conèixer el «biaix d'automatització», la tendència a refiar-se massa del que genera el sistema, i poder descartar-ne el resultat (art. 14.4).",
+    "Aquestes obligacions s'havien d'aplicar el 2 d'agost de 2026. El [Reglament (UE) 2026/1744](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601744), l'anomenat òmnibus digital sobre IA, de 8 de juliol de 2026 i en vigor des de finals d'aquell mes, les va ajornar al 2 de desembre de 2027 per als usos de l'annex III. Al grup es va recordar que [la UE ha hagut de recular](https://t.me/vceduca/15652); l'ajornament és de dates, i la guia de l'AEPD, escrita amb l'òmnibus ja en vigor, continua comptant l'avaluació de l'aprenentatge entre els usos d'alt risc (pp. 84-85).",
+    "Mentrestant, regeix el Reglament general de protecció de dades (RGPD). L'AEPD l'aplica sense embuts: «Un docente no puede, por iniciativa propia, introducir datos personales de su alumnado» en una IA d'accés lliure sense autorització, i la limitació «incluye el uso de cuentas personales» (p. 86). Qualsevol ús de la IA per avaluar exigeix una eina autoritzada pel responsable, una avaluació d'impacte prèvia, informar l'alumnat i les famílies i una supervisió humana efectiva de les qualificacions, i la guia adverteix que no és «una autorización general» (p. 85). En els centres públics decideix l'administració, amb el consell del seu delegat de protecció de dades (pp. 82-83).",
+    "L'article 22 del RGPD protegeix a més davant de les decisions basades únicament en un tractament automatitzat, i l'AEPD el porta a l'aula: **«no basta con que el docente acepte sin más lo que propone la herramienta»** (p. 86). Al [seu blog](https://www.aepd.es/prensa-y-comunicacion/blog/evaluacion-de-la-intervencion-humana-en-las-decisiones-automatizadas), l'Agència va explicar el 2024 què fa real aquesta intervenció: que la persona tingui autoritat per canviar el resultat, temps per revisar-lo i la informació necessària."
+   ]
+  },
+  {
+   "ladillo": "Els models qualifiquen diferent segons l'estil i la lletra",
+   "parrafos": [
+    "La recerca no dona una resposta única. Una revisió de Hongli Li i altres cinc persones, «[Agreement Between Large Language Models and Human Raters in Essay Scoring](https://arxiv.org/abs/2512.14561)», va reunir 65 estudis, publicats o no, de gener de 2022 a agost de 2025, que comparaven les notes de models de llenguatge amb les de correctors humans en redaccions. L'acord varia molt entre estudis i dins de cada un, i els autors el consideren «highly context-dependent» («molt dependent del context»).",
+    "La lletra afegeix un obstacle. En [un estudi presentat a la conferència LAK 2025](https://arxiv.org/abs/2411.05231), Adriana Caraeni, Alexander Scarlatos i Andrew Lan van posar GPT-4o, un model d'OpenAI que llegeix imatges, a corregir 18 exàmens manuscrits de Probabilitat d'un curs universitari, 90 respostes. Fins i tot amb la solució correcta i la rúbrica, les seves notes es desviaven de mitjana un 7,66 % de les dels correctors; hi va haver errors en llegir la lletra i, en una pregunta, el model va donar la nota màxima a solucions errònies. Els autors conclouen que la seva precisió és encara massa baixa per usar-lo en situacions reals.",
+    "També pesa la forma. En [un treball de març de 2026](https://arxiv.org/abs/2603.18765), sense revisió per parells, Rudra Jadhav, Janhavi Danve i Sonalika Shaw van donar a dos models oberts 180 respostes amb el mateix contingut i canvis d'estil, demanant-los que no tinguessin en compte la forma: en les redaccions, tots dos van abaixar la nota; en Matemàtiques i Programació, amb prou feines. I Mei Tan, Lena Phalen i Dorottya Demszky van mostrar a LAK 2026, amb 600 redaccions i quatre models, que els comentaris generats canvien segons la raça, la llengua o la discapacitat atribuïdes a l'alumne, amb més elogis i menys crítica útil; el seu estudi, «[Marked Pedagogies](https://arxiv.org/abs/2603.12471)», [es va compartir a ChatGPT-IA-edu](https://t.me/ChatGPTedu/50651).",
+    "Aquest material va obrir al juliol un debat al grup. Una veu va sostenir que, amb una bona rúbrica, un model pot corregir amb una consistència acceptable, però que [consistència no equival a qualitat](https://t.me/ChatGPTedu/50653), perquè se'l pot enganyar amb vocabulari sofisticat. La rèplica va ser que, [si no es compara amb correctors humans en les mateixes situacions](https://t.me/ChatGPTedu/50656), aquestes proves no diuen si la IA ho fa pitjor que les persones, que també tenen biaixos. En aquest debat hi van participar els autors d'aquest diari."
+   ],
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "Punts que va baixar la nota d'una redacció en canviar només l'estil (escala d'1 a 10)",
+    "unidad": "puntos",
+    "etiquetas": [
+     "Llenguatge informal",
+     "Frases de parlant no nadiu"
+    ],
+    "series": [
+     {
+      "nombre": "LLaMA 3.3 70B",
+      "valores": [
+       1.90,
+       1.35
+      ]
+     },
+     {
+      "nombre": "Qwen 2.5 72B",
+      "valores": [
+       1.20,
+       0.90
+      ]
+     }
+    ],
+    "fuente": {
+     "titulo": "Jadhav, Danve y Shaw, «Implicit Grading Bias in Large Language Models», arXiv, marzo de 2026",
+     "url": "https://arxiv.org/abs/2603.18765"
+    },
+    "nota": "Mitjana de punts descomptats en tasques de redacció amb el mateix contingut; als models se'ls va demanar no tenir en compte l'estil. Treball sense revisió per parells, amb 180 respostes en tres matèries."
+   }
+  },
+  {
+   "ladillo": "Guies i fabricants deixen l'última paraula al docent",
+   "parrafos": [
+    "Entre les administracions educatives, la més explícita és Catalunya. Les seves *[Orientacions per a l’ús de la intel·ligència artificial als centres educatius](https://t.me/ChatGPTedu/21753/53605)*, de setembre de 2026, que el diari [va ressenyar a la seva Biblioteca](pieza:2026-11-02/cat-orientacions-ia), estableixen que la IA no ha de qualificar ni determinar el grau d'assoliment, per ser un ús d'alt risc, i admeten que ajudi a crear instruments d'avaluació, a corregir respostes inequívoques i a detectar errors comuns amb dades pseudonimitzades (que per a l'AEPD continuen sent personals). La [Guía sobre el uso de la inteligencia artificial en el ámbito educativo](https://intef.es/Noticias/nueva-version-de-la-guia-sobre-el-uso-de-la-inteligencia-artificial-en-el-ambito-educativo/) de l'INTEF, del Ministeri d'Educació, en la versió 2.0 de setembre de 2026, recull segons la [ressenya del diari](pieza:2026-11-16/intef-guia-ia-v2) la classificació del Reglament europeu, distingeix entre qualificar i donar retroacció i esmenta els esborranys de retroacció que supervisa el docent. El diari no ha revisat les guies de totes les comunitats.",
+    "Les empreses presenten les seves eines de manera semblant. Google va anunciar el 19 de febrer de 2026 que Gemini pot [redactar esborranys de comentaris](https://workspaceupdates.googleblog.com/2026/02/educators-now-get-help-drafting-personalized-guidance-on-written-assignments-with-AI.html) sobre treballs escrits a Google Classroom, que el docent pot «review, edit, and refine before sharing with students» («revisar, editar i polir abans de compartir-los amb l'alumnat»). No proposa notes, és de les edicions Education Plus i Teaching and Learning i, segons l'anunci, només funciona en anglès. De la màquina del vídeo, el diari no ha trobat una pàgina oficial d'iFlytek; una [crònica del Science and Technology Daily](https://www.news.cn/tech/20260908/726b436d6460427ea143b7a54d665b07/c.html), reproduïda per l'agència Xinhua el 8 de setembre de 2026, descriu l'ús que se'n fa en escoles xineses amb un repartiment: primer corregeix la màquina i després ho revisa el docent."
+   ]
+  },
+  {
+   "ladillo": "Cinc usos que estalvien temps sense delegar la nota",
+   "parrafos": [
+    "Un docent pot guanyar temps sense pagar res ni posar dades de l'alumnat on no toca. El primer ús és preparar amb la IA la rúbrica, els criteris i respostes model de cada nivell, sense cap resposta real al davant. El segon, deixar el que és tancat a una plantilla: un qüestionari amb clau de respostes a la plataforma de l'administració es corregeix sol. El tercer, detectar errors repetits sense copiar exàmens: el docent anota les errades mentre corregeix i demana a la IA que les agrupi i proposi activitats de reforç per a la classe.",
+    "El quart, polir comentaris: escriure les observacions pròpies, sense noms ni frases de l'alumne, demanar que es redactin amb més claredat i comprovar que no s'ha suavitzat la crítica. El cinquè, una segona opinió en abstracte: preguntar quant val, per exemple, una resposta que encerta el resultat sense justificar-lo, en lloc d'enganxar la resposta. Per a tot el que porti respostes reals cal una eina autoritzada per la conselleria o l'entitat titular; si no n'hi ha, es pot demanar a través del centre i consultar el delegat de protecció de dades, la [llista de contactes](https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf) (PDF) del qual publica l'AEPD.",
+    "L'AEPD resumeix el repartiment en una frase: la responsabilitat sobre l'avaluació acadèmica «corresponde al personal docente y a los órganos competentes» (p. 85). La IA pot preparar, ordenar i suggerir; la nota la posa una persona que pot canviar-la."
+   ]
+  }
+ ],
+ "claves": [
+  "Corregir un test amb plantilla planteja menys riscos; que la IA valori respostes obertes o posi notes pot ser un ús d'alt risc, segons l'AEPD i el Reglament europeu d'IA.",
+  "Treure el nom no anonimitza un exercici: enganxar respostes de l'alumnat en una IA amb un compte personal no està permès (guia de l'AEPD, pp. 85-86).",
+  "Les obligacions del Reglament d'IA per avaluar amb IA s'apliquen des del 2 de desembre de 2027, després de l'òmnibus digital; el RGPD ja obliga a una eina autoritzada, informació i revisió humana real.",
+  "Els estudis mostren un acord amb els correctors humans molt variable, problemes amb la lletra manuscrita i notes i comentaris que canvien amb l'estil o el perfil de l'alumne.",
+  "Sense cost ni dades de l'alumnat, la IA pot preparar rúbriques, agrupar errors anotats pel docent, polir comentaris i orientar criteris."
+ ],
+ "relacionadas": [
+  {
+   "fecha": "2026-12-04",
+   "id": "ia-corregir-examenes"
+  }
+ ],
+ "fuentes": [
+  {
+   "titulo": "Vídeo sobre la màquina de correcció iFlytek Spark (YouTube) (en castellà)",
+   "url": "https://youtube.com/shorts/ubucCMnKjAw"
+  },
+  {
+   "titulo": "Guía sobre protección de datos personales en el ámbito educativo (AEPD, novembre de 2026, PDF) (en castellà)",
+   "url": "https://www.aepd.es/guias/guia-proteccion-datos-ambito-educativo.pdf"
+  },
+  {
+   "titulo": "Reglamento (UE) 2024/1689, de Inteligencia Artificial (EUR-Lex) (en castellà)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32024R1689"
+  },
+  {
+   "titulo": "Reglamento (UE) 2026/1744, ómnibus digital sobre IA, de 8 de julio de 2026 (EUR-Lex) (en castellà)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601744"
+  },
+  {
+   "titulo": "Evaluación de la intervención humana en las decisiones automatizadas (AEPD, blog, 04-03-2024) (en castellà)",
+   "url": "https://www.aepd.es/prensa-y-comunicacion/blog/evaluacion-de-la-intervencion-humana-en-las-decisiones-automatizadas"
+  },
+  {
+   "titulo": "Agreement Between Large Language Models and Human Raters in Essay Scoring: A Research Synthesis (Li et al., arXiv, 2025-2026) (en anglès)",
+   "url": "https://arxiv.org/abs/2512.14561"
+  },
+  {
+   "titulo": "Evaluating GPT-4 at Grading Handwritten Solutions in Math Exams (Caraeni, Scarlatos i Lan, LAK 2025) (en anglès)",
+   "url": "https://arxiv.org/abs/2411.05231"
+  },
+  {
+   "titulo": "Implicit Grading Bias in Large Language Models (Jadhav, Danve i Shaw, arXiv, març de 2026) (en anglès)",
+   "url": "https://arxiv.org/abs/2603.18765"
+  },
+  {
+   "titulo": "Marked Pedagogies: Examining Linguistic Biases in Personalized Automated Writing Feedback (Tan, Phalen i Demszky, LAK 2026) (en anglès)",
+   "url": "https://arxiv.org/abs/2603.12471"
+  },
+  {
+   "titulo": "Orientacions per a l’ús de la intel·ligència artificial als centres educatius (Generalitat de Catalunya, 2026; còpia a la Biblioteca digital)",
+   "url": "https://t.me/ChatGPTedu/21753/53605"
+  },
+  {
+   "titulo": "Nueva versión de la «Guía sobre el uso de la inteligencia artificial en el ámbito educativo» (INTEF, setembre de 2026) (en castellà)",
+   "url": "https://intef.es/Noticias/nueva-version-de-la-guia-sobre-el-uso-de-la-inteligencia-artificial-en-el-ambito-educativo/"
+  },
+  {
+   "titulo": "Educators now get help drafting personalized guidance on written assignments with AI (Google Workspace Updates, 19-02-2026) (en anglès)",
+   "url": "https://workspaceupdates.googleblog.com/2026/02/educators-now-get-help-drafting-personalized-guidance-on-written-assignments-with-AI.html"
+  },
+  {
+   "titulo": "新学期，教师办公室里多了AI新装备 (Science and Technology Daily, a Xinhua, 08-09-2026) (en xinès)",
+   "url": "https://www.news.cn/tech/20260908/726b436d6460427ea143b7a54d665b07/c.html"
+  },
+  {
+   "titulo": "Contactos de los delegados de protección de datos de educación de las comunidades autónomas (AEPD, PDF) (en castellà)",
+   "url": "https://www.aepd.es/documento/contactos-dpd-educacion-ccaa.pdf"
+  }
+ ],
+ "mensaje": {
+  "grupo": "vce",
+  "id": 15644
+ },
+ "comprobado": "Traducción del reportaje en castellano; comprobado allí.",
+ "ilustracion": "Infografía en tres columnas bajo el título «Corregir con IA». A la izquierda, «Plantilla»: una hoja de test con casillas y una marca verde, rótulo «Menos riesgo». En el centro, «Apoyo»: una rúbrica, una lista de errores agrupados y un bocadillo de comentario, rótulo «Sin datos del alumnado». A la derecha, «Nota de una respuesta abierta»: una redacción manuscrita con un número de nota y un triángulo naranja, rótulo «Alto riesgo». Debajo, una persona docente con un bolígrafo rojo y el rótulo «La nota la pone el docente», y al pie una línea de tiempo con dos fechas: «RGPD: ya» y «Reglamento de IA: 2-12-2027».",
+ "ilustracion_alt": "Infografia en tres columnes sobre corregir amb IA. Plantilla, amb una llista de caselles marcades: «Menys risc». Suport, amb una rúbrica i una bafarada de comentari. Resposta oberta, amb un document i un triangle d'alerta vermell: «Alt risc». A sota, una persona docent i un bolígraf vermell: «La nota la posa el docent». Al peu, una línia de temps amb dues dates: «RGPD: ja» i «Reglament d'IA: 2-12-2027».",
+ "repaso": [
+  "Traducción al catalán del reportaje en castellano; el repaso está en la versión original."
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-05",
+ "elegida": {
+  "n": 1,
+  "pieza": "moodle-libro-calificaciones",
+  "idea": "La aplicación que pasa las notas de Moodle a la hoja pide que los nombres estén escritos igual en los dos sitios, y en la hoja de Tiza pone «Paco, el de la ventana» (remata Tiza, que es la que queda en evidencia; en la fotocopiadora).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Junto a la fotocopiadora, en semana de notas.",
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Hay una aplicación que pasa tus notas de Moodle a tu hoja de cálculo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "¿Sin copiarlas una a una?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Eso sí: cada nombre, escrito igual en los dos sitios.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "En mi hoja pone «Paco, el de la ventana».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (8): el remate es concreto, breve y lo reconoce cualquier docente que haya apuntado a alguien por dónde se sienta; se entiende sin leer la noticia y el dato es de la pieza (los nombres han de estar escritos igual que en Moodle y la aplicación avisa de los que no coinciden). La que queda en evidencia es Tiza, no el alumnado. La 4 (7,5) tiene buena idea, pero su remate es más abstracto y el detalle de la pared no está en la noticia. La 2 y la 3 se quedan en una sonrisa, y la 5 necesita el rótulo de la tercera viñeta para explicar su remate mudo. Las cinco respetan las prohibiciones y las cinco caben. Además, la 1 varía el molde: remata Tiza tras dos números con la última frase de Algoritmo, y el chasco es suyo.",
+ "retoques": "Texto: en la viñeta 2, «Solo pide que cada nombre esté escrito igual en los dos sitios» pasa a «Eso sí: cada nombre, escrito igual en los dos sitios», más corto y sin decir que es lo único que pide (la aplicación exige también una estructura concreta del libro). El primer bocadillo no se toca. Dibujo: Algoritmo deja «arriba» y «senalar», de las más repetidas en los números anteriores, y enseña la aplicación en el móvil con «sostener» (postura suya sin usar, objeto que no ha salido) en las viñetas 1 y 2; en la 3 lo suelta para llevarse las manos a la cabeza. Se mantienen la cara sorprendida de los dos (no había salido) y las posturas de Tiza (arriba y pensar, sin usar). Escenario, fotocopiadora: libre. Rótulo de la primera viñeta correcto (44 caracteres, sitúa sin adelantar el chiste). Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "moodle-libro-calificaciones",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate concreto y reconocible; Tiza se ríe de sí misma. El «solo pide» simplificaba la noticia: corregido."
+  },
+  {
+   "n": 2,
+   "pieza": "moodle-libro-calificaciones",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Dato fiel (el guion se convierte en cero) y remate fino, pero de sonrisa; la primera viñeta ya adelanta el tono con «tan discreto, él»."
+  },
+  {
+   "n": 3,
+   "pieza": "youtube-musica-ia-premium",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "La trampa del compás silbado está bien vista, pero «vamos a medias» es previsible y «Lo anunció el día 4» es relleno. Nombra a la empresa sin burlarse de ella."
+  },
+  {
+   "n": 4,
+   "pieza": "bloops-blocks",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Buena inversión (la IA sufre la literalidad que suele repartir), pero el remate es abstracto y lo de la pared es un detalle del juego que la noticia no cuenta."
+  },
+  {
+   "n": 5,
+   "pieza": "moodle-libro-calificaciones",
+   "gracia": 6,
+   "claridad": 6,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate mudo que depende de un rótulo que lo explica; «pestañas CE y cinco columnas combinadas» es jerga para quien no ha leído la noticia."
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "fecha": "2026-12-05",
+ "candidatas": [
+  {
+   "pieza": "moodle-libro-calificaciones",
+   "idea": "La aplicación que pasa las notas de Moodle a la hoja solo pide que los nombres estén escritos igual en los dos sitios, y en la hoja de Tiza pone «Paco, el de la ventana» (remata Tiza, que es la que queda en evidencia; en la fotocopiadora).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Junto a la fotocopiadora, en semana de notas.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Hay una aplicación que pasa tus notas de Moodle a tu hoja de cálculo.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Sin copiarlas una a una?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Solo pide que cada nombre esté escrito igual en los dos sitios.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "En mi hoja pone «Paco, el de la ventana».",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "moodle-libro-calificaciones",
+   "idea": "Moodle deja un guion donde falta la nota y la aplicación lo convierte en un cero: a Tiza el guion le parecía más diplomático (remata Tiza; en la sesión de evaluación, en el claustro).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sesión de evaluación, repasando las notas.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Donde falta una nota, Moodle pone un guion. Tan discreto, él.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Pues esta aplicación, al pasarlas a tu hoja, convierte cada guion en un cero.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El guion era más diplomático.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "youtube-musica-ia-premium",
+   "idea": "La canción de Algoritmo ya no cobra de las suscripciones por ser «del todo» de IA; le pide a Tiza que silbe un compás para que deje de serlo, y Tiza acepta, pero a medias (remata Tiza, que se pasa de lista; de noche, en casa).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con una canción recién hecha.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Mi primera canción! A cobrar de las suscripciones de YouTube.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La música hecha del todo con IA ya no cobra de ahí. Lo anunció el día 4.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y si silbas tú un compás? Ya no sería «del todo» de IA.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Silbo. Pero vamos a medias.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "bloops-blocks",
+   "idea": "Algoritmo prueba el juego de bloques y se desespera porque el personaje hace exactamente lo que le ordena, sin interpretar nada: Tiza le da la bienvenida al otro lado de las instrucciones (remata Tiza, el chasco es de Algoritmo; en el aula).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, probando un juego de programar.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "algoritmo",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ordenas bloques de instrucciones y el personaje las sigue exactamente.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Le puse «avanzar» y se fue contra la pared! ¡Hace solo lo que le digo!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Bienvenido al otro lado de las instrucciones.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "moodle-libro-calificaciones",
+   "idea": "La aplicación vuelca las notas de Moodle en el libro de calificaciones si tiene pestañas «CE» y columnas combinadas; el libro de calificaciones de Tiza resulta ser un montón de papeles (remate mudo, con el giro en el objeto y en el rótulo; de noche, en casa).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con las notas del trimestre.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Una aplicación vuelca las notas de Moodle en tu libro de calificaciones!",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¡Por fin!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Tu libro solo necesita pestañas «CE» y cinco columnas combinadas por criterio.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "El libro de calificaciones de Tiza.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "papeles",
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

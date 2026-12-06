@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-12-05",
+  "hay_edicion": true,
+  "motivo": "Dia normal: els grups van reprendre temes ja publicats (avaluació, declarar la IA, Dots, Galícia) i van deixar tres assumptes nous, un per grup: una aplicació per passar notes de Moodle, un videojoc de programació per blocs i el canvi de YouTube amb la música feta per IA.",
+  "piezas": [
+    {
+      "id": "moodle-libro-calificaciones",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Aplicació d'un docent",
+      "titular": "Una aplicació lliure passa les notes per criteris de Moodle a un full de càlcul propi",
+      "entradilla": "El professor Joaquín Mesa ha creat, amb ajuda d'IA, un web que trasllada les qualificacions exportades de Moodle al llibre de qualificacions de cada docent sense que les dades surtin del navegador.",
+      "cuerpo": [
+        "El professorat que puntua per criteris d'avaluació a Moodle, la plataforma educativa en línia, pot haver de passar aquestes notes al seu propi full de càlcul. Joaquín Mesa, professor de llengua i literatura que escriu el blog Educaptic, ha publicat el 5 de desembre del 2026 [De Moodle al libro de calificaciones](https://jmesa65.github.io/moodle-libro-calificaciones/), una aplicació web que automatitza aquest pas. Segons la seva entrada, l'aplicació i el mateix text s'han fet amb ajuda d'IA.",
+        "El docent carrega dos arxius: el full de qualificacions exportat de Moodle i el seu llibre de qualificacions, tots dos en format .xlsx o .ods. L'aplicació escriu cada nota a la pestanya del criteri corresponent i desa el resultat com a arxiu nou, de manera que l'original no es modifica. A més, converteix en zeros els guions que Moodle posa on no hi ha nota i avisa dels noms de l'alumnat que no coincideixen entre els dos arxius.",
+        "Perquè funcioni, l'exportació de Moodle ha de tenir les columnes «Nombre» i «Apellido(s)» i una columna per criteri l'encapçalament de la qual comenci pel seu número (per exemple, 1.1 o 9.3). El llibre de qualificacions necessita pestanyes el nom de les quals comenci per «CE», l'alumnat a la columna A amb els noms escrits igual que a Moodle i, per a cada criteri, un bloc de cinc columnes combinades amb el seu número com a encapçalament. És una estructura concreta, de manera que el docent que en tingui una altra l'haurà d'adaptar.",
+        "Segons el web, els arxius es processen només al navegador: ni els noms ni les notes s'envien a cap servidor. És programari lliure amb llicència GNU AGPL v3. La mateixa pàgina recomana fer servir només dades fictícies o anonimitzades per provar-la, compartir exemples o informar d'errors. Com que les notes són dades personals de l'alumnat, convé revisar el resultat abans de substituir el llibre original; segons l'autor, es poden perdre estils, sobretot en .ods."
+      ],
+      "fuentes": [
+        {"titulo": "De Moodle al libro de calificaciones (aplicació) (en castellà)", "url": "https://jmesa65.github.io/moodle-libro-calificaciones/"},
+        {"titulo": "Entrada d'Educaptic sobre l'aplicació (en castellà)", "url": "https://educaptic.wordpress.com/2026/12/05/de-moodle-al-libro-de-calificaciones-una-aplicacion-libre-para-volcar-notas-por-criterios/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 54978},
+      "comprobado": "Oberts la pàgina de l'aplicació (formats, requisits, privadesa, llicència) i l'entrada del blog (autor, data 5-12-2026, feta amb IA, avís d'estils en .ods) i el missatge 54978. No s'ha provat l'aplicació.",
+      "ilustracion": "Esquema de dos fulls de càlcul units per una fletxa: a l'esquerra una exportació de Moodle amb columnes de criteris (1.1, 1.2…), a la dreta un llibre amb blocs de cinc columnes per criteri, i enmig un navegador amb un cadenat que indica que les dades no surten de l'equip.",
+      "ilustracion_alt": "Un full de càlcul amb el rètol «Notes de Moodle» a l'esquerra i un altre amb el rètol «El teu llibre» a la dreta, units per fletxes a través d'una finestra de navegador amb un cadenat blau, amb el rètol «Només al teu navegador»."
+    },
+    {
+      "id": "bloops-blocks",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Joc d'un docent argentí",
+      "titular": "Bloops Blocks, un videojoc de programació per blocs, es juga sense registre",
+      "entradilla": "Tomás Brunstein, docent d'Informàtica i Educació Tecnològica a l'Argentina, ha compartit un joc en castellà i anglès amb un mode per a classes en què l'alumnat entra amb un codi i un àlies.",
+      "cuerpo": [
+        "[Bloops Blocks](https://bloopsblocks.com/) és un videojoc en què es resolen missions ordenant blocs d'instruccions, i el personatge, Bloop, les segueix exactament. El fa Repta Webs, el nom sota el qual treballa Tomás Brunstein, docent d'Informàtica i Educació Tecnològica a l'Argentina, que el va presentar a Vibe Coding Educativo. Està en castellà i en anglès.",
+        "El joc avança en tres etapes: moviments bàsics, repeticions i condicions («si», «si no» i «mentre») i, finalment, funcions. Inclou un taller perquè cada persona creï els seus propis nivells. Segons el seu autor, té 168 nivells i està pensat per a edats de 5 a 12 anys; el web no indica cap edat ni preu.",
+        "Per jugar no cal compte ni donar dades personals. Existeix a més Aulas, un panell per a docents que s'obre amb un compte de Google: l'alumnat entra amb un codi de classe i un àlies numerat, i el docent veu intents, resultats i temps. Segons la política de privadesa, no es guarden noms ni els programes que construeix l'alumnat, i no es menciona l'ús de dades per entrenar models. Si s'accepten les estadístiques, es fa servir Google Analytics amb galetes; en menors, l'avís de galetes ha d'acceptar-lo una persona adulta. La política d'Aulas s'enllaça des del web, però no s'hi detalla.",
+        "Al grup, un altre membre va preguntar on s'allotgen les dades i va proposar una demostració d'Aulas i la possibilitat de provar les activitats abans d'assignar-les. L'autor va respondre que fa servir un servei d'allotjament extern, que els nivells oficials ja es poden provar sense registre i que valorarà totes dues idees."
+      ],
+      "fuentes": [
+        {"titulo": "Bloops Blocks", "url": "https://bloopsblocks.com/"},
+        {"titulo": "Política de privadesa de Bloops Blocks (en castellà)", "url": "https://bloopsblocks.com/privacidad"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15685},
+      "comprobado": "Obert el web (etapes, idiomes, taller, autoria Repta Webs; no diu nivells, edats ni preu) i la seva política de privadesa (responsable Tomás Brunstein, dades, Aulas amb compte de Google només per a docents, Google Analytics amb consentiment). La xifra de 168 nivells i les edats són de la presentació de l'autor (missatge 15685); la resposta sobre allotjament i proves, del missatge 15687.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres blocs d'instruccions apilats, amb el rètol «Blocs», amb una fletxa cap a un comandament de videojoc; a la dreta, un grup de persones, un requadre amb el rètol «Codi» i el text «Sense registre»."
+    },
+    {
+      "id": "youtube-musica-ia-premium",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Música i IA",
+      "titular": "YouTube deixa de pagar amb els ingressos de subscripció la música feta íntegrament amb IA",
+      "entradilla": "La mesura, anunciada el 4 de desembre, afecta només les cançons que són totalment d'IA i, segons la premsa, no les retira; a més, YouTube etiquetarà les cançons en què la IA tingui un paper important.",
+      "cuerpo": [
+        "YouTube ha anunciat al seu blog, el 4 de desembre del 2026, que està aplicant canvis per excloure les pistes «totalment d'IA» del repartiment dels ingressos per subscripció, és a dir, els diners que paguen les persones subscrites a YouTube Premium o YouTube Music. L'empresa diu que busca que més diners de les subscripcions arribin a artistes humans. No és una prohibició: segons la premsa que ha recollit l'anunci, aquestes cançons continuen a la plataforma i els seus autors poden seguir guanyant diners amb la publicitat.",
+        "La mesura només arriba a la música totalment generada amb IA. YouTube no explica a l'anunci quin percentatge d'IA fa que una cançó compti com a «totalment d'IA» ni quan entra en vigor. Les cançons en què la IA té un paper significatiu s'etiquetaran a YouTube i YouTube Music; l'anunci no diu que deixin de cobrar per subscripció.",
+        "L'anunci inclou també una eina opcional per a artistes i els seus representants: detecta contingut generat amb IA que imita una veu cantada, i la persona decideix si en demana la retirada o el deixa publicat. A més, l'empresa diu que les seves recomanacions buscaran acostar el públic a música feta per persones i reduir la difusió de pistes d'IA de baixa qualitat.",
+        "A EduMedia-IAG, on es va compartir la notícia, es va comentar que aquesta decisió pot ser un precedent per a altre contingut fet amb IA i que els vídeos de baixa qualitat produïts en massa desgasten la confiança del públic i perjudiquen les persones que fan servir la IA generativa de manera creativa i responsable. Per a l'aula, el canvi és un recordatori que les plataformes estan fixant les seves pròpies regles sobre contingut d'IA, també pel que fa a etiquetar-lo."
+      ],
+      "fuentes": [
+        {"titulo": "YouTube: anunci sobre música amb IA i protecció d'artistes (blog de YouTube) (en anglès)", "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"},
+        {"titulo": "Dexerto: YouTube bloqueja que les cançons d'IA cobrin ingressos de subscripció (en anglès)", "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12527},
+      "comprobado": "Obert el blog oficial de YouTube (exclusió de pistes totalment d'IA dels pagaments per subscripció, etiquetes per a les de paper significatiu, eina de detecció de veu opt-in, recomanacions; sense criteris de definició ni data). Que poden cobrar publicitat, segons Dexerto (obert); que continuen a la plataforma és deducció de la premsa, no del blog. Allò del grup, dels missatges 12527-12531.",
+      "ilustracion": null,
+      "ilustracion_alt": "A dalt, una moneda amb el rètol «Subscripció» amb una fletxa cap a una nota musical i una altra fletxa cap a una persona amb el rètol «Artistes». A baix, una icona d'espurnes amb el rètol «Música d'IA», una línia fins a un símbol de prohibit amb el rètol «Sense repartiment» i una etiqueta amb el rètol «Etiqueta»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Mercè Feu ha actualitzat el seu [simulador de màquines de Rube Goldberg](pieza:2026-11-21/maquina-rube-goldberg-simple) amb més pantalles d'activitats guiades i documents de treball per a secundària.",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15679}
+    },
+    {
+      "texto": "Joaquín Mesa ha actualitzat per a eXeLearning 4.06, un programa lliure i gratuït per crear recursos educatius interactius, l'estil EducaAnd Adultos, que fa servir el professorat d'Educació Permanent d'Andalusia.",
+      "url": "https://educaptic.wordpress.com/2026/11/26/descarga-del-estilo-educaand-adultos-actualizado-para-exelearning-4-06/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 54977}
+    }
+  ]
+}
