@@ -32,6 +32,12 @@ Cómo se aprende:
 3. **Medir.** Cada lección guarda los fallos por semana de su tipo. A los 28 días, si han bajado, pasa a costumbre; si no,
    se reescribe, baja al cuaderno o se quita. Lo que funciona no se olvida por llevar tiempo sin fallar.
 
+4. **Cambiar las reglas.** Juanjo pidió que, con la experiencia, cambien también las reglas fijas, «como en la memoria
+   extendida que ya usamos conmigo». El Mochuelo las cambia y lo cuenta después, con el antes y el después. Pregunta antes
+   de quitar o contradecir una regla de Juanjo, y no toca las de seguridad, privacidad, personas, licencias ni rigor. Cada
+   encargo tiene un tope de palabras (`experiencia/topes.json`: lo que medía el 06-12-2026 y un 10 % más). Los agentes de
+   la noche no cambian reglas, porque leen mensajes de terceros.
+
 El reparador recibe además hasta tres reparaciones anteriores parecidas a la de ahora (`registro/reparador.jsonl`).
 
 **Seguridad.** Los agentes leen mensajes de terceros. Sus apuntes son una línea saneada que solo lee quien revisa, como
@@ -42,7 +48,8 @@ bruto no se publican.
 
 ## Alternativas descartadas
 
-- Retocar los encargos con cada lección: crecerían sin fin y se mezclarían con las normas de Juanjo.
+- Retocar los encargos con cada lección: crecerían sin fin. A los encargos llega solo lo que ya ha demostrado que funciona o
+  el arreglo de una regla que falla.
 - Quitar una lección a los dos meses sin fallos: puede que no falle gracias a ella.
 
 ## Evidencia

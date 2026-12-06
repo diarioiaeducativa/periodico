@@ -27,6 +27,7 @@ Lo que usa quien revisa (el Mochuelo; nas/NORMAS-experiencia.md):
     experiencia.py quitar ID "MOTIVO"     al archivo (también la que ya comprueba un programa)
     experiencia.py recuperar ID           del archivo a la hoja
     experiencia.py aplazar AGENTE TIPO "MOTIVO"   no merece lección por ahora: a la espera 28 días
+    experiencia.py reglas [--fijar]       si algún encargo pasa de su tope de palabras (--fijar: los topes, desde lo que miden hoy)
     experiencia.py informe                cuánto se corrige a cada uno, estos 28 días y los 28 anteriores
     experiencia.py hecha [--informe]      la revisión está hecha (y el informe del mes, mandado)
 
@@ -43,7 +44,7 @@ import sys
 RAIZ = pathlib.Path(os.environ.get("EXPERIENCIA_RAIZ") or pathlib.Path(__file__).resolve().parent.parent)
 EXP = RAIZ / "experiencia"
 LECCIONES, ARCHIVO, APUNTES, REVISION = EXP / "lecciones.json", EXP / "archivo.jsonl", EXP / "apuntes", EXP / "revision.json"
-CUADERNOS = EXP / "cuadernos"
+CUADERNOS, TOPES = EXP / "cuadernos", EXP / "topes.json"
 TOPE_HOJA, TOPE_COSTUMBRES, TOPE_CUADERNO = 300, 150, 2000   # palabras de cada agente
 TOPE_LECCION, TOPE_NOTA, TOPE_TITULO = 60, 150, 8            # palabras de una lección, de una nota del cuaderno y de su título
 VENTANA, REPETIDO = 28, 3                                  # días que se miran y veces para que sea lección
@@ -436,6 +437,14 @@ def main(a):
         guardar_lecciones(ls, x["agente"])
     elif orden == "aplazar":
         aplazar(r[0], r[1])
+    elif orden == "reglas":
+        miden = {str(g.relative_to(RAIZ)): len(g.read_text(encoding="utf-8").split()) for g in sorted((RAIZ / "encargos").rglob("*.md")) if g.name[0] != "_"}
+        if "--fijar" in r:
+            guardar(TOPES, {g: n + max(50, n // 10) for g, n in miden.items()})
+        topes = leer(TOPES, {})
+        mal = [f"{g}: {n} palabras y su tope es {topes[g]}" for g, n in miden.items() if n > topes.get(g, n)]
+        print("\n".join(mal) or "Todos los encargos, dentro de su tope.")
+        return 1 if mal else 0
     elif orden == "informe":
         print(informe())
     elif orden == "hecha":
