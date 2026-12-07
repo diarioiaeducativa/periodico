@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-06",
+ "elegida": {
+  "n": 3,
+  "pieza": "captura-pdf-paginas-chrome",
+  "idea": "Luzapen batek AArekin izandako elkarrizketa osoa PDFan gordetzen du, eta Algoritmok, bere lanaren frogak geratuko zirelako pozik zegoenak, konturatzen da akats beragatik egindako bere sei barkamenak ere agertuko direla (Algoritmok amaitzen du, bera geratzen baita agerian, eta Tizak barrez bukatzen du; gauez, etxean).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gauez, etxean, AArekin izandako berriketa gordetzen.",
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Luzapen honek AArekin izandako elkarrizketa osoa PDFan gordetzen du.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Azkenean nire lanaren frogak geratuko dira!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Goitik behera, ezer moztu gabe.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Akats beragatik egindako nire sei barkamenak ere bai?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

@@ -1,0 +1,417 @@
+{
+ "fecha": "2026-12-06",
+ "candidatas": [
+  {
+   "pieza": "agentes-nas-memoria-limitada",
+   "idea": "Un equipo de 18 agentes trabaja cada noche pasándose el trabajo por escrito, sin hablar entre ellos, y Tiza, en pleno claustro, solo pregunta dónde se pide el traslado (remata Tiza; en el claustro).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, hablando de equipos de agentes de IA.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Hay un equipo de 18 agentes de IA que trabaja cada noche sin hablar entre ellos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y cómo se organizan?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Se pasan el trabajo por escrito, uno detrás de otro.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Dieciocho, y ni una reunión. ¿Dónde se pide el traslado?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "formacion-docente-ia-bihar-virginia",
+   "idea": "En Virginia, el 78 % de los distritos encuestados deja usar la IA en clase y solo el 31 % se siente bien preparado: para Tiza, lo mismo que con las excursiones (remata Tiza; en el aula).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, con una encuesta de Virginia sobre la IA.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "En Virginia, el 78 % de los distritos encuestados deja usar la IA en clase.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y cuántos se sienten bien preparados?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "El 31 %.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Como en las excursiones: primero se autoriza y luego ya se verá.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "captura-pdf-paginas-chrome",
+   "idea": "Una extensión guarda en PDF la conversación entera con una IA, y Algoritmo, que celebraba que quedara constancia de su trabajo, cae en que también saldrán sus disculpas (remate mudo, el chasco es de Algoritmo; de noche, en casa).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, guardando una charla con la IA.",
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Esta extensión guarda en PDF la conversación entera con una IA.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¡Por fin quedará constancia de mi trabajo!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "De arriba abajo, sin cortar nada.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿También mis seis disculpas por el mismo error?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "seed-audio-capcut-dreamina",
+   "idea": "La IA dobla el vídeo de Tiza a más de 30 idiomas y lo único que suena igual en todos es su suspiro antes de repetir la explicación, que según ella ya era internacional (remata Tiza; en la sala de profes).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profes, probando un doblaje con IA.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Tu vídeo de las fracciones, doblado a más de 30 idiomas.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y ha quedado todo traducido?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Todo, menos una cosa.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Tu suspiro antes de repetir la explicación suena igual en todos.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Ese ya era internacional.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "formacion-docente-ia-bihar-virginia",
+   "idea": "Bihar ordenó el 4 de diciembre un curso de IA obligatorio antes del 31, y a Algoritmo solo se le ocurre consolar a Tiza con que hay diez cursos para elegir (remata Algoritmo, sin enterarse; en una formación en línea, porque la noticia va de cursos en una plataforma).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una formación en línea, a primeros de diciembre.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "En Bihar, en la India, exigen al profesorado un curso de IA antes del 31 de diciembre.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y cuándo salió la orden?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "El 4 de diciembre.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Lo bueno es que hay diez cursos para elegir.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

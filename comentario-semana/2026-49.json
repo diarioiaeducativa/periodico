@@ -1,0 +1,48 @@
+{"semana": "2026-49", "hay_comentario": true,
+ "repaso": [
+  "Todas las afirmaciones y claves de los cuatro comentarios se han contrastado con sus artículos: sin errores de datos.",
+  "ChatGPT-IA-edu: el párrafo de los deepfakes sexuales repetía el comentario general; se sustituye por el de la herramienta del INE (ine-mcp-agentes), y se actualiza `piezas`.",
+  "Vibe Coding Educativo: el primer párrafo repetía con otras palabras el debate sobre corregir con IA, que ya está en el general; se sustituye por Captura (captura-pdf-paginas-chrome), con lo que afirma el autor atribuido, y cambia el título. En Gestor de Patis se añade «según su página» al dato de los datos en el navegador.",
+  "General y EduMedia-IAG: sin cambios."
+ ],
+ "general": {
+  "titulo": "Con los datos y con la nota, la última palabra es del docente",
+  "parrafos": [
+   "La [guía de la Agencia Española de Protección de Datos (AEPD) para los centros educativos](pieza:2026-11-30/guia-aepd-datos-ambito-educativo), publicada el 30 de noviembre, no crea obligaciones nuevas, pero responde por escrito a dudas de cada día, como meter un trabajo del alumnado en un chatbot, grabar una clase o abrir un grupo de mensajería. Su utilidad está en que separa lo que decide la administración de lo que puede hacer cada docente.",
+   "La misma idea recorre el [debate sobre si la IA puede corregir exámenes](pieza:2026-12-04/ia-corregir-examenes), abierto por el vídeo de una máquina china que pone nota a deberes escritos a mano. El diario lo amplió en un [reportaje que separa tres usos de la IA al corregir](pieza:2026-12-05/ia-ayuda-corregir-nota-docente): comparar respuestas cerradas con una plantilla, ayudar al docente sin valorar al alumno y proponer la nota de una respuesta abierta. Explica qué exigen la protección de datos y el Reglamento europeo de IA, y concluye que la IA puede ayudar, pero la nota tiene que ponerla el docente.",
+   "Desde el 2 de diciembre, además, [la Unión Europea prohíbe generar con IA deepfakes sexuales](pieza:2026-12-02/prohibicion-deepfakes-sexuales): imágenes íntimas de una persona identificable sin su consentimiento y material de abuso sexual infantil.",
+   "En el audio, [Google presentó Gemini 4 Live y Live Translate](pieza:2026-12-03/gemini4-live-translate), dos modelos que funcionan en tiempo real, uno para conversar con voz y otro para traducir mientras se habla."
+  ],
+  "piezas": ["2026-11-30/guia-aepd-datos-ambito-educativo", "2026-12-04/ia-corregir-examenes", "2026-12-05/ia-ayuda-corregir-nota-docente", "2026-12-02/prohibicion-deepfakes-sexuales", "2026-12-03/gemini4-live-translate"]
+ },
+ "grupos": {
+  "chatgpt": {
+   "titulo": "Declarar el uso de IA vuelve al debate entre docentes",
+   "parrafos": [
+    "Dos casos recientes reabrieron la discusión sobre [cuándo y cómo declarar el uso de IA](pieza:2026-12-04/declarar-uso-ia-debate). Un blog sostiene que, por ahora, conviene explicar siempre cómo se ha usado, y entre docentes se discute dónde está el límite. Hay acuerdo en que la transparencia ayuda a normalizarla y en que al alumnado no se le puede prohibir lo que el profesorado usa sin decirlo, lo que obliga a enseñar a usarla con criterio.",
+    "Para el trabajo diario, el profesor Joaquín Mesa ha creado con ayuda de IA [una aplicación libre que pasa las notas por criterios de Moodle al libro de calificaciones de cada docente](pieza:2026-12-05/moodle-libro-calificaciones), sin que los datos salgan del navegador.",
+    "Dos documentos dan contexto. Un informe de 2025 del [Banco Mundial propone sustituir el límite de horas de pantalla por hábitos familiares concretos](pieza:2026-12-03/bm-pantalla-infantil) en menores de cinco años, con estrategias también para las escuelas. Y sobre la preparación del profesorado, [Bihar exige formación en IA a sus docentes antes de fin de año y una encuesta a distritos escolares de Virginia detecta carencias](pieza:2026-12-06/formacion-docente-ia-bihar-virginia).",
+    "Por último, el Instituto Nacional de Estadística (INE) ha publicado [una herramienta para que los asistentes de IA consulten sus estadísticas oficiales](pieza:2026-12-01/ine-mcp-agentes). De momento hay que instalarla en el propio ordenador, y conviene comprobar cada cifra con su tabla."
+   ],
+   "piezas": ["2026-12-04/declarar-uso-ia-debate", "2026-12-05/moodle-libro-calificaciones", "2026-12-03/bm-pantalla-infantil", "2026-12-06/formacion-docente-ia-bihar-virginia", "2026-12-01/ine-mcp-agentes"]
+  },
+  "vce": {
+   "titulo": "El grupo comparte aplicaciones de aula y análisis sobre agentes de programación",
+   "parrafos": [
+    "[Captura](pieza:2026-12-06/captura-pdf-paginas-chrome), de Felip Sarroca, es una extensión de Chrome que, según su autor, guarda páginas web enteras y conversaciones largas con asistentes de IA en PDF, con el texto seleccionable y la opción de tapar nombres. Su página confirma que el código es abierto, pero no dice nada sobre datos ni precio, de modo que conviene comprobar qué se captura antes de usarla con material del alumnado.",
+    "Entre las aplicaciones compartidas, tres resuelven tareas concretas del centro: [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), de Marc Gúdel Téllez, asigna los turnos de vigilancia del patio y, según su página, no envía datos a ningún servidor; [CodiAula](pieza:2026-12-04/codiaula-robotica), de Albert Villarroya Bustos, prepara actividades de robótica para Primaria con rúbrica y adaptaciones, y [Missió TERRA VIVA](pieza:2026-12-05/mision-terra-viva-escape-room-digital), de Raül Torres, es un escape room sobre sostenibilidad para secundaria.",
+    "Para programar con agentes, una [fábrica de software casera con un agente por máquina virtual](pieza:2026-11-30/fabrica-software-agentes) muestra cómo mantener las claves fuera de su alcance, y un [análisis sobre el coste de las pausas en Claude](pieza:2026-12-02/cache-claude-coste-agentes) explica que lo ya leído se guarda solo cinco minutos y, después, hay que volver a pagarlo. Conviene tenerlo en cuenta al leerlo: este diario lo escriben agentes de Claude."
+   ],
+   "piezas": ["2026-12-06/captura-pdf-paginas-chrome", "2026-11-30/gestor-de-patis-herramienta-de-organizac", "2026-12-04/codiaula-robotica", "2026-12-05/mision-terra-viva-escape-room-digital", "2026-11-30/fabrica-software-agentes", "2026-12-02/cache-claude-coste-agentes"]
+  },
+  "edumedia": {
+   "titulo": "La voz y el audio generados con IA llegan a más idiomas",
+   "parrafos": [
+    "Google presentó [Gemini 4 Live y Live Translate](pieza:2026-12-03/gemini4-live-translate), dos modelos de audio en tiempo real: uno para conversar con voz y otro para traducir mientras se habla. Se pueden probar en Google AI Studio y en la aplicación Google Translate.",
+    "Para preparar material de repaso, [Gemini Notebook (antes NotebookLM) crea resúmenes en vídeo](pieza:2026-11-30/gemini-notebook-resumenes-video) de los documentos del aula en más de 80 idiomas. En el doblaje, [Seed Audio 1.5 genera audio con varias voces y dobla vídeos a más de 30 idiomas](pieza:2026-12-06/seed-audio-capcut-dreamina), aunque llega primero a los planes de pago de CapCut y Dreamina. Y [ElevenLabs ha grabado 100 horas de cretense](pieza:2026-12-04/elevenlabs-cretense) con un centro de investigación griego para que su IA de voz reconozca este dialecto.",
+    "En la música, [YouTube deja de pagar con los ingresos de suscripción las canciones hechas íntegramente con IA](pieza:2026-12-05/youtube-musica-ia-premium). Según la prensa, no las retira, y etiquetará aquellas en las que la IA tenga un papel importante. Mistral, por su parte, publicó [Clipstral, un modelo abierto para buscar en vídeos e imágenes con texto](pieza:2026-12-01/clipstral-mistral), de modo que se puede encontrar un clip describiendo lo que se ve."
+   ],
+   "piezas": ["2026-12-03/gemini4-live-translate", "2026-11-30/gemini-notebook-resumenes-video", "2026-12-06/seed-audio-capcut-dreamina", "2026-12-04/elevenlabs-cretense", "2026-12-05/youtube-musica-ia-premium", "2026-12-01/clipstral-mistral"]
+  }
+ }
+}

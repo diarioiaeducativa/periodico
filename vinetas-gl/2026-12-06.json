@@ -1,0 +1,91 @@
+{
+ "fecha": "2026-12-06",
+ "elegida": {
+  "n": 3,
+  "pieza": "captura-pdf-paginas-chrome",
+  "idea": "Unha extensión garda en PDF a conversa enteira cunha IA, e Algoritmo, que celebraba que quedase constancia do seu traballo, decátase de que tamén aparecerán as súas seis desculpas polo mesmo erro (remata Algoritmo, que se leva o chasco, e Xiz acaba rindo; de noite, na casa).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, gardando unha conversa coa IA.",
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Esta extensión garda en PDF a conversa enteira cunha IA.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Por fin quedará constancia do meu traballo!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "De arriba abaixo, sen cortar nada.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "As miñas seis desculpas polo mesmo erro tamén?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 3 es la que más gracia tiene (8 tras el afinado): la ironía va contra la propia IA, cualquiera que haya usado un asistente reconoce las disculpas repetidas por el mismo error y se entiende sin leer la noticia. No se inventa nada de la pieza: la extensión guarda conversaciones enteras de arriba abajo, según su autor; las «seis disculpas» son de Algoritmo, no un dato de la noticia.",
+ "retoques": "",
+ "puntuaciones": [],
+ "traduccion": "automática con IA"
+}

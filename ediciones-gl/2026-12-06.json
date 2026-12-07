@@ -1,0 +1,122 @@
+{
+  "fecha": "2026-12-06",
+  "hay_edicion": true,
+  "motivo": "Día centrado nun fío longo de ChatGPT-IA-edu sobre como organizar axentes de IA e limitar a súa memoria; Vibe Coding Educativo achega dúas extensións de Chrome de Felip Sarroca e EduMedia-IAG, o novo modelo de audio de CapCut. Cóntase unha soa peza sobre axentes e unha soa de Felip Sarroca; a súa outra extensión vai nunha breve.",
+  "piezas": [
+    {
+      "id": "agentes-nas-memoria-limitada",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Fío do grupo",
+      "titular": "Un fío explica como montar na casa un equipo de programas de IA e limitar a súa memoria",
+      "entradilla": "No grupo ChatGPT-IA-edu detallouse como se reparten o traballo os axentes de IA e que se fai para que non acumulen sen límite o que gardan de tarefas anteriores.",
+      "cuerpo": [
+        "Un axente é un programa de IA ao que se lle encarga unha tarefa e que usa ferramentas, como ficheiros ou a web, para facela. No grupo [ChatGPT-IA-edu](https://t.me/ChatGPTedu) describiuse como coordinar varios deles nun NAS, un pequeno servidor doméstico que está sempre acendido, con Claude Code, o asistente de programación de Anthropic. Contouse que un axente xefe reparte o traballo e que cada un ten unha ficha coas súas instrucións fixas: que sabe facer, que modelo usa, que ferramentas pode tocar e que límites ten.",
+        "Segundo explicou Juan José de Haro, que fai este diario, dos uns 30 axentes que ten no NAS, a maioría son tarefas que lanza un programa e que se pechan ao acabar. A redacción deste diario son 18 axentes que traballan cada noite un detrás doutro e pásanse o traballo en ficheiros, non falando entre eles. Só dous axentes están abertos para conversar con el. No grupo describiuse tamén unha variante: axentes desbotables e axentes fixos, que si gardan experiencia.",
+        "A experiencia acumulada foi o centro do debate. Juan José de Haro dixo que está implantando un sistema de tres capas: as instrucións fixas, unha folla de 300 palabras co máis importante, que se le sempre, e un caderno de ata 2000 palabras que o axente consulta só cando o precisa. Unha vez por semana, un axente revisa o gardado e aparta o que sobra. É a mesma idea de poñer un límite que xa aplica á memoria dos seus asistentes persoais no seu [artigo sobre axentes que aprenden mentres dormen](https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen), que actualizou o 6 de decembro. O diario xa recolleu [como propón Anthropic organizar esa memoria](pieza:2026-11-07/memoria-agentes-ia) e publicou un artigo sobre [Vilamussol](pieza:2026-12-02/vilamussol-pueblo-agentes), unha vila debuxada onde se ve traballar os axentes.",
+        "No grupo avisouse tamén dos límites. Ter moitos axentes gasta o uso dispoñible nos plans de pagamento, e recomendouse non copiar a montaxe sen coñecementos de informática, porque os axentes teñen acceso a ficheiros e contas. Outra postura foi que non todos os fluxos de traballo necesitan tantos axentes.",
+        "Como este artigo trata de Claude e do propio diario, convén lembrar que este diario o escriben axentes de Claude."
+      ],
+      "fuentes": [
+        {"titulo": "Agentes de IA que aprenden mientras duermen (Bilateria, actualizado o 6 de decembro de 2026) (en castelán)", "url": "https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen"},
+        {"titulo": "Grupo ChatGPT-IA-edu", "url": "https://t.me/ChatGPTedu"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55191},
+      "comprobado": "Aberto o artigo de Bilateria: asinado por Juan José de Haro, publicado o 7-11-2026 e actualizado o 6-12-2026; describe memoria por capas, límites e repaso semanal. Comprobados cos mensaxes do grupo (55097, 55150-55194, 55191): 30 axentes do NAS, 18 da redacción, dúas sesións abertas, folla de 300 palabras e caderno de 2000, revisión semanal, variante de axentes desbotables e fixos, límites e gasto; non se comproban noutra fonte e atribúense. «Varias persoas recomendaron» rebaixado a «recomendouse»: só o dixo unha. Ligadas as pezas anteriores do diario (memoria-agentes-ia e Vilamussol, abertas no seu texto).",
+      "ilustracion": "Esquema de tres capas apiladas (instrucciones fijas, hoja corta que se lee siempre, cuaderno largo que se consulta cuando hace falta) y, al lado, un agente jefe que reparte tareas a otros agentes pequeños.",
+      "ilustracion_alt": "Tres capas apiladas coas etiquetas «Instrucións», «Folla curta» e «Caderno», cada vez máis grandes, e á dereita un círculo coa etiqueta «Axente xefe» que se ramifica en tres círculos coa etiqueta «Axentes».",
+      "grafico": null
+    },
+    {
+      "id": "formacion-docente-ia-bihar-virginia",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Formación docente",
+      "titular": "Bihar esixe formación en IA aos seus docentes antes de fin de ano e Virxinia ve carencias",
+      "entradilla": "A India e os Estados Unidos achegan dous datos sobre como se prepara o profesorado para a IA: unha obriga con data e unha enquisa de distritos escolares.",
+      "cuerpo": [
+        "En Bihar, un estado do nordeste da India, o Departamento de Educación ordenou o 4 de decembro de 2026 que o profesorado da escola pública se forme en IA, segundo a web Global Education News. Os seus docentes de primaria e secundaria, uns 524 000, deben rexistrarse antes do 10 de decembro en iGOT Karmayogi, a plataforma de cursos para o persoal da administración, e completar polo menos un curso de IA antes do 31 de decembro. A web enumera dez cursos, entre eles nocións básicas, uso ético e ChatGPT para educadores.",
+        "En Virxinia (Estados Unidos), segundo a canle 29News, unha enquisa do Departamento de Educación do estado recolle as respostas de 94 dos 131 distritos escolares. O 31 % dos distritos dixo sentirse ben ou totalmente preparado para aplicar a IA, o 50 % moderadamente preparado e o 19 % pouco ou nada. Aínda así, o 78 % dos distritos que responderon permite ao alumnado usar IA nalgunhas ou en todas as aulas. O Departamento prevé publicar en 2027 unha guía actualizada para as escolas.",
+        "No grupo ChatGPT-IA-edu compartíronse as dúas noticias e defendeuse que a formación docente en IA será unha necesidade e non unha opción."
+      ],
+      "fuentes": [
+        {"titulo": "AI Enters Government Classrooms: Bihar Sets Training Deadline for 5.24 Lakh Teachers (Global Education News) (en inglés)", "url": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/"},
+        {"titulo": "Statewide survey finds gaps in Virginia schools' readiness for AI (29News) (en inglés)", "url": "https://www.29news.com/2026/12/04/statewide-survey-finds-gaps-virginia-schools-readiness-ai/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55085},
+      "comprobado": "Abertas as dúas noticias: Bihar (orde do 4-12-2026, rexistro ata o 10-12, curso antes do 31-12, 5,24 lakh = 524 000 docentes, dez cursos) e Virxinia (94 de 131 distritos; 31 %, 50 %, 19 %; 78 %; guía en 2027). Coinciden coa peza. Non se abriu a fonte oficial de ningunha das dúas; atribúense á web que as recolle. Sen antecedentes de Bihar nin desta enquisa no publicado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Debuxo dividido en dúas metades coas etiquetas «Bihar» e «Virginia». Á esquerda, un calendario cunha marca vermella leva a un birrete coa etiqueta «Curso obrigatorio». Á dereita, un portapapeis coa etiqueta «Enquisa» leva a un sinal de alerta vermello coa etiqueta «Carencias».",
+      "grafico": null
+    },
+    {
+      "id": "captura-pdf-paginas-chrome",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Extensión da comunidade",
+      "titular": "Captura garda en PDF páxinas web enteiras e, segundo o seu autor, conversas con IA",
+      "entradilla": "Felip Sarroca creou unha extensión de Chrome de código aberto que garda páxinas web enteiras en PDF ou imaxe e, segundo o seu autor, tamén as conversas longas con asistentes de IA.",
+      "cuerpo": [
+        "[Captura](https://felipsarroca.github.io/util-apps/Captura/) é unha extensión de Chrome creada por Felip Sarroca. Segundo o seu autor, que a presentou no grupo Vibe Coding Educativo, garda a páxina de arriba abaixo sen repetir cabeceiras, e tamén conversas de ChatGPT, Claude ou Gemini e outras zonas da páxina que teñen a súa propia barra de desprazamento. O PDF mantén o texto seleccionable e as ligazóns, e non corta liñas, táboas nin imaxes.",
+        "Pensada para a aula, ofrece un documento limpo, sen menús nin anuncios, para imprimir ou pasar ao alumnado, e un editor sinxelo con frechas, recadros e números de paso para facer titoriais. Tamén permite tapar nomes ou correos, que segundo o autor se borran tamén do texto do PDF.",
+        "Segundo o autor, é gratuíta, non pide crear unha conta e todo queda no ordenador, sen pasar por ningún servidor. A súa páxina confirma que o código é aberto (licenza AGPLv3) e que está en oito idiomas; non di nada sobre datos nin prezo, nin liga unha tenda: ofrece un ficheiro ZIP para Chrome e o repositorio co seu código. Antes de usala con material do alumnado, convén comprobar que se captura. O mesmo autor creou [Traces](pieza:2026-11-29/traces-proceso-escritura), que mostra como se escribiu un documento."
+      ],
+      "fuentes": [
+        {"titulo": "Captura, por Felip Sarroca (en catalán)", "url": "https://felipsarroca.github.io/util-apps/Captura/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15696},
+      "comprobado": "Aberta a páxina de Captura: «Extensió de Felip Sarroca», código AGPLv3, oito idiomas, descarga ZIP e repositorio; sen prezo, privacidade nin tenda, e só resume «páxinas web enteiras en PDF, imaxe ou documento limpo». Autor e publicación no grupo coinciden (mensaxe 15696). Gratuidade, sen servidor, conversas de IA, funcións e borrado real de nomes, só segundo o autor; non se probou. Entradilla rebaixada para atribuír ao autor o das conversas de IA.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha xanela de navegador cunha conversa longa, coa etiqueta «Páxina enteira», cunha frecha vermella que baixa de arriba abaixo; unha frecha leva a un documento coas etiquetas «PDF» e «Texto e ligazóns».",
+      "grafico": null
+    },
+    {
+      "id": "seed-audio-capcut-dreamina",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Só en plans de pagamento",
+      "titular": "Seed Audio 1.5 xera audio con varias voces e dobra vídeos a máis de 30 idiomas",
+      "entradilla": "O modelo de audio chega primeiro ás persoas con plan de pagamento de CapCut e Dreamina, segundo a nota de CapCut.",
+      "cuerpo": [
+        "Dola Seed Audio 1.5 é un modelo de IA para crear e editar audio que CapCut, o editor de vídeo, presentou o 30 de novembro de 2026. Está en CapCut e en Dreamina, a súa ferramenta de creación con IA, só nos plans de pagamento: o despregamento comezou o 2 de decembro e nos Estados Unidos chegará nas próximas semanas.",
+        "Segundo a nota de CapCut, xera ata seis minutos de audio dunha vez, crea e edita clips con varias voces, separa un clip en pistas editables e mantén a mesma voz en audios xerados por separado. Tamén dobra vídeos a máis de 30 idiomas e admite ata seis audios de referencia. O audio leva unha marca de auga invisible e credenciais de contido C2PA, un sistema que indica que o material se creou con IA. Para a aula pode servir en vídeos explicativos e dobraxes, sempre revisando o resultado antes de usalo co alumnado."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Dola Seed Audio 1.5 for CapCut and Dreamina (CapCut) (en inglés)", "url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12535},
+      "comprobado": "Aberta a nota de CapCut: data 30-11-2026, despregamento desde o 2-12 para usuarios de pagamento, Estados Unidos nas próximas semanas, seis minutos, varias voces, pistas separadas, mesma voz, dobraxe a máis de 30 idiomas, seis audios de referencia, marca de auga invisible e C2PA. Todo coincide. A utilidade na aula é valoración da redacción, non da nota. Sen antecedentes de CapCut nin Seed Audio no publicado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dúas filas. Arriba, unha cámara de vídeo coa etiqueta «Vídeo» leva a unha icona de tradución coa etiqueta «Máis de 30 idiomas». Abaixo, unha onda de son coa etiqueta «Varias voces» leva a un ollo tachado vermello coa etiqueta «Marca invisible».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "A versión 2.2 de Traces, a extensión de Felip Sarroca que mostra como se escribiu un documento, analiza dunha vez un cartafol de Drive (ata 120 documentos) ou unha tarefa enteira de Classroom e recoñece os traballos en grupo, segundo anunciou o seu autor. Segundo a súa páxina, todo se procesa no navegador. Máis sobre a extensión, no [artigo que lle dedicou o diario](pieza:2026-11-29/traces-proceso-escritura).",
+      "url": "https://felipsarroca.github.io/util-apps/Traces/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15698}
+    }
+  ],
+  "descartado": [
+    "Gemini permite desactivar o adestramento sen perder o historial: xa publicado o 20 e o 25 de novembro; sen novidade comprobada.",
+    "Curva de perda de preadestramento de Anthropic: non se abriu a fonte e o interese para a aula é escaso.",
+    "DaVinci Resolve 21.2.1 e Sans AI (RMIT): non se comprobaron na súa fonte.",
+    "«Familias con inteligencia» (Chema Falcó): promoción dun texto propio, sen comprobar e sen datos novos.",
+    "Bloqueos de contas de Google por Antigravity: só vídeos de YouTube, sen fonte oficial buscada.",
+    "Gemini 4 e repositorios de Google, free-claude-code, aigrok.art: ligazóns a X ou repositorios sen fonte oficial comprobada.",
+    "YouTube e música con IA: xa publicado o 6 de decembro."
+  ],
+  "repaso": [
+    "Axentes: «varias persoas recomendaron» pasa a «recomendouse» (só o dixo unha); mensaxe de referencia cambiada ao 55191, onde Juan José de Haro describe as tres capas.",
+    "Captura: a entradilla atribúe ao autor o das conversas de IA, que a súa páxina non recolle.",
+    "Breve de Traces 2.2: os datos da versión (120 documentos, traballos en grupo) atribúense ao autor; a súa páxina non os trae.",
+    "Bihar, Virxinia e CapCut: cifras e datas confirmadas nas súas fontes, sen cambios.",
+    "Axentes (segunda pasada): abertos o artigo de Bilateria (sinatura, datas, capas e límites coinciden), o mensaxe 55191 (tres capas, 300 e 2000 palabras) e a páxina do grupo; sen cambios."
+  ]
+}

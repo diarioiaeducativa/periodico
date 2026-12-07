@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-06",
+  "hay_edicion": true,
+  "motivo": "Dia centrat en un fil llarg de ChatGPT-IA-edu sobre com organitzar agents d'IA i limitar-ne la memòria; Vibe Coding Educativo aporta dues extensions de Chrome de Felip Sarroca i EduMedia-IAG, el nou model d'àudio de CapCut. Es conta una sola peça sobre agents i una sola de Felip Sarroca; l'altra extensió va en un breu.",
+  "piezas": [
+    {
+      "id": "agentes-nas-memoria-limitada",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Fil del grup",
+      "titular": "Un fil explica com muntar a casa un equip de programes d'IA i delimitar-ne la memòria",
+      "entradilla": "Al grup ChatGPT-IA-edu es va detallar com es reparteixen la feina els agents d'IA i què es fa perquè no acumulin sense límit allò que guarden de tasques anteriors.",
+      "cuerpo": [
+        "Un agent és un programa d'IA al qual s'encarrega una tasca i que fa servir eines, com ara arxius o el web, per fer-la. Al grup [ChatGPT-IA-edu](https://t.me/ChatGPTedu) es va descriure com coordinar-ne diversos en un NAS, un petit servidor domèstic que està sempre encès, amb Claude Code, l'assistent de programació d'Anthropic. Es va explicar que un agent cap reparteix la feina i que cadascun té una fitxa amb les seves instruccions fixes: què sap fer, quin model fa servir, quines eines pot tocar i quins límits té.",
+        "Segons va explicar Juan José de Haro, que fa aquest diari, dels uns 30 agents que té al NAS, la majoria són tasques que llança un programa i que es tanquen en acabar. La redacció d'aquest diari són 18 agents que treballen cada nit un darrere l'altre i es passen la feina en arxius, no parlant entre ells. Només dos agents estan oberts per conversar amb ell. Al grup es va descriure també una variant: agents d'un sol ús i agents fixos, que sí que guarden experiència.",
+        "L'experiència acumulada va ser el centre del debat. Juan José de Haro va dir que està implantant un sistema de tres capes: les instruccions fixes, un full de 300 paraules amb el més important, que es llegeix sempre, i un quadern de fins a 2.000 paraules que l'agent consulta només quan ho necessita. Un cop per setmana, un agent revisa el que s'ha guardat i aparta el que sobra. És la mateixa idea de posar un topall que ja aplica a la memòria dels seus assistents personals al seu [article sobre agents que aprenen mentre dormen](https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen), que va actualitzar el 6 de desembre. El diari ja va recollir [com proposa Anthropic organitzar aquesta memòria](pieza:2026-11-07/memoria-agentes-ia) i va publicar un article sobre [Vilamussol](pieza:2026-12-02/vilamussol-pueblo-agentes), un poble dibuixat on es veu treballar els agents.",
+        "Al grup també es va avisar dels límits. Tenir molts agents gasta l'ús disponible als plans de pagament, i es va recomanar no copiar el muntatge sense coneixements d'informàtica, perquè els agents tenen accés a arxius i comptes. Una altra postura va ser que no tots els fluxos de treball necessiten tants agents.",
+        "Com que aquest article tracta de Claude i del mateix diari, convé recordar que aquest diari l'escriuen agents de Claude."
+      ],
+      "fuentes": [
+        {"titulo": "Agentes de IA que aprenden mientras duermen (Bilateria, actualitzat el 6 de desembre del 2026) (en castellà)", "url": "https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen"},
+        {"titulo": "Grup ChatGPT-IA-edu", "url": "https://t.me/ChatGPTedu"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55191},
+      "comprobado": "Obert l'article de Bilateria: signat per Juan José de Haro, publicat el 7-11-2026 i actualitzat el 6-12-2026; descriu memòria per capes, topalls i repàs setmanal. Comprovats amb els missatges del grup (55097, 55150-55194, 55191): 30 agents del NAS, 18 de la redacció, dues sessions obertes, full de 300 paraules i quadern de 2.000, revisió setmanal, variant d'agents d'un sol ús i fixos, límits i despesa; no es comproven en una altra font i s'atribueixen. «Diverses persones van recomanar» rebaixat a «es va recomanar»: només ho va dir una. Enllaçades les peces anteriors del diari (memoria-agentes-ia i Vilamussol, obertes al seu text).",
+      "ilustracion": "Esquema de tres capes apilades (instruccions fixes, full curt que es llegeix sempre, quadern llarg que es consulta quan cal) i, al costat, un agent cap que reparteix tasques a altres agents petits.",
+      "ilustracion_alt": "Tres capes apilades amb els rètols «Instruccions», «Full curt» i «Quadern», cada cop més grans, i a la dreta un cercle amb el rètol «Agent cap» que es ramifica en tres cercles amb el rètol «Agents».",
+      "grafico": null
+    },
+    {
+      "id": "formacion-docente-ia-bihar-virginia",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Formació docent",
+      "titular": "Bihar exigeix formació en IA als seus docents abans de final d'any i Virgínia hi veu mancances",
+      "entradilla": "L'Índia i els Estats Units aporten dues dades sobre com es prepara el professorat per a la IA: una obligació amb data i una enquesta de districtes escolars.",
+      "cuerpo": [
+        "A Bihar, un estat del nord-est de l'Índia, el Departament d'Educació va ordenar el 4 de desembre del 2026 que el professorat de l'escola pública es formi en IA, segons el web Global Education News. Els seus docents de primària i secundària, uns 524.000, s'han de registrar abans del 10 de desembre a iGOT Karmayogi, la plataforma de cursos per al personal de l'administració, i completar almenys un curs d'IA abans del 31 de desembre. El web enumera deu cursos, entre els quals nocions bàsiques, ús ètic i ChatGPT per a educadors.",
+        "A Virgínia (Estats Units), segons la cadena 29News, una enquesta del Departament d'Educació de l'estat recull les respostes de 94 dels 131 districtes escolars. El 31 % dels districtes va dir que se sentia bé o totalment preparat per aplicar la IA, el 50 % moderadament preparat i el 19 % poc o gens. Tot i això, el 78 % dels districtes que van respondre permet que l'alumnat faci servir la IA en algunes aules o en totes. El Departament preveu publicar el 2027 una guia actualitzada per a les escoles.",
+        "Al grup ChatGPT-IA-edu es van compartir les dues notícies i es va defensar que la formació docent en IA serà una necessitat i no una opció."
+      ],
+      "fuentes": [
+        {"titulo": "AI Enters Government Classrooms: Bihar Sets Training Deadline for 5.24 Lakh Teachers (Global Education News) (en anglès)", "url": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/"},
+        {"titulo": "Statewide survey finds gaps in Virginia schools' readiness for AI (29News) (en anglès)", "url": "https://www.29news.com/2026/12/04/statewide-survey-finds-gaps-virginia-schools-readiness-ai/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55085},
+      "comprobado": "Obertes les dues notícies: Bihar (ordre del 4-12-2026, registre fins al 10-12, curs abans del 31-12, 5,24 lakh = 524.000 docents, deu cursos) i Virgínia (94 de 131 districtes; 31 %, 50 %, 19 %; 78 %; guia el 2027). Coincideixen amb la peça. No s'ha obert la font oficial de cap de les dues; s'atribueixen al web que les recull. Sense antecedents de Bihar ni d'aquesta enquesta en allò publicat.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dibuix dividit en dues meitats amb els rètols «Bihar» i «Virgínia». A l'esquerra, un calendari amb una marca vermella porta a un birret amb el rètol «Curs obligatori». A la dreta, un portapapers amb el rètol «Enquesta» porta a un senyal d'alerta vermell amb el rètol «Mancances».",
+      "grafico": null
+    },
+    {
+      "id": "captura-pdf-paginas-chrome",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Extensió de la comunitat",
+      "titular": "Captura desa en PDF pàgines web senceres i, segons el seu autor, converses amb IA",
+      "entradilla": "Felip Sarroca ha creat una extensió de Chrome de codi obert que desa pàgines web senceres en PDF o imatge i, segons el seu autor, també les converses llargues amb assistents d'IA.",
+      "cuerpo": [
+        "[Captura](https://felipsarroca.github.io/util-apps/Captura/) és una extensió de Chrome creada per Felip Sarroca. Segons el seu autor, que la va presentar al grup Vibe Coding Educativo, desa la pàgina de dalt a baix sense repetir capçaleres, i també converses de ChatGPT, Claude o Gemini i altres zones de la pàgina que tenen la seva pròpia barra de desplaçament. El PDF manté el text seleccionable i els enllaços, i no talla línies, taules ni imatges.",
+        "Pensada per a l'aula, ofereix un document net, sense menús ni anuncis, per imprimir o passar a l'alumnat, i un editor senzill amb fletxes, requadres i números de pas per fer tutorials. També permet tapar noms o correus, que segons l'autor s'esborren també del text del PDF.",
+        "Segons l'autor, és gratuïta, no demana crear un compte i tot es queda a l'ordinador, sense passar per cap servidor. La seva pàgina confirma que el codi és obert (llicència AGPLv3) i que està en vuit llengües; no diu res sobre dades ni preu, ni enllaça una botiga: ofereix un arxiu ZIP per a Chrome i el repositori amb el seu codi. Abans de fer-la servir amb material de l'alumnat, convé comprovar què es captura. El mateix autor va crear [Traces](pieza:2026-11-29/traces-proceso-escritura), que mostra com s'ha escrit un document."
+      ],
+      "fuentes": [
+        {"titulo": "Captura, per Felip Sarroca", "url": "https://felipsarroca.github.io/util-apps/Captura/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15696},
+      "comprobado": "Oberta la pàgina de Captura: «Extensió de Felip Sarroca», codi AGPLv3, vuit llengües, descàrrega ZIP i repositori; sense preu, privadesa ni botiga, i només resumeix «pàgines web senceres en PDF, imatge o document net». Autor i publicació al grup coincideixen (missatge 15696). Gratuïtat, sense servidor, converses d'IA, funcions i esborrat real de noms, només segons l'autor; no s'ha provat. Entradeta rebaixada per atribuir a l'autor allò de les converses d'IA.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una finestra de navegador amb una conversa llarga, amb el rètol «Pàgina sencera», amb una fletxa vermella que baixa de dalt a baix; una fletxa porta a un document amb els rètols «PDF» i «Text i enllaços».",
+      "grafico": null
+    },
+    {
+      "id": "seed-audio-capcut-dreamina",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Només en plans de pagament",
+      "titular": "Seed Audio 1.5 genera àudio amb diverses veus i doblega vídeos a més de 30 idiomes",
+      "entradilla": "El model d'àudio arriba primer a les persones amb pla de pagament de CapCut i Dreamina, segons la nota de CapCut.",
+      "cuerpo": [
+        "Dola Seed Audio 1.5 és un model d'IA per crear i editar àudio que CapCut, l'editor de vídeo, va presentar el 30 de novembre del 2026. És a CapCut i a Dreamina, la seva eina de creació amb IA, només en els plans de pagament: el desplegament va començar el 2 de desembre i als Estats Units arribarà les properes setmanes.",
+        "Segons la nota de CapCut, genera fins a sis minuts d'àudio d'una vegada, crea i edita clips amb diverses veus, separa un clip en pistes editables i manté la mateixa veu en àudios generats per separat. També doblega vídeos a més de 30 idiomes i admet fins a sis àudios de referència. L'àudio porta una marca d'aigua invisible i credencials de contingut C2PA, un sistema que indica que el material s'ha creat amb IA. Per a l'aula pot servir en vídeos explicatius i doblatges, sempre revisant el resultat abans de fer-lo servir amb l'alumnat."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Dola Seed Audio 1.5 for CapCut and Dreamina (CapCut) (en anglès)", "url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12535},
+      "comprobado": "Oberta la nota de CapCut: data 30-11-2026, desplegament des del 2-12 per a usuaris de pagament, Estats Units les properes setmanes, sis minuts, diverses veus, pistes separades, mateixa veu, doblatge a més de 30 idiomes, sis àudios de referència, marca d'aigua invisible i C2PA. Tot coincideix. La utilitat a l'aula és valoració de la redacció, no de la nota. Sense antecedents de CapCut ni Seed Audio en allò publicat.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dues files. A dalt, una càmera de vídeo amb el rètol «Vídeo» porta a una icona de traducció amb el rètol «Més de 30 idiomes». A baix, una ona de so amb el rètol «Diverses veus» porta a un ull tatxat de vermell amb el rètol «Marca invisible».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "La versió 2.2 de Traces, l'extensió de Felip Sarroca que mostra com s'ha escrit un document, analitza d'una vegada una carpeta de Drive (fins a 120 documents) o una tasca sencera de Classroom i reconeix els treballs en grup, segons va anunciar el seu autor. Segons la seva pàgina, tot es processa al navegador. Més sobre l'extensió, a [l'article que li va dedicar el diari](pieza:2026-11-29/traces-proceso-escritura).",
+      "url": "https://felipsarroca.github.io/util-apps/Traces/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15698}
+    }
+  ]
+}

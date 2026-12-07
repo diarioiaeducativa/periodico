@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-06",
+ "elegida": {
+  "n": 3,
+  "pieza": "captura-pdf-paginas-chrome",
+  "idea": "Una extensión guarda en PDF la conversación entera con una IA, y Algoritmo, que celebraba que quedara constancia de su trabajo, cae en que también saldrán sus seis disculpas por el mismo error (remata Algoritmo, que se lleva el chasco, y Tiza acaba riendo; de noche, en casa).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, guardando una charla con la IA.",
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Esta extensión guarda en PDF la conversación entera con una IA.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¡Por fin quedará constancia de mi trabajo!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "De arriba abajo, sin cortar nada.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Mis seis disculpas por el mismo error también?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 3 es la que más gracia tiene (8 tras el afinado): la ironía va contra la propia IA, cualquiera que haya usado un asistente reconoce las disculpas repetidas por el mismo error y se entiende sin leer la noticia. No se inventa nada de la pieza: la extensión guarda conversaciones enteras de arriba abajo, según su autor; las «seis disculpas» son de Algoritmo, no un dato de la noticia. Además cambia el molde: el chasco se lo lleva Algoritmo y Tiza acaba riendo. La 1 (el traslado al equipo sin reuniones) queda muy cerca, pero pide más texto de planteamiento y su remate es más previsible. La 4 tiene un buen cierre («Ese ya era internacional») con una segunda viñeta de puro trámite. La 2 y la 5 se quedan en un comentario con cifras, con remate flojo.",
+ "retoques": "Ritmo: en el original el chiste se decía en la segunda viñeta y la tercera solo lo repetía con caras; ahora Algoritmo se queda callado y «cargando» en la segunda, mientras cae en la cuenta, y la frase de las disculpas pasa a la tercera, con el «también» al final. El primer bocadillo no se toca ni se alarga. Caras y posturas: Tiza empieza neutral en vez de contenta (el recurso fácil) y en la segunda cruza los brazos, postura sin usar en los tres números anteriores; Algoritmo, «cargando» y «abajo» en la segunda en lugar de preocupado y pensar. Se mantienen el «orgulloso» de Algoritmo en la primera, aunque es su cara más repetida, y las manos a la cabeza del final, porque el chiste los necesita. Escenario casa_noche, libre; el portátil ha salido mucho estos días, pero no en el número anterior y la noticia (una extensión del navegador) lo pide. Rótulo de la primera viñeta correcto: sitúa sin adelantar el chiste y tiene 50 caracteres. Ningún bocadillo pasa de 90.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "agentes-nas-memoria-limitada",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Datos fieles (18 agentes, cada noche, uno detrás de otro, por escrito y sin hablar entre ellos). «Ni una reunión. ¿Dónde se pide el traslado?» lo reconoce cualquier docente y el claustro le va, pero necesita dos viñetas de explicación y el remate se ve venir."
+  },
+  {
+   "n": 2,
+   "pieza": "formacion-docente-ia-bihar-virginia",
+   "gracia": 5,
+   "claridad": 7,
+   "remate": 5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Cifras correctas (78 % y 31 %). Es más un comentario editorial que un chiste: la comparación con las excursiones es floja y el remate, largo."
+  },
+  {
+   "n": 3,
+   "pieza": "captura-pdf-paginas-chrome",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "La mejor idea: la IA orgullosa de que quede constancia hasta que recuerda sus disculpas. Tal como llegaba, el remate estaba gastado en la segunda viñeta y la tercera sobraba (gracia 7); con la frase en la tercera, sube."
+  },
+  {
+   "n": 4,
+   "pieza": "seed-audio-capcut-dreamina",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "«Ese ya era internacional» es un buen cierre y el dato (doblaje a más de 30 idiomas) es fiel, pero la segunda viñeta («Todo, menos una cosa») es solo suspense y el penúltimo bocadillo carga con toda la explicación."
+  },
+  {
+   "n": 5,
+   "pieza": "formacion-docente-ia-bihar-virginia",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Datos correctos (orden del 4 de diciembre, curso antes del 31, diez cursos). Hay que hacer la cuenta de las fechas para ver el chiste, y repite el molde gastado: Algoritmo remata sin enterarse y Tiza acaba enfadada. El primer bocadillo, de 86 caracteres, pesa."
+  }
+ ]
+}

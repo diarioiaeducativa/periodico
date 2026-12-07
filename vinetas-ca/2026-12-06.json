@@ -1,0 +1,42 @@
+{
+ "fecha": "2026-12-06",
+ "elegida": {
+  "n": 3,
+  "pieza": "captura-pdf-paginas-chrome",
+  "idea": "Una extensió desa en PDF la conversa sencera amb una IA, i Algorisme, que celebrava que quedés constància de la seva feina, s'adona que també hi sortiran les seves sis disculpes pel mateix error (remata Algorisme, que s'emporta el xasco, i Guix acaba rient; de nit, a casa).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De nit, a casa, desant una conversa amb la IA.",
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {"expresion": "neutral", "postura": "senalar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "orgulloso", "postura": "arriba", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Aquesta extensió desa en PDF la conversa sencera amb una IA.", "tipo": "habla"},
+      {"quien": "algoritmo", "texto": "Per fi quedarà constància de la meva feina!", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {"expresion": "contento", "postura": "cruzar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "cargando", "postura": "abajo", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "De dalt a baix, sense tallar res.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "portatil",
+     "tiza": {"expresion": "riendo", "postura": "jarras", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "avergonzado", "postura": "cabeza", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Les meves sis disculpes pel mateix error també?", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

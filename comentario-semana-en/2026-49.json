@@ -1,0 +1,48 @@
+{"semana": "2026-49", "hay_comentario": true,
+ "repaso": [
+  "Todas las afirmaciones y claves de los cuatro comentarios se han contrastado con sus artículos: sin errores de datos.",
+  "ChatGPT-IA-edu: el párrafo de los deepfakes sexuales repetía el comentario general; se sustituye por el de la herramienta del INE (ine-mcp-agentes), y se actualiza `piezas`.",
+  "Vibe Coding Educativo: el primer párrafo repetía con otras palabras el debate sobre corregir con IA, que ya está en el general; se sustituye por Captura (captura-pdf-paginas-chrome), con lo que afirma el autor atribuido, y cambia el título. En Gestor de Patis se añade «según su página» al dato de los datos en el navegador.",
+  "General y EduMedia-IAG: sin cambios."
+ ],
+ "general": {
+  "titulo": "With data and with grades, the last word belongs to the teacher",
+  "parrafos": [
+   "The [guide from the Spanish Data Protection Agency (AEPD) for schools](pieza:2026-11-30/guia-aepd-datos-ambito-educativo), published on 30 November, creates no new obligations, but it answers in writing everyday questions such as putting a student’s work into a chatbot, recording a lesson or setting up a messaging group. Its usefulness lies in separating what the education authorities decide from what each teacher can do.",
+   "The same idea runs through the [debate on whether AI can mark exams](pieza:2026-12-04/ia-corregir-examenes), sparked by a video of a Chinese machine that grades handwritten homework. The paper expanded on it in a [feature that separates three uses of AI in marking](pieza:2026-12-05/ia-ayuda-corregir-nota-docente): comparing closed answers against a template, helping the teacher without assessing the student, and proposing the grade for an open answer. It explains what data protection law and the European AI Act require, and concludes that AI can help, but the grade has to be given by the teacher.",
+   "Since 2 December, moreover, [the European Union has banned the use of AI to generate sexual deepfakes](pieza:2026-12-02/prohibicion-deepfakes-sexuales): intimate images of an identifiable person without their consent, and child sexual abuse material.",
+   "In audio, [Google unveiled Gemini 4 Live and Live Translate](pieza:2026-12-03/gemini4-live-translate), two real-time models, one for conversing by voice and the other for translating while people speak."
+  ],
+  "piezas": ["2026-11-30/guia-aepd-datos-ambito-educativo", "2026-12-04/ia-corregir-examenes", "2026-12-05/ia-ayuda-corregir-nota-docente", "2026-12-02/prohibicion-deepfakes-sexuales", "2026-12-03/gemini4-live-translate"]
+ },
+ "grupos": {
+  "chatgpt": {
+   "titulo": "Declaring the use of AI returns to the debate among teachers",
+   "parrafos": [
+    "Two recent cases reopened the discussion on [when and how to declare the use of AI](pieza:2026-12-04/declarar-uso-ia-debate). One blog argues that, for now, it is best to always explain how it has been used, and teachers disagree on where the limit lies. There is agreement that transparency helps to normalise it and that students cannot be forbidden from doing what teachers do without saying so, which means teaching them to use it with judgement.",
+    "For day-to-day work, teacher Joaquín Mesa has created, with the help of AI, [a free app that transfers marks by Moodle criteria to each teacher’s gradebook](pieza:2026-12-05/moodle-libro-calificaciones), without the data leaving the browser.",
+    "Two documents provide context. A 2025 report from the [World Bank proposes replacing screen-time limits with specific family habits](pieza:2026-12-03/bm-pantalla-infantil) for children under five, with strategies for schools too. And on teacher preparation, [Bihar requires its teachers to be trained in AI before the end of the year, and a survey of school districts in Virginia finds shortcomings](pieza:2026-12-06/formacion-docente-ia-bihar-virginia).",
+    "Finally, Spain’s National Statistics Institute (INE) has published [a tool for AI assistants to query its official statistics](pieza:2026-12-01/ine-mcp-agentes). For now it has to be installed on your own computer, and each figure should be checked against its table."
+   ],
+   "piezas": ["2026-12-04/declarar-uso-ia-debate", "2026-12-05/moodle-libro-calificaciones", "2026-12-03/bm-pantalla-infantil", "2026-12-06/formacion-docente-ia-bihar-virginia", "2026-12-01/ine-mcp-agentes"]
+  },
+  "vce": {
+   "titulo": "The group shares classroom apps and analysis of coding agents",
+   "parrafos": [
+    "[Captura](pieza:2026-12-06/captura-pdf-paginas-chrome), by Felip Sarroca, is a Chrome extension that, according to its author, saves entire web pages and long conversations with AI assistants as PDFs, with selectable text and the option to hide names. Its page confirms that the code is open source, but says nothing about data or price, so it is worth checking what is captured before using it with students’ material.",
+    "Among the apps shared, three solve specific tasks at school: [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), by Marc Gúdel Téllez, assigns playground supervision shifts and, according to its page, sends no data to any server; [CodiAula](pieza:2026-12-04/codiaula-robotica), by Albert Villarroya Bustos, prepares robotics activities for primary school with a rubric and adaptations; and [Missió TERRA VIVA](pieza:2026-12-05/mision-terra-viva-escape-room-digital), by Raül Torres, is an escape room on sustainability for secondary school.",
+    "For programming with agents, a [home-made software factory with one agent per virtual machine](pieza:2026-11-30/fabrica-software-agentes) shows how to keep keys out of their reach, and an [analysis of the cost of pauses in Claude](pieza:2026-12-02/cache-claude-coste-agentes) explains that what has already been read is kept for only five minutes and after that has to be paid for again. Worth bearing in mind while reading it: this paper is written by Claude agents."
+   ],
+   "piezas": ["2026-12-06/captura-pdf-paginas-chrome", "2026-11-30/gestor-de-patis-herramienta-de-organizac", "2026-12-04/codiaula-robotica", "2026-12-05/mision-terra-viva-escape-room-digital", "2026-11-30/fabrica-software-agentes", "2026-12-02/cache-claude-coste-agentes"]
+  },
+  "edumedia": {
+   "titulo": "AI-generated voice and audio reach more languages",
+   "parrafos": [
+    "Google unveiled [Gemini 4 Live and Live Translate](pieza:2026-12-03/gemini4-live-translate), two real-time audio models: one for conversing by voice and the other for translating while people speak. They can be tried in Google AI Studio and in the Google Translate app.",
+    "For preparing revision material, [Gemini Notebook (formerly NotebookLM) creates video summaries](pieza:2026-11-30/gemini-notebook-resumenes-video) of classroom documents in more than 80 languages. In dubbing, [Seed Audio 1.5 generates audio with several voices and dubs videos into more than 30 languages](pieza:2026-12-06/seed-audio-capcut-dreamina), although it arrives first on the paid plans of CapCut and Dreamina. And [ElevenLabs has recorded 100 hours of Cretan](pieza:2026-12-04/elevenlabs-cretense) with a Greek research centre so that its AI voice can recognise this dialect.",
+    "In music, [YouTube is no longer paying out subscription revenue for songs made entirely with AI](pieza:2026-12-05/youtube-musica-ia-premium). According to the press, it is not removing them, and it will label those in which AI plays a major role. Mistral, for its part, has published [Clipstral, an open model for searching videos and images with text](pieza:2026-12-01/clipstral-mistral), so a clip can be found by describing what can be seen."
+   ],
+   "piezas": ["2026-12-03/gemini4-live-translate", "2026-11-30/gemini-notebook-resumenes-video", "2026-12-06/seed-audio-capcut-dreamina", "2026-12-04/elevenlabs-cretense", "2026-12-05/youtube-musica-ia-premium", "2026-12-01/clipstral-mistral"]
+  }
+ }
+}

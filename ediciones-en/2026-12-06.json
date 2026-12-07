@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-06",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "agentes-nas-memoria-limitada",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Group thread",
+      "titular": "A thread explains how to set up a home team of AI programs and limit their memory",
+      "entradilla": "In the ChatGPT-IA-edu group, members detailed how AI agents share out the work and what is done to stop them endlessly accumulating what they keep from earlier tasks.",
+      "cuerpo": [
+        "An agent is an AI program that is given a task and uses tools, such as files or the web, to carry it out. In the [ChatGPT-IA-edu](https://t.me/ChatGPTedu) group, members described how to coordinate several of them on a NAS, a small home server that is always switched on, using Claude Code, Anthropic’s programming assistant. A lead agent hands out the work, members said, and each agent has a card of fixed instructions: what it can do, which model it uses, which tools it may touch and what limits it has.",
+        "According to Juan José de Haro, who produces this paper, most of the roughly 30 agents he has on the NAS are tasks launched by a program that shut down when they finish. The editorial team of this paper is made up of 18 agents that work one after another every night, passing the work on in files rather than talking to each other. Only two agents are kept open to chat with him. The group also described a variant: disposable agents and permanent agents, which do keep experience.",
+        "The experience agents accumulate was the heart of the debate. Juan José de Haro said he is putting in place a three-layer system: the fixed instructions, a 300-word sheet with the most important points, which is always read, and a notebook of up to 2,000 words that the agent consults only when it needs to. Once a week, an agent reviews what has been saved and sets aside what is surplus. It is the same idea of setting a cap that he already applies to the memory of his personal assistants in his [article on agents that learn while they sleep](https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen), which he updated on 6 December. The paper has already covered [how Anthropic proposes organising that memory](pieza:2026-11-07/memoria-agentes-ia) and published an article about [Vilamussol](pieza:2026-12-02/vilamussol-pueblo-agentes), a drawn village where you can watch agents at work.",
+        "The group also warned about the limits. Having many agents uses up the allowance on paid plans, and one member advised against copying the setup without computing knowledge, because the agents have access to files and accounts. Another view was that not every workflow needs so many agents.",
+        "As this article is about Claude and about the paper itself, it is worth remembering that this paper is written by Claude agents."
+      ],
+      "fuentes": [
+        {"titulo": "Agentes de IA que aprenden mientras duermen (Bilateria, updated 6 December 2026) (in Spanish)", "url": "https://educacion.bilateria.org/agentes-de-ia-que-aprenden-mientras-duermen"},
+        {"titulo": "ChatGPT-IA-edu group (in Spanish)", "url": "https://t.me/ChatGPTedu"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55191},
+      "comprobado": "Abierto el artículo de Bilateria: firmado por Juan José de Haro, publicado el 7-11-2026 y actualizado el 6-12-2026; describe memoria por capas, topes y repaso semanal. Comprobados con los mensajes del grupo (55097, 55150-55194, 55191): 30 agentes del NAS, 18 de la redacción, dos sesiones abiertas, hoja de 300 palabras y cuaderno de 2.000, revisión semanal, variante de agentes desechables y fijos, límites y gasto; no se comprueban en otra fuente y se atribuyen. “Varias personas recomendaron” rebajado a “se recomendó”: solo lo dijo una. Enlazadas las piezas anteriores del diario (memoria-agentes-ia y Vilamussol, abiertas en su texto).",
+      "ilustracion": "Esquema de tres capas apiladas (instrucciones fijas, hoja corta que se lee siempre, cuaderno largo que se consulta cuando hace falta) y, al lado, un agente jefe que reparte tareas a otros agentes pequeños.",
+      "ilustracion_alt": "Three stacked layers labelled “Instructions”, “Short sheet” and “Notebook”, each one larger than the last, and on the right a circle labelled “Lead agent” that branches into three circles labelled “Agents”."
+    },
+    {
+      "id": "formacion-docente-ia-bihar-virginia",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Teacher training",
+      "titular": "Bihar requires teachers to train in AI before the end of the year, and Virginia sees gaps",
+      "entradilla": "India and the United States offer two data points on how teachers are being prepared for AI: a mandate with a deadline and a survey of school districts.",
+      "cuerpo": [
+        "In Bihar, a state in north-eastern India, the Department of Education ordered on 4 December 2026 that state school teachers train in AI, according to the website Global Education News. Its primary and secondary teachers, about 524,000, must register by 10 December on iGOT Karmayogi, the course platform for civil service staff, and complete at least one AI course by 31 December. The website lists ten courses, including the basics, ethical use and ChatGPT for educators.",
+        "In Virginia (United States), according to the broadcaster 29News, a survey by the state Department of Education gathers responses from 94 of the 131 school districts. Some 31% of districts said they felt well or fully prepared to implement AI, 50% moderately prepared and 19% barely or not at all. Even so, 78% of the districts that responded allow students to use AI in some or all classrooms. The department plans to publish updated guidance for schools in 2027.",
+        "In the ChatGPT-IA-edu group, both stories were shared and it was argued that teacher training in AI will be a necessity and not an option."
+      ],
+      "fuentes": [
+        {"titulo": "AI Enters Government Classrooms: Bihar Sets Training Deadline for 5.24 Lakh Teachers (Global Education News)", "url": "https://globaleducationnews.org/ai-enters-government-classrooms-bihar-sets-training-deadline-for-5-24-lakh-teachers/"},
+        {"titulo": "Statewide survey finds gaps in Virginia schools' readiness for AI (29News)", "url": "https://www.29news.com/2026/12/04/statewide-survey-finds-gaps-virginia-schools-readiness-ai/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55085},
+      "comprobado": "Abiertas las dos noticias: Bihar (orden del 4-12-2026, registro hasta el 10-12, curso antes del 31-12, 5,24 lakh = 524.000 docentes, diez cursos) y Virginia (94 de 131 distritos; 31 %, 50 %, 19 %; 78 %; guía en 2027). Coinciden con la pieza. No se ha abierto la fuente oficial de ninguna de las dos; se atribuyen a la web que las recoge. Sin antecedentes de Bihar ni de esta encuesta en lo publicado.",
+      "ilustracion": null,
+      "ilustracion_alt": "A drawing split into two halves labelled “Bihar” and “Virginia”. On the left, a calendar with a red mark leads to a graduation cap labelled “Compulsory course”. On the right, a clipboard labelled “Survey” leads to a red alert sign labelled “Gaps”."
+    },
+    {
+      "id": "captura-pdf-paginas-chrome",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Community extension",
+      "titular": "Captura saves whole web pages as PDF and, according to its author, AI conversations too",
+      "entradilla": "Felip Sarroca has created an open-source Chrome extension that saves whole web pages as PDF or image and, according to its author, long conversations with AI assistants as well.",
+      "cuerpo": [
+        "[Captura](https://felipsarroca.github.io/util-apps/Captura/) is a Chrome extension created by Felip Sarroca. According to its author, who presented it in the Vibe Coding Educativo group, it saves the page from top to bottom without repeating headers, and also conversations in ChatGPT, Claude or Gemini and other areas of the page that have their own scroll bar. The PDF keeps the text selectable and the links working, and does not cut through lines, tables or images.",
+        "Designed for the classroom, it produces a clean document, without menus or adverts, to print or hand out to students, and a simple editor with arrows, boxes and step numbers for making tutorials. It also lets users cover up names or email addresses, which according to the author are also deleted from the PDF’s text.",
+        "According to the author, it is free, does not require creating an account and everything stays on the computer, without passing through any server. Its page confirms that the code is open (AGPLv3 licence) and that it comes in eight languages; it says nothing about data or price, nor does it link to a store: it offers a ZIP file for Chrome and the repository with its code. Before using it with students’ material, it is worth checking what is captured. The same author created [Traces](pieza:2026-11-29/traces-proceso-escritura), which shows how a document was written."
+      ],
+      "fuentes": [
+        {"titulo": "Captura, by Felip Sarroca (in Catalan)", "url": "https://felipsarroca.github.io/util-apps/Captura/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15696},
+      "comprobado": "Abierta la página de Captura: “Extensió de Felip Sarroca”, código AGPLv3, ocho idiomas, descarga ZIP y repositorio; sin precio, privacidad ni tienda, y solo resume “páginas web enteras en PDF, imagen o documento limpio”. Autor y publicación en el grupo coinciden (mensaje 15696). Gratuidad, sin servidor, conversaciones de IA, funciones y borrado real de nombres, solo según el autor; no se ha probado. Entradilla rebajada para atribuir al autor lo de las conversaciones de IA.",
+      "ilustracion": null,
+      "ilustracion_alt": "A browser window with a long conversation, labelled “Whole page”, with a red arrow running from top to bottom; an arrow leads to a document labelled “PDF” and “Text and links”."
+    },
+    {
+      "id": "seed-audio-capcut-dreamina",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Paid plans only",
+      "titular": "Seed Audio 1.5 generates audio with several voices and dubs videos into more than 30 languages",
+      "entradilla": "The audio model is reaching paying CapCut and Dreamina subscribers first, according to CapCut’s announcement.",
+      "cuerpo": [
+        "Dola Seed Audio 1.5 is an AI model for creating and editing audio that CapCut, the video editor, presented on 30 November 2026. It is available in CapCut and in Dreamina, its AI creation tool, on paid plans only: the rollout began on 2 December and will reach the United States in the coming weeks.",
+        "According to CapCut’s announcement, it generates up to six minutes of audio at a time, creates and edits clips with several voices, splits a clip into editable tracks and keeps the same voice across separately generated audio. It also dubs videos into more than 30 languages and accepts up to six reference audio files. The audio carries an invisible watermark and C2PA content credentials, a system that indicates that material was created with AI. In the classroom it could be useful for explainer videos and dubbing, as long as the result is checked before it is used with students."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Dola Seed Audio 1.5 for CapCut and Dreamina (CapCut)", "url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12535},
+      "comprobado": "Abierta la nota de CapCut: fecha 30-11-2026, despliegue desde el 2-12 para usuarios de pago, Estados Unidos en las próximas semanas, seis minutos, varias voces, pistas separadas, misma voz, doblaje a más de 30 idiomas, seis audios de referencia, marca de agua invisible y C2PA. Todo coincide. La utilidad en el aula es valoración de la redacción, no de la nota. Sin antecedentes de CapCut ni Seed Audio en lo publicado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Two rows. At the top, a video camera labelled “Video” leads to a translation icon labelled “30+ languages”. Below, a sound wave labelled “Several voices” leads to a red crossed-out eye labelled “Invisible mark”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Version 2.2 of Traces, Felip Sarroca’s extension that shows how a document was written, analyses a whole Drive folder (up to 120 documents) or an entire Classroom assignment in one go and recognises group work, according to its author. According to its page, everything is processed in the browser. More about the extension in [the article the paper devoted to it](pieza:2026-11-29/traces-proceso-escritura).",
+      "url": "https://felipsarroca.github.io/util-apps/Traces/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15698}
+    }
+  ]
+}
