@@ -59,5 +59,5 @@ clasificadas por cómo las explica el corrector; el tipo exacto lo pone él desd
 
 ## Validación
 
-Pendiente. Si a principios de febrero de 2027 el redactor sigue en unas 12 correcciones por noche, el sistema no
-funciona. Leer una lección no garantiza cumplirla, y una bajada puede deberse a otra cosa (otro modelo, otros temas).
+Pendiente. El 14-12-2026, con siete noches, se mira la media de correcciones al redactor (antes, 11,7): con 8 o menos,
+mejora; con 12 o más, no, y se cambian las lecciones; en medio, se mira otra semana. Leer una lección no garantiza cumplirla, y una bajada puede deberse a otra cosa (otro modelo, otros temas).
