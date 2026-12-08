@@ -1,0 +1,437 @@
+{
+ "fecha": "2026-12-07",
+ "candidatas": [
+  {
+   "pieza": "cronografia-lineas-tiempo",
+   "idea": "La línea de tiempo entera viaja dentro del enlace; Tiza lo copia en la pizarra toda la clase y Algoritmo le avisa de que se ha saltado una letra, por el Jurásico (remata Algoritmo; el chasco es de Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, con una línea de tiempo para compartir.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La línea de tiempo entera viaja dentro del enlace. Lo copio en la pizarra.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Entera? ¿Desde los dinosaurios?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Media hora después.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "izquierda"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "…barra, guion, siete, a, equis, guion bajo…",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Al sonar el timbre.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Ya está. Entero.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Te has saltado una letra. Por el Jurásico, más o menos.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "Para que la dirección de la web lleve su nombre hay que crear una organización, y Tiza funda la suya con una sola persona: la primera de su vida sin reuniones (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profesores, publicando una web.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Para que la dirección de la web lleve su nombre, hay que crear una organización.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Una organización? ¿Con junta, comisiones y actas?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Con una persona: yo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La primera organización de mi vida sin reuniones.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "memoria-expandida-web",
+   "idea": "Varios agentes de IA comparten memoria y la corrección hecha a uno les sirve a todos; Tiza pregunta por «lo del viernes» y Algoritmo, colorado, admite que también (el chasco es de Algoritmo).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, hablando de agentes de IA con memoria.",
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ahora varios agentes de IA compartimos memoria: lo que aprende uno lo saben todos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿También las correcciones?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Sobre todo: me corriges a mí y les sirve a los demás.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y lo del viernes?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "También.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "cronografia-lineas-tiempo",
+   "idea": "La línea de tiempo tiene zoom de millones de años a días; Tiza pide ver lo que falta para las vacaciones y, al verlo en días, prefiere volver a la escala de millones de años (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profesores, con una línea de tiempo.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Esta línea de tiempo tiene zoom: va de millones de años a días.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "A ver: de aquí a las vacaciones.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ampliando… Un poco más… Ya se ve, en días.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Déjalo en millones de años. Es como se me van a hacer.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": false,
+   "no_cabe": [
+    "viñeta 1: habla primero quien está a la derecha, pero uno encima del otro los globos no caben ni con el de arriba a todo el ancho (sobran 13 px)"
+   ]
+  },
+  {
+   "pieza": "memoria-expandida-web",
+   "idea": "Frente a la memoria en cuatro capas de los agentes, el claustro tiene una sola, las actas, que se consultan solo cuando hay que demostrar que aquello ya se dijo (remata Tiza; en el claustro, contra la burocracia).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, hablando de la memoria de los agentes.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "papeles",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Una memoria en cuatro capas: perfil, notas, wiki y conversaciones.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "papeles",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Aquí tenemos una sola capa: las actas.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y cuándo se consultan?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "papeles",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Solo cuando hay que demostrar que aquello ya se dijo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

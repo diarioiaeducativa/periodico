@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-07",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "cronografia-lineas-tiempo",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "Cronografía makes timelines with zoom, by hand or with an AI, and needs no account",
+      "entradilla": "Juan José de Haro has created a free web app for making timelines and sharing them without storing them on any server. It works for history, science or any topic with dates.",
+      "cuerpo": [
+        "[Cronografía](https://cronografia.github.io/) is a free web app for making timelines. It was created by Juan José de Haro and presented in the Vibe Coding Educativo group on Monday 7 December. It can be filled in by hand, or you can ask an AI to prepare the events.",
+        "The timeline can be viewed in three ways: an axis with zoom that runs from millions of years down to days, a presentation that shows one event per screen, and a list ordered by eras. The last of these is designed to be accessible.",
+        "No account or server is needed. The whole timeline travels inside the link that is shared, or inside a zip package that opens offline and that the app can also reopen for editing. That is why someone in the group pointed out that the links are extremely long. It is available in Spanish, Catalan, Galician, Basque and English.",
+        "To use an AI, the app provides instructions that you paste into whichever assistant you prefer, with no access keys required. The assistant suggests between 15 and 40 events, each with a date, an explanation and a link to a source, and returns a text that you paste into the app. As with any AI output, the dates and sources should be checked before using it in class.",
+        "The code is published under the AGPL v3 licence (free, on condition that modified versions are free too), and the examples and documentation under CC BY-SA 4.0 (a Creative Commons licence that allows reuse provided the author is credited and the result is shared under the same licence). According to its author, the project was programmed with the help of AI assistants."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cronografía",
+          "url": "https://cronografia.github.io/"
+        },
+        {
+          "titulo": "Cronografía’s instructions for the AI",
+          "url": "https://cronografia.github.io/ia/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15721
+      },
+      "comprobado": "Abiertos el README del proyecto en GitHub (vistas, idiomas, licencias AGPL v3 y CC BY-SA 4.0, zip sin conexión, autoría de Juan José de Haro, programado con asistentes de IA) y la página de instrucciones para la IA (15 a 40 hechos, fecha, texto y fuente). La web principal carga con JavaScript y no devuelve texto. Mensaje #15721 y #15746 (tamaño de los enlaces) contrastados con la pieza.",
+      "ilustracion": "Un eje horizontal de tiempo con una lupa que lo amplía, de la que salen tres formas de verlo: eje, tarjetas una a una y lista por eras; arriba, un enlace y un paquete zip que contienen la línea entera.",
+      "ilustracion_alt": "A link and a zip package, labelled “Link or zip”, next to a timeline axis that a magnifying glass enlarges; from the magnifying glass come three views of the timeline: “Zoomable axis”, “One event at a time” and “List by eras”."
+    },
+    {
+      "id": "memoria-expandida-web",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Community resource",
+      "titular": "Memoria expandida becomes a website so that several AI agents can share what they learn",
+      "entradilla": "Juan José de Haro has gathered his shared-memory system for AI agents into a website, which replaces his earlier article. A correction made to one agent also helps the others.",
+      "cuerpo": [
+        "Juan José de Haro has published the website [Memoria expandida](https://jjdeharo.github.io/memoria-expandida/), which replaces the article in which he explained this system. The paper has already covered it in [an article on agents’ memory](pieza:2026-11-07/memoria-agentes-ia). He announced it on Monday 7 December in the ChatGPT-IA-edu group.",
+        "With this system, the AI agents that work on a computer (Claude Code, Codex and Antigravity), that is, assistants that carry out tasks on it on request, share a four-layer memory: the profile, which is always read; the notes; each project’s wiki (a set of reference pages linked to one another), which is consulted on entering the project; and the conversations, which are searched when needed. A daily review corrects the other layers. Normally each session starts without remembering the previous one; with this system, a correction made to one agent benefits the others.",
+        "It is installed by asking an agent to download the package and follow its instructions. No server is needed. The program is licensed under AGPL v3 and the texts under CC BY-SA 4.0; the current version is 1.1, from 7 December. Its author said in the group that he is preparing a version for agents dedicated to very specific tasks, such as translating texts; it is being tested and he hopes to have results in a week. The paper has also covered [a conversation in the group](pieza:2026-12-06/agentes-nas-memoria-limitada) about how a cap was put on that memory."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Memoria expandida (in Spanish)",
+          "url": "https://jjdeharo.github.io/memoria-expandida/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55240
+      },
+      "comprobado": "Abierta la web jjdeharo.github.io/memoria-expandida: cuatro capas, repaso diario, agentes compatibles, instalación, licencias y versión 1.1 del 7-12-2026. La versión para tareas concretas y su plazo vienen del mensaje #55240 de su autor. Enlazadas las dos piezas previas (2026-11-07/memoria-agentes-ia y 2026-12-06/agentes-nas-memoria-limitada, ambas en publicado.txt).",
+      "ilustracion": null,
+      "ilustracion_alt": "An agent with a terminal sends a red arrow, “Correction”, to a stack of layers labelled “Shared memory”; from it, blue arrows lead to two other agents, labelled “Other agents”. Another label reads “Agent”."
+    },
+    {
+      "id": "krea-enhancer-mejorar-resolucion",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "From the EduMedia archive",
+      "titular": "Krea Enhancer upscales low-resolution images, with a limited free version",
+      "entradilla": "Images created with AI often come out at too low a resolution to print or project. Krea offers a tool that enlarges them and adds detail.",
+      "cuerpo": [
+        "[Krea](https://www.krea.ai/) is an online studio for generating and editing images and video with AI. Its [Enhancer](https://www.krea.ai/apps/image/enhancer) tool increases the resolution of an image or a short video and adds detail: according to its page, up to 22K for images and 8K for video, with files of up to 75 MB. In the EduMedia-IAG group it was shared as a fix for images from Nano Banana, Google's generator, which come out at low resolution; a fourfold enlargement with a visible improvement was shown.",
+        "In class it can be used, for example, to print at a good size the drawings generated in a poster or digital comic project, or to prepare sharp sheets to project. You create an account, upload the image to Enhancer and choose the final resolution. It is wise to limit how much freedom the AI is given, because it adds details that were not in the original and can alter features.",
+        "Krea has a free plan, with no card required, with 100 compute units a day that renew. The Enhancer page offers it at no cost, but the pricing page only says that image upscaling is limited, so it is worth trying it out first. The [terms of use](https://www.krea.ai/terms-of-use) forbid anyone under 13 from signing up and require the legal age of majority or the permission of a responsible adult: the sensible approach is for teachers to be the ones using it. They do not make clear whether uploaded material is used to train models, so images of students should not be uploaded."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Krea",
+          "url": "https://www.krea.ai/"
+        },
+        {
+          "titulo": "Krea Enhancer",
+          "url": "https://www.krea.ai/apps/image/enhancer"
+        },
+        {
+          "titulo": "Krea plans and pricing",
+          "url": "https://www.krea.ai/pricing"
+        },
+        {
+          "titulo": "Krea terms of use",
+          "url": "https://www.krea.ai/terms-of-use"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Krea",
+        "url": "https://www.krea.ai/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 3063
+      },
+      "comprobado": "Comprobado en las webs oficiales. krea.ai: estudio de imagen y vídeo con plan gratuito. Página de Enhancer: hasta 22K en imagen y 8K en vídeo, 75 MB, 15 s, plan gratuito a 0 (no dice si hace falta cuenta). krea.ai/pricing: plan gratuito sin tarjeta, 100 unidades de cálculo al día; el aumento de imágenes figura como limitado y Enhancer no aparece cuantificado en el plan gratuito. Condiciones de uso: no registrarse con menos de 13 años, mayoría de edad legal o permiso de padre, madre o tutor; no mencionan el entrenamiento de modelos (la política de privacidad no se ha podido revisar). Mensaje 3063 de Tamara Llorens confirmado en Telegram: es el del recurso. El diario no ha publicado nada sobre Krea.",
+      "ilustracion": "Una imagen pequeña y pixelada a la izquierda que pasa por una lupa con destellos y sale a la derecha como la misma escena grande y nítida, con una regla que marca el aumento de tamaño.",
+      "ilustracion_alt": "A small, pixelated image, labelled “Low resolution”, passes through a magnifying glass with sparkles, labelled “Enhancer”, and comes out as the same scene of sun and mountain, larger and sharper, with a ruler and the label “More size and detail”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "To get an address of the form project-name.github.io, on GitHub (the service where code is stored and websites can be published) you create an organisation and, within it, a repository with that name, as explained in the Vibe Coding Educativo group. That is how [Cronografía](pieza:2026-12-07/cronografia-lineas-tiempo) was published.",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15722
+      }
+    }
+  ],
+  "hay_edicion": true
+}

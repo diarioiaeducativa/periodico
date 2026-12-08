@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-07",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "cronografia-lineas-tiempo",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Aplicació de la comunitat",
+      "titular": "Cronografía crea línies de temps amb zoom, a mà o amb una IA, i no demana compte",
+      "entradilla": "Juan José de Haro ha creat una aplicació web lliure per fer línies de temps i compartir-les sense desar-les en cap servidor. Serveix per a història, ciències o qualsevol tema amb dates.",
+      "cuerpo": [
+        "[Cronografía](https://cronografia.github.io/) és una aplicació web lliure per fer línies de temps. L'ha creat Juan José de Haro i es va presentar al grup Vibe Coding Educativo el dilluns 7 de desembre. Es pot emplenar a mà o demanar a una IA que prepari els fets.",
+        "La línia es veu de tres maneres: un eix amb zoom que va de milions d'anys a dies, una presentació que mostra un fet per pantalla i una llista ordenada per eres. Aquesta darrera està pensada perquè sigui accessible.",
+        "No cal compte ni servidor. La línia completa viatja dins de l'enllaç que es comparteix o dins d'un paquet zip, que s'obre sense connexió i que l'aplicació també pot tornar a obrir per editar-lo. Per això, al grup es va assenyalar que els enllaços són llarguíssims. Està en castellà, català, gallec, basc i anglès.",
+        "Per utilitzar una IA, l'aplicació ofereix unes instruccions que s'enganxen a l'assistent que cada persona prefereixi, sense necessitat de claus d'accés. L'assistent proposa entre 15 i 40 fets, amb data, explicació i enllaç a una font, i retorna un text que s'enganxa a l'aplicació. Com amb qualsevol resultat d'una IA, convé revisar les dates i les fonts abans d'usar-lo a classe.",
+        "El codi es publica amb llicència AGPL v3 (lliure, amb la condició que les versions modificades també ho siguin) i els exemples i la documentació, amb CC BY-SA 4.0 (una llicència Creative Commons que permet reutilitzar-los citant-ne l'autoria i compartint el resultat amb la mateixa llicència). Segons el seu autor, el projecte es va programar amb l'ajuda d'assistents d'IA."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cronografía",
+          "url": "https://cronografia.github.io/"
+        },
+        {
+          "titulo": "Instruccions per a la IA de Cronografía",
+          "url": "https://cronografia.github.io/ia/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15721
+      },
+      "comprobado": "Abiertos el README del proyecto en GitHub (vistas, idiomas, licencias AGPL v3 y CC BY-SA 4.0, zip sin conexión, autoría de Juan José de Haro, programado con asistentes de IA) y la página de instrucciones para la IA (15 a 40 hechos, fecha, texto y fuente). La web principal carga con JavaScript y no devuelve texto. Mensaje #15721 y #15746 (tamaño de los enlaces) contrastados con la pieza.",
+      "ilustracion": "Un eje horizontal de tiempo con una lupa que lo amplía, de la que salen tres formas de verlo: eje, tarjetas una a una y lista por eras; arriba, un enlace y un paquete zip que contienen la línea entera.",
+      "ilustracion_alt": "Un enllaç i un paquet zip, amb el rètol «Enllaç o zip», al costat d'un eix de temps que una lupa amplia; de la lupa surten tres vistes de la línia: «Eix amb zoom», «Fet a fet» i «Llista per eres»."
+    },
+    {
+      "id": "memoria-expandida-web",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Recurs de la comunitat",
+      "titular": "Memoria expandida passa a ser una web perquè diversos agents d'IA comparteixin el que han après",
+      "entradilla": "Juan José de Haro ha reunit el seu sistema de memòria compartida per a agents d'IA en una web, que substitueix el seu article anterior. Una correcció feta a un agent també serveix als altres.",
+      "cuerpo": [
+        "Juan José de Haro ha publicat la web [Memoria expandida](https://jjdeharo.github.io/memoria-expandida/), que substitueix l'article en què explicava aquest sistema. El diari ja el va recollir en [un article sobre la memòria dels agents](pieza:2026-11-07/memoria-agentes-ia). La va anunciar el dilluns 7 de desembre al grup ChatGPT-IA-edu.",
+        "Amb aquest sistema, els agents d'IA que treballen a l'ordinador (Claude Code, Codex i Antigravity), és a dir, els assistents que hi fan tasques per encàrrec, comparteixen una memòria de quatre capes: el perfil, que es llegeix sempre; les notes; la wiki de cada projecte (unes pàgines de consulta enllaçades entre si), que es consulta en entrar-hi; i les converses, que es cerquen quan cal. Una revisió diària corregeix les altres capes. Normalment cada sessió comença sense recordar l'anterior; amb aquest sistema, una correcció feta a un agent l'aprofiten els altres.",
+        "S'instal·la demanant a un agent que descarregui el paquet i en segueixi les instruccions. No necessita servidor. El programa té llicència AGPL v3 i els textos, CC BY-SA 4.0; la versió actual és la 1.1, del 7 de desembre. El seu autor va dir al grup que prepara una versió per a agents dedicats a tasques molt concretes, com ara traduir textos; està en proves i espera tenir resultats d'aquí a una setmana. El diari ja va recollir [una conversa del grup](pieza:2026-12-06/agentes-nas-memoria-limitada) sobre com es posava un límit a aquesta memòria."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Memoria expandida (en castellà)",
+          "url": "https://jjdeharo.github.io/memoria-expandida/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55240
+      },
+      "comprobado": "Abierta la web jjdeharo.github.io/memoria-expandida: cuatro capas, repaso diario, agentes compatibles, instalación, licencias y versión 1.1 del 7-12-2026. La versión para tareas concretas y su plazo vienen del mensaje #55240 de su autor. Enlazadas las dos piezas previas (2026-11-07/memoria-agentes-ia y 2026-12-06/agentes-nas-memoria-limitada, ambas en publicado.txt).",
+      "ilustracion": null,
+      "ilustracion_alt": "Un agent amb terminal envia una fletxa vermella, «Correcció», a una pila de capes amb el rètol «Memòria compartida»; d'ella surten fletxes blaves cap a dos agents més, amb el rètol «Altres agents». Un altre rètol diu «Agent»."
+    },
+    {
+      "id": "krea-enhancer-mejorar-resolucion",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Del fons d'EduMedia",
+      "titular": "Krea Enhancer amplia imatges de poca resolució amb una versió gratuïta limitada",
+      "entradilla": "Les imatges creades amb IA solen sortir amb poca resolució per imprimir-les o projectar-les. Krea ofereix una eina que les amplia i hi afegeix detall.",
+      "cuerpo": [
+        "[Krea](https://www.krea.ai/) és un estudi en línia per generar i editar imatges i vídeo amb IA. La seva eina [Enhancer](https://www.krea.ai/apps/image/enhancer) augmenta la resolució d'una imatge o d'un vídeo curt i hi afegeix detall: segons la seva pàgina, fins a 22K en imatge i 8K en vídeo, amb arxius de fins a 75 MB. Al grup EduMedia-IAG es va compartir com a remei per a les imatges de Nano Banana, el generador de Google, que surten amb poca resolució; es va mostrar una ampliació de quatre vegades amb una millora visible.",
+        "A classe serveix, per exemple, per imprimir a bona mida els dibuixos generats en un projecte de cartellera o de còmic digital, o per preparar làmines nítides que projectar. Es crea un compte, es puja la imatge a Enhancer i es tria la resolució final. Convé moderar quanta llibertat es deixa a la IA, perquè afegeix detalls que no eren a l'original i pot alterar-ne els trets.",
+        "Krea té un pla gratuït, sense targeta, amb 100 unitats de càlcul al dia que es renoven. La pàgina d'Enhancer l'ofereix sense cost, però la de preus només diu que l'augment d'imatges és limitat, de manera que convé provar-lo abans. Les [condicions d'ús](https://www.krea.ai/terms-of-use) prohibeixen registrar-se als menors de 13 anys i exigeixen la majoria d'edat legal o el permís d'una persona adulta responsable: el més assenyat és que l'usi el professorat. No aclareixen si el que es puja serveix per entrenar models, així que no s'han de pujar imatges de l'alumnat."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Krea (en anglès)",
+          "url": "https://www.krea.ai/"
+        },
+        {
+          "titulo": "Krea Enhancer (en anglès)",
+          "url": "https://www.krea.ai/apps/image/enhancer"
+        },
+        {
+          "titulo": "Plans i preus de Krea (en anglès)",
+          "url": "https://www.krea.ai/pricing"
+        },
+        {
+          "titulo": "Condicions d'ús de Krea (en anglès)",
+          "url": "https://www.krea.ai/terms-of-use"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Krea",
+        "url": "https://www.krea.ai/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 3063
+      },
+      "comprobado": "Comprobado en las webs oficiales. krea.ai: estudio de imagen y vídeo con plan gratuito. Página de Enhancer: hasta 22K en imagen y 8K en vídeo, 75 MB, 15 s, plan gratuito a 0 (no dice si hace falta cuenta). krea.ai/pricing: plan gratuito sin tarjeta, 100 unidades de cálculo al día; el aumento de imágenes figura como limitado y Enhancer no aparece cuantificado en el plan gratuito. Condiciones de uso: no registrarse con menos de 13 años, mayoría de edad legal o permiso de padre, madre o tutor; no mencionan el entrenamiento de modelos (la política de privacidad no se ha podido revisar). Mensaje 3063 de Tamara Llorens confirmado en Telegram: es el del recurso. El diario no ha publicado nada sobre Krea.",
+      "ilustracion": "Una imagen pequeña y pixelada a la izquierda que pasa por una lupa con destellos y sale a la derecha como la misma escena grande y nítida, con una regla que marca el aumento de tamaño.",
+      "ilustracion_alt": "Una imatge petita i pixelada, amb el rètol «Poca resolució», passa per una lupa amb espurnes, amb el rètol «Enhancer», i surt com la mateixa escena de sol i muntanya, més gran i nítida, amb una regla i el rètol «Més mida i detall»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Per tenir una adreça del tipus nom-projecte.github.io, a GitHub (el servei on es desa codi i es poden publicar webs) es crea una organització i, dins seu, un repositori amb aquest nom, segons es va explicar al grup Vibe Coding Educativo. Així es va publicar [Cronografía](pieza:2026-12-07/cronografia-lineas-tiempo).",
+      "url": "https://docs.github.com/es/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15722
+      }
+    }
+  ],
+  "hay_edicion": true
+}

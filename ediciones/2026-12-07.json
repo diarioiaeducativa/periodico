@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-07",
+  "hay_edicion": true,
+  "motivo": "Día flojo. Dos aplicaciones de Juan José de Haro, que se cuentan como excepción en dos grupos distintos porque no hay otra cosa publicable en ChatGPT-IA-edu (lo de Virginia y Bihar ya salió el 6 de diciembre); EduMedia-IAG no tiene nada que se pueda comprobar. · 1 pieza(s) de reserva (2099-01-04; para completar)",
+  "piezas": [
+    {
+      "id": "cronografia-lineas-tiempo",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Aplicación de la comunidad",
+      "titular": "Cronografía crea líneas de tiempo con zoom, a mano o con una IA, y no pide cuenta",
+      "entradilla": "Juan José de Haro ha creado una aplicación web libre para hacer líneas de tiempo y compartirlas sin guardarlas en ningún servidor. Sirve para historia, ciencias o cualquier tema con fechas.",
+      "cuerpo": [
+        "[Cronografía](https://cronografia.github.io/) es una aplicación web libre para hacer líneas de tiempo. La ha creado Juan José de Haro y se presentó en el grupo Vibe Coding Educativo el lunes 7 de diciembre. Se puede rellenar a mano o pedir a una IA que prepare los hechos.",
+        "La línea se ve de tres maneras: un eje con zoom que va de millones de años a días, una presentación que enseña un hecho por pantalla y una lista ordenada por eras. Esta última está pensada para que sea accesible.",
+        "No hace falta cuenta ni servidor. La línea completa viaja dentro del enlace que se comparte o dentro de un paquete zip, que se abre sin conexión y que la aplicación también puede volver a abrir para editarlo. Por eso, en el grupo se señaló que los enlaces son larguísimos. Está en castellano, catalán, gallego, euskera e inglés.",
+        "Para usar una IA, la aplicación ofrece unas instrucciones que se le pegan al asistente que cada persona prefiera, sin necesidad de claves de acceso. El asistente propone entre 15 y 40 hechos, con fecha, explicación y enlace a una fuente, y devuelve un texto que se pega en la aplicación. Como con cualquier resultado de una IA, conviene revisar las fechas y las fuentes antes de usarlo en clase.",
+        "El código se publica con licencia AGPL v3 (libre, con la condición de que las versiones modificadas también lo sean) y los ejemplos y la documentación, con CC BY-SA 4.0 (una licencia Creative Commons que permite reutilizarlos citando la autoría y compartiendo el resultado con la misma licencia). Según su autor, el proyecto se programó con ayuda de asistentes de IA."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Cronografía",
+          "url": "https://cronografia.github.io/"
+        },
+        {
+          "titulo": "Instrucciones para la IA de Cronografía",
+          "url": "https://cronografia.github.io/ia/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15721
+      },
+      "comprobado": "Abiertos el README del proyecto en GitHub (vistas, idiomas, licencias AGPL v3 y CC BY-SA 4.0, zip sin conexión, autoría de Juan José de Haro, programado con asistentes de IA) y la página de instrucciones para la IA (15 a 40 hechos, fecha, texto y fuente). La web principal carga con JavaScript y no devuelve texto. Mensaje #15721 y #15746 (tamaño de los enlaces) contrastados con la pieza.",
+      "ilustracion": "Un eje horizontal de tiempo con una lupa que lo amplía, de la que salen tres formas de verlo: eje, tarjetas una a una y lista por eras; arriba, un enlace y un paquete zip que contienen la línea entera.",
+      "ilustracion_alt": "Un enlace y un paquete zip, rotulados «Enlace o zip», junto a un eje de tiempo que una lupa amplía; de la lupa salen tres vistas de la línea: «Eje con zoom», «Hecho a hecho» y «Lista por eras»."
+    },
+    {
+      "id": "memoria-expandida-web",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Recurso de la comunidad",
+      "titular": "Memoria expandida pasa a ser una web para que varios agentes de IA compartan lo aprendido",
+      "entradilla": "Juan José de Haro ha reunido su sistema de memoria compartida para agentes de IA en una web, que sustituye a su artículo anterior. Una corrección hecha a un agente sirve también a los demás.",
+      "cuerpo": [
+        "Juan José de Haro ha publicado la web [Memoria expandida](https://jjdeharo.github.io/memoria-expandida/), que sustituye al artículo en el que explicaba este sistema. El diario ya lo recogió en [un artículo sobre la memoria de los agentes](pieza:2026-11-07/memoria-agentes-ia). La anunció el lunes 7 de diciembre en el grupo ChatGPT-IA-edu.",
+        "Con este sistema, los agentes de IA que trabajan en el ordenador (Claude Code, Codex y Antigravity), es decir, los asistentes que hacen tareas en él por encargo, comparten una memoria de cuatro capas: el perfil, que se lee siempre; las notas; la wiki de cada proyecto (unas páginas de consulta enlazadas entre sí), que se consulta al entrar en él; y las conversaciones, que se buscan cuando hace falta. Un repaso diario corrige las demás capas. Normalmente cada sesión empieza sin recordar la anterior; con este sistema, una corrección hecha a un agente la aprovechan los otros.",
+        "Se instala pidiendo a un agente que descargue el paquete y siga sus instrucciones. No necesita servidor. El programa tiene licencia AGPL v3 y los textos, CC BY-SA 4.0; la versión actual es la 1.1, del 7 de diciembre. Su autor dijo en el grupo que prepara una versión para agentes dedicados a tareas muy concretas, como traducir textos; está en pruebas y espera tener resultados en una semana. El diario ya recogió [una conversación del grupo](pieza:2026-12-06/agentes-nas-memoria-limitada) sobre cómo se ponía tope a esa memoria."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Memoria expandida",
+          "url": "https://jjdeharo.github.io/memoria-expandida/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55240
+      },
+      "comprobado": "Abierta la web jjdeharo.github.io/memoria-expandida: cuatro capas, repaso diario, agentes compatibles, instalación, licencias y versión 1.1 del 7-12-2026. La versión para tareas concretas y su plazo vienen del mensaje #55240 de su autor. Enlazadas las dos piezas previas (2026-11-07/memoria-agentes-ia y 2026-12-06/agentes-nas-memoria-limitada, ambas en publicado.txt).",
+      "ilustracion": null,
+      "ilustracion_alt": "Un agente con terminal envía una flecha roja, «Corrección», a una pila de capas rotulada «Memoria compartida»; de ella salen flechas azules hacia otros dos agentes, rotulados «Otros agentes». Otro rótulo dice «Agente»."
+    },
+    {
+      "id": "krea-enhancer-mejorar-resolucion",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Del fondo de EduMedia",
+      "titular": "Krea Enhancer amplía imágenes de poca resolución con una versión gratuita limitada",
+      "entradilla": "Las imágenes creadas con IA suelen salir con poca resolución para imprimirlas o proyectarlas. Krea ofrece una herramienta que las amplía y añade detalle.",
+      "cuerpo": [
+        "[Krea](https://www.krea.ai/) es un estudio en línea para generar y editar imágenes y vídeo con IA. Su herramienta [Enhancer](https://www.krea.ai/apps/image/enhancer) aumenta la resolución de una imagen o de un vídeo corto y añade detalle: según su página, hasta 22K en imagen y 8K en vídeo, con archivos de hasta 75 MB. En el grupo EduMedia-IAG se compartió como remedio para las imágenes de Nano Banana, el generador de imágenes de Google, que salen con poca resolución; se mostró una ampliación de cuatro veces con mejora visible.",
+        "En clase sirve, por ejemplo, para imprimir a buen tamaño los dibujos generados en un proyecto de cartelería o de cómic digital, o para preparar láminas nítidas que proyectar. Se crea una cuenta, se sube la imagen a Enhancer y se elige la resolución final. Conviene limitar cuánto puede modificar la imagen la herramienta, porque añade detalles que no estaban en el original y puede alterar rasgos.",
+        "Krea tiene un plan gratuito, sin tarjeta, con 100 unidades de cálculo al día que se renuevan. La página de Enhancer lo ofrece sin coste, pero la de precios solo dice que el aumento de imágenes es limitado, así que conviene probarlo antes. Las [condiciones de uso](https://www.krea.ai/terms-of-use) prohíben registrarse a menores de 13 años y exigen mayoría de edad legal o permiso de una persona adulta responsable: lo razonable es que lo use el profesorado. No aclaran si lo subido sirve para entrenar modelos, así que no se deben subir imágenes de alumnado."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Krea",
+          "url": "https://www.krea.ai/"
+        },
+        {
+          "titulo": "Krea Enhancer",
+          "url": "https://www.krea.ai/apps/image/enhancer"
+        },
+        {
+          "titulo": "Planes y precios de Krea",
+          "url": "https://www.krea.ai/pricing"
+        },
+        {
+          "titulo": "Condiciones de uso de Krea",
+          "url": "https://www.krea.ai/terms-of-use"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Krea",
+        "url": "https://www.krea.ai/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 3063
+      },
+      "comprobado": "Comprobado en las webs oficiales. krea.ai: estudio de imagen y vídeo con plan gratuito. Página de Enhancer: hasta 22K en imagen y 8K en vídeo, 75 MB, 15 s, plan gratuito a 0 (no dice si hace falta cuenta). krea.ai/pricing: plan gratuito sin tarjeta, 100 unidades de cálculo al día; el aumento de imágenes figura como limitado y Enhancer no aparece cuantificado en el plan gratuito. Condiciones de uso: no registrarse con menos de 13 años, mayoría de edad legal o permiso de padre, madre o tutor; no mencionan el entrenamiento de modelos (la política de privacidad no se ha podido revisar). Mensaje 3063 de Tamara Llorens confirmado en Telegram: es el del recurso. El diario no ha publicado nada sobre Krea.",
+      "ilustracion": "Una imagen pequeña y pixelada a la izquierda que pasa por una lupa con destellos y sale a la derecha como la misma escena grande y nítida, con una regla que marca el aumento de tamaño.",
+      "ilustracion_alt": "Una imagen pequeña y pixelada, con el rótulo «Poca resolución», pasa por una lupa con destellos, con el rótulo «Enhancer», y sale como la misma escena de sol y montaña, más grande y nítida, con una regla y el rótulo «Más tamaño y detalle»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Para tener una dirección del tipo nombre-proyecto.github.io, en GitHub (el servicio en el que se guarda código y se pueden publicar webs) se crea una organización y en ella un repositorio con ese nombre, según se explicó en el grupo Vibe Coding Educativo. Así se publicó [Cronografía](pieza:2026-12-07/cronografia-lineas-tiempo).",
+      "url": "https://docs.github.com/es/pages/getting-started-with-github-pages/creating-a-github-pages-site",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15722
+      }
+    }
+  ],
+  "descartado": [
+    "aigrok.art (ChatGPT-IA-edu, 6-7 dic): publicidad encubierta de un revendedor, moderación de spam del grupo y datos de precios sin fuente oficial comprobable.",
+    "Inkside Books (Dexter, ChatGPT-IA-edu y VCE): solo un vídeo de avance y sin web que abrir; no se puede comprobar.",
+    "Herramienta de Luis para sacar modelos de documentos de MiClase (VCE): ya publicado el 7 de noviembre y no hay página que describa la novedad; no se pudo confirmar.",
+    "Vídeo de Eduardo Sánchez Cabezón sobre IA y matemáticas (ChatGPT-IA-edu): la afirmación sobre la hipótesis de Riemann no se pudo contrastar con fuente original.",
+    "Gaussian Splat Lite 2.0 (EduMedia-IAG): es un tuit sobre una versión futura; busqué el anuncio y solo encontré la 1.0, sin confirmar la 2.0.",
+    "Enlaces de Magda Diaz-G sobre Gemini 4 y free-claude-code (VCE) y mensajes de EduMedia-IAG con solo un enlace a X o un prompt: sin fuente oficial comprobable.",
+    "Virginia y Bihar (ChatGPT-IA-edu, 6 dic): ya publicado el 6 de diciembre (pieza:2026-12-06/formacion-docente-ia-bihar-virginia)."
+  ],
+  "repaso": [
+    "sin cambios: fuentes y mensajes comprobados; ambas piezas son de Juan José de Haro, pero no hay otra pieza comprobable en esos grupos y Virginia/Bihar ya salió el 6-12"
+  ],
+  "piezas_reserva": [
+    "2099-01-04"
+  ],
+  "titulares_reserva": [
+    "Krea Enhancer amplía imágenes de poca resolución con una versión gratuita limitada"
+  ]
+}
