@@ -1,0 +1,49 @@
+{
+  "fecha": "2099-01-04",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "Nano Banana, el generador y editor de imágenes de Gemini, es una herramienta consolidada con versión gratuita; el diario no la ha contado como herramienta, y el mensaje 2156 del grupo la presentaba como prueba gratuita.",
+  "piezas": [{
+    "id": "nano-banana-gemini-imagenes",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "From the EduMedia archive",
+    "titular": "Nano Banana creates and edits images in Gemini, with a limited free version",
+    "entradilla": "Nano Banana is the image generator in Google’s Gemini app. It creates an image from a text prompt and retouches a photo when you ask for changes in words.",
+    "cuerpo": [
+      "Nano Banana is part of [Gemini](https://gemini.google/overview/image-generation/), Google’s artificial intelligence assistant. According to the Gemini website, it creates images from a description and also edits photos: it changes the background, adds or removes objects, adjusts the lighting or copies the style of another image. It writes legible text in several languages, which is useful for posters or invitations.",
+      "In the classroom it can be used, for example, by language teachers to prepare illustrations for a story the students are going to write, or in history to show what a scene described in a text might look like. Each person can compare what they imagined with what the tool draws and improve their description.",
+      "To get started, open the Gemini app, choose the option to create images, ask for one with a clear description and refine it with further instructions. In the EduMedia-IAG group, a video was shared that presented it as a free trial.",
+      "The free version uses Nano Banana 2 and has limits that Google does not spell out. The most advanced model requires a paid Google plan. Every image carries an invisible watermark showing that it was made by AI and, according to Google, a visible one as well. There is also an age requirement: Gemini’s page offers it to people aged 18 and over and, according to Google’s help pages, editing images is not available to under-18s on personal accounts. For that reason it is best for the teacher to use it and show the result in class. School accounts may have different rules, and it is better to check them first."
+    ],
+    "fuentes": [
+      {"titulo": "Nano Banana en Gemini (Google) (in Spanish)", "url": "https://gemini.google/overview/image-generation/"},
+      {"titulo": "Generar y editar imágenes con Gemini (Google help) (in Spanish)", "url": "https://support.google.com/gemini/answer/14286560"}
+    ],
+    "herramienta": {"nombre": "Gemini (Nano Banana)", "url": "https://gemini.google/overview/image-generation/"},
+    "mensaje": {"grupo": "edumedia", "id": 2156},
+    "comprobado": "En gemini.google/overview/image-generation: Nano Banana 2 sin coste, 2.1 con plan de pago, límites sin cifras, marca invisible (SynthID) y visible, para mayores de 18 años. En support.google.com/gemini/answer/14286560: editar imágenes no está disponible para menores de 18 en cuentas personales, generar desde los 13, las cuentas de centro pueden variar. No consta en las webs que haga falta cuenta de Google, así que se quitó. Mensaje 2156 (t.me/EduMediaIAG/2156): vídeo «Pruébalo GRATIS» sobre las imágenes de Gemini, compartido por Raül Torres. El diario no ha contado Nano Banana como herramienta (solo la menciona en otras piezas).",
+    "ilustracion": "Una foto con el fondo gris pasa por un pincel de luz y sale con un paisaje detrás: un antes y un después, sin logotipos.",
+    "ilustracion_alt": "Diagram from left to right: a photo of a person against a grey background, labelled “Photo with grey background”; a brush, labelled “You ask in words”; and the same photo with mountains and a sun behind the person, labelled “With a landscape behind”."
+  }],
+  "breves": [],
+  "descartado": [
+    "mensaje 401: es el boletín semanal del propio grupo, sin boletines y sin herramienta que usar en clase",
+    "mensaje 588: corto personal de San Valentín para inglés, no enseña a usar una herramienta",
+    "mensaje 991: vídeo sobre lenguaje cinematográfico, sin herramienta de IA ni descripción comprobable",
+    "mensaje 1586: vídeo con la música de Twin Peaks, no es una herramienta",
+    "mensaje 2118: vídeo de una galería de rock, sin utilidad en el aula comprobada",
+    "mensaje 5537: anuncio de Nike, no sirve en el aula",
+    "mensaje 6895: corto personal sobre la IA, no enseña una herramienta",
+    "mensaje 7100: vídeo titulado «Maestra», sin contenido comprobable",
+    "mensaje 7691: web de un escritor, sin función de IA",
+    "mensaje 12232: grabación de una sesión de curso, sin herramienta concreta"
+  ],
+  "repaso": [
+    "Párrafo 3: quitado «iniciar sesión con una cuenta de Google» (la web no lo dice); el vídeo del grupo «la presentaba como prueba gratuita», no «la probaba sin pagar».",
+    "Párrafo 4: «límites diarios» pasa a «límites» (la web no dice «diarios»); la marca visible se atribuye a Google; la restricción de edad se precisa con la ayuda de Google (editar, no disponible para menores de 18 en cuentas personales).",
+    "Enlazado Gemini en su primera mención, con la web oficial.",
+    "Actualizado `comprobado`."
+  ]
+}
