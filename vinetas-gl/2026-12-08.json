@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-08",
+ "elegida": {
+  "n": 1,
+  "pieza": "planes-clase-ia-tecnologia",
+  "idea": "Xiz pídelle a Algoritmo un plan de clase no que se note a IA e sae lectura, debate, redacción a man e un vídeo ao final: «Es máis de xiz ca min» (remata Xiz; o chasco é de Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na sala do profesorado, preparando a clase do luns.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Faime un plan de clase. E luce: que se note que es unha IA.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Feito: lectura, debate en grupos e redacción a man.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "E a tecnoloxía?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Ao final poñeslles un vídeo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Es máis de xiz ca min.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "",
+ "retoques": "",
+ "puntuaciones": [],
+ "traduccion": "automática con IA"
+}

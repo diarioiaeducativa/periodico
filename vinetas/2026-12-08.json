@@ -1,0 +1,98 @@
+{
+ "fecha": "2026-12-08",
+ "elegida": {
+  "n": 1,
+  "pieza": "planes-clase-ia-tecnologia",
+  "idea": "Tiza pide a Algoritmo un plan de clase en el que se note la IA y le sale lectura, debate, redacción a mano y un vídeo al final: «Eres más de tiza que yo» (remata Tiza; el chasco es de Algoritmo).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, preparando la clase del lunes.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hazme un plan de clase. Y lúcete: que se note que eres una IA.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Listo: lectura, debate en grupos y redacción a mano.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "¿Y la tecnología?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Al final les pones un vídeo.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Eres más de tiza que yo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la que más gracia tiene (8) y la que mejor sale de la noticia: el estudio dice justo eso, que los planes hechos con IA casi no llevan tecnología y que, cuando la llevan, es un vídeo o unas diapositivas. Se entiende sin haberla leído, el remate son seis palabras y el chasco se lo lleva Algoritmo, con Tiza rematando, como pide hoy la variedad. No inventa ningún dato. La 2 (7,5) queda muy cerca, con un buen remate seco («IA: le dio al botón»), pero su primera viñeta es más cargada de texto y Tiza resulta algo injusta. La 5 (7) tira de un tópico ya muy oído (la reunión que podía ser un correo). La 3 y la 4 (6,5) tienen remates más flojos y, la 4, una norma de centro que hay que aceptar de entrada. Ninguna incumple las prohibiciones y todas caben.",
+ "retoques": "Texto: en el primer bocadillo, «que se note que lo ha hecho una IA» pasa a «que se note que eres una IA», más corto y más directo (no se alarga). Posturas de Tiza: en la viñeta 1, «senalar» (la más repetida, tres veces en los números anteriores) pasa a «jarras», que es exigir; en la 3, «jarras» pasa a «cruzar», para no repetirla dentro de la tira y porque va con la retranca del remate. El escenario, sala_profes, está libre y se mantiene. Tiza acaba riendo y Algoritmo avergonzado, como el 06-12: se deja porque el chiste lo pide (el chasco de Algoritmo es el remate). El rótulo está, sitúa la escena sin adelantar el chiste y tiene 52 caracteres: no se toca. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {"n": 1, "pieza": "planes-clase-ia-tecnologia", "gracia": 8, "claridad": 9, "remate": 8, "prohibiciones": true, "cabe": true, "nota": "El remate juega con que Tiza es una tiza, pero dice algo de la noticia: no es un juego de palabras gratuito."},
+  {"n": 2, "pieza": "cine-ia-premios-transparencia", "gracia": 7.5, "claridad": 8, "remate": 8, "prohibiciones": true, "cabe": true, "nota": "Buen remate seco y Algoritmo enfadado, cara que no ha salido. Primera viñeta con mucho texto."},
+  {"n": 3, "pieza": "paises-bajos-ia-escuela-2027", "gracia": 6.5, "claridad": 8, "remate": 6.5, "prohibiciones": true, "cabe": true, "nota": "Tiza se pasa de lista, molde poco usado, pero el remate se ve venir y la viñeta 2 es una cita del plan sin chispa."},
+  {"n": 4, "pieza": "asistente-centro-documentos-drive", "gracia": 6.5, "claridad": 7.5, "remate": 6, "prohibiciones": true, "cabe": true, "nota": "La norma del café es de un centro imaginario, no un dato de la noticia. Remate largo y tibio."},
+  {"n": 5, "pieza": "breve-3", "gracia": 7, "claridad": 8, "remate": 7, "prohibiciones": true, "cabe": true, "nota": "De acuerdo contra un tercero, bien; pero «podía ser un correo» es un tópico muy gastado y la viñeta 1 es exposición pura."}
+ ]
+}

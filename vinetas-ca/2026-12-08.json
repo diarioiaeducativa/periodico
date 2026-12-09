@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-12-08",
+ "elegida": {
+  "n": 1,
+  "pieza": "planes-clase-ia-tecnologia",
+  "idea": "Guix demana a Algorisme un pla de classe en què es noti la IA i li surt lectura, debat, redacció a mà i un vídeo al final: «Ets més de guix que jo» (remata Guix; el xasco és d'Algorisme).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la sala de professors, preparant la classe de dilluns.",
+     "escenario": "sala_profes",
+     "tiza": {"expresion": "contento", "postura": "jarras", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "cargando", "postura": "abajo", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Fes-me un pla de classe. I llueix-te: que es noti que ets una IA.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {"expresion": "sorprendido", "postura": "pensar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "contento", "postura": "arriba", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Fet: lectura, debat en grups i redacció a mà.", "tipo": "habla"},
+      {"quien": "tiza", "texto": "I la tecnologia?", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {"expresion": "riendo", "postura": "cruzar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "avergonzado", "postura": "encoger", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Al final els poses un vídeo.", "tipo": "habla"},
+      {"quien": "tiza", "texto": "Ets més de guix que jo.", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}
