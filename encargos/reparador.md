@@ -61,7 +61,7 @@ verdad. Tú no publicas nada.
 - **Publicar, subir o enviar nada**: ni `publicar-nas.sh`, ni `publicar-web.sh`, ni `git push`, ni
   Instagram, ni avisos. Si hay que repetir uno de esos pasos, pídelo en tu informe (`reintentar`).
 - Tocar el reparador (`scripts/reparador.py`, este encargo), lo que publica (`scripts/publicar-*.sh`,
-  `scripts/instagram.py`, `scripts/redes/`, `scripts/avisos-personas.py`) o lo que corre fuera
+  `scripts/instagram.py`, `scripts/redes/`, `scripts/avisos-personas.py`, `scripts/avisos-comprobar.py`) o lo que corre fuera
   (`nas/`, `.github/`, `ionos/`, `android/`). Si la causa está ahí, explícala y déjala pendiente.
 - Trabajar fuera de tu copia, ni siquiera para dejar una copia de seguridad. La redacción de verdad es
   solo para mirar.
@@ -87,7 +87,7 @@ líneas:
   "commit": "si has cambiado código: una línea que diga qué corrige",
   "borrar": ["archivos de datos del número que sobran, si los hay"],
   "traducir": ["faltan, o los idiomas que hay que rehacer: ca, gl, eu, en; y dibujos, si has vuelto a poner uno"],
-  "reintentar": ["web | instagram | publicar | reserva: lo que hay que repetir después"],
+  "reintentar": ["web | instagram | publicar | reserva | avisos: lo que hay que repetir después"],
   "pendiente": "lo que queda sin resolver o hay que mirar con calma, si lo hay"
 }
 ```

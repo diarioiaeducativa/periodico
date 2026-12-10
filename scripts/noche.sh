@@ -63,12 +63,15 @@ json_del_dia() { ls -1 */"$FECHA".json */*/"$FECHA".json */"$FECHA"-*.json "avis
 # conversación qué fuentes abrió de verdad (ADR 0103). Quien quiera las de un paso vacía SESIONES antes.
 # Antes, copia los JSON del número que son válidos; si al acabar alguno ha quedado roto, vuelve a la copia y
 # repite el agente una vez (ADR 0076: el 16-11-2026 el ilustrador rompió la edición al añadir las descripciones
-# de los dibujos y el número salió solo con la reserva).
+# de los dibujos y el número salió solo con la reserva). Un JSON que el agente crea y deja roto se borra, que es
+# como estaba antes, y también se repite (ADR 0120: el 10-12-2026 los avisos, nuevos cada noche, salieron rotos
+# dos veces y el bot no anunció el número).
 agente() {
-  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos="" sesion
+  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos="" sesion antes nuevos
   sesion=$(cat /proc/sys/kernel/random/uuid)
   SESIONES="${SESIONES:-} $sesion"
   copia=$(mktemp -d)
+  antes=" $(json_del_dia | tr '\n' ' ') "
   for f in $(json_del_dia); do
     json_ok "$f" && { mkdir -p "$copia/$(dirname "$f")"; cp -p "$f" "$copia/$f"; }
   done
@@ -88,6 +91,19 @@ agente() {
   for f in $(cd "$copia" && find . -name '*.json' | sed 's|^\./||'); do
     json_ok "$f" || { cp -p "$copia/$f" "$f"; rotos="$rotos $f"; }
   done
+  # Los nuevos se miran dos veces, con unos segundos entre medias: otro agente que va a la vez (la traducción va junto
+  # a los avisos) puede estar escribiendo el suyo justo entonces.
+  nuevos=""
+  for f in $(json_del_dia); do
+    case "$antes" in *" $f "*) continue ;; esac
+    json_ok "$f" || nuevos="$nuevos $f"
+  done
+  if [ -n "$nuevos" ]; then
+    sleep 10
+    for f in $nuevos; do
+      json_ok "$f" || { rm -f "$f"; rotos="$rotos $f"; }
+    done
+  fi
   rm -rf "$copia"
   if [ -n "$rotos" ]; then
     log "AVISO: $paso dejó JSON roto:$rotos; vuelven a como estaban antes del agente"
@@ -111,6 +127,20 @@ comprobar_vineta() {
 
 json_ok() { python3 -c 'import json,sys; json.load(open(sys.argv[1]))' "$1" 2>/dev/null; }
 
+# Los avisos de los grupos (ADR 0010): se leen, están los tres grupos y cada uno lleva saludo y de dos a tres puntos.
+avisos_ok() { python3 scripts/avisos-comprobar.py "avisos/$PUBLICA.json" 2>>"$REG"; }
+
+# Si los avisos no valen, el agente los escribe otra vez; si siguen sin valer, el reparador los arregla antes de las
+# 6:40. Sin avisos que valgan, el bot no anuncia el número (ADR 0120).
+comprobar_avisos() {
+  avisos_ok && return 0
+  log "avisos inválidos: se reintenta una vez"
+  agente "$SONNET" 6-avisos 20
+  avisos_ok && return 0
+  log "AVISO: los avisos siguen sin valer tras repetirlos"
+  incidencia "Los avisos de los grupos del número del $PUBLICA (avisos/$PUBLICA.json) no valen después de escribirlos dos veces: $(python3 scripts/avisos-comprobar.py "avisos/$PUBLICA.json" 2>&1 | tail -1). Sin ellos, el bot no anuncia el número a las 7:00. Arréglalos sin cambiar lo que dicen (o escríbelos, si faltan, con encargos/avisos.md). Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log"
+}
+
 # Un día sin piezas de la redacción: si entró un documento en la Biblioteca digital (ADR 0006) o
 # toca un recurso del repositorio (ADR 0008), eso es el número del día, con su «Hace un año» (ADR 0040). Lo que
 # no llegue a tres piezas, y la viñeta, salen del número de reserva (ADR 0021 y 0068): no puede haber ningún
@@ -127,6 +157,7 @@ solo_anexos() {
   [ "$(python3 -c 'import sys; sys.path.insert(0, "scripts"); import reserva; print(reserva.piezas_del_dia(sys.argv[1]))' "$FECHA")" -gt 0 ] && hay=1
   if [ $hay = 1 ]; then
     agente "$SONNET" 6-avisos 20
+    comprobar_avisos
     revisar_dibujos_ca
     [ "$(date -d "$FECHA" +%u)" = 6 ] && bash scripts/reel-semana.sh "$FECHA"
     python3 generar.py >> "$REG" 2>&1 || { log "ERROR: el generador falla con la biblioteca o el repositorio"; exit 1; }
@@ -435,16 +466,7 @@ wait $p1 $p2
 for c in $TRADUCCIONES; do
   comprobar_vineta "vinetas-$c/$FECHA.json"
 done
-if ! python3 -c '
-import json, sys
-d = json.load(open(sys.argv[1]))["avisos"]
-assert set(d) == {"chatgpt", "vce", "edumedia"}
-for a in d.values():   # saludo y de dos a tres puntos (ADR 0010)
-    assert a["saludo"].strip() and 2 <= len(a["puntos"]) <= 3 and all(p.strip() for p in a["puntos"])
-' "avisos/$PUBLICA.json" 2>/dev/null; then
-  log "avisos inválidos: se reintenta una vez"
-  agente "$SONNET" 6-avisos 20
-fi
+comprobar_avisos
 
 # 4 bis (antes). La autoría, otra vez, con la edición traducida y los avisos: lo que salga, solo se avisa.
 revisar_autoria

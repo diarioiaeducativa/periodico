@@ -59,6 +59,7 @@ FUERA = ("sitio", ".git", "cache", "estado", "registro", "instagram", "indice", 
 PROTEGIDO = ("scripts/reparador.py", "encargos/reparador.md", "scripts/experiencia.py", "experiencia/", "nas/", ".github/", "ionos/", "android/",
              "scripts/publicar-nas.sh", "scripts/publicar-web.sh", "scripts/instagram.py", "scripts/redes/",
              "scripts/vigilante.sh", "scripts/subir-videos.py", "scripts/archivar.py", "scripts/avisos-personas.py",
+             "scripts/avisos-comprobar.py",
              "scripts/buscar-mcp.json", "LICENSE", "LICENSE-CODIGO")
 # Lo que, si cambia, es código y se guarda en git
 CODIGO = re.compile(r"^(scripts/|encargos/|estaticos/|docs/|[^/]+\.(py|sh|js|md|json|css)$)")
@@ -573,7 +574,7 @@ def una_reparacion(incs):
             reenviar(incs, "lo intentó, pero la comprobación no lo da por bueno (" + "; ".join(problemas)[:600] + ") y no se ha aplicado nada.")
             return
         codigo_git = guardar_codigo(cambiados, informe)
-        despues_txt = despues_de_aplicar(fecha, fase, informe, bool(cambiados or borrar))
+        despues_txt = despues_de_aplicar(fecha, fase, informe, bool(cambiados or borrar), cambiados)
         apuntar(**resultado, resultado="arreglado", codigo=codigo_git)
         partes = ["🔧 Diario: había un fallo y el reparador lo ha arreglado.",
                   "Qué fallaba: " + " ".join(str(informe.get("que_fallaba") or "").split())[:700],
@@ -595,11 +596,37 @@ def una_reparacion(incs):
             (ESTADO / "bloqueo").unlink(missing_ok=True)
 
 
-def despues_de_aplicar(fecha, fase, informe, hay_cambios):
+def entregar_avisos(fecha):
+    """Los avisos arreglados después de publicar, al bot (ADR 0120): con su cabecera y sus privados, como en
+    publicar-nas.sh, si el bot aún no ha anunciado el número y está a tiempo (los publica de 7:00 a 12:00)."""
+    publica = (datetime.date.fromisoformat(fecha) + datetime.timedelta(days=1)).isoformat()
+    bot = pathlib.Path(os.environ.get("AVISOS_BOT", "/avisos-bot"))
+    f = RAIZ / "avisos" / f"{publica}.json"
+    if publica != ahora().date().isoformat() or ahora().hour >= 12:
+        return "Los avisos de los grupos ya no se dan al bot: ha pasado su hora."
+    if (bot / f"{publica}.publicado.json").exists():
+        return "El bot ya había anunciado el número."
+    if not bot.is_dir() or correr([sys.executable, "scripts/avisos-comprobar.py", str(f)], RAIZ)[0] != 0:
+        return "OJO: los avisos de los grupos siguen sin poder darse al bot."
+    correr([sys.executable, "scripts/avisos-cabecera.py", fecha], RAIZ)
+    correr([sys.executable, "scripts/avisos-personas.py", fecha], RAIZ)
+    try:
+        tmp = bot / f".{publica}.tmp"
+        shutil.copyfile(f, tmp)
+        tmp.replace(bot / f"{publica}.json")
+    except OSError:
+        return "OJO: no se han podido dar los avisos al bot."
+    return "Los avisos ya están en el bot, que anuncia el número en unos minutos."
+
+
+def despues_de_aplicar(fecha, fase, informe, hay_cambios, cambiados=()):
     """Lo que toca tras aplicar el arreglo, según el momento. Devuelve la frase que lo cuenta."""
     E = RAIZ / "estado" / fecha
     reintentar = [str(x) for x in informe.get("reintentar") or []]
     frases = []
+    publica = (datetime.date.fromisoformat(fecha) + datetime.timedelta(days=1)).isoformat()
+    if fase == "despues" and (f"avisos/{publica}.json" in cambiados or "avisos" in reintentar):
+        frases.append(entregar_avisos(fecha))
     if fase == "bloqueo":   # la noche se repite sola: si ya gastó sus dos intentos, uno más, una vez
         f, marca = pathlib.Path(f"{E}.intentos"), pathlib.Path(f"{E}.reparador-reintento")
         try:

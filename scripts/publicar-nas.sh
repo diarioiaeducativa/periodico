@@ -34,6 +34,16 @@ if git fetch -q origin 2>>"$REG" && git cat-file -e "@{u}:ediciones/$FECHA.json"
   exit 0
 fi
 
+# Los avisos de los grupos, si no valen, no se le dan al bot, que no los publicaría ni lo diría: el reparador los
+# arregla y se los da después (ADR 0120; el bot los publica hasta las 12:00).
+AVISOS_OK=1
+if ! python3 scripts/avisos-comprobar.py "avisos/$PUBLICA.json" 2>>"$REG"; then
+  AVISOS_OK=0
+  log "AVISO: los avisos de los grupos no valen; no se le dan al bot"
+  python3 scripts/reparador.py incidencia --fecha "$FECHA" "Los avisos de los grupos del número del $PUBLICA (avisos/$PUBLICA.json) no valen a la hora de publicar: $(python3 scripts/avisos-comprobar.py "avisos/$PUBLICA.json" 2>&1 | tail -1). El bot no anunciará el número hasta que se arreglen. Arréglalos sin cambiar lo que dicen (o escríbelos, si faltan, con encargos/avisos.md); al aplicarlo, se le dan al bot. Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 \
+    || avisar-juanjo --de "Diario de IA Educativa" --tipo fallo "Los avisos de los grupos de hoy no valen y el bot no anunciará el número. Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 || true
+fi
+
 # La imagen de vista previa del número y la cabecera de los avisos (ADR 0010). Si fallan, el sitio
 # sale con la imagen genérica y el bot publica los avisos sin cabecera.
 python3 scripts/og-numero.py >> "$REG" 2>&1 || log "AVISO: no se pudo hacer la imagen del número; queda la genérica"
@@ -87,7 +97,9 @@ if [ -f indice/diario.json ] && [ -d "$AVISOS_BOT" ]; then
 fi
 
 # Los avisos, solo cuando el sitio ya está subido: el bot los publica a las 7:00.
-if [ -f "avisos/$PUBLICA.json" ] && [ -d "$AVISOS_BOT" ]; then
+if [ "$AVISOS_OK" = 0 ]; then
+  log "avisos sin entregar al bot: no valen (el reparador los arregla y se los da)"
+elif [ -f "avisos/$PUBLICA.json" ] && [ -d "$AVISOS_BOT" ]; then
   cp "avisos/$PUBLICA.json" "$AVISOS_BOT/$PUBLICA.json" && log "avisos entregados al bot"
 else
   log "sin avisos para el $PUBLICA: el bot no anunciará el número"

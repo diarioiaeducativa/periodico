@@ -70,6 +70,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   y entonces `publicar-nas.sh` no pisa lo suyo si el NAS vuelve) hasta el final del día; lo lanza
   a su hora el hosting de IONOS (`ionos/lanzar-vigilante.sh`, en `~/.diario-vigilante/`), porque
   el horario de GitHub se retrasa horas. Cambiar ese script exige copiarlo allí.
+- **Los avisos de los grupos tienen que valer** (ADR 0120): `scripts/avisos-comprobar.py` (se leen, los tres grupos, saludo
+  y de dos a tres puntos). Si no valen, la noche los repite y luego los pasa al reparador; a las 6:50 no se le dan al bot,
+  y el reparador, al arreglarlos, se los da (hasta las 12:00). Un JSON nuevo que un agente deja roto se borra y el agente
+  se repite. Si se cambian los avisos a mano después de las 6:50, hay que dárselos al bot (`entregar_avisos()`).
 - **Publicar la web a mano sin repetir avisos**: en el contenedor,
   `generar.py`, Pagefind, `rsync` a `/sitio` y commit con push. Nunca
   `publicar-nas.sh`, que copia los avisos al bot.

@@ -121,5 +121,6 @@
 | [0117](0117-felicitaciones-de-las-fiestas.md) | Las felicitaciones de las fiestas (25-12, 1-1 y 6-1), con su dibujo |
 | [0118](0118-inocentada-del-28-de-diciembre.md) | La inocentada del 28 de diciembre |
 | [0119](0119-la-experiencia-de-los-agentes.md) | La experiencia de los agentes: una hoja corta, un cuaderno de consulta y una revisión semanal |
+| [0120](0120-avisos-que-no-valen.md) | Los avisos de los grupos que no valen no se pierden en silencio: se repiten, los arregla el reparador y no se le dan rotos al bot |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.
