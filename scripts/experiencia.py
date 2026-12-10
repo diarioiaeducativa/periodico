@@ -340,6 +340,19 @@ def poner(agente, tipo, texto, clase, titulo=""):
     return n
 
 
+def textos(dia):
+    """Lo que escribió el redactor en el número que salió ese día (el de la víspera): piezas, breves y reserva."""
+    d = leer(RAIZ / "ediciones" / f"{datetime.date.fromisoformat(dia) - datetime.timedelta(days=1)}.json", {})
+    return sum(len(d.get(k) or []) for k in ("piezas", "breves", "piezas_reserva")) if isinstance(d, dict) else 0
+
+
+def por_texto(v):
+    """Correcciones del corrector al redactor por texto escrito: la media por noche sube sola si hay más artículos."""
+    v = [a for a in v if a["de"] == "corrector"]
+    n = sum(textos(d) for d in {a["dia"] for a in v})
+    return f"{len(v) / n:.2f}" if n else "sin datos"
+
+
 def informe():
     aps = apuntes()
     previos = apuntes(hasta=hoy() - datetime.timedelta(days=VENTANA))
@@ -352,7 +365,9 @@ def informe():
         for x in a:
             mas[x["tipo"]] = mas.get(x["tipo"], 0) + 1
         t.append(f"- {ag}: {len(a) / noches(a):.1f} en {noches(a) if a else 0} noches (antes, {f'{len(b) / noches(b):.1f}' if b else 'sin datos'})"
+                 + (f"; del corrector, por texto, {por_texto(a)} (antes, {por_texto(b)})" if ag == "redactor" else "")
                  + (": " + ", ".join(f"{k} {n}" for k, n in sorted(mas.items(), key=lambda kv: -kv[1])[:4]) if mas else ""))
+    t.append("Para el redactor, la que vale es la del corrector por texto: con más artículos, la de la noche sube aunque escriba mejor.")
     return "\n".join(t)
 
 

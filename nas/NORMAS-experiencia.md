@@ -20,7 +20,9 @@ Lee los apuntes de cada uno (`apuntes AGENTE TIPO`) y decide, por este orden de 
 más grave (un dato falso antes que el estilo) y lo que más se repite.
 
 - **¿Lo puede buscar un programa?** Es lo más seguro. Propónselo a Juanjo; no lo programes sin su sí.
-- **Una lección en la hoja** (`poner`): qué falla y qué hacer, en menos de 40 palabras, con un ejemplo corto. Antes lee el
+- **Una lección en la hoja** (`poner`): qué falla y qué hacer, en menos de 40 palabras, con un ejemplo corto. Que sea
+  algo que el agente pueda buscar en su texto antes de entregar (qué palabras o qué formas), no un consejo general: las
+  que dicen «explica la jerga» o «una idea por frase» no bajaron los fallos; las que dicen qué buscar, sí (ADR 0119). Antes lee el
   encargo de ese agente y `encargos/estilo.md`: no puede contradecirlos. Si el fallo viene de una regla, la lección no lo
   arregla: se cambia la regla (apartado 3).
 - **Si no cabe**, baja la menos útil al cuaderno (`bajar`) o guarda esta allí (`guardar`), con casos de antes y después.
@@ -57,6 +59,7 @@ después, para que deshaga lo que quiera (06-12-2026).
    lecciones, nada de personas ni de mensajes.
 2. **Si `informe` es verdadero** (la primera revisión de cada mes), escribe a Juanjo por tu bot con lo de `experiencia.py
    informe` y marca `hecha --informe`. Un solo mensaje, corto y en castellano llano, sin nombres internos: qué han aprendido
-   este mes, numerado para que conteste «quita la 3», y si fallan menos, con la cifra. Si no mejoran, dilo.
+   este mes, numerado para que conteste «quita la 3», y si fallan menos, con la cifra (la del redactor, la del corrector por texto, que da el informe: la de la noche sube
+   sola cuando hay más artículos). Si no mejoran, dilo.
 3. **Las reglas cambiadas** (antes y después, numeradas) **y las propuestas** (una comprobación, una regla suya), en ese
    mensaje o, si no toca, en uno aparte. Si no hay, no le escribas.

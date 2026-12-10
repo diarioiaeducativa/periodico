@@ -59,5 +59,21 @@ clasificadas por cómo las explica el corrector; el tipo exacto lo pone él desd
 
 ## Validación
 
-Pendiente. El 14-12-2026, con siete noches, se mira la media de correcciones al redactor (antes, 11,7): con 8 o menos,
-mejora; con 12 o más, no, y se cambian las lecciones; en medio, se mira otra semana. Leer una lección no garantiza cumplirla, y una bajada puede deberse a otra cosa (otro modelo, otros temas).
+Pendiente. El 14-12-2026, con siete noches, se mira cuántas correcciones hace el corrector de estilo al redactor **por
+texto escrito** (piezas, breves y piezas de reserva del número; `experiencia.py informe` lo da): con 1,5 o menos, mejora;
+con 2 o más, no, y se cambian las lecciones; en medio, se mira otra semana. Antes de las lecciones, 2,15 por texto (del
+17-11 al 06-12-2026). Leer una lección no garantiza cumplirla, y una bajada puede deberse a otra cosa (otro modelo,
+otros temas).
+
+**Por texto y no por noche** (10-12-2026, Juanjo: «hazlo así»). La medida acordada al principio era la media por noche
+(antes, 11,7; con 8 o menos, mejora). En las cuatro primeras noches con lecciones subió a 14,3, pero esas noches el
+redactor escribió 7,3 textos por número frente a 5,5: por texto bajó de 2,15 a 1,97. Las correcciones del revisor, que
+empezó a apuntarlas el 07-12, no entran, porque antes no se contaban.
+
+**Las lecciones vagas, convertidas en comprobaciones** (10-12-2026). En esas cuatro noches, las lecciones que se pueden
+comprobar al pie de la letra («quien», sujeto y verbo, «el grupo» a secas, titular de 90 caracteres) bajaron de 0,74
+fallos por texto a 0,10; las generales («explica la jerga», «una idea por frase») no se movieron (jerga, de 0,72 a 0,79;
+frases comprimidas, 0,38 y 0,38), y son dos tercios de lo que se corrige. Se reescribieron las lecciones 2, 3 y 4 como
+lo que funciona: una búsqueda concreta antes de entregar (una lista de palabras técnicas sacada de lo que se corrigió;
+cada nombre de programa, web, organismo o sigla con lo que es al lado; cadenas de «de», frases de más de 30 palabras o
+con tres «que», y metáforas). Lección que no se pueda comprobar así, mejor como comprobación que como consejo.

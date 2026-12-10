@@ -122,6 +122,16 @@ class Experiencia(unittest.TestCase):
         orden("corrector", "2026-12-06")
         self.assertEqual([x["tipo"] for x in e.apuntes()], ["quien-relativo", "frase-comprimida"])
 
+    def test_el_informe_mide_al_redactor_por_texto(self):
+        d = e.RAIZ / "ediciones"
+        d.mkdir(exist_ok=True)
+        ayer, hoy = e.hoy() - datetime.timedelta(days=1), e.hoy().isoformat()
+        (d / f"{ayer}.json").write_text(json.dumps({"piezas": [1, 2, 3], "breves": [1], "piezas_reserva": []}))
+        for _ in range(6):
+            e.apuntar("redactor", "corrector", "frase-comprimida", "algo comprimido", hoy)
+        e.apuntar("redactor", "revisor", "atribucion", "no cuenta para la medida por texto", hoy)
+        self.assertIn("por texto, 1.50", orden("informe"))
+
 
 if __name__ == "__main__":
     unittest.main()
