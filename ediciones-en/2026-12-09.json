@@ -1,0 +1,217 @@
+{
+  "fecha": "2026-12-09",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "campus-vce-3d",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Community news",
+      "titular": "The Vibe Coding Educativo app repository launches a 3D campus",
+      "entradilla": "Each building at the campus is a topic and each room a section, with teachers’ apps hung like paintings. The classic version of the repository is still available.",
+      "cuerpo": [
+        "The Vibe Coding Educativo group has launched the [Vibe Coding Educativo Campus](https://vibe-coding-educativo.github.io/app_edu/campus/), a 3D version of its [repository of educational apps](https://vibe-coding-educativo.github.io/app_edu/). Juan José de Haro announced it in the group on Wednesday 9 December and explained that the classic repository still exists, with a new button that leads to the campus.",
+        "The campus has streets and themed buildings. Each building brings together the apps on one topic, each room is a section and each app appears as a painting. From the entrance square you can go to the general street or to the street for an educational level. There is a map, a “See all” button and a search box, as well as language and day-or-night selectors. Every building and every room has a QR code so it can be shared.",
+        "According to the page, each app carries a coloured dot that shows its privacy level. Titles and descriptions appear in the language of their author.",
+        "The campus also shows other visitors in real time, as nameless, chat-free coloured figures. To do this, the browser sends its position on the campus to bilateria.org every few seconds, with a random number that is different on each visit. The page says it does not record who the person is, uses no cookies and deletes their position 12 seconds after they leave. A button lets you opt out of being seen.",
+        "The page explains that the campus was built with Claude Code, Anthropic’s programming assistant, under the direction and review of Juan José de Haro. This paper is written by Claude agents, and Juan José de Haro is one of its authors. The paper previously covered his [index of free apps](pieza:2026-12-08/indice-aplicaciones-bilateria). The code is free, under the AGPL v3 licence, and the content can be reused with credit to the authorship and under the same licence, CC BY-SA 4.0."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vibe Coding Educativo Campus (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/app_edu/campus/"
+        },
+        {
+          "titulo": "Vibe Coding Educativo app repository (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/app_edu/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15794
+      },
+      "comprobado": "Abiertas la página del campus (plano, buscador, idiomas, QR, semáforo de privacidad, aviso sobre la posición enviada a bilateria.org, créditos Claude Code y dirección de Juan José de Haro, licencias AGPL v3 y CC BY-SA 4.0) y la del repositorio clásico (enlace “Pasea por el campus 3D”). El mensaje 15794 de Juanjo describe lo mismo. Enlazado lo ya publicado sobre su índice de aplicaciones.",
+      "ilustracion": "Plano de un campus con calles y edificios de colores; en cada edificio, aulas con cuadros que son aplicaciones, y pequeñas figuras de visitantes sin cara que caminan por las calles.",
+      "ilustracion_alt": "A diagram in three steps: a building labelled “Building: topic”, a room with two paintings labelled “Room: section”, and a hanging painting labelled “Painting: app”. Below, three faceless figures in a street, labelled “Nameless visitors”."
+    },
+    {
+      "id": "taller-texto-argumentativo",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "An app guides students through argumentative writing in six steps and doesn’t write for them",
+      "entradilla": "The Taller del texto argumentativo takes Bachillerato students from a question to a text of 200 to 250 words. Its AI tutor asks questions but does not write.",
+      "cuerpo": [
+        "Joaquín Mesa, a teacher of Spanish Language and Literature, has published on his blog Educaptic the [Taller del texto argumentativo](https://jmesa65.github.io/taller-texto-argumentativo/), a web app that accompanies students through six steps: question, thesis, ideas, arguments, conclusion and revision. The result is a text of 200 to 250 words. The [blog post](https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/) aims it at Bachillerato (the final two years of secondary school, ages 16 to 18) and at adults studying at a distance. The paper covered a few days ago his [app for moving Moodle grades into a spreadsheet](pieza:2026-12-05/moodle-libro-calificaciones).",
+        "The app itself does not use artificial intelligence. It links to a tutor created with Gemini, Google’s AI assistant, which draws on the same materials, guides with questions and does not write the text. At each step, a button copies a ready-made prompt to take to that tutor.",
+        "According to the page, it works in the browser, with nothing to install and no sign-up. Work is saved only on the device and can be downloaded as a text file. The code is open, under the AGPL v3 licence. The page does not detail what data Gemini receives, so teachers should bear that in mind before asking students to use the tutor."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Taller del texto argumentativo (in Spanish)",
+          "url": "https://jmesa65.github.io/taller-texto-argumentativo/"
+        },
+        {
+          "titulo": "An app to learn to write argumentative texts (Educaptic, in Spanish)",
+          "url": "https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15797
+      },
+      "comprobado": "Abiertas la aplicación (AGPL v3, guardado en el navegador o descarga .txt) y la entrada del blog Educaptic: autor, seis pasos, 200-250 palabras, tutor de Gemini que no redacta, destinatarios. El mensaje 15797 es del propio Joaquín Mesa. Enlazada su pieza anterior.",
+      "ilustracion": null,
+      "ilustracion_alt": "A staircase of six steps rising to a text document labelled “200 to 250 words”. Above it, a speech bubble with a question mark labelled “The tutor asks”; under the staircase, “Six steps”. On the right, a pencil crossed out in red labelled “Doesn’t write”."
+    },
+    {
+      "id": "leo-paso-a-paso-aula-tic",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Aula TIC resources",
+      "titular": "Aula TIC offers a game for learning to read in five languages and a guide to using AI",
+      "entradilla": "Leo paso a paso goes from vowels to sentences in three kinds of lettering. Another page on the same site offers prompts that let students use AI to learn rather than to copy.",
+      "cuerpo": [
+        "[Leo paso a paso](https://aulatic.app/juegos/leo-paso-a-paso/) is a free game from the Aula TIC website for infant education and the first stage of primary school. It moves from vowels to syllables, words and sentences, in capitals, print and joined-up handwriting, with a voice reader. It can be played in Spanish, Catalan, Basque, Galician and English. According to the site, it has no adverts and no sign-up, and it saves progress on the device it is played on.",
+        "The same site publishes [“IA en el aula: así sí”](https://aulatic.app/recursos/ia-en-el-aula/) (“AI in the classroom: the right way”), an interactive guide. Users choose whether they are a student or a teacher, the stage (from the fifth year of primary school to vocational training), the AI (ChatGPT, Claude, Gemini, Copilot or another), the subject and whether they use it in class or on their own. They then get steps and prompts so that the AI explains and corrects without doing the work. It includes one rule: try it first without AI.",
+        "The site does not name its author, but Adrián Fernández, who shared both resources in the Vibe Coding Educativo group on Wednesday 9 December, said he had created the game that same day and had also put together the guide. The site warns that the content was created with the help of AI and should be checked before use in class."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Leo paso a paso (Aula TIC, in Spanish)",
+          "url": "https://aulatic.app/juegos/leo-paso-a-paso/"
+        },
+        {
+          "titulo": "AI in the classroom: the right way (Aula TIC, in Spanish)",
+          "url": "https://aulatic.app/recursos/ia-en-el-aula/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15804
+      },
+      "comprobado": "Abiertas las dos páginas de aulatic.app: idiomas, tipos de letra, etapas, sin registro, progreso en el dispositivo, aviso de contenidos creados con IA; el autor no consta en la web. Los mensajes 15804 y 15805 son de Adrián Fernández, que dice haber creado el juego y la guía.",
+      "ilustracion": null,
+      "ilustracion_alt": "On the left, four cards that get longer, from a single vowel to several lines of text, with an arrow and the label “From vowels to sentences”; below, the languages icon labelled “In five languages”. On the right, a pencil labelled “First, no AI”, an arrow and a speech bubble labelled “Then, with AI”."
+    },
+    {
+      "id": "sans-ai-tipografia",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Against text scraping",
+      "titular": "An RMIT typeface promises to hide text from machines, but it can be decoded",
+      "entradilla": "Sans AI changes the code behind each letter to throw off programs that copy web pages. An independent test of the extension recovered the text without using AI.",
+      "cuerpo": [
+        "Sans AI is a typeface from Australia’s RMIT University, designed by Eino Korkala and Daniel Coull of Public Letters (Helsinki). According to [its page](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai), a person reads it as normal, but a program that copies the text gets meaningless symbols. Each letter is replaced by a random hidden code. The tool, at an early stage, is installed as an extension for the Chrome browser.",
+        "The page itself acknowledges limits: it does not protect against programs that read text from screenshots, it does not erase what has already been copied, and it can break copying, searching and machine translation. Nor does it work with screen readers, and the authors are working on that. Its aim is to curb mass, passive scraping, by programs that crawl the web copying text, not isolated cases.",
+        "Måns Grebäck [tested the extension](https://mansgreback.com/journal/sans-ai-font-decoded) on 5 December 2026 and published the result. With a Python program of about 50 lines he recovered exactly all five protected texts he tried on the web page, at about 0.2 seconds each, without AI. With a screenshot read by the Tesseract text-recognition program, he got four out of five. His conclusion is that the key to decoding the text is included in the page itself.",
+        "In the ChatGPT-IA-edu group the typeface was shared alongside that test. One view was that such remedies have little future, because what a person can do in the digital world an AI can do too. For teachers who publish materials, the practical conclusion is that a typeface should not be relied on to stop them being copied."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Sans AI (RMIT)",
+          "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        },
+        {
+          "titulo": "Does Sans AI work? RMIT's anti-AI font, decoded (Måns Grebäck)",
+          "url": "https://mansgreback.com/journal/sans-ai-font-decoded"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55311
+      },
+      "comprobado": "Abiertas la página de RMIT (autores, funcionamiento, límites, extensión de Chrome, fase temprana, lectores de pantalla) y el artículo de Grebäck (5-12-2026, 5 de 5 en HTML en 0,2 s, unas 50 líneas de Python, 4 de 5 con Tesseract). Las cifras son de su prueba, no de RMIT. Mensajes 55311, 55316 y 55336 del grupo: enlace, prueba de Grebäck y la postura citada, sin nombre.",
+      "ilustracion": null,
+      "ilustracion_alt": "An eye labelled “A person reads” and an arrow to a page of text; another arrow leads to a box of wavy lines labelled “Meaningless symbols”. A red arrow returns from the box to the page with the label “Decoded without AI”."
+    },
+    {
+      "id": "apdcat-aplicacion-aipd",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Official tool",
+      "titular": "APDCAT updates its free app for carrying out data protection impact assessments",
+      "entradilla": "The Catalan data protection authority’s app helps prepare the impact assessment, which is mandatory when data processing poses a high risk. It works offline, on your own computer.",
+      "cuerpo": [
+        "The Autoritat Catalana de Protecció de Dades (APDCAT), Catalonia’s data protection authority, offers a [free app](https://www.apdcat.cat/ca/recursos/aplicacions-apdcat/aplicacio-aipd) for drawing up data protection impact assessments. The assessment is mandatory when the processing of personal data (any use made of it, such as collecting or storing it) poses a high risk to people’s rights and freedoms.",
+        "According to APDCAT, the current version replaces the 2020 one and includes a catalogue of measures to reduce risks, based on the National Security Scheme (Esquema Nacional de Seguridad), the IT security rules that public administrations in Spain must follow. The page gives the last update as 16 November 2026 and the version as 2.0.1.",
+        "The app is installed on the computer and needs no users or passwords. According to APDCAT, it neither sends nor receives data over the network: something is saved only if the person exports their work or reuses an earlier assessment, in JSON files, a text format for data. The authority recommends downloading it only from its website and checking the file’s signature or fingerprint, which serve to make sure it has not been tampered with. The page does not say who it is aimed at; judging by its content, it is useful to organisations that have to carry out this assessment, such as a school that is going to process students’ data with an AI tool."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Aplicació AIPD (APDCAT, in Catalan)",
+          "url": "https://www.apdcat.cat/ca/recursos/aplicacions-apdcat/aplicacio-aipd"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55326
+      },
+      "comprobado": "Abierta la página de la APDCAT: gratuita, sustituye a la de 2020, catálogo del ENS, sin usuarios, local, sin conexión, JSON, versión 2.0.1, actualización 16.11.2026, Linux/Windows/macOS. El mensaje 55326 solo trae el enlace. La frase sobre un centro educativo es una aplicación del diario, marcada como ejemplo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Three icons joined by plus signs: a laptop labelled “On your computer”, a crossed-out wifi signal labelled “No data sent” and a document with a tick labelled “Assesses the risk”."
+    },
+    {
+      "id": "happywan-dreamina-video",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Video model",
+      "titular": "HappyWan, Alibaba’s video model, makes 45-second clips with audio in Dreamina",
+      "entradilla": "According to Dreamina’s page, it accepts up to 70 reference images, videos and audio files and creates synchronised dialogue. Dreamina offers free daily credits, though the page gives no pricing details.",
+      "cuerpo": [
+        "Dreamina, CapCut’s AI creation service, offers [HappyWan](https://dreamina.capcut.com/ai-model/happywan), a video model that, according to the page itself, comes from Alibaba. In the EduMedia-IAG group the news was shared on Wednesday 9 December, with the comment that it is also in CapCut and in Jimeng and that availability varies by country; that part could not be checked against an official source.",
+        "According to Dreamina, the model creates a video of up to 45 seconds per generation, in vertical, horizontal or square format, and at a resolution (image quality) of 480p, 720p or 1080p. It accepts up to 70 reference files: 50 images, 10 videos and 10 audio files. It also generates synchronised sound, with dialogue in more than ten languages, effects and music. It lets you set the first and last frames so that the model creates the movement between them, and the video downloads as an MP4.",
+        "Dreamina works in the browser and, according to the page, gives free credits every day; the cost of each video depends on the model and the settings. The page gives no minimum age or terms of use for students, so teachers should check them before taking it into the classroom. All of the above are features as stated by the service itself, not independent tests."
+      ],
+      "fuentes": [
+        {
+          "titulo": "HappyWan in Dreamina",
+          "url": "https://dreamina.capcut.com/ai-model/happywan"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12661
+      },
+      "comprobado": "Abierta la página de Dreamina: 45 s, 70 referencias, resoluciones, audio con más de diez idiomas, Alibaba, créditos diarios. No se ha comprobado la fecha del 8 de diciembre ni la presencia en CapCut y Jimeng (mensajes 12662-12663 de Raül Torres), por eso se dice como no confirmado.",
+      "ilustracion": null,
+      "ilustracion_alt": "On the left, image, video and audio icons labelled “Up to 70 references”; a blue arrow leads to a video camera and sound waves labelled “45-second clip with audio”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "UNICEF invites children and teenagers to answer an anonymous four-question survey for its Manifesto on children’s rights and AI, which will go to governments and companies; the page gives no deadline.",
+      "url": "https://www.unicef.org/es/actua/iniciativas/manifiesto-ia",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55335
+      }
+    },
+    {
+      "texto": "TrazO, created by FiQuiPedia, is an optics simulator that traces rays through lenses and mirrors, and lets you export the diagram as SVG, a drawing format.",
+      "url": "https://trazo.fiquipedia.es/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15787
+      }
+    },
+    {
+      "texto": "A Bachillerato physics app simulates a wave passing from one string to a denser one, and students measure the period in both and check that the frequency does not change.",
+      "url": "https://onio72.github.io/iesmajuelo/bach/fi2/t02/ondas/la_frecuencia_no_varia/",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15800
+      }
+    }
+  ],
+  "hay_edicion": true
+}

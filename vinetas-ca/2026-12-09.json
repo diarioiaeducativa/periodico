@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-09",
+ "elegida": {
+  "n": 1,
+  "pieza": "sans-ai-tipografia",
+  "idea": "Guix presumeix que la seva lletra a mà ja era indesxifrable per a les màquines fa trenta anys; el pitjor és que ho és també per al seu alumnat.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la biblioteca, amb una lletra contra els robots.",
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "pensativo", "postura": "pensar", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "contento", "postura": "senalar", "lugar": "derecha", "mira": "izquierda"},
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "Prometen una lletra que les persones llegeixen i les màquines no.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "orgulloso", "postura": "sostener", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "sorprendido", "postura": "pensar", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {"quien": "tiza", "texto": "Això ho vaig inventar jo fa trenta anys. Mira els meus apunts.", "tipo": "habla"}
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {"expresion": "avergonzado", "postura": "encoger", "lugar": "izquierda", "mira": "derecha"},
+     "algoritmo": {"expresion": "cargando", "postura": "sostener", "lugar": "derecha", "mira": "izquierda"},
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {"quien": "algoritmo", "texto": "No desxifro ni una paraula.", "tipo": "habla"},
+      {"quien": "tiza", "texto": "El meu alumnat tampoc.", "tipo": "habla"}
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

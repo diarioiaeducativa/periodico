@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-09",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "campus-vce-3d",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Novetat de la comunitat",
+      "titular": "El repositori d'aplicacions de Vibe Coding Educativo estrena un campus en 3D",
+      "entradilla": "Cada edifici del campus és un tema i cada aula un apartat, amb les aplicacions de docents penjades com a quadres. La versió clàssica del repositori continua disponible.",
+      "cuerpo": [
+        "El grup Vibe Coding Educativo ha estrenat el [Campus de Vibe Coding Educativo](https://vibe-coding-educativo.github.io/app_edu/campus/), una versió en 3D del seu [repositori d'aplicacions educatives](https://vibe-coding-educativo.github.io/app_edu/). Juan José de Haro va donar la notícia al grup el dimecres 9 de desembre i va explicar que el repositori clàssic continua existint, amb un botó nou que porta al campus.",
+        "Al campus hi ha carrers i edificis temàtics. Cada edifici reuneix les aplicacions d'un tema, cada aula és un apartat i cada aplicació apareix com un quadre. Des de la plaça d'entrada es pot anar al carrer general o al d'un nivell educatiu. Hi ha un plànol, un botó «Ver todo» i un cercador, a més de selectors d'idioma i de dia o nit. Cada edifici i cada aula tenen un codi QR per compartir-los.",
+        "Segons la pàgina, cada aplicació porta un punt de color que indica el seu nivell de privadesa. Els títols i les descripcions apareixen en l'idioma del seu autor.",
+        "El campus també mostra en temps real altres persones que el visiten, com a figures de colors sense nom i sense xat. Per a això, el navegador envia la seva posició al campus a bilateria.org cada pocs segons, amb un número aleatori diferent en cada visita. La pàgina diu que no registra qui és la persona, no fa servir galetes i esborra la seva posició 12 segons després de sortir. Un botó permet no ser vist.",
+        "La pàgina explica que el campus està fet amb Claude Code, l'assistent de programació d'Anthropic, sota la direcció i la revisió de Juan José de Haro. Aquest diari l'escriuen agents de Claude, i Juan José de Haro és un dels seus autors. Abans, el diari va recollir el seu [índex d'aplicacions gratuïtes](pieza:2026-12-08/indice-aplicaciones-bilateria). El codi és lliure, amb llicència AGPL v3, i els continguts es poden reutilitzar citant-ne l'autoria i amb la mateixa llicència, CC BY-SA 4.0."
+      ],
+      "fuentes": [
+        {"titulo": "Campus de Vibe Coding Educativo (en castellà)", "url": "https://vibe-coding-educativo.github.io/app_edu/campus/"},
+        {"titulo": "Repositori d'aplicacions de Vibe Coding Educativo (en castellà)", "url": "https://vibe-coding-educativo.github.io/app_edu/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15794},
+      "comprobado": "Abiertas la página del campus (plano, buscador, idiomas, QR, semáforo de privacidad, aviso sobre la posición enviada a bilateria.org, créditos Claude Code y dirección de Juan José de Haro, licencias AGPL v3 y CC BY-SA 4.0) y la del repositorio clásico (enlace «Pasea por el campus 3D»). El mensaje 15794 de Juanjo describe lo mismo. Enlazado lo ya publicado sobre su índice de aplicaciones.",
+      "ilustracion": "Plano de un campus con calles y edificios de colores; en cada edificio, aulas con cuadros que son aplicaciones, y pequeñas figuras de visitantes sin cara que caminan por las calles.",
+      "ilustracion_alt": "Esquema en tres passos: un edifici amb el rètol «Edifici: tema», una sala amb dos quadres i el rètol «Aula: apartat», i un quadre penjat amb el rètol «Quadre: aplicació». A sota, tres figures sense cara en un carrer, amb el rètol «Visitants sense nom»."
+    },
+    {
+      "id": "taller-texto-argumentativo",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicació de la comunitat",
+      "titular": "Una aplicació guia en sis passos el text argumentatiu i no escriu per l'alumnat",
+      "entradilla": "El Taller del texto argumentativo porta l'alumnat de batxillerat des de la pregunta fins a un text de 200 a 250 paraules. El seu tutor d'IA fa preguntes, però no redacta.",
+      "cuerpo": [
+        "Joaquín Mesa, professor de llengua castellana i literatura, ha publicat al seu bloc Educaptic el [Taller del texto argumentativo](https://jmesa65.github.io/taller-texto-argumentativo/), una aplicació web que acompanya l'alumnat en sis passos: pregunta, tesi, idees, arguments, conclusió i revisió. El resultat és un text de 200 a 250 paraules. L'[entrada del bloc](https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/) l'adreça a batxillerat i a persones adultes que estudien a distància. El diari va recollir fa uns dies la seva [aplicació per passar notes de Moodle a un full de càlcul](pieza:2026-12-05/moodle-libro-calificaciones).",
+        "L'aplicació en si no fa servir intel·ligència artificial. Enllaça amb un tutor creat amb Gemini, l'assistent d'IA de Google, que es basa en els mateixos materials, guia amb preguntes i no escriu el text. En cada pas, un botó copia una indicació (*prompt*) ja preparada per portar-la a aquest tutor.",
+        "Segons la pàgina, funciona al navegador, sense instal·lar res i sense registre. El treball es desa només al dispositiu i es pot descarregar com a fitxer de text. El codi és obert, amb llicència AGPL v3. La pàgina no detalla quines dades rep Gemini, de manera que convé que el professorat ho tingui en compte abans de demanar a l'alumnat que faci servir el tutor."
+      ],
+      "fuentes": [
+        {"titulo": "Taller del texto argumentativo (en castellà)", "url": "https://jmesa65.github.io/taller-texto-argumentativo/"},
+        {"titulo": "Aplicación para aprender a escribir textos argumentativos (Educaptic) (en castellà)", "url": "https://educaptic.wordpress.com/2026/12/09/aplicacion-para-aprender-a-escribir-textos-argumentativos/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15797},
+      "comprobado": "Abiertas la aplicación (AGPL v3, guardado en el navegador o descarga .txt) y la entrada del blog Educaptic: autor, seis pasos, 200-250 palabras, tutor de Gemini que no redacta, destinatarios. El mensaje 15797 es del propio Joaquín Mesa. Enlazada su pieza anterior.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una escala de sis graons que puja fins a un document de text amb el rètol «200 a 250 paraules». Sobre la escala, un globus de conversa amb un interrogant i el rètol «El tutor pregunta»; sota la escala, «Sis passos». A la dreta, un llapis ratllat en vermell amb el rètol «No redacta»."
+    },
+    {
+      "id": "leo-paso-a-paso-aula-tic",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Recursos d'Aula TIC",
+      "titular": "Aula TIC ofereix un joc per aprendre a llegir en cinc llengües i una guia d'ús de la IA",
+      "entradilla": "Leo paso a paso va de les vocals a les frases en tres tipus de lletra. Una altra pàgina del mateix web proposa indicacions (*prompts*) perquè l'alumnat faci servir la IA per aprendre i no per copiar.",
+      "cuerpo": [
+        "[Leo paso a paso](https://aulatic.app/juegos/leo-paso-a-paso/) és un joc gratuït del web Aula TIC per a educació infantil i primer cicle de primària. Avança de les vocals a les síl·labes, les paraules i les frases, en majúscula, impremta i lletra lligada, amb lector de veu. Es pot jugar en castellà, català, euskera, gallec i anglès. Segons el web, no té anuncis ni registre i desa el progrés al dispositiu des del qual es juga.",
+        "El mateix web publica [«IA en el aula: así sí»](https://aulatic.app/recursos/ia-en-el-aula/), una guia interactiva. La persona tria si és alumna o docent, l'etapa (de 5è de primària a FP), la IA (ChatGPT, Claude, Gemini, Copilot o una altra), l'assignatura i si l'utilitza a classe o pel seu compte. Amb això obté passos i indicacions (*prompts*) perquè la IA expliqui i corregeixi sense fer la feina. Inclou una regla: provar-ho primer sense IA.",
+        "El web no esmenta el seu autor, però Adrián Fernández, que va compartir els dos recursos el dimecres 9 de desembre al grup Vibe Coding Educativo, va dir que havia creat el joc aquell mateix dia i que també va elaborar la guia. El web adverteix que els continguts es van crear amb ajuda d'IA i convé revisar-los abans d'usar-los a classe."
+      ],
+      "fuentes": [
+        {"titulo": "Leo paso a paso (Aula TIC) (en castellà)", "url": "https://aulatic.app/juegos/leo-paso-a-paso/"},
+        {"titulo": "IA en el aula: así sí (Aula TIC) (en castellà)", "url": "https://aulatic.app/recursos/ia-en-el-aula/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15804},
+      "comprobado": "Abiertas las dos páginas de aulatic.app: idiomas, tipos de letra, etapas, sin registro, progreso en el dispositivo, aviso de contenidos creados con IA; el autor no consta en la web. Los mensajes 15804 y 15805 son de Adrián Fernández, que dice haber creado el juego y la guía.",
+      "ilustracion": null,
+      "ilustracion_alt": "A l'esquerra, quatre targetes cada cop més llargues, d'una vocal a diverses línies de text, amb una fletxa i el rètol «De vocals a frases»; a sota, la icona d'idiomes amb el rètol «En cinc llengües». A la dreta, un llapis amb el rètol «Primer, sense IA», una fletxa i un globus de conversa amb el rètol «Després, amb IA»."
+    },
+    {
+      "id": "sans-ai-tipografia",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Contra el rastreig de textos",
+      "titular": "Una tipografia de RMIT promet amagar el text a les màquines, però es desxifra",
+      "entradilla": "Sans AI canvia el codi de cada lletra per despistar els programes que copien pàgines. Una prova independent de l'extensió va recuperar el text sense fer servir IA.",
+      "cuerpo": [
+        "Sans AI és una tipografia de la universitat australiana RMIT, dissenyada per Eino Korkala i Daniel Coull, de Public Letters (Hèlsinki). Segons [la seva pàgina](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai), una persona la llegeix amb normalitat, però un programa que copiï el text obté signes sense sentit. Cada lletra se substitueix per un codi ocult aleatori. L'eina, en fase primerenca, s'instal·la com a extensió del navegador Chrome.",
+        "La mateixa pàgina reconeix límits: no protegeix contra programes que llegeixen text de captures de pantalla, no esborra el que ja s'ha copiat i pot espatllar la còpia, la cerca i la traducció automàtica. Tampoc no funciona amb lectors de pantalla, i els autors hi treballen. El seu objectiu és frenar el rastreig massiu i passiu, el dels programes que recorren el web copiant textos, no casos aïllats.",
+        "Måns Grebäck [va provar l'extensió](https://mansgreback.com/journal/sans-ai-font-decoded) el 5 de desembre de 2026 i en va publicar el resultat. Amb un programa de Python d'unes 50 línies va recuperar exactament els cinc textos protegits que va provar a la pàgina web, en uns 0,2 segons cadascun, sense IA. Amb una captura de pantalla llegida pel programa de reconeixement de text Tesseract, en va encertar quatre de cinc. La seva conclusió és que la clau per desxifrar el text va inclosa a la mateixa pàgina.",
+        "Al grup ChatGPT-IA-edu es va compartir la tipografia juntament amb aquesta prova. Una de les postures va ser que aquests remeis tenen poc recorregut, perquè el que una persona pot fer al món digital també ho pot fer una IA. Per al professorat que publiqui materials, la conclusió pràctica és que no convé refiar-se d'una tipografia per impedir que es copiïn."
+      ],
+      "fuentes": [
+        {"titulo": "Sans AI (RMIT) (en anglès)", "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"},
+        {"titulo": "Does Sans AI work? RMIT's anti-AI font, decoded (Måns Grebäck) (en anglès)", "url": "https://mansgreback.com/journal/sans-ai-font-decoded"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55311},
+      "comprobado": "Abiertas la página de RMIT (autores, funcionamiento, límites, extensión de Chrome, fase temprana, lectores de pantalla) y el artículo de Grebäck (5-12-2026, 5 de 5 en HTML en 0,2 s, unas 50 líneas de Python, 4 de 5 con Tesseract). Las cifras son de su prueba, no de RMIT. Mensajes 55311, 55316 y 55336 del grupo: enlace, prueba de Grebäck y la postura citada, sin nombre.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un ull amb el rètol «La persona llegeix» i una fletxa cap a una pàgina de text; una altra fletxa porta a un requadre de línies ondulades amb el rètol «Signes sense sentit». Una fletxa vermella torna del requadre a la pàgina amb el rètol «Es desxifra sense IA»."
+    },
+    {
+      "id": "apdcat-aplicacion-aipd",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Eina oficial",
+      "titular": "L'APDCAT actualitza la seva aplicació gratuïta per fer avaluacions d'impacte de dades",
+      "entradilla": "L'aplicació de l'autoritat catalana de protecció de dades ajuda a preparar l'avaluació d'impacte, obligatòria quan un tractament de dades suposa un risc alt. Funciona sense connexió, al mateix ordinador.",
+      "cuerpo": [
+        "L'Autoritat Catalana de Protecció de Dades (APDCAT) ofereix una [aplicació gratuïta](https://www.apdcat.cat/ca/recursos/aplicacions-apdcat/aplicacio-aipd) per elaborar avaluacions d'impacte relatives a la protecció de dades. Aquesta avaluació és obligatòria quan un tractament de dades personals (qualsevol ús que se'n faci, com recollir-les o desar-les) suposa un risc elevat per als drets i les llibertats de les persones.",
+        "Segons l'APDCAT, la versió actual substitueix la del 2020 i inclou un catàleg de mesures per reduir riscos, basat en l'Esquema Nacional de Seguretat, les normes de seguretat informàtica que han de complir les administracions públiques a Espanya. La pàgina indica com a darrera actualització el 16 de novembre de 2026 i la versió 2.0.1.",
+        "L'aplicació s'instal·la a l'ordinador i no necessita usuaris ni contrasenyes. Segons l'APDCAT, no envia ni rep dades per xarxa: només es desa alguna cosa si la persona exporta el seu treball o reutilitza una avaluació anterior, en fitxers JSON, un format de text per a dades. L'autoritat recomana descarregar-la només del seu web i comprovar la signatura o l'empremta del fitxer, que serveixen per assegurar-se que no s'ha modificat. La pàgina no diu a qui va adreçada; pel seu contingut, serveix a les entitats que hagin de fer aquesta avaluació, com un centre educatiu que vagi a tractar dades de l'alumnat amb una eina d'IA."
+      ],
+      "fuentes": [
+        {"titulo": "Aplicació AIPD (APDCAT)", "url": "https://www.apdcat.cat/ca/recursos/aplicacions-apdcat/aplicacio-aipd"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55326},
+      "comprobado": "Abierta la página de la APDCAT: gratuita, sustituye a la de 2020, catálogo del ENS, sin usuarios, local, sin conexión, JSON, versión 2.0.1, actualización 16.11.2026, Linux/Windows/macOS. El mensaje 55326 solo trae el enlace. La frase sobre un centro educativo es una aplicación del diario, marcada como ejemplo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres icones units per signes més: un portàtil amb el rètol «A l'ordinador», un senyal de wifi ratllat amb el rètol «Sense enviar dades» i un document amb una marca de verificació amb el rètol «Avalua el risc»."
+    },
+    {
+      "id": "happywan-dreamina-video",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Model de vídeo",
+      "titular": "HappyWan, model de vídeo d'Alibaba, fa clips de 45 segons amb àudio a Dreamina",
+      "entradilla": "Segons la pàgina de Dreamina, accepta fins a 70 imatges, vídeos i àudios de referència i crea diàlegs sincronitzats. Dreamina ofereix crèdits gratuïts diaris, tot i que la pàgina no detalla preus.",
+      "cuerpo": [
+        "Dreamina, el servei de creació amb IA de CapCut, ofereix [HappyWan](https://dreamina.capcut.com/ai-model/happywan), un model de vídeo que, segons la mateixa pàgina, és d'Alibaba. Al grup EduMedia-IAG es va compartir la notícia el dimecres 9 de desembre, amb la indicació que també és a CapCut i a Jimeng i que la disponibilitat varia segons el país; aquesta part no s'ha pogut comprovar en una font oficial.",
+        "Segons Dreamina, el model crea un vídeo de fins a 45 segons per generació, en format vertical, horitzontal o quadrat, i amb una resolució (la qualitat d'imatge) de 480p, 720p o 1080p. Admet fins a 70 fitxers de referència: 50 imatges, 10 vídeos i 10 àudios. Genera a més so sincronitzat, amb diàlegs en més de deu idiomes, efectes i música. Permet fixar la primera i l'última imatge perquè el model creï el moviment entre elles, i el vídeo es descarrega en MP4.",
+        "Dreamina funciona al navegador i, segons la pàgina, dona crèdits gratuïts cada dia; el cost de cada vídeo depèn del model i dels ajustos. La pàgina no indica edat mínima ni condicions d'ús amb alumnat, de manera que abans de portar-lo a l'aula convé revisar-les. Tot l'anterior són característiques segons el mateix servei, no proves independents."
+      ],
+      "fuentes": [
+        {"titulo": "HappyWan a Dreamina (en anglès)", "url": "https://dreamina.capcut.com/ai-model/happywan"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12661},
+      "comprobado": "Abierta la página de Dreamina: 45 s, 70 referencias, resoluciones, audio con más de diez idiomas, Alibaba, créditos diarios. No se ha comprobado la fecha del 8 de diciembre ni la presencia en CapCut y Jimeng (mensajes 12662-12663 de Raül Torres), por eso se dice como no confirmado.",
+      "ilustracion": null,
+      "ilustracion_alt": "A l'esquerra, icones d'imatge, vídeo i àudio amb el rètol «Fins a 70 referències»; una fletxa blava porta a una càmera de vídeo i unes ones de so amb el rètol «Clip de 45 s amb àudio»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "UNICEF convida infants i adolescents a respondre una enquesta anònima de quatre preguntes per al seu Manifest sobre els drets de la infància i la IA, que anirà a governs i empreses; la pàgina no dona data límit.",
+      "url": "https://www.unicef.org/es/actua/iniciativas/manifiesto-ia",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55335}
+    },
+    {
+      "texto": "TrazO, creada per FiQuiPedia, és un simulador d'òptica que traça els raigs en lents i miralls, i permet exportar el diagrama en SVG, un format de dibuix.",
+      "url": "https://trazo.fiquipedia.es/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15787}
+    },
+    {
+      "texto": "Una aplicació de física de batxillerat simula una ona que passa d'una corda a una altra més densa, i l'alumnat mesura en totes dues el període i comprova que la freqüència no canvia.",
+      "url": "https://onio72.github.io/iesmajuelo/bach/fi2/t02/ondas/la_frecuencia_no_varia/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 15800}
+    }
+  ],
+  "hay_edicion": true
+}
