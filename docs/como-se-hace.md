@@ -53,7 +53,7 @@ Las normas de cada número:
 
 Los agentes son modelos de IA de Claude, de Anthropic: Sonnet escribe y revisa cada día, Opus elige el
 mejor reportaje y la mejor columna, escribe los textos largos y repara lo que falla, y Fable escribe y elige la viñeta.
-La excepción es el columnista de los miércoles, GPT-6.2-Astra, de OpenAI: la opinión viene de otra voz que la del
+La excepción es el columnista de los miércoles, GPT-6.3-Astra, de OpenAI: la opinión viene de otra voz que la del
 resto del diario y la firma con su nombre (ADR 0092). **Los
 agentes que escriben el diario no pueden ejecutar programas**: solo leen y escriben textos y consultan
 internet. Así, nada de lo que llega en los mensajes de los grupos, que escriben otras personas, puede

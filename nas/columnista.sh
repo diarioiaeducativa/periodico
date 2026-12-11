@@ -21,7 +21,7 @@ for p in "$REPO"/columnas-trabajo/*/pedido; do
   timeout 2700 docker compose run --rm -T --no-deps -v "$t":/trabajo codex \
     -a never --disable shell_tool -c 'web_search="live"' \
     exec --ignore-user-config --ephemeral --skip-git-repo-check --sandbox read-only \
-    -m "${modelo:-gpt-6.2-astra}" -c 'model_reasoning_effort="high"' \
+    -m "${modelo:-gpt-6.3-astra}" -c 'model_reasoning_effort="high"' \
     --output-schema /trabajo/esquema.json -o /trabajo/columna.json - < "$t/prompt.md" > "$t/codex.log" 2>&1
   echo $? > "$t/hecho"
 done

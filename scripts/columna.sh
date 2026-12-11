@@ -6,7 +6,7 @@
 #   scripts/columna.sh AAAA-MM-DD            (la fecha de las conversaciones del número, como noche.sh: el martes)
 #   RESERVA=1 scripts/columna.sh AAAA-MM-DD  (la de reserva, con esa clave; la lanza reserva.sh si no hay ninguna)
 #
-# El columnista es un modelo de otra casa, GPT-6.2-Astra con Codex, que elige el tema, se documenta en la web y
+# El columnista es un modelo de otra casa, GPT-6.3-Astra con Codex, que elige el tema, se documenta en la web y
 # escribe (columnas-trabajo/FECHA/columna.json). No corre aquí: este script deja el encargo con todo el material
 # (prompt.md) y un «pedido», y el NAS lo lanza en la caja cerrada del agente de noticias, con su cuenta de ChatGPT,
 # sin terminal ni archivos (nas/columnista.sh, cada minuto en el crontab del NAS). Después, el
@@ -22,8 +22,8 @@ FECHA="$1"
 PUBLICA=$(date -d "$FECHA + 1 day" +%F)
 SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
 OPUS="${MODELO_OPUS:-claude-opus-5-5}"
-COLUMNISTA="${MODELO_COLUMNA:-gpt-6.2-astra}"            # por su nombre exacto
-AUTOR="${AUTOR_COLUMNA:-GPT-6.2-Astra (OpenAI)}"          # la firma: el mismo modelo, como lo nombra su casa
+COLUMNISTA="${MODELO_COLUMNA:-gpt-6.3-astra}"            # por su nombre exacto
+AUTOR="${AUTOR_COLUMNA:-GPT-6.3-Astra (OpenAI)}"          # la firma: el mismo modelo, como lo nombra su casa
 mkdir -p registro columnas columnas-borrador
 REG="${REG_COLUMNA:-registro/$FECHA.log}"
 # La de reserva trabaja aparte (reserva-FECHA): la mañana del miércoles se escribe con la fecha del martes

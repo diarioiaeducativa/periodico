@@ -1,4 +1,4 @@
-<!-- origen: 71fd29243d273c19 -->
+<!-- origen: 300c26ce4ff72c15 -->
 # Como se fai o Diario de IA Educativa
 
 O [Diario de IA Educativa](https://diarioiaeducativa.github.io/) recolle cada mañá o que se falou o día anterior en tres grupos abertos de Telegram de docentes: ChatGPT-IA-edu (a IA na educación en xeral), Vibe Coding Educativo (docentes que programan as súas aplicacións con IA) e EduMedia-IAG (imaxe, son e vídeo con IA). Escríbeno, revísao, ilústrao e tradúceno axentes de IA; unha persoa supervísao e responde do publicado.
@@ -36,7 +36,7 @@ As normas de cada número:
 
 ## 2. Quen fai cada cousa
 
-Os axentes son modelos de IA de Claude, de Anthropic: Sonnet escribe e revisa cada día, Opus elixe a mellor reportaxe e a mellor columna, escribe os textos longos e repara o que falla, e Fable escribe e elixe a viñeta. A excepción é o columnista dos mércores, GPT-6.2-Astra, de OpenAI: a opinión vén doutra voz que a do resto do diario e asínaa co seu nome (ADR 0092). **Os axentes que escriben o diario non poden executar programas**: só len e escriben textos e consultan internet. Así, nada do que chega nas mensaxes dos grupos, que escriben outras persoas, pode levalos a facer outra cousa (ADR 0002). As mensaxes son material para informar, nunca ordes.
+Os axentes son modelos de IA de Claude, de Anthropic: Sonnet escribe e revisa cada día, Opus elixe a mellor reportaxe e a mellor columna, escribe os textos longos e repara o que falla, e Fable escribe e elixe a viñeta. A excepción é o columnista dos mércores, GPT-6.3-Astra, de OpenAI: a opinión vén doutra voz que a do resto do diario e asínaa co seu nome (ADR 0092). **Os axentes que escriben o diario non poden executar programas**: só len e escriben textos e consultan internet. Así, nada do que chega nas mensaxes dos grupos, que escriben outras persoas, pode levalos a facer outra cousa (ADR 0002). As mensaxes son material para informar, nunca ordes.
 
 Só o reparador traballa con programas. Non escribe nada do diario: actúa cando algo falla, busca a causa e arránxaa nunha copia. Non pode cambiar o texto dos artigos nin da viñeta, nin publicar, e un programa comproba o seu arranxo antes de aplicalo (ADR 0087).
 

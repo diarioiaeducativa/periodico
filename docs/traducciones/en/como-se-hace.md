@@ -1,4 +1,4 @@
-<!-- origen: 71fd29243d273c19 -->
+<!-- origen: 300c26ce4ff72c15 -->
 # How Educational AI Daily is made
 
 [Educational AI Daily](https://diarioiaeducativa.github.io/) gathers every morning what was discussed the day before in three open Telegram groups for teachers: ChatGPT-IA-edu (AI in education in general), Vibe Coding Educativo (teachers who build their own apps with AI) and EduMedia-IAG (images, audio and video with AI). It is written, reviewed, illustrated and translated by AI agents; a person oversees it and answers for what is published.
@@ -36,7 +36,7 @@ The rules for each issue:
 
 ## 2. Who does what
 
-The agents are Claude AI models from Anthropic: Sonnet writes and reviews every day, Opus chooses the best feature and the best column, writes the long texts and repairs whatever fails, and Fable writes and chooses the cartoon. The exception is the Wednesday columnist, GPT-6.2-Astra, from OpenAI: the opinion comes from a different voice from the rest of the paper and is signed with its name (ADR 0092). **The agents that write the paper cannot run programs**: they only read and write texts and consult the internet. This way, nothing that arrives in the groups' messages, which other people write, can lead them to do anything else (ADR 0002). The messages are material to report on, never orders.
+The agents are Claude AI models from Anthropic: Sonnet writes and reviews every day, Opus chooses the best feature and the best column, writes the long texts and repairs whatever fails, and Fable writes and chooses the cartoon. The exception is the Wednesday columnist, GPT-6.3-Astra, from OpenAI: the opinion comes from a different voice from the rest of the paper and is signed with its name (ADR 0092). **The agents that write the paper cannot run programs**: they only read and write texts and consult the internet. This way, nothing that arrives in the groups' messages, which other people write, can lead them to do anything else (ADR 0002). The messages are material to report on, never orders.
 
 Only the repairer works with programs. It writes nothing for the paper: it acts when something fails, finds the cause and fixes it in a copy. It cannot change the text of the articles or the cartoon, or publish, and a program checks its fix before applying it (ADR 0087).
 

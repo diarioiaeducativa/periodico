@@ -1,4 +1,4 @@
-<!-- origen: 71fd29243d273c19 -->
+<!-- origen: 300c26ce4ff72c15 -->
 # Com es fa el Diari d'IA Educativa
 
 El [Diari d'IA Educativa](https://diarioiaeducativa.github.io/) recull cada matí el que s'ha parlat el dia
@@ -54,7 +54,7 @@ Les normes de cada número:
 
 Els agents són models d'IA de Claude, d'Anthropic: Sonnet escriu i revisa cada dia, Opus tria el
 millor reportatge i la millor columna, escriu els textos llargs i repara el que falla, i Fable escriu i tria la vinyeta.
-L'excepció és el columnista dels dimecres, GPT-6.2-Astra, d'OpenAI: l'opinió ve d'una altra veu que la
+L'excepció és el columnista dels dimecres, GPT-6.3-Astra, d'OpenAI: l'opinió ve d'una altra veu que la
 resta del diari i la signa amb el seu nom (ADR 0092). **Els
 agents que escriuen el diari no poden executar programes**: només llegeixen i escriuen textos i consulten
 internet. Així, res del que arriba en els missatges dels grups, que escriuen altres persones, no pot

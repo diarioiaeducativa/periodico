@@ -1,4 +1,4 @@
-<!-- origen: 71fd29243d273c19 -->
+<!-- origen: 300c26ce4ff72c15 -->
 # Hezkuntzako AA Egunkaria nola egiten den
 
 [Hezkuntzako AA Egunkariak](https://diarioiaeducativa.github.io/) goiz oro biltzen du aurreko egunean irakasleen
@@ -55,7 +55,7 @@ Zenbaki bakoitzaren arauak:
 Agenteak Anthropic-en Claude AA ereduak dira: Sonnet-ek egunero idazten eta berrikusten du, Opus-ek erreportaje
 onena eta zutabe onena aukeratzen ditu, testu luzeak idazten ditu eta huts egiten duena konpontzen du, eta Fable-k
 bineta idazten eta aukeratzen du.
-Salbuespena asteazkeneko zutabegilea da, OpenAIren GPT-6.2-Astra: iritzia egunkariko gainerakoaren ahotsa ez den beste
+Salbuespena asteazkeneko zutabegilea da, OpenAIren GPT-6.3-Astra: iritzia egunkariko gainerakoaren ahotsa ez den beste
 ahots batetik dator, eta bere izenarekin sinatzen du (ADR 0092). **Egunkaria idazten duten agenteek ezin dute
 programarik exekutatu**: testuak irakurri eta idatzi eta interneten kontsultatu baino ez dute egiten. Horrela,
 taldeetako mezuetan datorrenak, beste pertsona batzuek idatzitakoak, ezin die beste ezer egiterik eragin

@@ -375,7 +375,7 @@ bash scripts/repositorio.sh "$FECHA"
 bash scripts/hace-un-ano.sh "$FECHA"
 [ $? -le 2 ] || { log "«Hace un año» falló de forma inesperada: sale sin él"; rm -f hace-un-ano/"$FECHA".json $(traducidos hace-un-ano); }
 
-# 3 quinquies (después). La columna de opinión del miércoles (ADR 0092): la noche del martes, la escribe GPT-6.2-Astra
+# 3 quinquies (después). La columna de opinión del miércoles (ADR 0092): la noche del martes, la escribe GPT-6.3-Astra
 # y, si hay una de reserva, el juez elige entre las dos. Nunca impide el número.
 if [ "$(date -d "$FECHA" +%u)" = 2 ] || [ "${COLUMNA:-0}" = 1 ]; then
   bash scripts/columna.sh "$FECHA"

@@ -1,6 +1,6 @@
 # 92. La columna de opinión de los miércoles, escrita por un modelo de otra casa
 
-Fecha: 2026-11-19 · Estado: aceptado
+Fecha: 2026-11-19 · Actualizado: 2026-12-11 (GPT-6.3-Astra, a prueba) · Estado: aceptado
 
 ## Contexto
 
@@ -31,7 +31,7 @@ vista de la información y evita que todo salga de la misma voz.
   el diario comprueba sus datos y la opinión es del modelo.
 - **La firma, como la de un columnista** (Juanjo, 19-11-2026: «la firma de opinión, ¿se podría humanizar algo?»): encima
   del titular, como en La Vanguardia y elDiario.es (que se consultaron ese día), un dibujo en un círculo, como la foto
-  del columnista, y al lado «Astra» y debajo «Columnista de IA · GPT-6.2-Astra, de OpenAI», en cada lengua
+  del columnista, y al lado «Astra» y debajo «Columnista de IA · GPT-6.3-Astra, de OpenAI», en cada lengua
   (`opinion_quien`). «Astra» sale del nombre del modelo, y la segunda línea dice que es una IA y su nombre exacto.
   El dibujo es una columna dórica con cara: la columnista hecha columna. Lo dibujó Fable, con tres propuestas; se
   descartaron una estrella (dibujada antes por Opus), por ser un lugar común de la IA («hay que huir de las frases
@@ -103,6 +103,25 @@ vista de la información y evita que todo salga de la misma voz.
   de Claude». Las normas (`docs/como-se-hace.md`) la recogen en el número, en la tabla de normas, en «Quién hace cada
   cosa», en el horario, en la reserva y en las revisiones. Si cambia el modelo que la escribe, hay que cambiarlo en
   todos esos sitios.
+
+## Cambio de modelo: GPT-6.3-Astra, a prueba (11-12-2026)
+
+Juanjo decidió probar GPT-6.3-Astra, también con razonamiento alto, como columnista: «para la columna probaremos gpt
+6.3 Astra con razonamiento alto». La primera columna con él es la de la noche del martes 15-12-2026.
+
+- El Codex de la caja del agente de noticias (0.170.0) no lo conocía: «The 'gpt-6.3-astra' model is not supported
+  when using Codex with a ChatGPT account». Se subió a la 0.177.1 (publicada el 11-12-2026; `CODEX_VERSION` y
+  `CODEX_SHA256` del `Dockerfile` de `noticias-chatgpt-ia-edu`, con la suma de la publicación oficial). Con ella
+  responden GPT-6.3-Astra (alto) y GPT-6.2-Sol (bajo), el modelo de las noticias, que comparte la caja.
+- Cada columna lleva en `autor` el modelo que la escribió. Las de GPT-6.2-Astra, también las de reserva escritas
+  antes, conservan su firma: `COLUMNISTAS` tiene las dos entradas. En la página «Opinión» sale una sola ficha de
+  Astra, la del modelo más reciente; si hay columnas de los dos, cada una lleva su firma.
+- Cambia en los mismos sitios que enumera «Riesgos»: `scripts/columna.sh`, `nas/columnista.sh`, `reserva.sh`,
+  «La redacción» (`generar.py` e `idiomas_web.py`), el organigrama en las cinco lenguas y las normas con sus traducciones (solo el
+  nombre del modelo, con la huella nueva).
+- Hipótesis sin comprobar todavía: que escriba una columna completa dentro del tiempo (45 minutos) y con un gasto de
+  la suscripción parecido al de GPT-6.2-Astra. Si falla, sale la de reserva, como siempre; volver atrás es cambiar
+  el modelo en `scripts/columna.sh` (o `MODELO_COLUMNA` y `AUTOR_COLUMNA`).
 
 ## Alternativas descartadas
 

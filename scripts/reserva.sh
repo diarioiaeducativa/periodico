@@ -95,7 +95,7 @@ done
 git add -A reserva
 if ! git diff --cached --quiet; then
   git commit -qm "Reserva: $(date +%F)" && git pull -q --rebase &&
-  git notes --ref=ia add -f -m "Modelo: Claude Sonnet 5.5 (claude-sonnet-5-5) y Claude Opus 5.5 (claude-opus-5-5) · Claude Code, reserva en el NAS; la columna de reserva, GPT-6.2-Astra (gpt-6.2-astra) · Codex" HEAD &&
+  git notes --ref=ia add -f -m "Modelo: Claude Sonnet 5.5 (claude-sonnet-5-5) y Claude Opus 5.5 (claude-opus-5-5) · Claude Code, reserva en el NAS; la columna de reserva, GPT-6.3-Astra (gpt-6.3-astra) · Codex" HEAD &&
   git push -q && git push -q origin refs/notes/ia || log "AVISO: no se pudo subir la reserva a GitHub"
 fi
 log "reserva: $(python3 scripts/reserva.py cuantas) piezas, $(python3 scripts/reserva_reportaje.py cuantos) reportaje(s), $(python3 scripts/reserva_vineta.py cuantas) viñeta(s) y $(ls -d reserva/hace-un-ano/20* 2>/dev/null | wc -l) «Hace un año» listos"

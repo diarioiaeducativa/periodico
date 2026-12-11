@@ -258,7 +258,7 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   ancho con lo de hoy; sección sin entrada en el menú (`SECCIONES_FUERA`), con enlace en el pie.
 - **La columna de opinión** (ADR 0092): los miércoles, `scripts/columna.sh FECHA` (la noche del martes, o con
   `COLUMNA=1`), en `columnas/`, sección `opinion` (sin menú, como «Hace un año»), firmada por el modelo (`autor`). La
-  escribe GPT-6.2-Astra, que elige el tema: el contenedor deja el encargo con el material y un `pedido` en
+  escribe GPT-6.3-Astra, que elige el tema: el contenedor deja el encargo con el material y un `pedido` en
   `columnas-trabajo/<clave>/`, y `nas/columnista.sh` (crontab del NAS, cada minuto) lanza Codex en la caja del agente de
   noticias, sin terminal. El verificador no toca la tesis. Siempre una de reserva (`reserva/columnas/`, la escribe
   `reserva.sh`): el juez elige entre las dos y la otra se descarta. En la portada sigue toda la semana, como el
