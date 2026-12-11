@@ -48,10 +48,11 @@
   "id": 6,
   "agente": "redactor",
   "tipo": "contexto-del-grupo",
-  "clase": "leccion",
+  "clase": "nota",
   "desde": "2026-12-06",
   "texto": "El lector no está en los grupos: no «el grupo» a secas ni «en EduMedia-IAG», sino «en el grupo EduMedia-IAG». Y nunca «un miembro» o «un participante»: «En el grupo ChatGPT-IA-edu se compartió…».",
-  "antes": 4.9
+  "antes": 4.9,
+  "titulo": "Cómo nombrar los grupos"
  },
  {
   "id": 7,
@@ -111,5 +112,32 @@
   "texto": "«La IA entiende lo que dibujas», «enseñan a un asistente», «el programa vive en la nube», «la IA inventa» → se dice qué hace el programa o quién lo usa: «reconoce», «se le dan instrucciones», «está instalado», «genera». Las conversaciones no entrenan: se usan para entrenar.",
   "antes": 1.1,
   "titulo": "La IA no piensa ni decide"
+ },
+ {
+  "id": 13,
+  "agente": "cronista",
+  "tipo": "atribucion",
+  "clase": "leccion",
+  "desde": "2026-12-11",
+  "texto": "Antes de entregar, busca los verbos que dan algo por hecho («usa», «anunció», «ya era», «a todos») y los adjetivos («con asombro», «el más caro»). Si la fuente dice «pregunta», «estudia» o «empieza», copia su verbo; si nada lo respalda, quítalo.",
+  "antes": 1.4
+ },
+ {
+  "id": 14,
+  "agente": "guionista",
+  "tipo": "remate-flojo",
+  "clase": "leccion",
+  "desde": "2026-12-11",
+  "texto": "Antes de entregar cada guion, tapa la última viñeta: si sin ella ya hace gracia, lleva el chiste al final. Remate de una frase, sin «más o menos» ni otra que lo explique; si es mudo, sin rótulo que lo cuente.",
+  "antes": 2.2
+ },
+ {
+  "id": 15,
+  "agente": "redactor",
+  "tipo": "titular-dice-mas",
+  "clase": "leccion",
+  "desde": "2026-12-11",
+  "texto": "Antes de entregar, repasa en titular y entradilla cada verbo de hecho, cifra o adjetivo («respalda», «fijará», «reduce un 90 %», «gratuito»). Si la fuente no lo dice así o solo lo afirma la empresa, atribúyelo («según la empresa») o quítalo.",
+  "antes": 1.7
  }
 ]

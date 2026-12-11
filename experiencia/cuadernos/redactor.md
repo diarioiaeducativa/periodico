@@ -2,6 +2,10 @@
 
 Lo escribe scripts/experiencia.py (ADR 0119); no se edita a mano.
 
+## Cómo nombrar los grupos
+
+El lector no está en los grupos: no «el grupo» a secas ni «en EduMedia-IAG», sino «en el grupo EduMedia-IAG». Y nunca «un miembro» o «un participante»: «En el grupo ChatGPT-IA-edu se compartió…».
+
 ## Términos técnicos y cómo se resolvieron
 
 «Analítica sin cookies» → «unas estadísticas sin cookies». «Un servidor MCP» (titular) → «una herramienta para que los asistentes de IA consulten sus estadísticas». «Pesos abiertos» → «que se puede ejecutar en los propios equipos y adaptar con datos propios». «Consola» → «la ventana en la que se escriben órdenes de texto al ordenador». «Gemelo digital» → «una simulación de un equipo real». «Exporta a CSV» → «un formato de tabla que abren las hojas de cálculo». «Preprints» → «trabajos difundidos sin revisión por pares». «Gamificada» → «en forma de juego». «Curva de aprendizaje mayor» → «cuesta más aprender a usarlo». «Suscriptores elegibles» → «los que cumplan las condiciones». «MOOC» → «curso en línea masivo y abierto».
