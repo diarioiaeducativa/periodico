@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-10",
+ "elegida": {
+  "n": 2,
+  "pieza": "google-buscador-ia-escuelas",
+  "idea": "Tiza solo quiere activar el buscador para el alumnado; viene con resúmenes de IA que no ha pedido y la única forma de quitarlos es quitar el buscador.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el despacho de dirección, activando el buscador.",
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Solo quiero activar el buscador para el alumnado.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Activado. Viene con resúmenes de IA, de regalo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "No los he pedido. ¿Se pueden quitar?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Por supuesto. Quitando el buscador.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 2 es la que tiene el remate más seco y más pegado a la noticia: el buscador y los resúmenes de IA van juntos y no se pueden apagar por separado, y eso es exactamente lo que dice la última frase, en cuatro palabras y sin explicarse. Se entiende sin haber leído la pieza, no nombra a ninguna empresa y no inventa ningún dato. Gracia 8. Repite el molde gastado (Algoritmo remata con exceso de celo y Tiza se lleva el chasco), pero hoy tocaba que rematara Algoritmo y las dos que varían el molde (1 y 5) tienen menos gracia: manda la gracia. La 3 («¿Nos conocemos?») queda cerca, con el mismo molde, una viñeta central de relleno y un escenario forzado. La 5 tiene un buen giro en el rótulo final, pero dos viñetas seguidas de monólogo de Algoritmo y un remate que hay que leer en una cartela larga. La 1 gasta su mejor frase en la segunda viñeta y el remate mudo solo la subraya. La 4 se cae en el remate.",
+ "retoques": "Texto: el bocadillo de Tiza en la segunda viñeta pasa de «Los resúmenes no los he pedido. ¿Se pueden quitar?» a «No los he pedido. ¿Se pueden quitar?» (los resúmenes se acaban de nombrar); el primer bocadillo y el remate, sin tocar. Caras y posturas: Tiza ya no acaba «agotado» (así acabó el 7 de diciembre, con el mismo molde) sino «sorprendido» con las manos a la cabeza, que es el chasco; Algoritmo pasa de «orgulloso» a «contento» en la primera viñeta (ofrece el regalo), de «sorprendido» a «pensativo» en la segunda y remata «orgulloso» y en «jarras» (postura que no había usado), en lugar de «contento» y «encoger»: está satisfecho del servicio, que es lo que hace gracia. Escenario despacho, libre y adecuado (quien activa el buscador es el centro); el portátil no repite el objeto del número anterior. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 51 caracteres; no se toca. Ningún bocadillo pasa de 90 caracteres. Cabe.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "nueva-york-encuesta-ia",
+   "gracia": 6.5,
+   "claridad": 7,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena ironía (los adultos piensan por el alumnado para que la IA no piense por él), pero la frase buena está en la segunda viñeta y el remate mudo solo la subraya: Tiza se avergüenza de lo que acaba de decir sin que pase nada entre medias. Varía el molde."
+  },
+  {
+   "n": 2,
+   "pieza": "google-buscador-ia-escuelas",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El remate es la noticia misma convertida en chiste, corto y seco. No nombra a la empresa. Molde gastado, pero hoy toca rematar a Algoritmo."
+  },
+  {
+   "n": 3,
+   "pieza": "cataluna-orientaciones-ia-actualizacion",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "«¿Nos conocemos?» funciona y el dato (valorar quitar la memoria persistente) está en la pieza, pero el chiste de la amnesia es previsible desde la primera viñeta, la segunda es de relleno y la formación en línea no aporta nada."
+  },
+  {
+   "n": 4,
+   "pieza": "roblox-build-ia-juegos",
+   "gracia": 5,
+   "claridad": 7,
+   "remate": 4,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La petición de Tiza tiene gracia; el remate es una excusa que desinfla la tira en vez de girarla."
+  },
+  {
+   "n": 5,
+   "pieza": "canva-cora-asistente",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El giro en el rótulo final varía el molde y todo docente lo reconoce, pero las dos primeras viñetas son el mismo monólogo de Algoritmo y el remate depende de leer una cartela de 54 caracteres."
+  }
+ ]
+}
