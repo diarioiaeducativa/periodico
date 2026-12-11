@@ -56,6 +56,7 @@ esa frase, no los rótulos del dibujo). No cambies nada más de los JSON.
   - la clase de color va en el `<g>` (`t`, `a` o `r`), no en cada forma; las formas del
     icono se copian sin tocar, y las que traen `class="ft"` la conservan;
   - el comentario con el nombre del icono, que acredita su origen.
-- Cada archivo, válido y de menos de 12 KB.
+- Cada archivo, válido y de menos de 12 KB (unos 12.000 caracteres). No tienes terminal: no busques un programa
+  para validarlo; repásalo al leerlo (etiquetas cerradas, comillas) y no metas detalles que no se ven.
 
 Al terminar, responde con la lista de archivos y una línea por dibujo con la idea.

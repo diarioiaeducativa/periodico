@@ -2,6 +2,6 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 
 multimedia/{FECHA}.json → multimedia{SUF}/{FECHA}.json, solo con esto: `{"semana": "{FECHA}", "grupos": {"<clave>": {"resumen": "…", "resumen_podcast": "…"}}}`, con una entrada por cada grupo del original que tenga `resumen` o `resumen_podcast`, con su misma clave y solo los de esos dos campos que tenga. Traduce cada uno entero, sin acortarlo ni añadir nada, y con las cifras tal cual. Cada término, con su nombre en esa lengua, sin cambiarlo por otro parecido (la sociolingüística no es la sociología del lenguaje), y sin ambigüedad sobre de dónde a dónde va algo (exportar de Gemini a Google Sites no es exportar Gemini). No copies los demás campos (el vídeo, el pódcast). Los nombres propios no se traducen: los de las personas, los de las herramientas y «Vibe Coding Educativo», «ChatGPT-IA-edu» y «EduMedia-IAG» se quedan así; el nombre del diario va como en las ediciones de esa lengua. El vídeo y el pódcast siguen en castellano: se traduce lo que el resumen dice de ellos, sin decir que estén traducidos.
 
-Comprueba que el JSON es válido. No toques nada más. Responde con lo traducido en una línea.
+Comprueba que el JSON es válido. No tienes terminal: no busques un programa para validarlo; repásalo al leerlo (comillas, llaves, comas y etiquetas cerradas). No toques nada más. Responde con lo traducido en una línea.
 
 Sigue el libro del traductor, `encargos/traduccion.md` (el apartado general y el de tu lengua), y el libro de estilo, `encargos/estilo.md`.

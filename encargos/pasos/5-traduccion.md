@@ -4,6 +4,6 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 2. ilustraciones/{FECHA}-*.svg → ilustraciones{SUF}/ con los <text> en {LENGUA}, de largo parecido.
 3. Si existe vinetas/{FECHA}.json con "elegida" no nula → vinetas{SUF}/{FECHA}.json: copia la "elegida" con el texto de bocadillos y cartelas en {LENGUA} (que conserve la gracia; bocadillos de 90 caracteres como mucho y el rótulo de la primera viñeta, de 55, que sitúe la escena sin adelantar el chiste) y añade "traduccion": "{NOTA}".
 
-Comprueba que los JSON y SVG son válidos. No toques nada más. Responde con lo traducido en una línea por archivo.
+Comprueba que los JSON y SVG son válidos. No tienes terminal: no busques un programa para validarlo; repásalo al leerlo (comillas, llaves, comas y etiquetas cerradas). No toques nada más. Responde con lo traducido en una línea por archivo.
 
 Sigue el libro del traductor, `encargos/traduccion.md` (el apartado general y el de tu lengua), y el libro de estilo, `encargos/estilo.md`.
