@@ -123,5 +123,6 @@
 | [0119](0119-la-experiencia-de-los-agentes.md) | La experiencia de los agentes: una hoja corta, un cuaderno de consulta y una revisión semanal |
 | [0120](0120-avisos-que-no-valen.md) | Los avisos de los grupos que no valen no se pierden en silencio: se repiten, los arregla el reparador y no se le dan rotos al bot |
 | [0121](0121-avisar-a-la-web-personal.md) | El número avisa a la web personal de Juanjo en cuanto sale, para que su quiosco de prensa lo copie |
+| [0122](0122-lo-que-los-agentes-no-pueden-comprobar.md) | Lo que los agentes no pueden comprobar sin terminal lo comprueba un programa: los dibujos originales (bien formados y de menos de 12 KB) y adónde llevan los enlaces cortos |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

@@ -12,13 +12,18 @@ Con RECUPERA=1 (el número del día anterior salió con la reserva, ADR 0021), l
 son contexto sino noticia, como los del día: así no se pierde ninguno.
 Si existe rescatar/<fecha>.json (ADR 0114), los mensajes que lista, de días anteriores y descartados por
 error, se añaden como noticia en un bloque «RESCATADO», con las respuestas que tuvieron.
+Los enlaces cortos (ja.cat, bit.ly, youtu.be…) llevan al lado adónde llevan: WebFetch no sigue la redirección
+solo, y los agentes lo apuntaban como fallo casi cada noche (11-12-2026). Los destinos se guardan en
+cache/enlaces-cortos.json y solo se piden los nuevos; si uno no responde, se queda como está.
 Sin IA: solo ordena. Termina con código 3 si el día no tiene ningún mensaje en ningún grupo.
 """
 import datetime
 import os
 import json
 import pathlib
+import re
 import sys
+import urllib.request
 
 from biblioteca import ALIAS, TEMA, entradas   # los documentos de la Biblioteca digital (ADR 0006)
 from personas import Etiquetas   # quién escribe, sin confundir nombres iguales (ADR 0066)
@@ -48,6 +53,54 @@ def cargar(base):
     return msgs
 
 
+ACORTADORES = r"ja\.cat|bit\.ly|tinyurl\.com|goo\.gl|t\.co|youtu\.be|buff\.ly|ow\.ly|is\.gd|lnkd\.in|shorturl\.at|cutt\.ly|rebrand\.ly|s\.id"
+CORTO = re.compile(r"(?<![\w./])(?:https?://)?(?:www\.)?(?:" + ACORTADORES + r")/[^\s\])»>\"']+")
+CACHE_CORTOS = pathlib.Path(__file__).resolve().parent.parent / "cache" / "enlaces-cortos.json"
+_cortos = None
+
+
+def destino(corto):
+    """Adónde lleva un enlace corto, o None si no responde o no lleva a otro sitio."""
+    global _cortos
+    if _cortos is None:
+        try:
+            _cortos = json.loads(CACHE_CORTOS.read_text())
+        except (OSError, ValueError):
+            _cortos = {}
+    if corto in _cortos:
+        return _cortos[corto]
+    url = corto if corto.startswith("http") else "https://" + corto
+    final = None
+    for metodo in ("HEAD", "GET"):
+        try:
+            pet = urllib.request.Request(url, method=metodo, headers={"User-Agent": "diario-ia-educativa"})
+            with urllib.request.urlopen(pet, timeout=8) as r:
+                final = r.geturl()
+            break
+        except Exception:  # noqa: BLE001 — sin respuesta, el enlace se queda como está
+            continue
+    if final and final.rstrip("/") == url.rstrip("/"):
+        final = None
+    if final:   # solo se guarda lo que ha respondido: lo que falla se vuelve a probar otra noche
+        _cortos[corto] = final
+        try:
+            CACHE_CORTOS.parent.mkdir(exist_ok=True)
+            CACHE_CORTOS.write_text(json.dumps(_cortos, ensure_ascii=False, indent=0))
+        except OSError:
+            pass
+    return final
+
+
+def con_destinos(texto):
+    """El texto con «(lleva a …)» después de cada enlace corto que responde."""
+    def uno(m):
+        corto = m.group(0).rstrip(".,;:")
+        resto = m.group(0)[len(corto):]
+        final = destino(corto)
+        return f"{corto} (lleva a {final}){resto}" if final else m.group(0)
+    return CORTO.sub(uno, texto)
+
+
 def fmt(m):
     r = f" (responde a #{m['responde_a']})" if m.get("responde_a") else ""
     imagen = f"\n[imagen: {m['imagen']}]" if m.get("imagen") else ""
@@ -55,7 +108,8 @@ def fmt(m):
     w = m.get("web") or {}
     web = (f"\n[enlace: {w['url']}" + (f" · «{w['titulo']}»" if w.get("titulo") else "") +
            (f" · {' '.join(w['descripcion'].split())}" if w.get("descripcion") else "") + "]") if w.get("url") else ""
-    return f"#{m['id']} · {m['fecha'][11:16]} · tema «{m['tema_nombre']}» · {m.get('quien', m['autor'])}{r}\n{(m.get('texto') or '').strip()}{web}{imagen}\n"
+    texto = con_destinos(f"{(m.get('texto') or '').strip()}{web}")
+    return f"#{m['id']} · {m['fecha'][11:16]} · tema «{m['tema_nombre']}» · {m.get('quien', m['autor'])}{r}\n{texto}{imagen}\n"
 
 
 def biblioteca_digital(base):

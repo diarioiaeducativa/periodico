@@ -11,7 +11,9 @@ la presentación, la Biblioteca y el reportaje del día), en los dos temas, y co
   tinta del diario nunca es #000),
 - todas las formas y rótulos con una de las clases de la hoja de estilo (o la de su <g>, en un icono de Lucide),
 - rótulos dentro del dibujo y sin pisarse entre ellos,
-- contraste de rótulos (4,5:1) y trazos (3:1) con el fondo del dibujo.
+- contraste de rótulos (4,5:1) y trazos (3:1) con el fondo del dibujo,
+- y, en el archivo, que sea un SVG bien formado y de menos de 12 KB (encargos/ilustraciones.md): el ilustrador
+  no tiene terminal para comprobarlo, y el navegador dibuja igual un SVG incrustado sin cerrar (11-12-2026).
 
 Deja una captura de cada dibujo en cada tema en revision/FECHA/ (las mira después el revisor
 visual) y el resultado en revision/FECHA/<idioma>.json. Hay que haber generado el sitio antes.
@@ -25,6 +27,7 @@ import pathlib
 import socketserver
 import sys
 import threading
+import xml.etree.ElementTree as ET
 
 from playwright.sync_api import sync_playwright
 
@@ -35,6 +38,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 # PERIODICO_SITIO_RESERVA (ADR 0005 y 0068): la web nunca tiene páginas para ellos
 SITIO = pathlib.Path(os.environ.get("PERIODICO_SITIO_RESERVA") or RAIZ / "sitio")
 CLASES = {"t", "a", "r", "fa", "ft", "fz", "sr", "sa", "sv", "lbl"}
+TOPE_KB = 12   # el tope de encargos/ilustraciones.md
 
 MEDIR = """(fig) => {
   const svg = fig.querySelector('svg'), caja = svg.getBoundingClientRect(), out = [];
@@ -117,6 +121,20 @@ def dibujos(fecha, idioma):
     return out
 
 
+def archivo(svg):
+    """Lo que falla en el propio archivo: que no sea un SVG bien formado o que pase de 12 KB."""
+    problemas = []
+    kb = svg.stat().st_size / 1024
+    if kb >= TOPE_KB:
+        problemas.append(f"el archivo pesa {kb:.1f} KB y tiene que quedar por debajo de {TOPE_KB}: quita detalles que no se ven")
+    try:
+        if not ET.parse(svg).getroot().tag.endswith("svg"):
+            problemas.append("el archivo no empieza por <svg>")
+    except ET.ParseError as err:
+        problemas.append(f"el archivo SVG está mal formado ({err}): falta cerrar una etiqueta o unas comillas")
+    return problemas
+
+
 def servidor():
     class Callado(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *a):
@@ -138,6 +156,8 @@ def main():
         print(f"{idioma}: ningún dibujo que revisar")
         (salida / f"{idioma}.json").write_text(json.dumps({"fecha": fecha, "idioma": idioma, "dibujos": []}, ensure_ascii=False, indent=1))
         return 0
+    for d in lista:   # el archivo, antes que la página
+        d["problemas"] = archivo(RAIZ / d["svg"])
     srv = servidor()
     base = f"http://127.0.0.1:{srv.server_address[1]}/"
     medir = MEDIR.replace("CLASES.includes", json.dumps(sorted(CLASES)) + ".includes")
