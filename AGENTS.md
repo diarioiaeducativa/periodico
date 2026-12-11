@@ -245,6 +245,9 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 - **Wayback Machine** (ADR 0046): `publicar-nas.sh` lanza en segundo plano `scripts/archivar.py FECHA`, que
   pide a Internet Archive (Save Page Now, sin cuenta) la portada, el día y cada pieza en los cinco idiomas,
   una cada 20 s; registro en `registro/archivo.log`. Para un día ya publicado, a mano con la misma orden.
+- **Aviso a la web personal de Juanjo** (ADR 0121): `publicar-nas.sh` lanza también `scripts/avisar-portada.py FECHA`,
+  que espera a que el número esté en línea y lanza la tarea «Actualizar» de jjdeharo.github.io, para que su quiosco de
+  prensa lo copie; la clave, en `~/.config/diario-portada.json` del contenedor; registro en `registro/portada.log`.
 - **La semana y el mes** (ADR 0034): `semana/AAAA-WW/` (semana de los mensajes, selector `?grupo=`),
   `mes/AAAA-MM/` y la hemeroteca por semanas. El boletín deja el pódcast y el vídeo de cada grupo en
   `multimedia/AAAA-WW.json` (formato en su `LEEME.md`) y `reloj.sh` vuelve a publicar solo la web con

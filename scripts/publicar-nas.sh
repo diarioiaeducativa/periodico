@@ -108,6 +108,8 @@ fi
 # El número, a la Wayback Machine (ADR 0046): en segundo plano, para no retrasar nada; el script espera a
 # que GitHub Pages lo despliegue y deja su registro en registro/archivo.log.
 nohup python3 scripts/archivar.py "$FECHA" >> registro/archivo.log 2>&1 &
+# Y a la web personal de Juanjo, para que su quiosco de prensa copie el número en cuanto esté en línea (ADR 0121)
+nohup python3 scripts/avisar-portada.py "$FECHA" >> registro/portada.log 2>&1 &
 
 # Lo escrito por los agentes, al repositorio de la redacción (los mensajes de dias/ no se suben).
 # Solo las carpetas que existen: si falta una, git add no añade nada y la redacción no se guarda.
