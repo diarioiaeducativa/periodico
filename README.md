@@ -84,6 +84,10 @@ El lanzador del vigilante (ADR 0021) no corre en el NAS sino en un hosting con c
 `ionos/lanzar-vigilante.sh` explica en su cabecera la carpeta, el token de GitHub de grano fino
 (solo «Actions: Read and write» en este repositorio) y las líneas del crontab.
 
+El aviso a la web personal de Juanjo (ADR 0121) necesita en `home/.config/diario-portada.json` un token de grano fino
+(`{"token": "..."}`) con solo «Actions: Read and write» en `jjdeharo/jjdeharo.github.io`. Sin él, el diario sale
+igual y el quiosco de esa web se pone al día con su horario.
+
 Para preparar o rehacer un día a mano:
 `docker exec diario-ia-educativa /proyecto/scripts/noche.sh AAAA-MM-DD` (con `-e REHACER=1`
 si ese número ya se publicó) y después `scripts/publicar-nas.sh AAAA-MM-DD`.
