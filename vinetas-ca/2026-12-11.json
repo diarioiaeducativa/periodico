@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-11",
+ "elegida": {
+  "n": 5,
+  "pieza": "astrocade-licencia-juegos",
+  "idea": "Algorisme s'escandalitza que una plataforma pugui fer servir per sempre allò que ha fet una altra persona sense que s'hi pugui negar, fins que Guix li pregunta si li sona de res (remata Guix; el xasco és d'Algorisme, que es posa les mans al cap).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De nit, a casa, llegint la lletra petita.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Mira: publiques el teu joc i la plataforma el pot fer servir per sempre.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "I no li pots retirar el permís.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Fer servir allò que ha fet un altre sense que s'hi pugui negar! Quina barbaritat!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Et sona de res?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

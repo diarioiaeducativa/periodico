@@ -1,0 +1,402 @@
+{
+ "fecha": "2026-12-11",
+ "candidatas": [
+  {
+   "pieza": "gpt-personalizados-retirada",
+   "idea": "Tiza acaba un curso en línea para crear su GPT justo cuando los retiran y los cambian por plugins; solo pregunta si el curso de plugins también da certificado (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una formación en línea sobre cómo crear tu GPT.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Tres tardes de curso y por fin tengo mi asistente a medida.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Verás… Retiran los GPT personalizados. Ahora van a ser plugins.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y el curso de plugins también da certificado?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gpt-personalizados-retirada",
+   "idea": "El GPT antiguo queda en solo lectura, «se mira, pero no se toca», y Tiza le encuentra un parecido en el instituto: la fotocopiadora (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Junto a la fotocopiadora, el día que retiran los GPT.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y qué pasa con el asistente que tanto me costó montar?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Tranquila: queda en solo lectura. Se mira, pero no se toca.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Vamos, como la fotocopiadora.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "jisc-comparativa-asistentes",
+   "idea": "Si los cinco asistentes se parecen cada vez más, elegir uno será fácil, dice Algoritmo; tres horas de claustro después, lo retira (el chasco es de Algoritmo; escenario claustro: se elige la licencia del centro).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, toca elegir asistente de IA.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Cinco asistentes y hay que quedarse con uno.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "He leído la comparativa: se parecen cada vez más. ¡Será fácil elegir!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Tres horas de claustro después.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Retiro lo de fácil.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "drive-previsualiza-html",
+   "idea": "Algoritmo presume de que Drive ya enseña las páginas web funcionando, pero a Tiza le sigue saliendo el código: la novedad tarda hasta 15 días en llegar, como las sustituciones (remata Tiza).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, probando una novedad de Google Drive.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Drive ya enseña tu página web funcionando, sin abrir el código!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Pues a mí me sigue saliendo el código.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Es que puede tardar hasta 15 días en llegar.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Como las sustituciones.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "astrocade-licencia-juegos",
+   "idea": "Algoritmo se escandaliza de que una plataforma pueda usar para siempre lo que ha hecho otra persona sin que pueda negarse, hasta que Tiza le pregunta si le suena de algo (remata Tiza; Algoritmo, avergonzado).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, leyendo la letra pequeña.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Mira: publicas un juego tuyo y la plataforma puede usarlo para siempre.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Y no le puedes retirar el permiso.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¡Usar lo que ha hecho otro sin que pueda negarse! ¡Qué barbaridad!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Te suena de algo?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

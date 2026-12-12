@@ -1,0 +1,144 @@
+{
+  "fecha": "2026-12-11",
+  "hay_edicion": true,
+  "motivo": "Día de ritmo normal: la retirada de los GPT personalizados de ChatGPT marca el número; el resto son un comparador de Jisc, una novedad de Google Drive y la letra pequeña de una plataforma de juegos hechos con IA. Lo de Nueva York, Cataluña, Google y Canva ya salió en el número 40.",
+  "piezas": [
+    {
+      "id": "gpt-personalizados-retirada",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Cambio en ChatGPT",
+      "titular": "OpenAI ha retirado los GPT personalizados y los sustituye por plugins",
+      "entradilla": "Los asistentes que el profesorado creó dentro de ChatGPT ya no se pueden usar desde el 11 de diciembre, salvo en algunos espacios de empresa. OpenAI ofrece migrarlos a plugins, pero parte de su configuración no se traslada.",
+      "cuerpo": [
+        "Los GPT personalizados son los asistentes que cualquier persona podía crear en ChatGPT con unas instrucciones, archivos de consulta y conexiones a otras aplicaciones. Según la [guía de OpenAI sobre su retirada y migración](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), la retirada general fue el 11 de diciembre de 2026 a las 10:00 de California (19:00 en la España peninsular, UTC+1). Afectó a todos los planes de ChatGPT, aunque la fecha concreta depende de cada cuenta o espacio de trabajo.",
+        "Algunos espacios de trabajo de empresa, entre ellos los de las administraciones estadounidenses con certificación FedRAMP (la acreditación de seguridad que exige el Gobierno federal de Estados Unidos a los servicios en la nube), tienen una prórroga hasta el 28 de febrero de 2027. La prórroga no permite crear GPT nuevos, y en esos espacios tampoco se puede ya hablar por voz con ellos: la voz se acabó el 11 de diciembre para todas las cuentas.",
+        "El sustituto son los plugins, complementos que agrupan instrucciones (llamadas skills), archivos y aplicaciones. Al migrar, las instrucciones pasan a ser una skill del plugin, los archivos de consulta se copian como archivos de referencia y las aplicaciones conectadas se mantienen. No se trasladan las acciones personalizadas (conexiones con servicios externos configuradas a medida), que hay que rehacer a mano, ni el modelo elegido, ni los borradores sin publicar, ni la configuración para compartir. El plugin migrado empieza siendo privado y el GPT original queda en solo lectura. OpenAI recomienda probar el plugin antes de volver a compartirlo, porque puede responder de otra manera. Desde el 11 de diciembre, la migración desde ChatGPT solo está disponible en los espacios con prórroga; los administradores de cuentas de empresa pueden hacerla hasta el 28 de febrero de 2027 con una herramienta propia.",
+        "El profesorado que usaba GPT de otras personas no tenía que migrarlos: lo que tiene que hacer es preguntar a la persona que los creó si los ha pasado a plugins y si va a volver a compartirlos. En el grupo de docentes ChatGPT-IA-edu, una persona lamentó que la alternativa sea «absolutamente insuficiente» y contó que ha pasado los más importantes a Gemini Notebook, de Google. Otros asistentes del mismo tipo también están cambiando: el diario ya recogió que [EduGems pasó a llamarse EduPrompts porque Google sustituye los Gems por Skills](pieza:2026-11-10/edugems-eduprompts).",
+        "Los GPT que no se migraron ya no aparecen y sus enlaces dan «no encontrado», aunque las conversaciones anteriores siguen en el historial. Al profesorado de un espacio con prórroga que haya publicado GPT para el alumnado o para otros docentes le conviene guardar ahora sus instrucciones, los archivos y algunos ejemplos de *prompts* (los textos que se escriben al asistente)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Custom GPT retirement and migration FAQ (OpenAI Help Center)",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55406
+      },
+      "comprobado": "Página de ayuda de OpenAI abierta: fecha 11-12-2026 10:00 Pacífico (18:00 UTC), planes afectados, prórroga FedRAMP/Enterprise hasta 28-02-2027, qué se conserva y qué no, plugin privado, GPT original en solo lectura, voz terminada, creación de GPT nuevos no restituida. La fuente no dice que hiciera falta cuenta de pago: quitado. La opinión sobre la alternativa y la migración a Gemini Notebook, del mensaje 55416 (sin nombrar a la persona ni decir cuántos había creado). El enlace de EduGems, de publicado.txt. No se afirma nada sobre los Gems.",
+      "ilustracion": "Esquema de dos columnas: a la izquierda un asistente con instrucciones, archivos y aplicaciones; a la derecha un plugin con los mismos tres elementos, y entre ambos una flecha con tres objetos (acciones, modelo, enlaces para compartir) que se quedan por el camino.",
+      "ilustracion_alt": "Esquema: a la izquierda un asistente con el rótulo «GPT personalizado»; una flecha azul lleva a la derecha, a un icono de capas con el rótulo «Plugin»; bajo la flecha, tres formas rojas con el rótulo «Se quedan atrás»."
+    },
+    {
+      "id": "jisc-comparativa-asistentes",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Comparativa de Jisc",
+      "titular": "Jisc compara las funciones de ChatGPT, Copilot, Claude, Gemini y Grok y su uso educativo",
+      "entradilla": "El centro británico de IA de Jisc, una organización de tecnología para la educación, concluye que los cinco asistentes se parecen cada vez más y han pasado de ser chatbots a plataformas de trabajo.",
+      "cuerpo": [
+        "Michael Webb, del National Centre for AI de Jisc (Reino Unido), publicó el 7 de diciembre de 2026 la [comparativa de funciones de ChatGPT, Copilot, Claude, Gemini y Grok](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/). Es la segunda entrada de una serie y recoge el estado de las herramientas a 3 de diciembre. Trata cada una como una familia de productos, incluye una tabla con el nombre que da cada una a cada función y un apartado de funciones para educación.",
+        "Su conclusión es que los asistentes han pasado de ser chatbots a espacios de trabajo y después a plataformas con agentes, programas que hacen tareas en nombre de la persona. Se manejan describiendo con palabras lo que se quiere y se acercan a los paquetes de ofimática, con hojas de cálculo y presentaciones. Para una institución, elegir licencia ya no es solo dar acceso a un chatbot, sino elegir la plataforma donde el personal y el alumnado trabajarán y crearán.",
+        "En educación señala tres etapas: en 2024, los planes para instituciones; en 2025, los modos de estudio para el alumnado; en 2026, herramientas para el profesorado, como la planificación de clases y la adaptación de contenidos, y la integración con los entornos virtuales de aprendizaje. El propio autor advierte de que el cambio es rápido y de que varias funciones, como los GPT personalizados, ya se han retirado o sustituido, así que la comparativa no es una referencia estable. Conviene comprobar qué funciones están disponibles en España y en las cuentas educativas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok (Jisc National Centre for AI)",
+          "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55423
+      },
+      "comprobado": "Entrada de Jisc abierta: autor, fecha 7-12-2026, fotografía a 3-12-2026, conclusiones y etapas 2024-2026, mención de los GPT personalizados retirados. Quitado «para la educación superior» de la entradilla: la entrada no lo dice. El aviso sobre España y cuentas educativas, del comentario del grupo, redactado como consejo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Cinco círculos en columna con el rótulo «Cinco asistentes» y una flecha que lleva a una ventana de aplicación con el rótulo «Suite de trabajo»."
+    },
+    {
+      "id": "drive-previsualiza-html",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Novedad de Google Drive",
+      "titular": "Google Drive muestra ya los archivos HTML como páginas, sin abrir el código",
+      "entradilla": "El profesorado que guarda en Drive páginas web hechas con IA puede verlas funcionando con un clic. Google lo despliega desde el 8 de diciembre y tarda hasta 15 días en llegar a todas las cuentas.",
+      "cuerpo": [
+        "Google Drive permite previsualizar los archivos HTML, el formato de las páginas web, tal como se verían en un navegador, en lugar de enseñar su código. Lo anuncia el [blog de novedades de Google Workspace](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html), que lo presenta como útil para paneles, informes o prototipos generados con IA. Es un caso habitual en el profesorado que programa sus propias aplicaciones.",
+        "El despliegue es gradual: empezó el 8 de diciembre de 2026 y puede tardar hasta 15 días en verse, tanto en las cuentas de Workspace como en las personales. En el grupo de docentes Vibe Coding Educativo, una persona lo probó el 11 de diciembre y todavía no le aparecía, algo coherente con ese calendario. Google no menciona un tratamiento especial para las cuentas educativas, y no hay ningún ajuste para desactivarlo, ni desde la administración de las cuentas ni desde cada cuenta.",
+        "Hay una condición: todo lo que necesita la página, como hojas de estilo, pequeños programas (scripts) e imágenes, debe estar dentro del propio archivo HTML. Los archivos que dependen de otros o de recursos alojados fuera no se cargan. La página se muestra en un entorno aislado, como medida de seguridad.",
+        "Google anunció además que se podrán [abrir esos archivos HTML en Google Sites](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html): el archivo se añade a un borrador de sitio privado que se puede personalizar y publicar, sin cambiar el original. El despliegue empieza el 10 de diciembre, también con hasta 15 días de espera, y exige tener Google Sites activado y permiso para crear sitios."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Preview HTML files natively in Google Drive (Google Workspace Updates)",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html"
+        },
+        {
+          "titulo": "Edit HTML files from Google Drive in Google Sites (Google Workspace Updates)",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15837
+      },
+      "comprobado": "Dos entradas del blog de Workspace Updates abiertas. Previsualización: nativa, desde el 8-12-2026 hasta 15 días, para todos los clientes y cuentas personales, archivo único, entorno aislado, sin control de administrador ni ajuste de usuario, ni mención de Education; usos (paneles, informes, prototipos) citados en la entrada. Sites: desde el 10-12-2026, borrador privado, requisitos de Sites activado y permiso de creación, original sin cambios. El mensaje 15844 y 15846 respaldan la prueba sin despliegue y el calendario.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un documento con código y el rótulo «Archivo HTML», una flecha azul con el rótulo «Un clic» y una ventana de navegador con el rótulo «Página funcionando»."
+    },
+    {
+      "id": "astrocade-licencia-juegos",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Juegos hechos con IA",
+      "titular": "Astrocade, que crea videojuegos con una descripción, se queda una licencia sobre ellos",
+      "entradilla": "La plataforma dice tener 15 millones de usuarios al mes. Según TechCrunch, la persona que publica un juego sigue siendo su dueña, pero no puede retirarle a la empresa el permiso de usarlo.",
+      "cuerpo": [
+        "Astrocade es una plataforma donde cualquier persona crea videojuegos escribiendo una descripción, sin programar. Según [TechCrunch](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/), la propia empresa afirma que ha triplicado hasta más de 15 millones sus usuarios mensuales, que tiene más de 100.000 creadores y que ha reunido 128 millones de dólares en total, con el fondo Sequoia entre sus inversores. Su idea compite con [Build, la herramienta de Roblox que crea juegos a partir de un texto](pieza:2026-12-10/roblox-build-ia-juegos) y con un proyecto parecido de Google.",
+        "La letra pequeña, que destacaron en los grupos de docentes, es la licencia. Según TechCrunch, los términos de servicio dejan la propiedad del juego a su creador, pero dan a Astrocade una licencia amplia y perpetua sobre lo que se publica, es decir, un permiso para usarlo sin fecha de fin: el creador puede llevarse su juego a otro sitio, pero no revocar ese permiso. En los grupos se señaló la diferencia con programar el juego uno mismo y guardar el código en una cuenta propia: así la persona conserva el control.",
+        "Para el aula, conviene revisar esas condiciones antes de pedir al alumnado que publique allí. Los menores de 13 años no pueden abrir cuentas, según TechCrunch, y la empresa asegura que la mayoría de sus usuarios son adultos. Este diario no ha leído los términos completos de Astrocade: lo que aquí se dice de la licencia es lo que recoge ese medio."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals (TechCrunch)",
+          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+        },
+        {
+          "titulo": "Astrocade",
+          "url": "https://astrocade.com/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12693
+      },
+      "comprobado": "Artículo de TechCrunch abierto: más de 15 millones de usuarios mensuales (unos 5 en mayo), más de 100.000 creadores, 128 millones en total, Sequoia entre los inversores, licencia amplia y perpetua que el creador no puede revocar, menores de 13 sin cuenta, mayoría de adultos según los fundadores. Portada de Astrocade abierta: no trae términos; no se han leído. Se atribuye a TechCrunch. Roblox, de publicado.txt.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un mando de videojuegos con el rótulo «Tu juego», una balanza azul con el rótulo «Licencia perpetua» y una ventana de aplicación con el rótulo «Astrocade lo usa»."
+    }
+  ],
+  "breves": [],
+  "descartado": [
+    "Midjourney V9 como modelo por defecto desde el 9 de diciembre: la página de documentación dio error 403 y ni la búsqueda ni la página de novedades de Midjourney confirman la fecha ni que sea el modelo por defecto; no se publica sin fuente.",
+    "GPT-6.3 Astra: solo hay enlaces a X y comentarios; la búsqueda no encontró anuncio oficial del modelo con ese nombre.",
+    "«Prompt Injection as Role Confusion» (artículo del MIT compartido en ChatGPT-IA-edu): solo llegó un enlace a un tuit; no se buscó el artículo original y no se puede confirmar.",
+    "Nueva York, Cataluña, buscador de Google, Canva Cora y Roblox Build: ya publicados en el número 40.",
+    "Gemini Transcribe y Gemini Transcribe Live: mensajes del día anterior (10-12), solo contexto.",
+    "Documentos de la Biblioteca digital (Treball de Recerca en temps d'IA, marco de competencias de la UNESCO): tienen su propia sección.",
+    "Mensajes sobre Muse de Meta, Gems y planes de Workspace del día anterior: contexto, no noticia de hoy."
+  ],
+  "repaso": [
+    "GPT personalizados: quitado «con cuenta de pago» (la fuente no lo dice) y «que había creado muchos de ellos» (no consta en el mensaje); la recomendación final pasa a condicional porque la fecha ya ha llegado para muchas cuentas.",
+    "Jisc: quitado «para la educación superior» de la entradilla.",
+    "Drive: la edición en Google Sites, que el borrador dejaba como no confirmada, se ha abierto en su fuente oficial y se cuenta con sus condiciones (desde el 10-12, Sites activado, borrador privado); segunda fuente añadida; precisado que no hay ajuste de desactivación.",
+    "Astrocade: sin cambios de fondo; comprobados los datos con TechCrunch.",
+    "Midjourney V9 sigue descartado: sin fuente oficial que lo confirme.",
+    "Segunda pasada: abiertos con WebFetch los mensajes 55406, 55423, 15837 y 12693; cada uno enlaza el recurso del que trata su pieza. Sin cambios en el texto; los veredictos de «Lo ya contado» siguen siendo «nuevo»."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-11",
+ "elegida": {
+  "n": 5,
+  "pieza": "astrocade-licencia-juegos",
+  "idea": "Algoritmo asaldatzen da plataforma batek beste norbaitek egindakoa betiko erabil dezakeelako, hark ezetz esan ezin duela; Tizak ezagun egiten ote zaion galdetzen dion arte (Tizak ixten du; Algoritmok jasotzen du zapla, eskuak buruan dituela).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gauez, etxean, letra txikia irakurtzen.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Begira: zure jokoa argitaratzen duzu eta plataformak betiko erabil dezake.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta ezin diozu baimena kendu.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Besteak egindakoa erabili, hark ezetz esan ezin duela! Hau da hau!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Ezaguna egiten zaizu?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

@@ -1,0 +1,127 @@
+{
+  "fecha": "2026-12-11",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "gpt-personalizados-retirada",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Aldaketa ChatGPTn",
+      "titular": "OpenAIk GPT pertsonalizatuak kendu ditu eta pluginekin ordezkatzen ditu",
+      "entradilla": "Irakasleek ChatGPTn sortutako laguntzaileak ezin dira erabili abenduaren 11tik aurrera, enpresetako lan-espazio batzuetan izan ezik. OpenAIk pluginetara migratzeko aukera ematen du, baina konfigurazioaren zati bat ez da lekualdatzen.",
+      "cuerpo": [
+        "GPT pertsonalizatuak edonork ChatGPTn sor zitzakeen laguntzaileak dira, jarraibideekin, kontsulta-fitxategiekin eta beste aplikazio batzuekiko konexioekin. [OpenAIren kentzeari eta migrazioari buruzko gidaren](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) arabera, kentze orokorra 2026ko abenduaren 11n izan zen, Kaliforniako 10:00etan (Espainiako penintsulako 19:00etan, UTC+1). ChatGPTren plan guztiei eragin zien, nahiz eta data zehatza kontu edo lan-espazio bakoitzaren araberakoa den.",
+        "Enpresetako lan-espazio batzuek, tartean FedRAMP ziurtagiria duten Estatu Batuetako administrazioenek (Estatu Batuetako Gobernu federalak hodeiko zerbitzuei eskatzen dien segurtasun-egiaztapena), 2027ko otsailaren 28ra arteko luzapena dute. Luzapenak ez du GPT berriak sortzen uzten, eta espazio horietan ere ezin da jada haiekin ahots bidez hitz egin: ahotsa abenduaren 11n amaitu zen kontu guztientzat.",
+        "Ordezkoa pluginak dira, jarraibideak (skill izenekoak), fitxategiak eta aplikazioak biltzen dituzten osagarriak. Migratzean, jarraibideak pluginaren skill bihurtzen dira, kontsulta-fitxategiak erreferentzia-fitxategi gisa kopiatzen dira eta konektatutako aplikazioek horrela jarraitzen dute. Ez dira lekualdatzen ekintza pertsonalizatuak (kanpoko zerbitzuekin neurrira konfiguratutako konexioak), eskuz berregin behar direnak, ezta aukeratutako eredua, argitaratu gabeko zirriborroak eta partekatzeko konfigurazioa ere. Migratutako plugina pribatua izaten hasten da eta jatorrizko GPTa irakurtzeko soilik gelditzen da. OpenAIk pluginak probatzea gomendatzen du berriro partekatu aurretik, beste modu batera erantzun dezakeelako. Abenduaren 11tik aurrera, ChatGPTtik migratzea luzapena duten espazioetan bakarrik dago erabilgarri; enpresa-kontuetako administratzaileek 2027ko otsailaren 28ra arte egin dezakete, tresna berezi batekin.",
+        "Beste pertsona batzuen GPTak erabiltzen zituzten irakasleek ez zituzten migratu behar: sortu zituen pertsonari galdetu behar diote pluginetara pasatu dituen eta berriro partekatuko dituen. ChatGPT-IA-edu irakasle-taldean, pertsona batek alternatiba «erabat nahikoa ez» dela adierazi zuen eta garrantzitsuenak Googleren Gemini Notebooka pasatu dituela kontatu zuen. Mota bereko beste laguntzaile batzuk ere aldatzen ari dira: egunkariak jada jaso zuen [EduGems EduPrompts izatera pasa zela, Googlek Gems Skills-ekin ordezkatzen dituelako](pieza:2026-11-10/edugems-eduprompts).",
+        "Migratu ez ziren GPTak jada ez dira agertzen, eta haien estekek «ez da aurkitu» erakusten dute, nahiz eta aurreko elkarrizketek historian jarraitzen duten. Luzapena duen espazio bateko irakasleei, ikasleentzat edo beste irakasle batzuentzat GPTak argitaratu badituzte, komeni zaie orain jarraibideak, fitxategiak eta *prompt*en adibide batzuk (laguntzaileari idazten zaizkion testuak) gordetzea."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Custom GPT retirement and migration FAQ (OpenAI Help Center) (ingelesez)",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55406
+      },
+      "comprobado": "Página de ayuda de OpenAI abierta: fecha 11-12-2026 10:00 Pacífico (18:00 UTC), planes afectados, prórroga FedRAMP/Enterprise hasta 28-02-2027, qué se conserva y qué no, plugin privado, GPT original en solo lectura, voz terminada, creación de GPT nuevos no restituida. La fuente no dice que hiciera falta cuenta de pago: quitado. La opinión sobre la alternativa y la migración a Gemini Notebook, del mensaje 55416 (sin nombrar a la persona ni decir cuántos había creado). El enlace de EduGems, de publicado.txt. No se afirma nada sobre los Gems.",
+      "ilustracion": "Esquema de dos columnas: a la izquierda un asistente con instrucciones, archivos y aplicaciones; a la derecha un plugin con los mismos tres elementos, y entre ambos una flecha con tres objetos (acciones, modelo, enlaces para compartir) que se quedan por el camino.",
+      "ilustracion_alt": "Eskema bat: ezkerrean «GPT pertsonalizatua» etiketadun laguntzaile bat; gezi urdin batek eskuinera darama, «Plugina» etiketadun geruzen ikono batera; geziaren azpian, «Atzean gelditzen dira» etiketadun hiru forma gorri."
+    },
+    {
+      "id": "jisc-comparativa-asistentes",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Jisc-en konparazioa",
+      "titular": "Jisc-ek ChatGPT, Copilot, Claude, Gemini eta Grok-en funtzioak eta hezkuntza-erabilera alderatu ditu",
+      "entradilla": "Jisc-en AA zentro britainiarrak, hezkuntzarako teknologia-erakundeak, ondorioztatu du bost laguntzaileak gero eta antzekoagoak direla eta txatbot izatetik lan-plataforma izatera pasa direla.",
+      "cuerpo": [
+        "Michael Webb-ek, Erresuma Batuko Jisc-en National Centre for AI-koak, 2026ko abenduaren 7an argitaratu zuen [ChatGPT, Copilot, Claude, Gemini eta Grok-en funtzioen konparazioa](https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/). Serie bateko bigarren sarrera da eta tresnen egoera jasotzen du abenduaren 3ra arte. Bakoitza produktu-familia gisa tratatzen du, funtzio bakoitzari bakoitzak ematen dion izena biltzen duen taula bat dakar eta hezkuntzarako funtzioen atal bat ere bai.",
+        "Haren ondorioa da laguntzaileak txatbot izatetik lan-espazio izatera pasa direla, eta gero agenteak dituzten plataformetara, pertsonaren izenean zereginak egiten dituzten programetara. Nahi dena hitzez deskribatuz erabiltzen dira, eta bulegotika-paketeetara hurbiltzen ari dira, kalkulu-orri eta aurkezpenekin. Erakunde batentzat, lizentzia aukeratzea ez da jada txatbot baterako sarbidea ematea soilik, langileek eta ikasleek lan egin eta sortuko duten plataforma aukeratzea baizik.",
+        "Hezkuntzan hiru etapa nabarmentzen ditu: 2024an, erakundeentzako planak; 2025ean, ikasleentzako ikasketa-moduak; 2026an, irakasleentzako tresnak, hala nola gelako plangintza eta edukien egokitzapena, eta ikasgela birtualekin integrazioa. Egileak berak ohartarazten du aldaketa azkarra dela eta funtzio batzuk, GPT pertsonalizatuak adibidez, jada kendu edo ordezkatu direla; beraz, konparazioa ez da erreferentzia egonkorra. Komeni da egiaztatzea zer funtzio dauden eskuragarri Espainian eta hezkuntza-kontuetan."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok (Jisc National Centre for AI) (ingelesez)",
+          "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55423
+      },
+      "comprobado": "Entrada de Jisc abierta: autor, fecha 7-12-2026, fotografía a 3-12-2026, conclusiones y etapas 2024-2026, mención de los GPT personalizados retirados. Quitado «para la educación superior» de la entradilla: la entrada no lo dice. El aviso sobre España y cuentas educativas, del comentario del grupo, redactado como consejo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Bost zirkulu zutabean, «Bost laguntzaile» etiketarekin, eta gezi bat «Lan-suitea» etiketadun aplikazio-leiho batera."
+    },
+    {
+      "id": "drive-previsualiza-html",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Google Drive-ren berrikuntza",
+      "titular": "Google Drive-k HTML fitxategiak orri gisa erakusten ditu jada, kodea ireki gabe",
+      "entradilla": "AArekin egindako web-orriak Drive-n gordetzen dituzten irakasleek klik batekin ikus ditzakete funtzionatzen. Googlek abenduaren 8an hasi da zabaltzen eta kontu guztietara iristeko 15 egun arte behar ditu.",
+      "cuerpo": [
+        "Google Drive-k HTML fitxategiak, web-orrien formatua, nabigatzailean ikusiko liratekeen bezala aurreikusteko aukera ematen du, kodea erakutsi beharrean. [Google Workspace-ren berrikuntzen blogak](https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html) iragarri du, eta AAk sortutako panel, txosten edo prototipoetarako erabilgarri gisa aurkezten du. Bere aplikazioak programatzen dituzten irakasleen artean kasu ohikoa da.",
+        "Zabaltzea mailakatua da: 2026ko abenduaren 8an hasi zen eta ikusteko 15 egun arte behar ditzake, Workspace-ko kontuetan zein kontu pertsonaletan. Vibe Coding Educativo irakasle-taldean, pertsona batek abenduaren 11n probatu zuen eta oraindik ez zitzaion agertzen, egutegi horrekin bat datorren zerbait. Googlek ez du hezkuntza-kontuetarako tratamendu berezirik aipatzen, eta ez dago ezarpenik hori desaktibatzeko, ez kontuen administraziotik ez kontu bakoitzetik.",
+        "Baldintza bat dago: orriak behar duen guztia, hala nola estilo-orriak, programa txikiak (script-ak) eta irudiak, HTML fitxategiaren barruan egon behar da. Beste fitxategi batzuen edo kanpoan ostatatutako baliabideen mende dauden fitxategiak ez dira kargatzen. Orria ingurune isolatu batean erakusten da, segurtasun-neurri gisa.",
+        "Googlek, gainera, [HTML fitxategi horiek Google Sites-en irekitzeko](https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html) aukera egongo dela iragarri du: fitxategia gune pribatu baten zirriborroari gehitzen zaio, pertsonalizatu eta argitaratu daiteke, jatorrizkoa aldatu gabe. Zabaltzea abenduaren 10ean hasten da, hau ere 15 egun arteko itxaronaldiarekin, eta Google Sites aktibatuta izatea eta guneak sortzeko baimena izatea eskatzen du."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Preview HTML files natively in Google Drive (Google Workspace Updates) (ingelesez)",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html"
+        },
+        {
+          "titulo": "Edit HTML files from Google Drive in Google Sites (Google Workspace Updates) (ingelesez)",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15837
+      },
+      "comprobado": "Dos entradas del blog de Workspace Updates abiertas. Previsualización: nativa, desde el 8-12-2026 hasta 15 días, para todos los clientes y cuentas personales, archivo único, entorno aislado, sin control de administrador ni ajuste de usuario, ni mención de Education; usos (paneles, informes, prototipos) citados en la entrada. Sites: desde el 10-12-2026, borrador privado, requisitos de Sites activado y permiso de creación, original sin cambios. El mensaje 15844 y 15846 respaldan la prueba sin despliegue y el calendario.",
+      "ilustracion": null,
+      "ilustracion_alt": "Kodea duen dokumentu bat, «HTML fitxategia» etiketarekin, gezi urdin bat «Klik bat» etiketarekin eta nabigatzaile-leiho bat «Orria funtzionatzen» etiketarekin."
+    },
+    {
+      "id": "astrocade-licencia-juegos",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "AArekin egindako jokoak",
+      "titular": "Astrocade-k, deskribapen batekin bideojokoak sortzen dituenak, horiei buruzko lizentzia bat gordetzen du",
+      "entradilla": "Plataformak hilean 15 milioi erabiltzaile dituela dio. TechCrunch-en arabera, joko bat argitaratzen duena jabe izaten jarraitzen du, baina ezin dio enpresari erabiltzeko baimena kendu.",
+      "cuerpo": [
+        "Astrocade plataforma bat da, non edonork bideojokoak sortzen dituen deskribapen bat idatziz, programatu gabe. [TechCrunch](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)-en arabera, enpresak berak dio hileroko erabiltzaileak hirukoiztu dituela eta 15 milioi baino gehiago direla, 100 000 sortzaile baino gehiago dituela eta guztira 128 milioi dolar bildu dituela, Sequoia funtsa inbertitzaileen artean dela. Haren ideiak [Roblox-en Build tresnarekin, testu batetik jokoak sortzen dituenarekin](pieza:2026-12-10/roblox-build-ia-juegos), eta Googleren antzeko proiektu batekin lehiatzen du.",
+        "Letra txikia, irakasle-taldeetan nabarmendu zutena, lizentzia da. TechCrunch-en arabera, zerbitzu-baldintzek jokoaren jabetza sortzaileari uzten diote, baina Astrocade-ri argitaratzen denaren gaineko lizentzia zabal eta betierekoa ematen diote, hau da, amaiera-datarik gabe erabiltzeko baimena: sortzaileak bere jokoa beste leku batera eraman dezake, baina ezin du baimen hori ezeztatu. Taldeetan, jokoa norberak programatzea eta kodea kontu propio batean gordetzearekin dagoen aldea nabarmendu zen: horrela pertsonak kontrola mantentzen du.",
+        "Gelarako, komeni da baldintza horiek aztertzea ikasleei han argitaratzeko eskatu aurretik. 13 urtetik beherakoek ezin dute konturik ireki, TechCrunch-en arabera, eta enpresak ziurtatzen du erabiltzaile gehienak helduak direla. Egunkari honek ez ditu Astrocade-ren baldintza guztiak irakurri: lizentziari buruz hemen esaten dena hedabide horrek jasotakoa da."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals (TechCrunch) (ingelesez)",
+          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+        },
+        {
+          "titulo": "Astrocade (ingelesez)",
+          "url": "https://astrocade.com/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12693
+      },
+      "comprobado": "Artículo de TechCrunch abierto: más de 15 millones de usuarios mensuales (unos 5 en mayo), más de 100.000 creadores, 128 millones en total, Sequoia entre los inversores, licencia amplia y perpetua que el creador no puede revocar, menores de 13 sin cuenta, mayoría de adultos según los fundadores. Portada de Astrocade abierta: no trae términos; no se han leído. Se atribuye a TechCrunch. Roblox, de publicado.txt.",
+      "ilustracion": null,
+      "ilustracion_alt": "Bideojoko-agintea «Zure jokoa» etiketarekin, balantza urdin bat «Lizentzia betierekoa» etiketarekin eta aplikazio-leiho bat «Astrocade-k erabiltzen du» etiketarekin."
+    }
+  ],
+  "breves": [],
+  "hay_edicion": true
+}

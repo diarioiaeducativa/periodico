@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-11",
+ "elegida": {
+  "n": 5,
+  "pieza": "astrocade-licencia-juegos",
+  "idea": "Algoritmo se escandaliza de que una plataforma pueda usar para siempre lo que ha hecho otra persona sin que pueda negarse, hasta que Tiza le pregunta si le suena de algo (remata Tiza; el chasco es de Algoritmo, que se lleva las manos a la cabeza).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, leyendo la letra pequeña.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Mira: publicas tu juego y la plataforma puede usarlo para siempre.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Y no le puedes retirar el permiso.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¡Usar lo que ha hecho otro sin que pueda negarse! ¡Qué barbaridad!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Te suena de algo?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "Es el único de los cinco en que el chiste da la vuelta a la noticia: la indignación de Algoritmo por la licencia perpetua le retrata a él, y el remate lo dice en cuatro palabras sin explicarlo. Se entiende sin haber leído la pieza y no inventa nada: licencia perpetua e irrevocable, como cuenta el artículo, sin nombrar a la empresa. La ironía va a la tecnología, no a personas. Gracia 8. Le siguen la 4 («Como las sustituciones», buen remate pero de comparación) y la 1 (el certificado), las dos en 7; la 2 y la 3 se quedan en chistes genéricos de instituto. Cabe, y los dos últimos remates no fueron del mismo personaje, así que Tiza puede rematar.",
+ "retoques": "Texto: el primer bocadillo, más corto («publicas tu juego» en vez de «publicas un juego tuyo»); el resto, igual. Caras y posturas: Tiza empieza preocupada y no enfadada (enfadado es de las repetidas y el enfado de la tira tiene que ser solo el de Algoritmo, para que el contraste funcione); Algoritmo escucha con la mano en la barbilla (pensar) en vez de «abajo», y en el remate se lleva las manos a la cabeza (postura sin usar en los tres números anteriores) en vez de «abajo», que era la suya más repetida: el chasco se ve en el cuerpo. Se mantiene Tiza contenta y de brazos cruzados al final: la retranca lo pide. Escenario casa_noche, libre; objeto móvil, que no ha salido. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 44 caracteres; no se toca. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "gpt-personalizados-retirada",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Reconocible (el certificado por encima de todo) y remata Tiza con sorna hacia el propio oficio. La segunda viñeta es solo exposición de la noticia."
+  },
+  {
+   "n": 2,
+   "pieza": "gpt-personalizados-retirada",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La comparación con la fotocopiadora no acaba de casar: lo que todo docente reconoce es que está averiada, no que «se mira pero no se toca». El remate obliga a pensarlo."
+  },
+  {
+   "n": 3,
+   "pieza": "jisc-comparativa-asistentes",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El claustro que se eterniza vale para cualquier noticia; la comparativa es casi una excusa. El chasco de Algoritmo varía el molde, pero el remate es previsible desde el rótulo."
+  },
+  {
+   "n": 4,
+   "pieza": "drive-previsualiza-html",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Remate corto y de aula, fiel al dato de los 15 días. Pierde frente a la 5 porque es una comparación añadida al final y acaba como el 08-12 (Tiza riendo, Algoritmo avergonzado)."
+  },
+  {
+   "n": 5,
+   "pieza": "astrocade-licencia-juegos",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El giro está en quién se indigna. Remate de cuatro palabras que no explica nada y deja que quien lee lo complete."
+  }
+ ]
+}

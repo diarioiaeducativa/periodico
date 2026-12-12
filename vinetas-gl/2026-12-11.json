@@ -1,0 +1,92 @@
+{
+ "fecha": "2026-12-11",
+ "elegida": {
+  "n": 5,
+  "pieza": "astrocade-licencia-juegos",
+  "idea": "Algoritmo escandalízase de que unha plataforma poida usar para sempre o que fixo outra persoa sen que poida negarse, ata que Xiz lle pregunta se lle soa de algo (remata Xiz; o chasco é de Algoritmo, que se leva as mans á cabeza).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, lendo a letra pequena.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Mira: publicas o teu xogo e a plataforma pode usalo para sempre.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "E non lle podes retirar o permiso.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Usar o que fixo outro sen que poida negarse! Que barbaridade!",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Soa de algo?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "",
+ "retoques": "",
+ "puntuaciones": [],
+ "traduccion": "automática con IA"
+}
