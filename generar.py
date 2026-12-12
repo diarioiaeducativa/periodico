@@ -136,6 +136,7 @@ IDIOMAS = {
         "biblioteca_enlace": "Biblioteca digital", "el_documento": "El documento", "doc_titulo": "Título", "doc_autoria": "Autoría",
         "doc_anyo": "Año", "doc_idioma": "Idioma", "doc_licencia": "Licencia", "doc_leer": "Leer el documento", "doc_oficial": "en su fuente oficial", "doc_descarga": "en {sitio}",
         "doc_biblioteca": "en la Biblioteca digital de ChatGPT-IA-edu",
+        "doc_sala": "en la Sala de lectura de ChatGPT-IA-edu",
         "en_biblioteca": "Ver el documento en la Biblioteca digital de ChatGPT-IA-edu",
         "repositorio_enlace": "Repositorio de recursos", "el_recurso": "El recurso", "rec_titulo": "Nombre", "rec_autoria": "Autoría",
         "rec_licencia": "Licencia", "rec_abrir": "Abrir el recurso", "rec_ficha": "Su ficha en el repositorio",
@@ -280,6 +281,7 @@ IDIOMAS = {
         "biblioteca_enlace": "Biblioteca digital", "el_documento": "El document", "doc_titulo": "Títol", "doc_autoria": "Autoria",
         "doc_anyo": "Any", "doc_idioma": "Idioma", "doc_licencia": "Llicència", "doc_leer": "Llegeix el document", "doc_oficial": "a la font oficial", "doc_descarga": "a {sitio}",
         "doc_biblioteca": "a la Biblioteca digital de ChatGPT-IA-edu",
+        "doc_sala": "a la Sala de lectura de ChatGPT-IA-edu",
         "en_biblioteca": "Mira el document a la Biblioteca digital de ChatGPT-IA-edu",
         "repositorio_enlace": "Repositori de recursos", "el_recurso": "El recurs", "rec_titulo": "Nom", "rec_autoria": "Autoria",
         "rec_licencia": "Llicència", "rec_abrir": "Obre el recurs", "rec_ficha": "La seva fitxa al repositori",
@@ -539,6 +541,24 @@ def sitio_web(u):
     h = urllib.parse.urlsplit(u).hostname or ""
     h = h.removeprefix("www.")
     return SITIOS.get(h, h)
+
+
+SALA_LECTURA = "https://chatgpt-ia-edu.github.io/biblioteca/"
+_SALA_IDS = None
+
+
+def url_sala(m):
+    """Enlace al documento en la Sala de lectura de ChatGPT-IA-edu (ADR 0124), en el idioma de la página, si la Sala
+    lo tiene: la lista la deja scripts/sala-lectura.py en cache/sala-lectura.json. Si no lo tiene, None."""
+    global _SALA_IDS
+    if _SALA_IDS is None:
+        try:
+            _SALA_IDS = set(json.loads((RAIZ / "cache" / "sala-lectura.json").read_text())["ids"])
+        except (OSError, ValueError, KeyError):
+            _SALA_IDS = set()
+    if not m or m.get("grupo") != "chatgpt" or not m.get("id") or int(m["id"]) not in _SALA_IDS:
+        return None
+    return SALA_LECTURA + ("" if L["codigo"] == "es" else f"?lang={L['codigo']}") + f"#libro={int(m['id'])}"
 
 
 def url_mensaje(m):
@@ -2609,13 +2629,16 @@ def articulo(prof, ruta, d, p, eds, dibujo=None):
         filas = "".join(f"<dt>{L[k]}</dt>" + (dd_titulo(doc[c], doc.get("idioma")) if c == "titulo" else f"<dd>{e(doc.get(c))}</dd>") for k, c in
                         (("doc_titulo", "titulo"), ("doc_autoria", "autoria"), ("doc_anyo", "anyo"), ("doc_idioma", "idioma"), ("doc_licencia", "licencia")) if doc.get(c))
         # Siempre dónde está el documento (Juanjo, 22-11-2026, ADR 0099): el original oficial o, si no lo hay, la
-        # descarga que da su ficha, y el mensaje de la Biblioteca digital donde lo guarda la comunidad
+        # descarga que da su ficha, y la Sala de lectura, donde se lee en el navegador (ADR 0124); si la Sala no lo
+        # tiene, el mensaje de la Biblioteca digital donde lo guarda la comunidad
         donde = []
         if doc.get("url"):
             donde.append(enlace(doc["url"], L["doc_oficial"]))
         elif doc.get("descarga"):
             donde.append(enlace(doc["descarga"], L["doc_descarga"].format(sitio=sitio_web(doc["descarga"]))))
-        if p.get("seccion") == "biblioteca" and url_mensaje(p.get("mensaje")):
+        if p.get("seccion") == "biblioteca" and url_sala(p.get("mensaje")):
+            donde.append(enlace(url_sala(p.get("mensaje")), L["doc_sala"]))
+        elif p.get("seccion") == "biblioteca" and url_mensaje(p.get("mensaje")):
             donde.append(enlace(url_mensaje(p.get("mensaje")), L["doc_biblioteca"]))
         leer = (f'<p class="doc-leer" data-pagefind-ignore>{L["doc_leer"]}: {" · ".join(donde)}</p>') if donde else ""
         ficha_doc = f'<aside class="ficha-doc" aria-labelledby="doc-{e(p["id"])}"><h2 id="doc-{e(p["id"])}">{L["el_documento"]}</h2><dl>{filas}</dl>{leer}</aside>'

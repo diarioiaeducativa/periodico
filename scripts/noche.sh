@@ -55,6 +55,9 @@ incidencia() {
 }
 INICIO_REG=$(wc -l < "$REG" 2>/dev/null || echo 0)
 
+# Qué documentos tiene la Sala de lectura, para que la ficha de cada artículo de la Biblioteca enlace allí (ADR 0124)
+python3 scripts/sala-lectura.py >> "$REG" 2>&1
+
 # Los JSON del número (edición, traducciones, viñetas, avisos…) que un agente puede tocar.
 json_del_dia() { ls -1 */"$FECHA".json */*/"$FECHA".json */"$FECHA"-*.json "avisos/$PUBLICA.json" 2>/dev/null | sort -u; }
 
