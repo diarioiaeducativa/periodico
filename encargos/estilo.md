@@ -179,6 +179,10 @@ Lo detallado está en `encargos/enlaces.md`; lo esencial:
 - **Nunca «hoy», «ayer» ni «esta semana»**: la fecha o el día («el jueves 12»). El número sale el día
   siguiente a las conversaciones y queda en la hemeroteca; lo que se guarda para otro día (la reserva,
   «Hace un año» escrito por adelantado) tampoco dice «acaba de».
+- **Se escribe desde el día en que sale el número, no desde el de las conversaciones** (ADR 0123): lo previsto
+  para el día de las conversaciones o para antes de las 7:00 del día siguiente (una retirada, un lanzamiento, el fin
+  de un plazo) ya ha pasado cuando se lee. Va en pasado («retiró», «terminó»), sin la fecha en el titular como si
+  estuviera por llegar, y con lo que ya no se puede hacer, no con consejos para antes de esa fecha.
 
 ## Gráficos
 
