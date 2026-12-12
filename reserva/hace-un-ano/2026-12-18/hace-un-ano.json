@@ -1,0 +1,21 @@
+{"fecha": "2026-12-18", "hay_pieza": true,
+ "piezas": [{"id": "qwen-image-layered-capas-transparencias",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "edumedia", "fecha_original": "2025-12-19",
+             "antetitulo": "Imágenes por capas",
+             "ilustracion_alt": "Díptico. A la izquierda, «Dic. 2025»: una imagen se separa en tres capas con un «Modelo aparte». A la derecha, «Hoy»: la misma imagen da tres capas en azul, con un lápiz que las edita; «Crea y edita» y «Transparencias».",
+             "titular": "Separar capas pedía un modelo aparte; Qwen-Image 2.1 crea y edita transparencias",
+             "entradilla": "En diciembre de 2025, Alibaba publicaba un modelo abierto que separa una imagen en capas que se editan por separado. En septiembre de 2026, parte de esa capacidad se integró en su modelo general de imágenes, que crea y edita transparencias.",
+             "cuerpo": [
+               "El 19 de diciembre de 2025, en EduMedia-IAG, se compartía el vídeo de presentación de Qwen-Image-Layered, de Alibaba. El modelo descompone una imagen en varias capas con transparencia, de modo que cada elemento se puede mover, cambiar de tamaño o de color sin tocar el resto. Se podía pedir el número de capas y volver a dividir cualquiera de ellas. En el grupo se comentaba cuántas horas de Photoshop habría ahorrado en el pasado.",
+               "Se publicó ese mismo día en [GitHub](https://github.com/QwenLM/Qwen-Image-Layered), con pesos abiertos, es decir, descargables, y licencia Apache 2.0, que permite usarlo y modificarlo. Su artículo de investigación se presentó en junio de 2026 en [CVPR](https://cvpr.thecvf.com/virtual/2026/poster/38225), un congreso internacional de visión por ordenador. El repositorio no anuncia una segunda versión.",
+               "El 21 de septiembre de 2026, Alibaba presentó [Qwen-Image 2.1](https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586), un modelo abierto que reúne la creación y la edición de imágenes. Genera imágenes con fondo transparente a partir de una descripción, edita capas transparentes, también el texto que contienen, y extrae de una foto el sujeto como capa aparte. Su anuncio no habla de dividir una imagen entera en varias capas, lo propio del modelo de diciembre de 2025."
+             ],
+             "fuentes": [
+               {"titulo": "Qwen-Image-Layered (repositorio en GitHub)", "url": "https://github.com/QwenLM/Qwen-Image-Layered"},
+               {"titulo": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition (CVPR 2026)", "url": "https://cvpr.thecvf.com/virtual/2026/poster/38225"},
+               {"titulo": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation", "url": "https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586"}
+             ],
+             "mensaje": {"grupo": "edumedia", "id": 6998},
+             "repaso": ["Entradilla: «parte de esa función pasó a su modelo general» pasa a «parte de esa capacidad se integró en su modelo general», para no sugerir que Qwen-Image 2.1 divide imágenes en capas.", "Cuerpo: «el modelo de hace un año» pasa a «el modelo de diciembre de 2025», con fecha en vez de relativo."],
+             "comprobado": "Verificado yo: mensaje EduMediaIAG/6998 (19-12-2025, 20:53 en Telegram) es el vídeo de Qwen-Image-Layered; los #6998-6999 están en la entrada. GitHub: modelo y blog el 19-12-2025, paper en arXiv el 18-12, Apache 2.0, pesos en Hugging Face y ModelScope, capas variables y descomposición recursiva, sin segunda versión. CVPR 2026: póster el 6-06-2026. Blog de Alibaba Cloud del 21-09-2026: Qwen-Image-2.1 de código abierto, genera y edita imágenes transparentes (también texto), extrae el sujeto como capa RGBA, cita Qwen-Image-Layered como modelo de diciembre de 2025 y no describe la descomposición en varias capas. El día justo es fecha_original, sin otro_dia. Qwen no aparece en publicado.txt ni en lo ya contado del último mes; los otros temas del día (NotebookLM, Google AI Studio/Codex) sí están contados. Unas 235 palabras con la entradilla."}]}

@@ -1,0 +1,21 @@
+{"fecha": "2026-12-18", "hay_pieza": true,
+ "piezas": [{"id": "qwen-image-layered-capas-transparencias",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "edumedia", "fecha_original": "2025-12-19",
+             "antetitulo": "Irudiak geruzatan",
+             "ilustracion_alt": "Diptikoa. Ezkerrean, «2025 abe.»: irudi bat hiru geruzatan banatzen da, «Eredu bereizi» baten bidez. Eskuinean, «Gaur»: irudi berak hiru geruza ematen ditu urdinez, editatzen dituen arkatz batekin; «Sortu eta editatu» eta «Gardentasunak».",
+             "titular": "Geruzak bereizteko eredu bereizi bat behar zen; Qwen-Image 2.1-ek gardentasunak sortu eta editatzen ditu",
+             "entradilla": "2025eko abenduan, Alibabak irudi bat bereizita edita daitezkeen geruzatan banatzen duen eredu ireki bat argitaratu zuen. 2026ko irailean, gaitasun horren zati bat irudiak sortzeko eredu orokorrean txertatu zen, eta horrek gardentasunak sortu eta editatzen ditu.",
+             "cuerpo": [
+               "2025eko abenduaren 19an, EduMedia-IAG taldean, Alibabaren Qwen-Image-Layered ereduaren aurkezpen-bideoa partekatu zen. Ereduak irudi bat gardentasuneko hainbat geruzatan banatzen du, eta elementu bakoitza mugitu, tamainaz edo kolorez aldatu daiteke gainerakoa ukitu gabe. Geruza kopurua eska zitekeen, eta edozein geruza berriz zatitu. Taldean, iraganean zenbat ordu aurreztuko zituen Photoshopek komentatu zen.",
+               "Egun berean argitaratu zen [GitHub](https://github.com/QwenLM/Qwen-Image-Layered)-en, pisu irekiekin, hau da, deskargagarriekin, eta Apache 2.0 lizentziarekin, erabiltzeko eta aldatzeko aukera ematen duena. Haren ikerketa-artikulua 2026ko ekainean aurkeztu zen [CVPR](https://cvpr.thecvf.com/virtual/2026/poster/38225)-n, ordenagailu bidezko ikusmenaren nazioarteko biltzar batean. Biltegiak ez du bigarren bertsiorik iragartzen.",
+               "2026ko irailaren 21ean, Alibabak [Qwen-Image 2.1](https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586) aurkeztu zuen, irudien sorkuntza eta edizioa biltzen dituen eredu ireki bat. Atzealde gardeneko irudiak sortzen ditu deskribapen batetik abiatuta, geruza gardenak editatzen ditu, baita dituzten testua ere, eta argazki batetik subjektua geruza bereizi gisa ateratzen du. Bere iragarpenak ez du irudi oso bat hainbat geruzatan banatzeaz hitz egiten, 2025eko abenduko ereduaren berezko gaitasuna dena."
+             ],
+             "fuentes": [
+               {"titulo": "Qwen-Image-Layered (GitHub-eko biltegia) (ingelesez)", "url": "https://github.com/QwenLM/Qwen-Image-Layered"},
+               {"titulo": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition (CVPR 2026) (ingelesez)", "url": "https://cvpr.thecvf.com/virtual/2026/poster/38225"},
+               {"titulo": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation (ingelesez)", "url": "https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586"}
+             ],
+             "mensaje": {"grupo": "edumedia", "id": 6998},
+             "repaso": ["Entradilla: «parte de esa función pasó a su modelo general» pasa a «parte de esa capacidad se integró en su modelo general», para no sugerir que Qwen-Image 2.1 divide imágenes en capas.", "Cuerpo: «el modelo de hace un año» pasa a «el modelo de diciembre de 2025», con fecha en vez de relativo."],
+             "comprobado": "Verificado yo: mensaje EduMediaIAG/6998 (19-12-2025, 20:53 en Telegram) es el vídeo de Qwen-Image-Layered; los #6998-6999 están en la entrada. GitHub: modelo y blog el 19-12-2025, paper en arXiv el 18-12, Apache 2.0, pesos en Hugging Face y ModelScope, capas variables y descomposición recursiva, sin segunda versión. CVPR 2026: póster el 6-06-2026. Blog de Alibaba Cloud del 21-09-2026: Qwen-Image-2.1 de código abierto, genera y edita imágenes transparentes (también texto), extrae el sujeto como capa RGBA, cita Qwen-Image-Layered como modelo de diciembre de 2025 y no describe la descomposición en varias capas. El día justo es fecha_original, sin otro_dia. Qwen no aparece en publicado.txt ni en lo ya contado del último mes; los otros temas del día (NotebookLM, Google AI Studio/Codex) sí están contados. Unas 235 palabras con la entradilla."}]}

@@ -1,0 +1,23 @@
+{"fecha": "2026-12-18", "hay_pieza": true,
+ "piezas": [{"id": "qwen-image-layered-capas-transparencias",
+   "seccion": "hace-un-ano",
+   "importancia": 3,
+   "ilustracion_alt": "Díptico. Á esquerda, «Dec. 2025»: unha imaxe sepárase en tres capas cun «Modelo aparte». Á dereita, «Hoxe»: a mesma imaxe dá tres capas en azul, cun lapis que as edita; «Crea e edita» e «Transparencias».",
+   "grupo": "edumedia",
+   "fecha_original": "2025-12-19",
+   "antetitulo": "Imaxes por capas",
+   "titular": "Separar capas pedía un modelo aparte; Qwen-Image 2.1 crea e edita transparencias",
+   "entradilla": "En decembro de 2025, Alibaba publicaba un modelo aberto que separa unha imaxe en capas que se editan por separado. En setembro de 2026, parte desa capacidade integrouse no seu modelo xeral de imaxes, que crea e edita transparencias.",
+   "cuerpo": [
+     "O 19 de decembro de 2025, en EduMedia-IAG, compartíase o vídeo de presentación de Qwen-Image-Layered, de Alibaba. O modelo descompón unha imaxe en varias capas con transparencia, de maneira que cada elemento se pode mover, cambiar de tamaño ou de cor sen tocar o resto. Podíase pedir o número de capas e volver dividir calquera delas. No grupo comentábase cantas horas de Photoshop se teriam aforrado no pasado.",
+     "Publicouse ese mesmo día en [GitHub](https://github.com/QwenLM/Qwen-Image-Layered), con pesos abertos, é dicir, descargables, e licenza Apache 2.0, que permite usalo e modificalo. O seu artigo de investigación presentouse en xuño de 2026 en [CVPR](https://cvpr.thecvf.com/virtual/2026/poster/38225), un congreso internacional de visión por computador. O repositorio non anuncia unha segunda versión.",
+     "O 21 de setembro de 2026, Alibaba presentou [Qwen-Image 2.1](https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586), un modelo aberto que reúne a creación e a edición de imaxes. Xera imaxes con fondo transparente a partir dunha descrición, edita capas transparentes, tamén o texto que conteñen, e extrae dunha foto o suxeito como capa aparte. O seu anuncio non fala de dividir unha imaxe enteira en varias capas, o propio do modelo de decembro de 2025."
+   ],
+   "fuentes": [
+     {"titulo": "Qwen-Image-Layered (repositorio en GitHub) (en inglés)", "url": "https://github.com/QwenLM/Qwen-Image-Layered"},
+     {"titulo": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition (CVPR 2026) (en inglés)", "url": "https://cvpr.thecvf.com/virtual/2026/poster/38225"},
+     {"titulo": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation (en inglés)", "url": "https://www.alibabacloud.com/blog/qwen-image-2-1-compact-efficient-and-unified-image-creation_603586"}
+   ],
+   "mensaje": {"grupo": "edumedia", "id": 6998},
+   "repaso": ["Entradilla: «parte de esa función pasó a su modelo general» pasa a «parte de esa capacidad se integró en su modelo general», para no sugerir que Qwen-Image 2.1 divide imágenes en capas.", "Cuerpo: «el modelo de hace un año» pasa a «el modelo de diciembre de 2025», con fecha en vez de relativo."],
+   "comprobado": "Verificado yo: mensaje EduMediaIAG/6998 (19-12-2025, 20:53 en Telegram) es el vídeo de Qwen-Image-Layered; los #6998-6999 están en la entrada. GitHub: modelo y blog el 19-12-2025, paper en arXiv el 18-12, Apache 2.0, pesos en Hugging Face y ModelScope, capas variables y descomposición recursiva, sin segunda versión. CVPR 2026: póster el 6-06-2026. Blog de Alibaba Cloud del 21-09-2026: Qwen-Image-2.1 de código abierto, genera y edita imágenes transparentes (también texto), extrae el sujeto como capa RGBA, cita Qwen-Image-Layered como modelo de diciembre de 2025 y no describe la descomposición en varias capas. El día justo es fecha_original, sin otro_dia. Qwen no aparece en publicado.txt ni en lo ya contado del último mes; los otros temas del día (NotebookLM, Google AI Studio/Codex) sí están contados. Unas 235 palabras con la entradilla."}]}
