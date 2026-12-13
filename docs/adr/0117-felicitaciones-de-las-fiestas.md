@@ -26,7 +26,7 @@ enseñados antes, y una franja de felicitación arriba de la portada esos tres d
   que sale ese día, con el dibujo y dos líneas en la lengua de cada edición («¡Feliz Navidad!», «¡Feliz 2027!»,
   «¡Feliz día de Reyes!» y una frase). Va solo en ese número; la hemeroteca enseña cada número como salió, porque la
   fecha que cuenta es la de publicación (`fiestas.fiesta()`), como la del gorro (ADR 0097).
-- **El espumillón de la cabecera** (`fiestas.espumillon()`): en todas las páginas, durante las vacaciones de Navidad,
+- **El espumillón de la cabecera** (`fiestas.espumillon()`): en todas las páginas, durante las vacaciones de Navidad (en 2026, desde el 13 de diciembre: ADR 0097),
   con las mismas fechas que el gorro de las orejas (`vineta.navidad`, del número del 21 de diciembre al del 7 de
   enero): una guirnalda de espumillón dorado y rojo que cuelga a lo ancho por encima de la fecha y los botones, con
   bolas de colores, tamaños y giros distintos, como puestas a mano. La guirnalda se estira con la pantalla y las bolas

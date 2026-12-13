@@ -36,3 +36,13 @@ gorro, no?».
   escritorio, móvil y tableta y en los dos temas: sin errores ni desbordamiento. Generado con la fecha de hoy,
   sale igual que antes.
 - Con un bocadillo de cinco líneas, la cola llega al gorro de quien habla; Juanjo lo vio y no pidió cambiarlo.
+
+## En 2026, desde el primer balance (13-12-2026)
+
+Juanjo pidió el 13-12-2026, el día del primer balance del año (ADR 0108): «como hoy empiezan los especiales pon el
+espumillon y los gorros de papa noel en el diario hoy, también en los grupos». `ADELANTOS` de `vineta.py` da a un año
+su propio día de inicio: en 2026, el número del 13 de diciembre; el final sigue siendo el 7 de enero. Como es la misma
+función, el espumillón (ADR 0117) y el icono de la web cambian con el gorro. Otros años, del 21 de diciembre, salvo que
+se añada su año a `ADELANTOS`. El número del 13-12, ya publicado a las 6:50, se volvió a generar esa mañana. Los bots
+y las fotos de los grupos, a la misma hora (ADR 0051 del bot). El carrusel de Instagram de ese día ya había salido sin
+gorro. Comprobado: el 12-12-2026 no, el 13-12-2026 y el 7-1-2027 sí, el 8-1-2027 no; en 2027, del 21-12.

@@ -124,12 +124,15 @@ def brazos(postura, hombro_y, medio, clase, barbilla=18, cabeza=58):
 # del 22-12 al 6-1). Los bots y las fotos de los grupos cambian a la misma hora, las 6:50 (ADR 0051 del bot). Lo pasa
 # quien pinta (generar.py, instagram.py) con `navidad()`.
 NAVIDAD = ("12-21", "01-07")
+# Un año en que empieza antes: en 2026, con el primer balance del año (ADR 0108), el número del domingo 13 de diciembre
+# (Juanjo, 13-12-2026: «como hoy empiezan los especiales pon el espumillon y los gorros»). El final no cambia.
+ADELANTOS = {"2026": "12-13"}
 
 
 def navidad(publica):
     """¿El número que sale ese día (AAAA-MM-DD) cae en las vacaciones de Navidad?"""
     md = publica[5:10]
-    return md >= NAVIDAD[0] or md <= NAVIDAD[1]
+    return md >= ADELANTOS.get(publica[:4], NAVIDAD[0]) or md <= NAVIDAD[1]
 
 
 def gorro(x, y, ancho, giro=0, grueso=""):
