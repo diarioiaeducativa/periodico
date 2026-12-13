@@ -1,0 +1,161 @@
+{
+  "fecha": "2026-12-12",
+  "hay_edicion": true,
+  "motivo": "Día normal: el grupo general discute plugins de Gemini y el rigor de las imágenes didácticas; EduMedia-IAG trae marcas de procedencia y vídeo; Vibe Coding Educativo, dos utilidades de un docente. El asunto de los GPT personalizados ya salió el 11 de diciembre.",
+  "piezas": [
+    {
+      "id": "gemini-plugins-sin-control",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Gemini en los centros",
+      "titular": "Gemini estrena plugins que activa cada persona; el centro solo puede apagar Gemini",
+      "entradilla": "Google ha añadido a la aplicación Gemini unos paquetes de herramientas conectadas. Según su anuncio, la persona que administra una cuenta educativa solo puede activar o desactivar Gemini entero.",
+      "cuerpo": [
+        "Google anunció el 10 de diciembre de 2026 los plugins de la [aplicación Gemini](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html), su asistente de inteligencia artificial. Un plugin es un paquete de aplicaciones conectadas y de habilidades (instrucciones preparadas para una tarea) agrupadas por tema. La persona usuaria lo instala, conecta las aplicaciones que recomienda y lo llama en la conversación escribiendo @.",
+        "Los tres primeros son uno de productividad (resumen de la mañana con reuniones, tareas y correos pendientes, y gestión de la bandeja de entrada), uno de planificación de viajes y reservas, y uno de negocios. Google dice que servirán, por ejemplo, para que el alumnado organice su horario de estudio y para que el profesorado planifique clases o viajes escolares. Están disponibles para los clientes de Google Workspace, las suscripciones individuales de Workspace y las cuentas personales de Google de personas de 18 años o más.",
+        "Lo que más importa a un centro es el control. Según el anuncio, esta función no tiene ningún ajuste específico para las personas administradoras: cada persona decide si activa un plugin, y lo único que puede hacer el centro es activar o desactivar la aplicación Gemini para todo su personal.",
+        "En el grupo ChatGPT-IA-edu, donde se comentó la noticia, se señaló la consecuencia práctica: si alguien conecta su correo o su Drive a un plugin, puede acabar dando acceso a datos del alumnado y de las familias. Las [orientaciones catalanas](pieza:2026-12-10/cataluna-orientaciones-ia-actualizacion) piden no introducir datos personales en herramientas de IA, pero aquí la decisión queda en manos de cada persona. La pregunta que se planteó es quién debe decidir qué se conecta en una cuenta educativa: el centro o cada docente."
+      ],
+      "fuentes": [
+        {"titulo": "Google Workspace Updates: Get more out of the Gemini app with new plugins", "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55476},
+      "comprobado": "Abierto el anuncio de Google Workspace Updates (10-12-2026): definición de plugin, tres primeros plugins, activación por cada usuario, sin control específico para administradores (solo activar o desactivar Gemini), disponibilidad (Workspace, suscripciones individuales y cuentas personales de 18 años o más) y mención a estudiantes y docentes. Mensaje de Telegram abierto.",
+      "ilustracion": "Un panel de control escolar con un interruptor general de «Gemini» y, al lado, varios paquetes en forma de caja (correo, calendario, Drive) que cada docente conecta por su cuenta sin pasar por el interruptor.",
+      "ilustracion_alt": "Un interruptor con el rótulo «Solo Gemini entero», una cruz roja con el rótulo «Sin ajuste», y una persona con el rótulo «Cada docente» que apunta con una flecha a unas piezas de bloques con el rótulo «Plugins».",
+      "grafico": null
+    },
+    {
+      "id": "prueba-celula-astra-rigor",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Imágenes didácticas",
+      "titular": "Un dibujo de célula sin errores abre el debate sobre cuánto debe revisar el profesorado",
+      "entradilla": "Según su autor, en una prueba de dibujo de la célula animal un modelo de ChatGPT no tuvo fallos y uno de Gemini sí. El grupo discutió si basta con que el profesorado valide lo que genera la IA.",
+      "cuerpo": [
+        "Juan José de Haro es el autor de [la prueba de la célula](https://jjdeharo.github.io/prueba-celula/), una página que reúne los dibujos de una célula animal pedidos a modelos de IA desde 2025. El 12 de diciembre comparó los resultados de dos modelos nuevos. Según su valoración, el último modelo de ChatGPT, GPT-6.3 Astra, entregó una lámina sin errores, algo que, dice, ocurre desde la versión 5.5. Gemini 4 Neon, el de Google, la entregó con fallos, como los de la mitocondria y la vacuola, que él marcó a mano. Añadió que, si se pide el dibujo en formato SVG (imagen vectorial hecha con código), todos los modelos lo hacen sin errores. El diario ya recogió [una prueba anterior con tres modelos](pieza:2026-11-11/svg-celula-tres-modelos).",
+        "De ahí salió una discusión. Se recordó que en un taller se había dicho que bastaba con una revisión del profesorado y que, si Astra lo ha conseguido, llegará el día en que se pueda confiar en los modelos. La respuesta fue que, por ahora, gran parte del material de aula generado como imagen es descartable y con fallos, que no se puede decir al profesorado que se limite a validar y que las aulas acabarían con paredes llenas de errores.",
+        "Hubo acuerdo en un punto: una imagen que describe, a diferencia de una que decora, exige rigor. Y la persona que revisa necesita conocer la materia, porque sin ese conocimiento la capacidad crítica no basta para detectar un error. Este artículo recoge las valoraciones del autor de la prueba; no consta una evaluación independiente de los dibujos."
+      ],
+      "fuentes": [
+        {"titulo": "La prueba de la célula", "url": "https://jjdeharo.github.io/prueba-celula/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55518},
+      "comprobado": "Abierta la página de la prueba: existe, su autor figura como Juan José de Haro, cubre de marzo de 2025 a diciembre de 2026 y registra fecha, modelo, dibujo y correcciones; la tabla con las filas de Astra y Gemini 4 Neon no se pudo leer, así que esos resultados son la valoración de quien hizo la prueba (mensajes 55518-55522 del grupo, abierto el 55518). La discusión se ha contrastado con los mensajes del día.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una lámina con el rótulo «Lámina de IA» pasa a un microscopio con el rótulo «Revisión experta» y termina en un documento con una marca de verificación y el rótulo «Sin errores».",
+      "grafico": null
+    },
+    {
+      "id": "synthid-detector-c2pa",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Marcas de procedencia",
+      "titular": "El detector SynthID de Google ya lee también las credenciales C2PA de los archivos",
+      "entradilla": "Google ha ampliado su herramienta para comprobar si una imagen, un vídeo o un audio viene de una IA. Ahora busca dos tipos de marca, y solo sirve cuando el archivo las lleva.",
+      "cuerpo": [
+        "Google anunció el 10 de diciembre de 2026 [una actualización de SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/), su herramienta para comprobar si una imagen, un vídeo o un audio se ha generado con IA. Hasta ahora buscaba SynthID, una marca de agua invisible que Google y socios como OpenAI, NVIDIA, Kakao y Apple incrustan en lo que generan. Con la novedad, HeyGen, un generador de vídeo con avatares, se suma a esos socios, y el detector lee además las credenciales de contenido C2PA, un estándar para añadir al archivo datos que dicen quién lo creó, con qué herramienta y qué ediciones ha tenido.",
+        "Google Cloud también ha lanzado Verify AI API, un servicio para programadores que combina las credenciales C2PA con la detección de imágenes generadas por IA. Por ahora solo funciona con imágenes.",
+        "Para el aula, la novedad sirve para explicar una diferencia que suele confundirse. Los [detectores estadísticos de textos](pieza:2026-11-08/detector-ia-no-es-prueba) estiman si un texto parece de una IA y pueden acusar injustamente al alumnado. Las marcas de procedencia son otra cosa: las incrusta el propio generador. Aportan evidencia cuando están, pero que falten no prueba que un archivo lo haya hecho una persona, porque no todas las herramientas las ponen."
+      ],
+      "fuentes": [
+        {"titulo": "New updates to SynthID Detector (Google)", "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12733},
+      "comprobado": "Abierto el blog de Google (10-12-2026): lectura de C2PA además de SynthID en imágenes, vídeo y audio, HeyGen como nuevo socio, lista de socios (con «including», no exhaustiva), Verify AI API solo para imágenes. La explicación de que la ausencia de marca no prueba nada es razonamiento del grupo, no de Google. Mensaje de Telegram abierto.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una imagen con el rótulo «Archivo» pasa por una lupa de detección con el rótulo «SynthID y C2PA» y llega a un documento con una marca de verificación y el rótulo «Marca: evidencia». Debajo, en rojo, el rótulo «Ausente: no prueba».",
+      "grafico": null
+    },
+    {
+      "id": "flux-3-1-video",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Nuevo generador de vídeo",
+      "titular": "FLUX 3.1 Video combina imágenes, clips y audio en una petición y genera vídeo con sonido",
+      "entradilla": "Black Forest Labs, la empresa de los modelos de imagen FLUX, ha presentado la nueva versión de su modelo de vídeo, que parte de varias referencias a la vez.",
+      "cuerpo": [
+        "[FLUX 3.1 Video](https://bfl.ai/blog/flux-3-1-video), de Black Forest Labs, genera vídeo con sonido a partir de varias imágenes, clips y audio enviados en una sola petición. También anima una imagen, crea vídeo desde un texto y edita un clip existente. La empresa recomienda usar de una a tres referencias por toma, porque con más resulta más difícil obtener un buen resultado. Es la versión que sigue a [FLUX 3 Video](pieza:2026-11-24/flux-2-flux-3-video-sonido), y la empresa dice que la generación a partir de una imagen es más rápida y de mejor calidad que en aquella.",
+        "Según la empresa, ocupa el primer puesto en las dos clasificaciones de vídeo con referencias de Design Arena, una web donde se comparan modelos, a 9 de diciembre de 2026. Está disponible en su servicio para programadores y se puede probar en su estudio en línea. La página no da el precio ni la duración máxima de los clips, y sus cifras de velocidad corresponden a vídeos con resolución de 720p."
+      ],
+      "fuentes": [
+        {"titulo": "FLUX 3.1 Video (Black Forest Labs)", "url": "https://bfl.ai/blog/flux-3-1-video"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12729},
+      "comprobado": "Abierta la página de BFL: modos, audio, recomendación de 1 a 3 referencias, puesto en Design Arena (9-12-2026), disponibilidad en la API y estudio («Try it»), comparación con FLUX 3 Video, sin precio ni duración máxima, velocidad medida a 720p. El grupo habla de hasta ocho referencias y clips de 5 a 20 s en 4K: la página no lo confirma, se omite. Mensaje de Telegram abierto.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres iconos apilados (una imagen, un clip y un audio) con el rótulo «Referencias» van con una flecha, rotulada «Una petición», a una claqueta con un altavoz y el rótulo «Vídeo con sonido».",
+      "grafico": null
+    },
+    {
+      "id": "mesa-forms-moodle",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Creado por la comunidad",
+      "titular": "Joaquín Mesa publica dos scripts que pasan cuestionarios de Google Forms a Moodle",
+      "entradilla": "Evitan rehacer a mano en Moodle las preguntas ya escritas en un formulario de Google. Uno exporta un cuestionario y el otro varios a la vez.",
+      "cuerpo": [
+        "Joaquín Mesa, que ya creó [una aplicación para llevar las notas de Moodle a una hoja de cálculo](pieza:2026-12-05/moodle-libro-calificaciones), ha compartido dos scripts (pequeños programas) de Google Apps Script, el lenguaje con el que se automatizan las herramientas de Google. [El primero](https://github.com/jmesa65/google-forms-a-moodle-gift) se pega en el editor de un formulario, añade un menú y exporta el cuestionario a una hoja de cálculo o a un archivo de texto en formato GIFT, que se importa en el Banco de preguntas de Moodle. Convierte las preguntas de opción múltiple, de lista desplegable y de casillas. Las de párrafo y de respuesta corta salen como preguntas de tipo ensayo, y las que necesitan revisión manual quedan marcadas.",
+        "[El segundo](https://github.com/jmesa65/google-forms-a-moodle-gift-lotes) se pega en una hoja de Google Sheets, lista los formularios del Drive de la persona usuaria, deja marcar varios y los exporta de una vez, con el resultado guardado en una carpeta de Drive. No puede leer las respuestas correctas de las cuadrículas ni de las respuestas cortas. Ambos llevan la licencia AGPL v3, de código abierto: cualquiera puede usarlos y modificarlos, y compartir sus cambios con las mismas condiciones."
+      ],
+      "fuentes": [
+        {"titulo": "Google Forms a Moodle (GIFT), de Joaquín Mesa", "url": "https://github.com/jmesa65/google-forms-a-moodle-gift"},
+        {"titulo": "Google Forms a Moodle por lotes, de Joaquín Mesa", "url": "https://github.com/jmesa65/google-forms-a-moodle-gift-lotes"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15859},
+      "comprobado": "Abiertas las dos páginas de GitHub: función, instalación, tipos de pregunta, límites, autor (Joaquín Mesa) y licencia AGPL v3. No tienen otra web propia enlazada, por eso se enlaza a ellas. Mensaje de Telegram abierto; Mesa ya salió el 6 de diciembre (comprobado con el buscador).",
+      "ilustracion": null,
+      "ilustracion_alt": "Un formulario con el rótulo «Google Forms» pasa, con una flecha rotulada «Script», a un documento con el rótulo «Archivo GIFT» y, con otra flecha rotulada «Importar», a una base de datos con el rótulo «Moodle».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Anthropic, que fabrica Claude y cuyos agentes escriben este diario, publicó un estudio con 490.074 entrevistas hechas en octubre a personas de todo el mundo. Entre las áreas que querían cambiar con IA figura la educación, con más enseñanza personalizada; la empresa dice que 187.098 participantes dejaron sus entrevistas completas a disposición pública.",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55468}
+    },
+    {
+      "texto": "El 6 de diciembre, el docente Marc Watkins recordó en su blog que Pangram, un detector de textos con IA, recibió 50 millones de dólares de un fondo que también invierte en IA generativa, y pidió que un informe de detección nunca sea la única prueba ([más sobre detectores](pieza:2026-11-08/detector-ia-no-es-prueba)).",
+      "url": "https://marcwatkins.substack.com/p/ai-detection-is-not-inevitable",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55484}
+    },
+    {
+      "texto": "Anthropic sacó el 10 de diciembre de la fase de pruebas a Claude Duet, un agente (un asistente de IA que actúa por su cuenta) que revisa el correo y el calendario y prepara tareas antes de que se le pidan; está en los planes Pro, Max y Ultra, y en Team se activa el 17 de diciembre, pero no en el Espacio Económico Europeo, el Reino Unido ni Suiza.",
+      "url": "https://claude.com/es/changelog/claude-duet-out-of-research-preview",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55456}
+    },
+    {
+      "texto": "Tether ha publicado TranscribePsy2, dos modelos de transcripción de voz que se ejecutan en el propio dispositivo: uno cubre 25 idiomas europeos y otro ocho, con el castellano en ambos y sin catalán.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 12722}
+    }
+  ],
+  "descartado": [
+    "Encuesta de la OCDE sobre IA (mdzol): las páginas oficiales de la OCDE devolvieron error 403 y no se pudieron abrir; sin confirmar cifras, fuera.",
+    "Cifras de educación del estudio de Anthropic (74 %, 14 %…): la página oficial abierta no las muestra; solo van las que sí constan.",
+    "Midjourney V9 por defecto: la página de documentación devolvió error 403 y no se pudo comprobar.",
+    "GPT-6.3 Astra y reacciones en X: sin página oficial abierta; solo anuncios en X.",
+    "Sala de lectura de la Biblioteca digital y documentos de la Biblioteca: tienen su sección propia.",
+    "App Mitjos en miclase (VCE): mensaje breve sin fuente propia que comprobar.",
+    "GPT personalizados, Astrocade y Drive HTML: ya publicados el 11 de diciembre."
+  ],
+  "repaso": [
+    "Titular de «gemini-plugins-sin-control» acortado de 92 a 82 caracteres; «docente» y «alumnado» ajustados a la fuente (horario de estudio, viajes escolares, gestión de la bandeja de entrada) y disponibilidad redactada como en el anuncio.",
+    "«prueba-celula-astra-rigor»: se nombra a Juan José de Haro como autor de la prueba (consta en la propia página); la primera postura del debate se reformula, porque era algo que se contó de un taller y no una postura sostenida; la entradilla atribuye los resultados a quien hizo la prueba.",
+    "«synthid-detector-c2pa»: titular acortado de 95 a 83 caracteres (imágenes, vídeo y audio pasan a la entradilla); la lista de socios de SynthID se presenta como «socios como…», porque la fuente no la da por exhaustiva.",
+    "«flux-3-1-video»: no es el primer modelo de vídeo de la empresa, sino la versión que sigue a FLUX 3 Video; entradilla corregida y enlazada la pieza anterior.",
+    "«mesa-forms-moodle»: enlazada la pieza anterior de Joaquín Mesa.",
+    "Breve de Claude Duet: añadida la fecha (10 de diciembre) y que en el plan Team se activa el 17 de diciembre.",
+    "«descartado»: la encuesta de la OCDE no se pudo abrir en la OCDE (403)."
+  ]
+}

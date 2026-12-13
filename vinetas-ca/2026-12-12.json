@@ -1,0 +1,91 @@
+{
+ "fecha": "2026-12-12",
+ "elegida": {
+  "n": 2,
+  "pieza": "prueba-celula-astra-rigor",
+  "idea": "Algorisme lliura una làmina de la cèl·lula «només per validar»; Guix caça l'error a l'instant amb una tècnica antiga: saber-se la cèl·lula (remata Guix, a l'aula).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A l'aula, amb una làmina de la cèl·lula feta amb IA.",
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "La cèl·lula animal, acabada de generar. Tu només l'has de validar.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Això no és un mitocondri.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Com ho has detectat tan de pressa?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Amb una tècnica antiga: saber-me la cèl·lula.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

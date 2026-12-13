@@ -1,0 +1,139 @@
+{
+ "fecha": "2026-12-12",
+ "elegida": {
+  "n": 2,
+  "pieza": "prueba-celula-astra-rigor",
+  "idea": "Algoritmo entrega una lámina de la célula «solo para validar»; Tiza caza el fallo al momento con una técnica antigua: saberse la célula (remata Tiza, en el aula).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el aula, con una lámina de la célula hecha con IA.",
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "La célula animal, recién generada. Tú solo tienes que validarla.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Esto no es una mitocondria.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¿Cómo lo has detectado tan rápido?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Con una técnica antigua: saberme la célula.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "Es la que mejor convierte la noticia en chiste: el «solo tienes que validarla» y el remate («una técnica antigua: saberme la célula») dicen en diez palabras la conclusión del debate, que para revisar hay que saber la materia, y se entiende sin haber leído la pieza. La ironía va a la tecnología y a la consigna de «validar», no a nadie. No inventa datos: el fallo en la mitocondria es el que cita la noticia. La 5 (claustro de cuarenta) tiene un remate igual de bueno, pero dos bocadillos largos de explicación para llegar a él y la ironía cae en el claustro, no en la herramienta; la 4 remata bien pero «exporta» obliga a pensarlo; la 1 se queda en un remate mudo ambiguo y la 3 tiene una premisa forzada (Tiza pregunta por un dibujo que sabe suyo). Gracia de la elegida: 8, no ha hecho falta rehacerla.",
+ "retoques": "Textos sin cambios: ya eran cortos y con ritmo; el primer bocadillo no se alarga. Rótulo de la primera viñeta correcto (53 caracteres, sitúa sin adelantar el chiste). Ningún bocadillo pasa de 90 caracteres. Variedad: el aula es escenario libre y la noticia pide el folio (no salió en el número anterior). Tiza acababa «contento» y con la última frase, igual que en el número del 11: el remate sigue siendo suyo (los dos últimos no fueron del mismo personaje), pero acaba «orgulloso» en vez de «contento». En la viñeta 1, Tiza pasa de «cruzar» (repetida) a «abajo» (sin usar), para que aún no desconfíe y el «harto» de la viñeta 2 sea un cambio. En la viñeta 3, Algoritmo sigue sosteniendo la lámina (antes desaparecía sin motivo) mientras «carga» la idea de saberse algo.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "gemini-plugins-sin-control",
+   "gracia": 6.5,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "nota": "Fiel a la noticia y con buena idea (lo único que se puede decidir es apagarlo), pero la gracia está en la viñeta 2 y el remate mudo queda ambiguo: Tiza «pensativa» no deja claro que se lo está planteando."
+  },
+  {
+   "n": 2,
+   "pieza": "prueba-celula-astra-rigor",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8.5,
+   "prohibiciones": true,
+   "nota": "Planteamiento, giro y remate limpios; el remate resume el debate del día sin explicarlo. Elegida."
+  },
+  {
+   "n": 3,
+   "pieza": "synthid-detector-c2pa",
+   "gracia": 6,
+   "claridad": 6,
+   "remate": 6.5,
+   "prohibiciones": true,
+   "nota": "El remate tiene gracia, pero la premisa cojea (Tiza pregunta si es de una IA un dibujo que es suyo) y la viñeta 2 es una explicación de la noticia más que un paso del chiste."
+  },
+  {
+   "n": 4,
+   "pieza": "mesa-forms-moodle",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "nota": "Lo reconoce cualquier docente y no se ríe del autor del recurso. El remate es bueno pero «exporta» pide un segundo de traducción, y Tiza acaba harta con remate de Algoritmo, el molde más gastado."
+  },
+  {
+   "n": 5,
+   "pieza": "flux-3-1-video",
+   "gracia": 7.5,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "nota": "Remate muy bueno y dato exacto (de una a tres referencias), pero dos bocadillos seguidos de 78 y 84 caracteres de explicación lastran el ritmo, y la ironía va al claustro más que a la tecnología."
+  }
+ ]
+}
