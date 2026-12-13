@@ -45,4 +45,6 @@ su propio día de inicio: en 2026, el número del 13 de diciembre; el final sigu
 función, el espumillón (ADR 0117) y el icono de la web cambian con el gorro. Otros años, del 21 de diciembre, salvo que
 se añada su año a `ADELANTOS`. El número del 13-12, ya publicado a las 6:50, se volvió a generar esa mañana. Los bots
 y las fotos de los grupos, a la misma hora (ADR 0051 del bot). El carrusel de Instagram de ese día ya había salido sin
-gorro. Comprobado: el 12-12-2026 no, el 13-12-2026 y el 7-1-2027 sí, el 8-1-2027 no; en 2027, del 21-12.
+gorro. La captura de la portada (ADR 0053) se rehízo con el gorro y el espumillón, y los avisos de los tres grupos, ya
+enviados, se editaron para que su vista previa fuera la nueva (con `?v=2` en la dirección, porque Telegram guarda la
+imagen de cada dirección). Comprobado: el 12-12-2026 no, el 13-12-2026 y el 7-1-2027 sí, el 8-1-2027 no; en 2027, del 21-12.
