@@ -98,4 +98,9 @@ líneas:
 - `que_fallaba` y `que_he_hecho` le llegan tal cual a una persona por el móvil: frases cortas, en
   castellano llano, con la consecuencia práctica. Si pides traducciones, no escribas que «hay que
   traducir»: el mensaje ya dirá que las han hecho los traductores.
+- En `pendiente`, solo lo que **sigue sin resolver ahora**. Antes de apuntar algo que leíste en el
+  registro (un corrector que dejó un caso sin decidir, un aviso de un paso), mira el archivo tal como
+  está: el registro se lee de arriba abajo y un paso posterior pudo resolverlo (el corrector de estilo
+  o el de autoría corrigen después lo que otro dejó en duda). Lo que ya está resuelto no se apunta: el
+  mensaje le llega a una persona, que lo tomaría por trabajo por hacer.
 - Mejor un arreglo pequeño y seguro que uno ambicioso: si dudas entre dos, el que cambia menos.
