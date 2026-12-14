@@ -349,7 +349,7 @@ def subir_rama(fecha, origen=None):
 
 
 def esperar_url(url, minutos=10, tipo="image/jpeg"):
-    tipo = "video/mp4" if url.endswith(".mp4") and tipo == "image/jpeg" else tipo
+    tipo = "video/mp4" if url.split("?")[0].endswith(".mp4") and tipo == "image/jpeg" else tipo
     fin = time.time() + minutos * 60
     while time.time() < fin:
         try:
@@ -380,7 +380,10 @@ def publicar(fecha):
     # El carrusel remite al diario: sin el número en la web, no se publica
     esperar_url(f"https://diarioiaeducativa.github.io/{fecha}/", minutos=15, tipo="text/html")
     subir_rama(fecha)
-    urls = [f"{URL_IMAGENES}/{fecha}/{f.name}" for f in jpgs]
+    # Cada intento, con una dirección nueva: Instagram recuerda una imagen que no pudo leer y la rechaza
+    # siempre con un error 500 genérico (14-12-2026); GitHub no tiene en cuenta lo que va tras «?»
+    v = f"?v={int(time.time())}"
+    urls = [f"{URL_IMAGENES}/{fecha}/{f.name}{v}" for f in jpgs]
     for u in urls:
         esperar_url(u)
     hijos = []
@@ -435,7 +438,8 @@ def publicar_reel(fecha):
     c = credenciales()
     tok, uid = c["token"], c["usuario_id"]
     subir_rama(f"reel-{fecha}", origen)
-    video, portada = (f"{URL_IMAGENES}/reel-{fecha}/{n}" for n in ("reel.mp4", "portada.jpg"))
+    v = f"?v={int(time.time())}"   # dirección nueva en cada intento (lo mismo que en `publicar`)
+    video, portada = (f"{URL_IMAGENES}/reel-{fecha}/{n}{v}" for n in ("reel.mp4", "portada.jpg"))
     esperar_url(video)
     esperar_url(portada)
     cont = llamada("POST", f"{uid}/media", tok, media_type="REELS", video_url=video, cover_url=portada,
