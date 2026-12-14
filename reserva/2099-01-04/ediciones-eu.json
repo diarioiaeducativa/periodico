@@ -1,0 +1,43 @@
+{
+  "fecha": "2099-01-04",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "Suno es una herramienta consolidada, con plan gratuito, útil para crear canciones a medida del alumnado (ejemplo de inglés compartido en el grupo); el diario solo ha publicado sus novedades (Visuals, principios), no cómo usarla en clase.",
+  "piezas": [{
+    "id": "suno-canciones-aula",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "EduMediaren funtsetik",
+    "titular": "Sunok hitzak dituzten abestiak sortzen ditu eskolarako; doako planak egunean 10 onartzen ditu",
+    "entradilla": "Suno lineako zerbitzu bat da, deskribapen bat ahotsa duen abesti bihurtzen duena. Doako planak materiala prestatzeko balio du, baina ez ditu deskargak ez erabilera komertziala onartzen, eta irakasleak erabili behar du.",
+    "cuerpo": [
+      "[Suno](https://suno.com/) adimen artifizialeko musika-sortzailea da. Haren webgunearen arabera, abesti osoak sortzen ditu, ahotsarekin, hitzekin eta lagungarri musikalarekin, generoa eta gaia deskribatzen duen testu batetik abiatuta. EduMedia-IAG taldean ingelesezko «to be» aditza aurkezteko abesti baten adibidea partekatu zen, ikasleek kanta zezaten hitzekin batera; haren egileak defendatzen zuen musikak ikasten laguntzen duela eta horrela gela bakoitzaren mailara egokitzen dela.",
+      "Hasteko, kontu bat sortzen da, abestia deskribatzen da (estiloa, gaia, erritmoa) eta hitzak itsasten edo sortzen dira. Komeni da aurretik berrikustea, hizkuntza-akatsak izan ditzakeelako. Jarduera posible bat: hizkuntzetako irakasleak unitateko hiztegiarekin hitzak idazten ditu, abesti bihurtzen ditu eta berotzeko edo errepasatzeko erabiltzen du.",
+      "Doako planak, [prezioen orriaren](https://suno.com/pricing) arabera, 50 kreditu ematen ditu egunean (azalean egunean 10 abesti arte aipatzen dira), ez du txartelik eskatzen eta ez ditu deskargak ez eskubide komertzialak barne hartzen. [Erabilera-baldintzen](https://suno.com/terms) arabera, doakoa helburu pertsonal eta ez-komertzialetara mugatzen da.",
+      "Erabiltzeko 18 urte izan behar dira edo, 13tik aurrera, ama, aita edo tutorearen baimena; horregatik irakasleak erabili behar du, ez ikasleek. Gainera, Sunok lizentzia zabala lortzen du bidaltzen zaionaren gainean: ez da komeni ikasleen daturik sartzea. Egunkariak jada argitaratu zuen [Sunoren berrikuntza bat, hitzak dituzten bideoak sortzeko](pieza:2026-11-18/suno-visuals)."
+    ],
+    "fuentes": [
+      {"titulo": "Suno (ingelesez)", "url": "https://suno.com/"},
+      {"titulo": "Sunoren planak eta prezioak (ingelesez)", "url": "https://suno.com/pricing"},
+      {"titulo": "Sunoren erabilera-baldintzak (ingelesez)", "url": "https://suno.com/terms"}
+    ],
+    "herramienta": {"nombre": "Suno", "url": "https://suno.com/"},
+    "mensaje": {"grupo": "edumedia", "id": 1480},
+    "comprobado": "suno.com: generador de canciones con voz y letra, plan gratuito sin tarjeta, hasta 10 canciones al día. suno.com/pricing: Free con 50 créditos diarios, sin descargas ni derechos comerciales (la v6-mini del borrador no se pudo confirmar y se quitó). suno.com/terms: 18 años, o 13 con consentimiento parental; gratuito solo uso personal no comercial; licencia amplia sobre el contenido enviado. Mensaje 1480 del grupo (t.me embed): canción de Suno para «to be» con letra, de su autora; coincide. Buscado en el diario: solo Visuals y un breve de principios; la clave pieza:2026-11-18/suno-visuals existe y trata de Suno. Idiomas: la web no los detalla.",
+    "ilustracion": "Un docente escribe una letra en una hoja; de ella sale una onda sonora que se convierte en una pauta musical con notas, y el grupo de aula la canta con un cartel de vocabulario detrás (antes: texto; después: canción).",
+    "ilustracion_alt": "Ezkerretik eskuinera doan eskema: hitzak dituen orri bat, hitzak soinu bihurtzen dituen Suno, notak dituen pentagrama bat eta abesten ari den pertsona-talde bat. Etiketak: Hitzak, Suno, Abestia, Gelan abesten."
+  }],
+  "breves": [],
+  "descartado": [
+    "mensaje 6031: la página del Space de Hugging Face solo se describe como interfaz por API con token y cuota de ZeroGPU; sin condiciones gratuitas claras ni uso directo comprobable",
+    "mensaje 177: chat.qwen.ai no se pudo comprobar en la web oficial (la página no devuelve contenido legible) y las condiciones gratuitas del vídeo solo constan en webs de terceros",
+    "mensaje 3076: la fuente es un artículo de prensa sobre Nano Banana, y Nano Banana ya salió el 14 de diciembre"
+  ],
+  "repaso": [
+    "Plan gratuito: añadido que no incluye descargas (la página de precios lo dice); quitado «usa el modelo gratuito», que no consta",
+    "Enlazadas en su primera mención la página de precios y las condiciones de uso",
+    "Recortado el cuerpo al límite de palabras; «la docente» pasa a «su autora»",
+    "Actualizado «comprobado»"
+  ]
+}

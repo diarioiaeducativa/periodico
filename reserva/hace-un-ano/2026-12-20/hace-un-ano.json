@@ -1,0 +1,22 @@
+{"fecha": "2026-12-20", "hay_pieza": true,
+ "piezas": [{"id": "modelos-historicos-1913-ranke",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "chatgpt", "fecha_original": "2025-12-21",
+             "ilustracion_alt": "Díptico partido por una línea vertical. A la izquierda, «Dic. 2025»: un libro con un candado y el rótulo «Ranke v1». A la derecha, «Hoy»: el mismo libro con candado en azul, con los rótulos «Ranke v2» y «Sin descarga».",
+             "antetitulo": "Modelos de otra época",
+             "titular": "Los modelos entrenados solo con textos de antes de 1913 siguen sin descarga pública",
+             "entradilla": "En diciembre de 2025 se preguntaba si alguien había probado unos modelos de lenguaje entrenados solo con textos antiguos. Un año después, su proyecto va por la segunda versión, pero el equipo aún no tiene ningún modelo público en Hugging Face.",
+             "cuerpo": [
+               "El 21 de diciembre de 2025, en ChatGPT-IA-edu, se compartió [History LLMs](https://github.com/DGoettlich/history-llms), un proyecto de las universidades de Zúrich y Colonia que entrena modelos de lenguaje solo con libros y periódicos anteriores a 1913, 1929, 1933, 1939 o 1946, según el modelo. La pregunta era si alguien los había usado, para compararlos con los chatbots de siempre. Solo había un anuncio previo, del 14 de diciembre, que dejaba los modelos para más adelante.",
+               "A 14 de diciembre de 2026, la [página actual del proyecto](https://github.com/history-llms/ranke-history-llms) recoge una segunda versión de sus modelos Ranke, de agosto de 2026, con una limpieza añadida para corregir obras mal fechadas y textos posteriores colados en la primera, y anuncia otra generación. Advierte de que reproducen prejuicios de su época e inventan datos biográficos. Esa página no enlaza ninguna descarga, y la del equipo en [Hugging Face](https://huggingface.co/history-llms), donde suelen publicarse estos modelos, indica que aún no hay ninguno público.",
+               "Otro equipo ha presentado entretanto [TypewriterLM](https://arxiv.org/abs/2606.02991), un modelo entrenado solo con textos anteriores a 1913 que, según el resumen de su artículo, se publica junto con sus recursos."
+             ],
+             "fuentes": [
+               {"titulo": "History LLMs (anuncio previo de Ranke-4B, 14 de diciembre de 2025)", "url": "https://github.com/DGoettlich/history-llms"},
+               {"titulo": "Ranke: historical language models from the University of Zurich and the University of Cologne", "url": "https://github.com/history-llms/ranke-history-llms"},
+               {"titulo": "history-llms en Hugging Face", "url": "https://huggingface.co/history-llms"},
+               {"titulo": "A Language Model from 1913: Pretraining on Historical Text (arXiv)", "url": "https://arxiv.org/abs/2606.02991"}
+             ],
+             "mensaje": {"grupo": "chatgpt", "id": 43748},
+             "comprobado": "Mensaje 43748 de ChatGPT-IA-edu (21-12-2025) verificado en t.me: pregunta si alguien ha jugado con History LLMs, para comparar con los genéricos. Repositorio original: anuncio del 14-12-2025, cortes y universidades. Repositorio actual (consultado el 14-12-2026): v1 de diciembre de 2025 y v2 de agosto de 2026 con limpieza de obras mal fechadas y material posterior; nueva generación anunciada; aviso de prejuicios y datos biográficos inventados; sin enlace de descarga (la página menciona la licencia Apache 2.0 de los pesos, pero no dónde obtenerlos). Hugging Face history-llms: 0 modelos, «None public yet». arXiv 2606.02991: TypewriterLM, corte 1913, «We release TypewriterLM and all associated resources»; v1 2-6-2026, v2 2-10-2026; no se ha comprobado dónde están los pesos, por eso se atribuye al resumen. El día justo es el que se usa; Otro tema del día (Diagrimo, examen presencial de artistas, cursos de formación) sin contraste; sin repetición en lo contado el último mes ni en publicado.txt.",
+             "repaso": ["Entradilla y párrafo 2: «sigue sin ofrecer ninguno para descargar» matizado a lo comprobado (Hugging Face sin modelos públicos; la página del proyecto no enlaza descargas), porque la página menciona la licencia de los pesos."]}]}

@@ -1,0 +1,22 @@
+{"fecha": "2026-12-20", "hay_pieza": true,
+ "piezas": [{"id": "modelos-historicos-1913-ranke",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "chatgpt", "fecha_original": "2025-12-21",
+             "ilustracion_alt": "Marra bertikal batek erditan banatutako diptikoa. Ezkerrean, «2025 abe.» errotuluarekin, ezkutu batekin itxitako liburu bat eta «Ranke v1» errotulua. Eskuinean, «Gaur» errotuluarekin, ezkutu duen liburu bera urdinez, «Ranke v2» eta «Deskargarik ez» errotuluekin.",
+             "antetitulo": "Beste garai bateko ereduak",
+             "titular": "1913 baino lehenagoko testuekin soilik entrenatutako ereduek ez dute oraindik deskarga publikorik",
+             "entradilla": "2025eko abenduan, galdetu zen ea inork probatu zituen testu zaharrekin soilik entrenatutako hizkuntza-eredu batzuk. Urtebete geroago, haien proiektua bigarren bertsioan dago, baina taldeak ez du oraindik eredu publikorik Hugging Facen.",
+             "cuerpo": [
+               "2025eko abenduaren 21ean, ChatGPT-IA-edu taldean, [History LLMs](https://github.com/DGoettlich/history-llms) partekatu zen: Zurich eta Kolonia unibertsitateen proiektu bat, hizkuntza-ereduak 1913, 1929, 1933, 1939 edo 1946 baino lehenagoko liburu eta egunkariekin soilik entrenatzen dituena, ereduaren arabera. Galdera zen ea inork erabili zituen, betiko txatbotekin alderatzeko. Aurretiazko iragarpen bakarra zegoen, abenduaren 14koa, eta ereduak geroko utzi zituen.",
+               "2026ko abenduaren 14an, [proiektuaren egungo orriak](https://github.com/history-llms/ranke-history-llms) Ranke ereduen bigarren bertsioa jasotzen du, 2026ko abuztukoa, lehenengoan sartutako data txarreko lanak eta geroagoko testuak zuzentzeko garbiketa batekin, eta beste belaunaldi bat iragartzen du. Ohartarazten du bere garaiko aurreiritziak erreproduzitzen dituztela eta datu biografikoak asmatzen dituztela. Orri horrek ez du deskargarik lotzen, eta taldeak [Hugging Facen](https://huggingface.co/history-llms) duen orriak, eredu hauek argitaratu ohi diren lekuan, oraindik ez dagoela eredu publikorik adierazten du.",
+               "Beste talde batek, bitartean, [TypewriterLM](https://arxiv.org/abs/2606.02991) aurkeztu du, 1913 baino lehenagoko testuekin soilik entrenatutako eredu bat, bere artikuluaren laburpenaren arabera bere baliabideekin batera argitaratzen dena."
+             ],
+             "fuentes": [
+               {"titulo": "History LLMs (Ranke-4B-ren aurretiazko iragarpena, 2025eko abenduaren 14a) (ingelesez)", "url": "https://github.com/DGoettlich/history-llms"},
+               {"titulo": "Ranke: historical language models from the University of Zurich and the University of Cologne (ingelesez)", "url": "https://github.com/history-llms/ranke-history-llms"},
+               {"titulo": "history-llms Hugging Facen (ingelesez)", "url": "https://huggingface.co/history-llms"},
+               {"titulo": "A Language Model from 1913: Pretraining on Historical Text (arXiv) (ingelesez)", "url": "https://arxiv.org/abs/2606.02991"}
+             ],
+             "mensaje": {"grupo": "chatgpt", "id": 43748},
+             "comprobado": "Mensaje 43748 de ChatGPT-IA-edu (21-12-2025) verificado en t.me: pregunta si alguien ha jugado con History LLMs, para comparar con los genéricos. Repositorio original: anuncio del 14-12-2025, cortes y universidades. Repositorio actual (consultado el 14-12-2026): v1 de diciembre de 2025 y v2 de agosto de 2026 con limpieza de obras mal fechadas y material posterior; nueva generación anunciada; aviso de prejuicios y datos biográficos inventados; sin enlace de descarga (la página menciona la licencia Apache 2.0 de los pesos, pero no dónde obtenerlos). Hugging Face history-llms: 0 modelos, «None public yet». arXiv 2606.02991: TypewriterLM, corte 1913, «We release TypewriterLM and all associated resources»; v1 2-6-2026, v2 2-10-2026; no se ha comprobado dónde están los pesos, por eso se atribuye al resumen. El día justo es el que se usa; Otro tema del día (Diagrimo, examen presencial de artistas, cursos de formación) sin contraste; sin repetición en lo contado el último mes ni en publicado.txt.",
+             "repaso": ["Entradilla y párrafo 2: «sigue sin ofrecer ninguno para descargar» matizado a lo comprobado (Hugging Face sin modelos públicos; la página del proyecto no enlaza descargas), porque la página menciona la licencia de los pesos."]}]}

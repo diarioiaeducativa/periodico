@@ -1,0 +1,43 @@
+{
+  "fecha": "2099-01-04",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "Suno es una herramienta consolidada, con plan gratuito, útil para crear canciones a medida del alumnado (ejemplo de inglés compartido en el grupo); el diario solo ha publicado sus novedades (Visuals, principios), no cómo usarla en clase.",
+  "piezas": [{
+    "id": "suno-canciones-aula",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "Del fondo de EduMedia",
+    "titular": "Suno crea canciones con letra para clase; su plan gratuito permite 10 al día",
+    "entradilla": "Suno es un servicio en línea que convierte una descripción en una canción con voz. El plan gratuito basta para preparar material, pero no permite descargas ni uso comercial y exige que lo maneje el docente.",
+    "cuerpo": [
+      "[Suno](https://suno.com/) es un generador de música con inteligencia artificial. Según su web, crea canciones completas con voz, letra y acompañamiento a partir de un texto que describe el género y el tema. En el grupo EduMedia-IAG se compartió el ejemplo de una canción para introducir el verbo «to be» en inglés, con su letra para que el alumnado pudiera cantarla; su autora defendía que la música ayuda a aprender y que así se adapta al nivel de cada clase.",
+      "Para empezar, se crea una cuenta, se describe la canción (estilo, tema, ritmo) y se pega o se genera la letra. Conviene revisarla antes, porque puede contener errores de lengua. Una actividad posible: el profesorado de lenguas escribe una letra con el vocabulario de la unidad, la convierte en canción y la usa de calentamiento o de repaso.",
+      "El plan gratuito, según la [página de precios](https://suno.com/pricing), da 50 créditos al día (la portada habla de hasta 10 canciones diarias), no pide tarjeta y no incluye descargas ni derechos comerciales. Según las [condiciones de uso](https://suno.com/terms), lo gratuito se limita a fines personales y no comerciales.",
+      "Para usarlo hay que tener 18 años o, desde los 13, el consentimiento de madre, padre o tutor; por eso debe manejarlo el docente, no el alumnado. Suno obtiene además una licencia amplia sobre lo que se le envía: no conviene introducir datos del alumnado. El diario ya publicó [una novedad de Suno para crear vídeos con letra](pieza:2026-11-18/suno-visuals)."
+    ],
+    "fuentes": [
+      {"titulo": "Suno", "url": "https://suno.com/"},
+      {"titulo": "Planes y precios de Suno", "url": "https://suno.com/pricing"},
+      {"titulo": "Condiciones de uso de Suno", "url": "https://suno.com/terms"}
+    ],
+    "herramienta": {"nombre": "Suno", "url": "https://suno.com/"},
+    "mensaje": {"grupo": "edumedia", "id": 1480},
+    "comprobado": "suno.com: generador de canciones con voz y letra, plan gratuito sin tarjeta, hasta 10 canciones al día. suno.com/pricing: Free con 50 créditos diarios, sin descargas ni derechos comerciales (la v6-mini del borrador no se pudo confirmar y se quitó). suno.com/terms: 18 años, o 13 con consentimiento parental; gratuito solo uso personal no comercial; licencia amplia sobre el contenido enviado. Mensaje 1480 del grupo (t.me embed): canción de Suno para «to be» con letra, de su autora; coincide. Buscado en el diario: solo Visuals y un breve de principios; la clave pieza:2026-11-18/suno-visuals existe y trata de Suno. Idiomas: la web no los detalla.",
+    "ilustracion": "Un docente escribe una letra en una hoja; de ella sale una onda sonora que se convierte en una pauta musical con notas, y el grupo de aula la canta con un cartel de vocabulario detrás (antes: texto; después: canción).",
+    "ilustracion_alt": "Esquema de izquierda a derecha: una hoja con la letra, Suno que la convierte en sonido, una pauta musical con notas y un grupo de personas que canta. Rótulos: Letra, Suno, Canción, Aula canta."
+  }],
+  "breves": [],
+  "descartado": [
+    "mensaje 6031: la página del Space de Hugging Face solo se describe como interfaz por API con token y cuota de ZeroGPU; sin condiciones gratuitas claras ni uso directo comprobable",
+    "mensaje 177: chat.qwen.ai no se pudo comprobar en la web oficial (la página no devuelve contenido legible) y las condiciones gratuitas del vídeo solo constan en webs de terceros",
+    "mensaje 3076: la fuente es un artículo de prensa sobre Nano Banana, y Nano Banana ya salió el 14 de diciembre"
+  ],
+  "repaso": [
+    "Plan gratuito: añadido que no incluye descargas (la página de precios lo dice); quitado «usa el modelo gratuito», que no consta",
+    "Enlazadas en su primera mención la página de precios y las condiciones de uso",
+    "Recortado el cuerpo al límite de palabras; «la docente» pasa a «su autora»",
+    "Actualizado «comprobado»"
+  ]
+}
