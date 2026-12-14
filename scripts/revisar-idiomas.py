@@ -17,8 +17,11 @@ Escribe una línea por hallazgo (idioma, página y el texto) y termina con 1 si 
 No se cuenta como castellano: lo marcado con `lang="es"`, los títulos en cursiva y entre comillas (obras y
 citas, que no se traducen), las fuentes de «Comprobado en» y el título de la ficha de un documento o un
 recurso (se citan con su título original; la ficha lo marca con `class="titulo-original"`), los nombres
-propios de la lista y las páginas que guardan el texto de otros (los datos del widget). Es un detector de
-errores de bulto: prefiere callar una frase dudosa a dar un aviso falso cada mañana.
+propios de la lista y las páginas que guardan el texto de otros (los datos del widget). Tampoco un texto
+corto (un antetítulo, un rótulo) que repite el nombre de una obra o una serie citada en las páginas de ese
+idioma (en sus fuentes, entre comillas o en cursiva): el nombre de la serie de un artículo va de antetítulo
+y no se traduce. Es un detector de errores de bulto: prefiere callar una frase dudosa a dar un aviso falso
+cada mañana.
 """
 import argparse
 import html
@@ -66,6 +69,14 @@ FUERA = re.compile(
     re.S)
 # Una cita recortada al final de un titular («“Enseñar en la era… del consumo a la…») ha perdido su comilla de cierre
 COMILLAS = re.compile(r"«[^»]{0,400}(?:»|…\s*$)|“[^”]{0,400}(?:”|…\s*$)|\"[^\"]{0,200}\"")
+# Las regiones citadas (fuentes, cursivas, comillas, títulos originales), para reconocer sus nombres fuera de ellas
+CITADO = re.compile(
+    r"<(em|i|cite|q)\b[^>]*>.*?</\1>"
+    r"|<section class=\"comprobado\".*?</section>"
+    r"|<dd class=\"titulo-original\"[^>]*>.*?</dd>"
+    r"|<(\w+)\b[^>]*\blang=\"es\"[^>]*>.*?</\2>",
+    re.S)
+FECHA_PIEZA = re.compile(r"<span class=\"fecha-pieza\"[^>]*>.*?</span>", re.S)
 ENLACE = re.compile(r"<a\b[^>]*>.*?</a>", re.S)   # el texto de un enlace suele ser un título ajeno
 BLOQUE = re.compile(r"<(p|li|h[1-6]|dd|dt|figcaption|caption|td|th|button|summary|label)\b[^>]*>(.*?)</\1>", re.S)
 ATRIBUTO = re.compile(r"\b(?:aria-label|alt|title|placeholder)=\"([^\"]{12,})\"")
@@ -101,8 +112,27 @@ def castellano(texto, idioma, sin_enlaces=None):
     return sorted(distintas) if len(distintas) >= 3 and len(marcas) * 12 >= len(palabras) else []
 
 
+def plano_min(s):
+    return re.sub(r"\s+", " ", html.unescape(ETIQUETA.sub(" ", s))).strip().lower()
+
+
+def citados(pagina):
+    """El texto de lo que la página cita (fuentes, cursivas, títulos originales y lo que va entre comillas)."""
+    trozos = [plano_min(m.group(0)) for m in CITADO.finditer(pagina)]
+    trozos += [plano_min(m.group(0)) for m in COMILLAS.finditer(ETIQUETA.sub(" ", FUERA.sub(" ", pagina)))]
+    return " | ".join(trozos)
+
+
+def nombre_citado(texto, citado):
+    """Un texto corto que aparece entero dentro de lo citado: el nombre de una obra o una serie."""
+    t = texto.strip().lower()
+    if not citado or len(t.split()) < 2 or len(t.split()) > 12:
+        return False
+    return re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", citado) is not None
+
+
 def textos(pagina):
-    t = FUERA.sub(" ", pagina)
+    t = FUERA.sub(" ", FECHA_PIEZA.sub(" ", pagina))
     plano = lambda s: re.sub(r"\s+", " ", html.unescape(ETIQUETA.sub(" ", s))).strip()
     for m in ATRIBUTO.finditer(t):
         yield html.unescape(m.group(1)), None
@@ -137,9 +167,14 @@ def main():
     for idioma in a.idiomas.split(","):
         if not (SITIO / idioma).is_dir():
             continue
-        for f, rel in paginas(idioma, a.dia):
-            for t, sin_enlaces in textos(f.read_text(encoding="utf-8", errors="replace")):
+        lista = [(f, rel, f.read_text(encoding="utf-8", errors="replace")) for f, rel in paginas(idioma, a.dia)]
+        # Lo citado en todas las páginas del idioma: el nombre de una serie sale de antetítulo también en las portadas
+        citado = " | ".join(citados(pagina) for _, _, pagina in lista)
+        for f, rel, pagina in lista:
+            for t, sin_enlaces in textos(pagina):
                 marcas = castellano(t, idioma, sin_enlaces)
+                if marcas and nombre_citado(t, citado):
+                    continue
                 # Lo que se repite en todas las páginas (cabecera, pie), una sola vez por idioma
                 if marcas and (idioma, t) not in vistos:
                     vistos.add((idioma, t))
