@@ -1,0 +1,51 @@
+{"semana": "2026-50", "hay_comentario": true,
+ "general": {
+  "titulo": "Els centres reben guies per decidir sobre la IA",
+  "parrafos": [
+   "Allò més útil per a un centre són les [orientacions de l'INTEF perquè cada centre redacti el seu propi pla d'IA](pieza:2026-12-12/intef-orientaciones-plan-ia-centros). No proposen eines, sinó un mètode per decidir en claustre: un grup de coordinació, set fases, un qüestionari de diagnòstic i el pla d'un centre fictici.",
+   "Catalunya va publicar l'[actualització de les seves orientacions sobre IA als centres](pieza:2026-12-10/cataluna-orientaciones-ia-actualizacion), que recomana que l'alumnat menor de 14 anys no usi IA general sense acompanyament adult, i una [guia per al Treball de Recerca de batxillerat](pieza:2026-12-11/cat-treball-recerca-ia) que no prohibeix la IA: demana un quadern o una declaració d'ús i porta l'avaluació al procés i a la defensa oral. Serveix de model per a qualsevol treball final.",
+   "Mentrestant, les plataformes han canviat les condicions. OpenAI [va retirar l'11 de desembre els GPT personalitzats](pieza:2026-12-11/gpt-personalizados-retirada) i ofereix migrar-los a connectors (*plugins*), tot i que una part de la seva configuració no es trasllada. Google [va afegir a Gemini connectors que activa cada persona](pieza:2026-12-12/gemini-plugins-sin-control), i el centre només pot apagar Gemini sencer. Si un docent connecta el seu correu o el seu Drive, pot donar accés a dades de l'alumnat, i les orientacions demanen decidir en comú què s'usa.",
+   "El reportatge del diumenge, el [balanç de l'any d'EduMedia-IAG](pieza:2026-12-12/balance-2026-edumedia-iag), conclou que la tècnica ja no frena el vídeo amb IA, tret de la veu: les cares que canviaven d'un pla a un altre han deixat de ser un problema, i ara pesen el preu, el permís per usar una cara i si allò fet amb IA cap en un festival."
+  ],
+  "piezas": ["2026-12-12/intef-orientaciones-plan-ia-centros", "2026-12-10/cataluna-orientaciones-ia-actualizacion", "2026-12-11/cat-treball-recerca-ia", "2026-12-11/gpt-personalizados-retirada", "2026-12-12/gemini-plugins-sin-control", "2026-12-12/balance-2026-edumedia-iag"]
+ },
+ "grupos": {
+  "chatgpt": {
+   "titulo": "Protegir l'alumnat davant la IA, entre prohibir i ensenyar",
+   "parrafos": [
+    "Les escoles públiques de Nova York [van publicar l'enquesta que va influir a vetar la IA a l'alumnat fins a 8è curs](pieza:2026-12-10/nueva-york-encuesta-ia). Van respondre unes 6.500 persones, i les prioritats no coincideixen: als adults els preocupa el desenvolupament cognitiu, i a l'alumnat, el seu benestar. El contrast amb la recomanació catalana va deixar oberta la pregunta de si convé prohibir-la fins a una certa edat o ensenyar a usar-la des del principi.",
+    "Creix també la [protesta perquè Google lliga el seu cercador escolar als resums d'IA](pieza:2026-12-10/google-buscador-ia-escuelas): segons GovTech, un centre que activa la Cerca per a l'alumnat rep amb ella les funcions d'IA, sense poder treure-les per separat.",
+    "Per programar, la UNESCO [ordena en dotze blocs allò que l'alumnat hauria d'aprendre sobre IA](pieza:2026-12-11/unesco-marco-competencias-estudiantes-ia), de comprendre a crear, i proposa com adaptar-ho a un currículum o a un centre. Serveix per comprovar si una programació treballa l'ètica i la responsabilitat o només el maneig d'eines.",
+    "I per parlar de privacitat amb l'alumnat o les famílies, Chema Falcó planteja [un cas fictici que mostra que allò que s'escriu a un bot de conversa no és privat](pieza:2026-12-13/familias-solo-pregunte-chatgpt), amb una regla senzilla abans d'escriure: si la informació és necessària, si identifica algú i si es té dret a compartir-la."
+   ],
+   "piezas": ["2026-12-10/nueva-york-encuesta-ia", "2026-12-10/google-buscador-ia-escuelas", "2026-12-11/unesco-marco-competencias-estudiantes-ia", "2026-12-13/familias-solo-pregunte-chatgpt"]
+  },
+  "vce": {
+   "titulo": "Allò que es programa amb IA es comparteix amb més facilitat",
+   "parrafos": [
+    "Per al professorat que crea les seves pàgines amb IA, [Google Drive mostra ja els arxius HTML com a pàgines](pieza:2026-12-11/drive-previsualiza-html), sense obrir el codi. El desplegament va començar el 8 de desembre i pot trigar fins a 15 dies; la condició és que tot el que necessita la pàgina sigui dins del mateix arxiu.",
+    "El repositori d'aplicacions del grup [va estrenar un campus en 3D](pieza:2026-12-09/campus-vce-3d): cada edifici és un tema, cada aula un apartat i cada aplicació un quadre, amb un punt de color que indica el seu nivell de privacitat. La versió clàssica continua disponible.",
+    "Entre les aplicacions noves, el [Taller del text argumentatiu](pieza:2026-12-09/taller-texto-argumentativo), de Joaquín Mesa, guia l'alumnat de batxillerat en sis passos i enllaça amb un tutor d'IA que fa preguntes però no redacta, i [Cronografía](pieza:2026-12-07/cronografia-lineas-tiempo), de Juan José de Haro, crea línies del temps per a qualsevol matèria amb dates, sense demanar compte.",
+    "En un altre sentit, Roblox [ha començat a oferir als Estats Units Build](pieza:2026-12-10/roblox-build-ia-juegos), que crea jocs senzills a partir d'un text i, segons es va assenyalar al grup, arriba a l'alumnat de primària. Al grup es van destacar les seves possibilitats creatives, però també la despesa dins del joc i l'exposició a continguts."
+   ],
+   "piezas": ["2026-12-11/drive-previsualiza-html", "2026-12-09/campus-vce-3d", "2026-12-09/taller-texto-argumentativo", "2026-12-07/cronografia-lineas-tiempo", "2026-12-10/roblox-build-ia-juegos"]
+  },
+  "edumedia": {
+   "titulo": "La procedència i els drets pesen tant com els models nous",
+   "parrafos": [
+    "L'[estrena d'una pel·lícula feta sencera amb IA](pieza:2026-12-08/cine-ia-premios-transparencia), que l'Acadèmia de Hollywood va deixar fora de l'Oscar d'animació, va obrir un fil sobre si el cinema amb IA ha de competir amb la resta. Hi va haver acord en la transparència: explicar als crèdits què va fer la IA i què l'equip humà. Per a l'aula va quedar una pregunta: on es posa el llistó de l'autoria humana.",
+    "El [detector SynthID de Google llegeix ja també les credencials C2PA](pieza:2026-12-12/synthid-detector-c2pa). Ajuda a explicar a classe que aquestes marques les posa el mateix generador: aporten evidència quan hi són, però la seva absència no prova que un arxiu l'hagi fet una persona.",
+    "Segons TechCrunch, [Astrocade, que crea videojocs a partir d'una descripció, es queda una llicència àmplia i perpètua sobre ells](pieza:2026-12-11/astrocade-licencia-juegos). Convé revisar-ne les condicions abans de demanar a l'alumnat que hi publiqui; segons el mateix mitjà, els menors de 13 anys no poden obrir compte.",
+    "Als generadors, segons les pàgines de les seves empreses, [HappyWan fa clips de 45 segons amb àudio a Dreamina](pieza:2026-12-09/happywan-dreamina-video) i [FLUX 3.1 Video genera vídeo amb so a partir de diverses referències alhora](pieza:2026-12-12/flux-3-1-video)."
+   ],
+   "piezas": ["2026-12-08/cine-ia-premios-transparencia", "2026-12-12/synthid-detector-c2pa", "2026-12-11/astrocade-licencia-juegos", "2026-12-09/happywan-dreamina-video", "2026-12-12/flux-3-1-video"]
+  }
+ },
+ "repaso": [
+  "General: «los sustituye por plugins» pasa a «ofrece migrarlos a plugins, aunque parte de su configuración no se traslada» (así lo dice la pieza); lo de los datos del alumnado con Gemini se reformula como posibilidad («puede dar acceso») y las orientaciones piden decidir en común qué se usa, no los datos; el reportaje añade «salvo la voz», que la pieza dice que sigue sin resolverse; quitado «Fuera de Cataluña» y ajustes de medida (247 palabras aprox.).",
+  "ChatGPT-IA-edu: «Siguió también la protesta» pasa a «Crece también…» y la afirmación sobre el buscador se atribuye a GovTech, porque la pieza dice que no había opción de quitarlas «en ese momento».",
+  "Vibe Coding Educativo: el Taller del texto argumentativo no usa IA por sí mismo, sino que enlaza con un tutor de Gemini; Roblox: que Build llega al alumnado de primaria lo señaló el grupo, y queda atribuido.",
+  "EduMedia-IAG: la licencia de Astrocade es «amplia y perpetua», y el dato de los menores de 13 años se atribuye a TechCrunch; las características de HappyWan y FLUX 3.1 Video se atribuyen a sus empresas, porque no hay prueba independiente.",
+  "Enlaces, claves y grupos comprobados contra la entrada; selección sin cambios."
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "fecha": "2026-12-13",
+ "candidatas": [
+  {
+   "pieza": "familias-solo-pregunte-chatgpt",
+   "idea": "Tiza consulta con un «caso inventado» de una docente con 120 exámenes para mañana, y la pila que aparece a su lado la delata (remate mudo, en la fotocopiadora).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la fotocopiadora, consultando sin dar datos reales.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Un caso inventado, sin nombres: una docente con 120 exámenes por corregir. ¿Qué hace?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Así se pregunta, sin identificar a nadie. ¿Y para cuándo los tiene?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Para mañana.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "examenes",
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "familias-solo-pregunte-chatgpt",
+   "idea": "Tiza respira porque ha borrado el chat, hasta que ve a Algoritmo con un libro bajo el brazo: la copia que guarda la empresa (remata Algoritmo, en la biblioteca).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, después de borrar un chat.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Te conté demasiado. Menos mal que he borrado el chat.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Borrado. En tu pantalla, ni rastro.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "libro",
+      "lleva": "algoritmo",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y ese libro?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "La copia que guarda la empresa.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "familias-solo-pregunte-chatgpt",
+   "idea": "Las tres preguntas antes de escribir a una IA dejan el cotilleo de Tiza en nada, y el chasco es de Algoritmo, que se queda sin conversación (remata Algoritmo, en el claustro).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Antes del claustro, a punto de consultar algo a la IA.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Antes de escribirme: ¿es necesario?, ¿identifica a alguien?, ¿tienes derecho a contarlo?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Necesario, no. Identifica a medio claustro. Y derecho, ninguno.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "taza",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y entonces de qué hablamos?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "El cuaderno de IA nuevo no deja subir archivos, pero sí pegar texto: Tiza tiene doscientas páginas, y tres horas después sigue pegando (remate mudo, en la sala de profes).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profes, estrenando un cuaderno de IA.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "libro",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Te subo el archivo y lo trabajamos.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Aquí no se suben archivos. Pero puedes pegarme el texto.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Son doscientas páginas.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Tres horas después.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "familias-solo-pregunte-chatgpt",
+   "idea": "En una formación en línea sobre lo poco privado que es un chatbot, la persona de la cámara apagada resulta ser la alumna aventajada (remata Algoritmo, en la videollamada).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una formación en línea sobre privacidad e IA.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Idea de hoy: lo que se escribe a un chatbot no es privado. Puede quedar guardado.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Oye, hay una persona con la cámara apagada desde el principio.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "La única que ya traía la lección aprendida.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

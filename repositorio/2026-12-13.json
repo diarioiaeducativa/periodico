@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-13",
+  "piezas": [
+    {
+      "id": "generador-de-carnets-de-biblioteca-con-q",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fondo del repositorio",
+      "titular": "Un generador prepara en PDF carnets de biblioteca con un código QR para cada persona",
+      "entradilla": "Àngel AC propone una web que coloca un código QR numerado sobre las plantillas del carnet y devuelve hojas A4 listas para imprimir y doblar.",
+      "cuerpo": [
+        "El Generador de Tarjetas QR sirve para la persona que gestiona una biblioteca escolar y necesita carnets para muchos alumnos a la vez. La herramienta aparece en el repositorio con la autoría de Àngel AC, y al pie de la página figura «Creado con VibeCoding por Àngel Agustí». Se abre en el navegador, sin cuenta, y su interfaz se puede cambiar entre catalán, castellano e inglés.",
+        "El trabajo empieza con dos imágenes, de 1012 × 638 píxeles: el anverso y el reverso del carnet. La página trae unas plantillas de ejemplo (una tarjeta de acceso con el nombre de la persona titular y unas condiciones de uso) y permite sustituirlas por las del centro en PNG o JPG. Según la propia página, las imágenes que se suben se guardan en el navegador, así que no hace falta volver a cargarlas cada vez.",
+        "Sobre el reverso se dibuja con el ratón el recuadro donde irá el código QR, con la proporción cuadrada bloqueada. Hay también posiciones rápidas (abajo a la derecha, abajo a la izquierda, arriba a la derecha o centrado) y el porcentaje exacto de cada coordenada. Después se indica un prefijo, un número de inicio y la cantidad de tarjetas. En el ejemplo que muestra la página, el rango va de IMV26270003 a IMV26270022: veinte tarjetas que ocupan cuatro parejas por hoja y cinco hojas A4 en total.",
+        "Cada fila del PDF lleva el anverso pegado al reverso con el QR, con una línea discontinua en el centro, de modo que se imprime y se dobla por la mitad. La página avisa además de si el prefijo ya tiene números generados, para continuar la serie sin repetir códigos.",
+        "Para el profesorado, el interés está en ahorrarse el montaje manual de decenas de carnets. La página ofrece una guía visual paso a paso, una guía en Word y el código Python, y permite exportar y compartir las coordenadas del QR.",
+        "La licencia declarada es CC BY-NC-SA 4.0. La página resume la condición así: se puede usar y crear libremente, pero nunca cobrar."
+      ],
+      "recursos": [
+        {
+          "id": "generador-de-carnets-de-biblioteca-con-q",
+          "titulo": "Generador de Carnets de Biblioteca con QR",
+          "autoria": "Àngel AC",
+          "url": "https://aagust11.github.io/carnets_biblioteca/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://aagust11.github.io/carnets_biblioteca/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg",
+          "captura_alt": "Página del generador con la barra de idiomas CA, ES y EN y, debajo, las plantillas de anverso y reverso de un carnet de ejemplo.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Generador de Targetes QR i PDF A4", "url": "https://aagust11.github.io/carnets_biblioteca/"}
+      ],
+      "comprobado": "Se miró la captura (interfaz en castellano con selector CA/ES/EN, plantillas de ejemplo de anverso y reverso) y se leyó el texto visible de la página completa (parámetros de numeración, formato plegable, 4 parejas por hoja y 5 hojas para 20 tarjetas, guías, licencia). WebFetch solo devolvió el título y los encabezados, porque la página necesita JavaScript. No se ha probado a generar un PDF ni se sabe qué contiene el QR. Sin publicaciones anteriores sobre carnets de biblioteca en publicado.txt; los parecidos de la entrada tratan de otras herramientas y no se enlazan."
+    }
+  ],
+  "descartado": [],
+  "repaso": ["Quitada la frase que atribuía a la herramienta usos (préstamo de libros, control de acceso) que la página no dice; se mantiene lo comprobado.", "Revisados autoría, licencia, ficha, captura y captura_alt; idiomas (ES, CA y EN en la página) correctos; sin enlaces a lo ya publicado porque nada parecido trata lo mismo."]
+}

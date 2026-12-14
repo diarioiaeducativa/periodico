@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-13",
+  "piezas": [
+    {
+      "id": "generador-de-carnets-de-biblioteca-con-q",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fons del repositori",
+      "titular": "Un generador prepara en PDF carnets de biblioteca amb un codi QR per a cada persona",
+      "entradilla": "Àngel AC proposa una web que col·loca un codi QR numerat sobre les plantilles del carnet i retorna fulls A4 a punt per imprimir i doblegar.",
+      "cuerpo": [
+        "El Generador de Targetes QR serveix per a la persona que gestiona una biblioteca escolar i necessita carnets per a molt alumnat alhora. L'eina apareix al repositori amb l'autoria d'Àngel AC, i al peu de la pàgina figura «Creado con VibeCoding por Àngel Agustí». S'obre al navegador, sense compte, i la interfície es pot canviar entre català, castellà i anglès.",
+        "La feina comença amb dues imatges, de 1012 × 638 píxels: l'anvers i el revers del carnet. La pàgina porta unes plantilles d'exemple (una targeta d'accés amb el nom de la persona titular i unes condicions d'ús) i permet substituir-les per les del centre en PNG o JPG. Segons la pàgina mateixa, les imatges que es pugen es guarden al navegador, de manera que no cal tornar-les a carregar cada vegada.",
+        "Sobre el revers es dibuixa amb el ratolí el requadre on anirà el codi QR, amb la proporció quadrada bloquejada. Hi ha també posicions ràpides (a baix a la dreta, a baix a l'esquerra, a dalt a la dreta o centrat) i el percentatge exacte de cada coordenada. Després s'indica un prefix, un número d'inici i la quantitat de targetes. En l'exemple que mostra la pàgina, el rang va d'IMV26270003 a IMV26270022: vint targetes que ocupen quatre parelles per full i cinc fulls A4 en total.",
+        "Cada fila del PDF porta l'anvers enganxat al revers amb el QR, amb una línia discontínua al centre, de manera que s'imprimeix i es doblega per la meitat. La pàgina avisa a més de si el prefix ja té números generats, per continuar la sèrie sense repetir codis.",
+        "Per al professorat, l'interès és estalviar-se el muntatge manual de desenes de carnets. La pàgina ofereix una guia visual pas a pas, una guia en Word i el codi Python, i permet exportar i compartir les coordenades del QR.",
+        "La llicència declarada és CC BY-NC-SA 4.0. La pàgina resumeix la condició així: es pot usar i crear lliurement, però mai cobrar."
+      ],
+      "recursos": [
+        {
+          "id": "generador-de-carnets-de-biblioteca-con-q",
+          "titulo": "Generador de Carnets de Biblioteca con QR",
+          "autoria": "Àngel AC",
+          "url": "https://aagust11.github.io/carnets_biblioteca/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://aagust11.github.io/carnets_biblioteca/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg",
+          "captura_alt": "Pàgina del generador amb la barra d'idiomes CA, ES i EN i, a sota, les plantilles d'anvers i revers d'un carnet d'exemple.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Generador de Targetes QR i PDF A4", "url": "https://aagust11.github.io/carnets_biblioteca/"}
+      ],
+      "comprobado": "Se miró la captura (interfaz en castellano con selector CA/ES/EN, plantillas de ejemplo de anverso y reverso) y se leyó el texto visible de la página completa (parámetros de numeración, formato plegable, 4 parejas por hoja y 5 hojas para 20 tarjetas, guías, licencia). WebFetch solo devolvió el título y los encabezados, porque la página necesita JavaScript. No se ha probado a generar un PDF ni se sabe qué contiene el QR. Sin publicaciones anteriores sobre carnets de biblioteca en publicado.txt; los parecidos de la entrada tratan de otras herramientas y no se enlazan."
+    }
+  ],
+  "descartado": [],
+  "repaso": ["Quitada la frase que atribuía a la herramienta usos (préstamo de libros, control de acceso) que la página no dice; se mantiene lo comprobado.", "Revisados autoría, licencia, ficha, captura y captura_alt; idiomas (ES, CA y EN en la página) correctos; sin enlaces a lo ya publicado porque nada parecido trata lo mismo."]
+}

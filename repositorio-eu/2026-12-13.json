@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-13",
+  "piezas": [
+    {
+      "id": "generador-de-carnets-de-biblioteca-con-q",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "Sorgailu batek liburutegi-txartelak PDF formatuan prestatzen ditu, pertsona bakoitzarentzat QR kode batekin",
+      "entradilla": "Àngel AC-k web bat proposatzen du, zenbakitutako QR kode bat txartelaren txantiloien gainean jartzen duena eta inprimatzeko eta tolesteko prest dauden A4 orriak itzultzen dituena.",
+      "cuerpo": [
+        "QR Txartelen Sorgailua (Generador de Tarjetas QR) ikastetxe bateko liburutegia kudeatzen duenarentzat da, ikasle askorentzat txartelak aldi berean behar dituenean. Tresna biltegian agertzen da Àngel AC-ren egiletzarekin, eta orriaren oinean honela dio: «Creado con VibeCoding por Àngel Agustí». Nabigatzailean irekitzen da, konturik gabe, eta interfazea katalanera, gaztelaniara eta ingelesera alda daiteke.",
+        "Lana bi irudirekin hasten da, 1012 × 638 pixelekoak: txartelaren aurrealdea eta atzealdea. Orriak adibide-txantiloi batzuk ditu (pertsona titularraren izena duen sarbide-txartel bat eta erabilera-baldintza batzuk) eta ikastetxearenekin ordezkatzeko aukera ematen du, PNG edo JPG formatuan. Orriak berak dioenez, igotako irudiak nabigatzailean gordetzen dira, beraz, ez dago aldi bakoitzean berriz kargatu beharrik.",
+        "Atzealdean, saguarekin marrazten da QR kodea joango den laukia, proportzio karratua blokeatuta. Posizio azkarrak ere badaude (behean eskuinean, behean ezkerrean, goian eskuinean edo erdian) eta koordenatu bakoitzaren ehuneko zehatza. Ondoren, aurrizki bat, hasierako zenbaki bat eta txartel-kopurua adierazten dira. Orriak erakusten duen adibidean, barrutia IMV26270003tik IMV26270022ra doa: hogei txartel, orriko lau bikotek eta guztira bost A4 orrik hartzen dutenak.",
+        "PDFaren errenkada bakoitzak aurrealdea eta QRa duen atzealdea elkarren ondoan ditu, erdian marra etena duela, hala inprimatu eta erditik tolestu ahal izateko. Orriak, gainera, abisatzen du aurrizkiak zenbakiak sortuta dituen ala ez, kodeak errepikatu gabe segida jarraitzeko.",
+        "Irakasleentzat, interesa dago dozenaka txartelen eskuzko muntaketa aurrezteko aukeran. Orriak urratsez urrats jarraitzeko gida bisuala, Word-eko gida bat eta Python kodea eskaintzen ditu, eta QRaren koordenatuak esportatzeko eta partekatzeko aukera ematen du.",
+        "Adierazitako lizentzia CC BY-NC-SA 4.0 da. Orriak baldintza honela laburbiltzen du: libreki erabili eta sor daiteke, baina ez da inoiz kobratu behar."
+      ],
+      "recursos": [
+        {
+          "id": "generador-de-carnets-de-biblioteca-con-q",
+          "titulo": "Generador de Carnets de Biblioteca con QR",
+          "autoria": "Àngel AC",
+          "url": "https://aagust11.github.io/carnets_biblioteca/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://aagust11.github.io/carnets_biblioteca/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg",
+          "captura_alt": "Sorgailuaren orria, CA, ES eta EN hizkuntza-barrarekin eta, azpian, adibide gisa hartutako txartel baten aurrealdeko eta atzealdeko txantiloiekin.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Generador de Targetes QR i PDF A4 (katalanez)", "url": "https://aagust11.github.io/carnets_biblioteca/"}
+      ],
+      "comprobado": "Se miró la captura (interfaz en castellano con selector CA/ES/EN, plantillas de ejemplo de anverso y reverso) y se leyó el texto visible de la página completa (parámetros de numeración, formato plegable, 4 parejas por hoja y 5 hojas para 20 tarjetas, guías, licencia). WebFetch solo devolvió el título y los encabezados, porque la página necesita JavaScript. No se ha probado a generar un PDF ni se sabe qué contiene el QR. Sin publicaciones anteriores sobre carnets de biblioteca en publicado.txt; los parecidos de la entrada tratan de otras herramientas y no se enlazan."
+    }
+  ],
+  "descartado": [],
+  "repaso": ["Quitada la frase que atribuía a la herramienta usos (préstamo de libros, control de acceso) que la página no dice; se mantiene lo comprobado.", "Revisados autoría, licencia, ficha, captura y captura_alt; idiomas (ES, CA y EN en la página) correctos; sin enlaces a lo ya publicado porque nada parecido trata lo mismo."]
+}

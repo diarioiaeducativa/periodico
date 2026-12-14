@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-13",
+  "piezas": [
+    {
+      "id": "generador-de-carnets-de-biblioteca-con-q",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "A generator produces PDF library cards with a QR code for each person",
+      "entradilla": "Àngel AC offers a web page that places a numbered QR code on card templates and returns A4 sheets ready to print and fold.",
+      "cuerpo": [
+        "The QR Card Generator (“Generador de Tarjetas QR”) is for anyone who runs a school library and needs cards for many students at once. The tool appears in the repository credited to Àngel AC, and at the foot of the page it says “Created with VibeCoding by Àngel Agustí”. It opens in the browser, with no account, and its interface can be switched between Catalan, Spanish and English.",
+        "The work starts with two images, 1012 × 638 pixels: the front and the back of the card. The page comes with sample templates (an access card with the holder's name and some terms of use) and lets users replace them with the school's own in PNG or JPG. According to the page itself, uploaded images are stored in the browser, so there is no need to load them again each time.",
+        "On the back, users draw with the mouse the box where the QR code will go, with the square proportion locked. There are also quick positions (bottom right, bottom left, top right or centred) and the exact percentage of each coordinate. Then come a prefix, a starting number and the number of cards. In the example the page shows, the range runs from IMV26270003 to IMV26270022: twenty cards, taking four pairs per sheet and five A4 sheets in all.",
+        "Each row of the PDF has the front joined to the back with the QR code, with a dashed line down the middle, so it is printed and folded in half. The page also warns whether the prefix already has numbers generated, so that a series can be continued without repeating codes.",
+        "For teachers, the appeal is saving the manual assembly of dozens of cards. The page offers a step-by-step visual guide, a guide in Word and the Python code, and allows the QR coordinates to be exported and shared.",
+        "The declared licence is CC BY-NC-SA 4.0. The page sums up the condition like this: you may use and create freely, but never charge."
+      ],
+      "recursos": [
+        {
+          "id": "generador-de-carnets-de-biblioteca-con-q",
+          "titulo": "Generador de Carnets de Biblioteca con QR",
+          "autoria": "Àngel AC",
+          "url": "https://aagust11.github.io/carnets_biblioteca/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://aagust11.github.io/carnets_biblioteca/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2026-12-13-generador-de-carnets-de-biblioteca-con-q.jpg",
+          "captura_alt": "The generator's page with the CA, ES and EN language bar and, below it, the front and back templates of a sample card.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Generador de Targetes QR i PDF A4 (in Catalan)", "url": "https://aagust11.github.io/carnets_biblioteca/"}
+      ],
+      "comprobado": "Se miró la captura (interfaz en castellano con selector CA/ES/EN, plantillas de ejemplo de anverso y reverso) y se leyó el texto visible de la página completa (parámetros de numeración, formato plegable, 4 parejas por hoja y 5 hojas para 20 tarjetas, guías, licencia). WebFetch solo devolvió el título y los encabezados, porque la página necesita JavaScript. No se ha probado a generar un PDF ni se sabe qué contiene el QR. Sin publicaciones anteriores sobre carnets de biblioteca en publicado.txt; los parecidos de la entrada tratan de otras herramientas y no se enlazan."
+    }
+  ],
+  "descartado": [],
+  "repaso": ["Quitada la frase que atribuía a la herramienta usos (préstamo de libros, control de acceso) que la página no dice; se mantiene lo comprobado.", "Revisados autoría, licencia, ficha, captura y captura_alt; idiomas (ES, CA y EN en la página) correctos; sin enlaces a lo ya publicado porque nada parecido trata lo mismo."]
+}

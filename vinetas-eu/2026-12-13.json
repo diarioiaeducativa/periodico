@@ -1,0 +1,84 @@
+{
+ "fecha": "2026-12-13",
+ "elegida": {
+  "n": 3,
+  "pieza": "familias-solo-pregunte-chatgpt",
+  "idea": "AAri idatzi aurreko hiru galderek Tizaren kuxkuxeria ezerezean uzten dute, eta Algoritmo gelditzen da txasko, hizketagairik gabe (Algoritmok ixten du, klaustroan).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Klaustroaren aurretik, AAri zerbait kontsultatzear.",
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "taza",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Idatzi aurretik: beharrezkoa? Norbait identifikatzen du? Kontatzeko eskubidea duzu?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Beharrezkoa, ez. Klaustroaren erdia identifikatzen du. Eta eskubiderik, batere ez.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "taza",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Orduan, zertaz hitz egingo dugu?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
