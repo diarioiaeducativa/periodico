@@ -6,7 +6,8 @@
 #   scripts/noche.sh [AAAA-MM-DD]        (por defecto, ayer)
 #
 # Ocho agentes, en este orden (los que no dependen entre sí, a la vez):
-#   1. redactor (Sonnet) → ediciones-borrador/FECHA.json; revisor (Sonnet, otro agente que no ha
+#   1. redactor (Sonnet) → ediciones-borrador/FECHA.json, que él mismo repasa después con las sospechas de
+#      scripts/marcas-estilo.py (ADR 0125); revisor (Sonnet, otro agente que no ha
 #      escrito nada), con lo ya contado que reúne scripts/antecedentes.py → ediciones/FECHA.json; si su
 #      repaso queda incompleto, una segunda vuelta con lo que falta (ADR 0103)
 #   2. ilustrador (Sonnet)  ‖  guionista (Opus, cinco guiones); después, el revisor de dibujos
@@ -69,9 +70,14 @@ json_del_dia() { ls -1 */"$FECHA".json */*/"$FECHA".json */"$FECHA"-*.json "avis
 # de los dibujos y el número salió solo con la reserva). Un JSON que el agente crea y deja roto se borra, que es
 # como estaba antes, y también se repite (ADR 0120: el 10-12-2026 los avisos, nuevos cada noche, salieron rotos
 # dos veces y el bot no anunció el número).
+# Lo que el agente tiene que mejorar (experiencia.py hoja PASO antes) va delante del encargo, para que lo lea antes de
+# empezar, y cómo dejar apuntes, al final (ADR 0125). Con AGENTE_REANUDA=SESIÓN, sigue esa conversación en vez de
+# empezar otra: el repaso del redactor tiene así delante sus fuentes y su hoja, que no se repite.
 agente() {
-  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos="" sesion antes nuevos
-  sesion=$(cat /proc/sys/kernel/random/uuid)
+  local modelo=$1 paso=$2 minutos=$3 salida copia f rotos="" sesion antes nuevos ses
+  sesion=${AGENTE_REANUDA:-$(cat /proc/sys/kernel/random/uuid)}
+  ses=(--session-id "$sesion")
+  [ -n "${AGENTE_REANUDA:-}" ] && ses=(--resume "$sesion")
   SESIONES="${SESIONES:-} $sesion"
   copia=$(mktemp -d)
   antes=" $(json_del_dia | tr '\n' ' ') "
@@ -81,9 +87,10 @@ agente() {
   log "empieza $paso ($modelo)"
   # Un añadido al encargo de un paso para esta noche, si lo hay (estado/FECHA.PASO.extra): la viñeta del especial
   # de fin de año (ADR 0116)
-  salida=$({ sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"
-             if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; python3 scripts/experiencia.py hoja "$paso" 2>>"$REG"; } \
-    | timeout "$((minutos * 60))" claude -p --model "$modelo" --session-id "$sesion" \
+  salida=$({ [ -n "${AGENTE_REANUDA:-}" ] || python3 scripts/experiencia.py hoja "$paso" antes 2>>"$REG"
+             sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"
+             if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; python3 scripts/experiencia.py hoja "$paso" despues 2>>"$REG"; } \
+    | timeout "$((minutos * 60))" claude -p --model "$modelo" "${ses[@]}" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
         --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \
         --output-format text 2>>"$REG")
@@ -231,7 +238,13 @@ for intento in 1 2; do
   log "el borrador no está o no es JSON válido (intento $intento)"
 done
 json_ok "ediciones-borrador/$FECHA.json" || { log "ERROR: no hay borrador"; exit 1; }
+REDACCION_SESION=${SESIONES##* }
 if python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if d.get("hay_edicion") and d.get("piezas") else 1)' "ediciones-borrador/$FECHA.json"; then
+  # El repaso del propio redactor (ADR 0125), en su misma conversación: lo que le corrigieron y las sospechas que un
+  # programa encuentra en su borrador. Si falla, sigue el borrador como estaba (agente() vuelve a la copia si lo rompe).
+  python3 scripts/marcas-estilo.py "$FECHA" > "estado/$FECHA.1-redaccion-repaso.extra" 2>>"$REG"
+  AGENTE_REANUDA="$REDACCION_SESION" agente "$SONNET" 1-redaccion-repaso 15 \
+    || log "AVISO: el repaso del redactor no ha acabado bien: el revisor recibe el borrador como esté"
   # Lo ya contado (ADR 0103): un programa reúne lo parecido ya publicado y el revisor juzga si es nuevo,
   # continuación o repetido; después, otro comprueba que ha juzgado cada cosa y abierto cada fuente.
   rm -f "ediciones-borrador/$FECHA-veredictos.json" "ediciones-borrador/$FECHA-falta.md"

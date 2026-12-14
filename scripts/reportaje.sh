@@ -43,7 +43,7 @@ agente() {   # el mismo de noche.sh, con un añadido opcional al encargo: sin te
   local modelo=$1 paso=$2 minutos=$3 extra=${4:-} salida
   extra=${extra//\{FECHA\}/$FECHA}
   log "empieza $paso ($modelo)"
-  salida=$({ sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"; if [ -n "$extra" ]; then printf '\n%s\n' "$extra"; fi; python3 scripts/experiencia.py hoja "$paso" 2>>"$REG"; } \
+  salida=$({ python3 scripts/experiencia.py hoja "$paso" antes 2>>"$REG"; sed -e "s/{FECHA}/$FECHA/g" -e "s/{PUBLICA}/$PUBLICA/g" "encargos/pasos/$paso.md"; if [ -n "$extra" ]; then printf '\n%s\n' "$extra"; fi; python3 scripts/experiencia.py hoja "$paso" despues 2>>"$REG"; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
         --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \

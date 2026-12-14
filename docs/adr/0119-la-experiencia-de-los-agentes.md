@@ -13,7 +13,8 @@ y aprobó empezar por el diario.
 
 Para el agente, tres capas: sus instrucciones (`encargos/`), que mandan siempre, y dos de experiencia.
 
-- **La hoja**: 300 palabras de lecciones y ejemplos, y 150 de costumbres (lecciones que ya funcionan). Va en cada encargo.
+- **La hoja**: 300 palabras de lecciones y ejemplos, y 150 de costumbres (lecciones que ya funcionan). Va en cada encargo,
+  delante, para leerla antes de empezar (ADR 0125); el redactor recibe además sus últimas correcciones.
 - **El cuaderno** (`experiencia/cuadernos/`): hasta 2.000 palabras, con casos. En el encargo va su índice y el agente lo
   abre si le hace falta. Juanjo pidió que fuera consultable: «300 palabras me parece poco como experiencia».
 - Fuera de su vista, **el archivo** (`experiencia/archivo.jsonl`): lo equivocado, lo que ya no hace falta y las redacciones
@@ -77,3 +78,8 @@ frases comprimidas, 0,38 y 0,38), y son dos tercios de lo que se corrige. Se ree
 lo que funciona: una búsqueda concreta antes de entregar (una lista de palabras técnicas sacada de lo que se corrigió;
 cada nombre de programa, web, organismo o sigla con lo que es al lado; cadenas de «de», frases de más de 30 palabras o
 con tres «que», y metáforas). Lección que no se pueda comprobar así, mejor como comprobación que como consejo.
+
+**Resultado del 14-12-2026**: 2,10 correcciones por texto en ocho noches, frente a 2,15. No mejora. Las lecciones
+concretas siguen funcionando; la jerga (0,65) y las frases comprimidas (0,61) no bajan. El redactor no abría el cuaderno,
+leía la hoja al final del encargo y casi nunca hacía el repaso que le pedía: se cambia cómo le llega la experiencia
+(ADR 0125).

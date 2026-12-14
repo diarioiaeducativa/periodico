@@ -7,7 +7,8 @@ hace falta; y el archivo, que no lee ningún agente.
 
 Lo que usan los programas de la redacción, que nunca puede impedir el número (si falla, no hace nada y sale con 0):
 
-    experiencia.py hoja PASO              lo que se añade al encargo: sus lecciones y cómo dejar apuntes
+    experiencia.py hoja PASO [antes|despues]    lo que se añade al encargo: antes de él, lo que tiene que mejorar
+                                          (sus lecciones y, el redactor, sus últimas correcciones); después, cómo dejar apuntes
     experiencia.py recoge PASO [FECHA]    lee por la entrada la respuesta del agente y guarda sus apuntes
     experiencia.py corrector FECHA        guarda lo que ha cambiado el corrector de estilo
     experiencia.py apunta AGENTE TIPO "QUÉ"      un fallo que ha visto un programa (con `fallo`, por el PASO)
@@ -47,11 +48,12 @@ LECCIONES, ARCHIVO, APUNTES, REVISION = EXP / "lecciones.json", EXP / "archivo.j
 CUADERNOS, TOPES = EXP / "cuadernos", EXP / "topes.json"
 TOPE_HOJA, TOPE_COSTUMBRES, TOPE_CUADERNO = 300, 150, 2000   # palabras de cada agente
 TOPE_LECCION, TOPE_NOTA, TOPE_TITULO = 60, 150, 8            # palabras de una lección, de una nota del cuaderno y de su título
+RECIENTES, DIAS_RECIENTES, TOPE_RECIENTES = 10, 7, 450      # correcciones del corrector que lee el redactor antes de escribir
 VENTANA, REPETIDO = 28, 3                                  # días que se miran y veces para que sea lección
 PROPIOS, AJENOS = 2, 12                                    # apuntes que se aceptan de una respuesta
 
 # Qué agente hace cada paso (como «pasos» del censo de Vilamussol). Los traductores, uno por lengua.
-AGENTE = {"redaccion": "redactor", "edumedia-fondo-articulo": "redactor", "segunda": "redactor", "repaso": "revisor",
+AGENTE = {"redaccion": "redactor", "edumedia-fondo-articulo": "redactor", "segunda": "redactor", "redaccion-repaso": "redactor", "repaso": "revisor",
           "repaso-completar": "revisor", "autoria": "revisor", "estilo": "revisor", "corrector-estilo": "corrector",
           "biblioteca-repaso": "revisor", "repositorio-repaso": "revisor", "comentario-semana-repaso": "revisor",
           "edumedia-fondo-repaso": "revisor", "ilustraciones": "ilustrador", "ilustraciones-rehacer": "ilustrador",
@@ -165,23 +167,88 @@ def fallos(aps, agente, tipo=None):
 # ── Lo que lee y lo que deja cada agente ──────────────────────────────────
 
 def experiencia(agente, cuaderno=True):
-    """Lo que el agente lee siempre: su hoja y el índice de su cuaderno (el columnista no puede abrir archivos)."""
+    """Lo que el agente lee antes de empezar: su hoja, sus últimas correcciones (el redactor) y el índice de su cuaderno
+    (el columnista no puede abrir archivos)."""
     suyas = [x for x in lecciones() if x["agente"] == agente]
-    if not suyas:
+    recientes = correcciones_recientes() if agente == "redactor" else ""
+    if not suyas and not recientes:
         return ""
-    t = ["## Tu experiencia\n\nLo aprendido de los números anteriores. No cambia las normas del encargo: si algo las "
-         "contradice, mandan ellas. Antes de acabar, repasa tu trabajo con esta lista."]
+    t = ["## Antes de empezar: lo que tienes que mejorar\n\nLéelo ahora, antes de ponerte a trabajar, y escribe ya pensando en "
+         "ello; antes de entregar, repasa tu trabajo con esta lista. Lo aprendido de los números anteriores no cambia las normas "
+         "del encargo: si algo las contradice, mandan ellas."]
+    if agente == "redactor":
+        t.append("La pregunta del corrector de estilo, que repasa después cada texto tuyo: ¿lo entendería a la primera un docente "
+                 "de cualquier materia que no está en los grupos ni sabe de IA? Cada palabra que ese docente no use en clase, "
+                 "cada sigla y cada programa, web u organismo que no conozca, dilo con palabras corrientes o explica qué es al "
+                 "lado, con lo que dice la fuente. Antes claro que breve.")
     for clase, rotulo in (("costumbre", "Costumbres que ya funcionan:"), ("leccion", "Fallos tuyos que se han repetido y cómo evitarlos:"),
                           ("ejemplo", "Lo que te ha salido bien:")):
         if ls := [x for x in suyas if x["clase"] == clase]:
             t.append(rotulo + "\n" + "\n".join(f"- {x['texto']}" for x in ls))
+    if recientes:
+        t.append(recientes)
     if cuaderno and (notas := [x for x in suyas if x["clase"] == "nota"]):
         t.append(f"Tu cuaderno, experiencia/cuadernos/{agente}.md, tiene más, con casos y ejemplos. Ábrelo si hoy te toca algo de esto: "
                  + "; ".join(x["titulo"] for x in notas) + ".")
     return "\n\n".join(t)
 
 
-def hoja(paso):
+def fragmento(antes, despues, contexto=6, tope=40):
+    """Solo lo que cambió, con unas palabras alrededor: el corrector guarda párrafos enteros."""
+    a, b = antes.split(), despues.split()
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    j = 0
+    while j < min(len(a), len(b)) - i and a[-1 - j] == b[-1 - j]:
+        j += 1
+    desde, sobra = max(0, i - contexto), max(0, j - contexto)
+    def corte(p):
+        hasta = len(p) - sobra
+        trozo = p[desde:hasta][:tope]
+        return ("…" if desde else "") + " ".join(trozo) + ("…" if desde + len(trozo) < len(p) else "")
+    return corte(a), corte(b)
+
+
+def correcciones_recientes(hasta=None):
+    """Las últimas correcciones del corrector de estilo al redactor, con lo que había y lo que puso, más de lo que más se le
+    corrige: se aprende mejor con los casos propios que con consejos."""
+    hasta = hasta or hoy()
+    noches = []
+    for n in range(1, DIAS_RECIENTES + 1):
+        dia = (hasta - datetime.timedelta(days=n)).isoformat()
+        cs = [x for x in leer(RAIZ / "ediciones-borrador" / f"{dia}-corrector.json", [])
+              if isinstance(x, dict) and not x.get("descartado") and x.get("antes") and x.get("despues")]
+        if cs:
+            noches.append(cs)
+    # Los tipos que más se le corrigen, con más ejemplos (en proporción, al menos uno); de cada tipo, los más recientes
+    todas = [x for cs in noches for x in cs]
+    cuenta = {}
+    for x in todas:
+        cuenta[x.get("tipo") or "otro"] = cuenta.get(x.get("tipo") or "otro", 0) + 1
+    plazas = {k: max(1, round(RECIENTES * n / len(todas))) for k, n in cuenta.items()} if todas else {}
+    elegidas = []
+    for k, _ in sorted(cuenta.items(), key=lambda kv: -kv[1]):
+        elegidas += [x for x in todas if (x.get("tipo") or "otro") == k][:plazas[k]]
+    elegidas = elegidas[:RECIENTES]
+    lineas, total = [], 0
+    for x in elegidas:
+        a, d = fragmento(limpio(x["antes"], 2000), limpio(x["despues"], 2000))
+        por = limpio(x.get("por que") or x.get("por qué") or "", 200)
+        linea = f"- Escribiste «{a}» y quedó «{d}»." + (f" {por}" if por else "")
+        if total + len(linea.split()) > TOPE_RECIENTES:
+            break
+        lineas.append(linea)
+        total += len(linea.split())
+    if not lineas:
+        return ""
+    return ("Lo que te corrigió el corrector de estilo en los últimos números. Son tus propias frases: no vuelvas a escribir "
+            "así.\n" + "\n".join(lineas))
+
+
+def hoja(paso, parte=""):
+    """Lo que se añade al encargo. `antes`: lo que tiene que mejorar, para leerlo antes de empezar; `despues`: cómo dejar
+    apuntes, al final; sin parte, las dos seguidas."""
     agente, p = agente_de(paso), paso_de(paso)[0]
     if not agente:
         return ""
@@ -196,7 +263,9 @@ def hoja(paso):
         tipos = list(dict.fromkeys(TIPOS.get(otro, []) + [k for k, v in vistos.items() if len(v) > 1 and k != "otro"]))[:20]
         t.append("- Cada cosa de bulto que hayas corregido o rechazado del trabajo que repasas, en una línea: `CORRIGE · tipo · qué estaba "
                  "mal`, en menos de 25 palabras." + (f" Tipos: {', '.join(tipos)}; si ninguno encaja, uno nuevo de dos o tres palabras." if tipos else ""))
-    e = experiencia(agente)
+    e = experiencia(agente) if parte != "despues" else ""
+    if parte == "antes":
+        return f"{e}\n\n" if e else ""
     return (f"\n\n{e}" if e else "") + "\n\n" + "\n".join(t) + "\n"
 
 
@@ -385,7 +454,7 @@ def main(a):
     if orden in ("hoja", "recoge", "corrector", "apunta", "fallo"):   # dentro de la noche: pase lo que pase, sin ruido y con 0
         try:
             if orden == "hoja":
-                sys.stdout.write(hoja(r[0]))
+                sys.stdout.write(hoja(r[0], r[1] if len(r) > 1 else ""))
             elif orden == "recoge":
                 recoge(r[0], r[1] if len(r) > 1 else "", sys.stdin.read())
             elif orden == "corrector":

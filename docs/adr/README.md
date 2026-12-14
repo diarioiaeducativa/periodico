@@ -126,5 +126,6 @@
 | [0122](0122-lo-que-los-agentes-no-pueden-comprobar.md) | Lo que los agentes no pueden comprobar sin terminal lo comprueba un programa: los dibujos originales (bien formados y de menos de 12 KB) y adónde llevan los enlaces cortos |
 | [0123](0123-escribir-desde-el-dia-en-que-sale.md) | Se escribe desde el día en que sale el número: lo previsto para el día de las conversaciones va en pasado, y el revisor lo comprueba |
 | [0124](0124-la-ficha-del-documento-enlaza-a-la-sala-de-lectura.md) | La ficha del documento enlaza a la Sala de lectura, si tiene el documento, en lugar del mensaje de Telegram |
+| [0125](0125-el-redactor-lee-lo-que-tiene-que-mejorar-antes-de-escribir.md) | El redactor lee lo que tiene que mejorar (sus lecciones y sus últimas correcciones) antes de escribir, y repasa su borrador con las sospechas de un programa antes del revisor |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

@@ -27,7 +27,7 @@ while read -r origen destino huella lengua; do
     | sed -e "s|{ORIGEN}|$origen|g" -e "s|{DESTINO}|$destino|g" -e "s|{HASH}|$huella|g" \
           -e "s|{TITULO}|$(python3 -c 'import sys, generar; print(generar.IDIOMAS[sys.argv[1]]["titulo"])' "$lengua")|g" > "encargos/pasos/$tmp.md"
   log "empieza $destino"
-  { cat "encargos/pasos/$tmp.md"; python3 scripts/experiencia.py hoja "$tmp" 2>>"$REG"; } | timeout 2400 claude -p --model "$SONNET" \
+  { python3 scripts/experiencia.py hoja "$tmp" antes 2>>"$REG"; cat "encargos/pasos/$tmp.md"; python3 scripts/experiencia.py hoja "$tmp" despues 2>>"$REG"; } | timeout 2400 claude -p --model "$SONNET" \
     --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
     --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \
     --output-format text >> "$REG" 2>&1

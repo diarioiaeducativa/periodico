@@ -84,7 +84,7 @@ class Experiencia(unittest.TestCase):
     def test_de_la_hoja_al_cuaderno_al_archivo_y_vuelta(self):
         orden("poner", "redactor", "siglas", "Explica siempre las siglas")
         self.assertIn("Explica siempre las siglas", e.hoja("1-redaccion"))
-        self.assertNotIn("Tu experiencia", e.hoja("3-guiones"))
+        self.assertNotIn("lo que tienes que mejorar", e.hoja("3-guiones"))
         orden("bajar", "1", "Las siglas")
         self.assertNotIn("Explica siempre", e.hoja("1-redaccion"))
         self.assertIn("cuadernos/redactor.md", e.hoja("1-redaccion"))
@@ -131,6 +131,53 @@ class Experiencia(unittest.TestCase):
             e.apuntar("redactor", "corrector", "frase-comprimida", "algo comprimido", hoy)
         e.apuntar("redactor", "revisor", "atribucion", "no cuenta para la medida por texto", hoy)
         self.assertIn("por texto, 1.50", orden("informe"))
+
+    def test_lo_que_tiene_que_mejorar_va_antes_del_encargo(self):
+        orden("poner", "redactor", "siglas", "Explica siempre las siglas")
+        antes, despues = orden("hoja", "1-redaccion", "antes"), orden("hoja", "1-redaccion", "despues")
+        self.assertIn("Explica siempre las siglas", antes)
+        self.assertIn("docente de cualquier materia", antes)
+        self.assertNotIn("APUNTE", antes)
+        self.assertIn("APUNTE", despues)
+        self.assertNotIn("Explica siempre", despues)
+        self.assertEqual(orden("hoja", "3-guiones", "antes"), "")
+        self.assertEqual(e.agente_de("1-redaccion-repaso"), "redactor")
+
+    def test_el_redactor_lee_sus_ultimas_correcciones(self):
+        d = e.RAIZ / "ediciones-borrador"
+        d.mkdir(exist_ok=True)
+        ayer = (e.hoy() - datetime.timedelta(days=1)).isoformat()
+        largo = "Esta es una frase de relleno con muchas palabras para que haya contexto alrededor del cambio. "
+        (d / f"{ayer}-corrector.json").write_text(json.dumps(
+            [{"antes": largo + "Comparte dos scripts de Apps Script. " + largo, "despues": largo + "Comparte dos scripts (pequeños "
+              "programas) de Apps Script. " + largo, "por que": "«Script» sin explicar.", "tipo": "jerga-sin-explicar"}] * 12))
+        try:
+            r = e.correcciones_recientes()
+            self.assertIn("Escribiste «…", r)
+            self.assertIn("scripts (pequeños programas)", r)
+            self.assertNotIn(largo.strip(), r)
+            self.assertEqual(r.count("- Escribiste"), e.RECIENTES)
+            self.assertIn("scripts (pequeños", orden("hoja", "1-redaccion", "antes"))
+        finally:
+            (d / f"{ayer}-corrector.json").unlink()
+
+    def test_las_marcas_del_borrador(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("marcas", RAIZ / "scripts" / "marcas-estilo.py")
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        d = {"piezas": [{"titular": "Un titular que es demasiado largo porque sigue y sigue contando cosas que no caben en noventa",
+                         "entradilla": "Quien usa la herramienta puede exportar a JSON.", "cuerpo": [
+                             "La APDCAT publica una guía. Permite hacer evaluaciones. En el grupo se comentó el 10 de diciembre de 2026.",
+                             "¿Quién lo usa? La APDCAT, un organismo, la recomienda."]}],
+             "breves": [{"texto": "Se compartió el [repositorio de recursos](https://x.org) del grupo ChatGPT-IA-edu."}]}
+        texto = "\n".join(x for _, ms in m.marcas(d, m.JERGA) for x in ms)
+        for esperado in ("titular tiene", "«Quien» relativo", "«JSON»", "«APDCAT», primera vez", "empieza por el verbo",
+                         "«el grupo» sin decir cuál", "«repositorio»"):
+            self.assertIn(esperado, texto)
+        self.assertNotIn("diciembre de 2026", texto)
+        self.assertNotIn("«Quién»", texto)
+        self.assertEqual(texto.count("APDCAT"), 1)
 
 
 if __name__ == "__main__":

@@ -25,6 +25,10 @@ más grave (un dato falso antes que el estilo) y lo que más se repite.
   que dicen «explica la jerga» o «una idea por frase» no bajaron los fallos; las que dicen qué buscar, sí (ADR 0119). Antes lee el
   encargo de ese agente y `encargos/estilo.md`: no puede contradecirlos. Si el fallo viene de una regla, la lección no lo
   arregla: se cambia la regla (apartado 3).
+- **El redactor ya recibe solo sus últimas correcciones** (con el antes y el después) y las sospechas de
+  `scripts/marcas-estilo.py`, que aprende los términos de las explicaciones del corrector (ADR 0125): no hagas lecciones
+  con listas de palabras técnicas ni con casos sueltos; si una forma se repite y un programa la puede buscar, propón
+  añadirla a las marcas.
 - **Si no cabe**, baja la menos útil al cuaderno (`bajar`) o guarda esta allí (`guardar`), con casos de antes y después.
 - **Lo que solo dice el propio agente** (`de: propio`) es una pista: compruébalo antes (el registro, la fuente).
 - **Si no es un fallo suyo o no merece lección**, `aplazar`.
