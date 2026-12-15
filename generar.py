@@ -1881,11 +1881,13 @@ def cuerpo_portada(prof, piezas, breves, mostrar_fecha, tira="", eds=()):
     # Sin anuncio, si las destacadas dejan una de más (1, 4, 7…), esa va junto a la apertura en un recuadro como el del
     # resumen de la semana: así debajo quedan filas de tres y no dos filas de dos con dibujos de media página (ADR 0115)
     # Solo una con dibujo (o captura): sin él, el recuadro queda más bajo que la apertura y deja un hueco («La semana
-    # del repositorio» no lleva dibujo); la última de las que lo tienen
+    # del repositorio» no lleva dibujo); de las que lo tienen, la de titular y entradilla más cortos, para que el recuadro
+    # no quede más alto que la apertura y deje un hueco junto a ella (15-12-2026); a igualdad, la última
     con_dibujo = [p for p in destacadas if ilustracion(p["fecha"], p)]
     if not anuncio and len(destacadas) % 3 == 1 and con_dibujo:
-        destacadas.remove(con_dibujo[-1])
-        anuncio = anuncio_pieza(prof, con_dibujo[-1], mostrar_fecha)
+        elegida = min(reversed(con_dibujo), key=lambda p: len(p.get("titular") or "") + len(p.get("entradilla") or ""))
+        destacadas.remove(elegida)
+        anuncio = anuncio_pieza(prof, elegida, mostrar_fecha)
     html_ = apertura_portada(prof, p0, anuncio, mostrar_fecha)
     if destacadas:
         html_ += en_filas([pieza(prof, p, "destacada", 2, True, mostrar_fecha, relleno=True) for p in destacadas], "fila-destacadas")
