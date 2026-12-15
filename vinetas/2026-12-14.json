@@ -1,0 +1,136 @@
+{
+ "fecha": "2026-12-14",
+ "elegida": {
+  "n": 4,
+  "pieza": "eduvers-leccion-densidad-video",
+  "idea": "La lección con vídeo, animaciones y ejercicios sale en un momento; lo difícil es subirla al aula virtual con su vídeo y sus subtítulos, y a los tres días, ya en la fotocopiadora, Algoritmo propone imprimirla (remata Algoritmo; el chasco se lo llevan los dos, contra la plataforma, que no sale).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, con una lección recién hecha.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Lección de densidad lista: vídeo, animaciones, ejercicios y evaluación.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Preciosa. Ahora súbela al aula virtual, con vídeo y subtítulos.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Tres días después.",
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "agotado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Y si la imprimimos?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 4 es la que más gracia tiene (7,5): el chasco lo reconoce cualquier docente que haya peleado con un aula virtual, el remate son cuatro palabras y se entiende sin leer la noticia, que cuenta justo eso (un miembro no pudo integrar vídeo ni subtítulos en su Moodle). No se ríe de nadie: la ironía va contra la plataforma, que ni se nombra. La 5 le sigue de cerca (7), con un remate limpio, pero es el molde más gastado (Algoritmo se pasa de servicial y Tiza acaba harta) y la 4 la gana en gracia. La 2 es fiel al estudio y tiene retranca, pero su segunda viñeta es una explicación. La 1 tiene un buen remate con un desarrollo lento, y la 3 tira del tópico de la IA que se queda cargando. Ninguna incumple las prohibiciones ni inventa datos.",
+ "retoques": "Escenario: las dos primeras viñetas pasan a la sala de profes (libre) y solo la tercera ocurre en la fotocopiadora, para que el lugar no adelante el remate y el cambio de escenario sea parte del giro; el rótulo se reescribe en consecuencia («En la sala de profes, con una lección recién hecha.», 51 caracteres). Objeto: portátil en las dos primeras viñetas, que es donde está la lección, y ninguno en la tercera. Texto: el bocadillo de Tiza se acorta («con vídeo y subtítulos»); el primero no se toca. Caras y posturas: Tiza deja el «contento, abajo» de la primera viñeta por «sorprendido, arriba» y en la segunda pasa a «contento» (dice «Preciosa»); Algoritmo señala el portátil en la primera y usa «abajo» en la segunda, que no había salido. El final (los dos agotados, Tiza con las manos a la cabeza y Algoritmo encogido de hombros) se queda: usa caras y posturas que no han salido en los tres números anteriores. Molde: remata Algoritmo, como el 13-12, pero los dos últimos remates no son del mismo personaje y aquí no hay Tiza harta, sino los dos derrotados por la plataforma. Ningún bocadillo pasa de 90 caracteres (el más largo, 71).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "elevenlabs-efectos-audio",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "«Cafetería. En clase de mates» es un buen remate, pero la segunda viñeta lo anuncia y la tira tarda en llegar. El ruido del aula roza al alumnado, sin crueldad."
+  },
+  {
+   "n": 2,
+   "pieza": "booth-ia-docentes-4-dolares",
+   "gracia": 6.5,
+   "claridad": 6,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Fiel al límite que declara el estudio, y el remate tiene retranca. La segunda viñeta es explicación pura y pide haber leído la noticia."
+  },
+  {
+   "n": 3,
+   "pieza": "pew-opinion-ia-educacion",
+   "gracia": 5,
+   "claridad": 8,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El chiste de la IA que presume de rápida y se queda cargando está muy visto, y no nace de la encuesta, sino de una de sus cifras. Tiza acaba harta: el molde gastado."
+  },
+  {
+   "n": 4,
+   "pieza": "eduvers-leccion-densidad-video",
+   "gracia": 7.5,
+   "claridad": 9,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Lo reconoce todo docente: hacer el material es lo fácil y subirlo a la plataforma, lo imposible. Remate corto y con rendición de los dos. Elegida."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El resumen no pedido que demuestra la queja es ingenioso y «¿Ves? Por eso» cierra bien, pero es el molde de Algoritmo servicial de más y Tiza harta, y el primer bocadillo va cargado (84 caracteres). No nombra a la empresa."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "fecha": "2026-12-14",
+ "elegida": {
+  "n": 4,
+  "pieza": "eduvers-leccion-densidad-video",
+  "idea": "La lección con vídeo, animaciones y ejercicios sale en un momento; lo difícil es subirla al aula virtual con su vídeo y sus subtítulos, y a los tres días, ya en la fotocopiadora, Algoritmo propone imprimirla (remata Algoritmo; el chasco se lo llevan los dos, contra la plataforma, que no sale).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na sala do profesorado, cunha lección recén feita.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Lección de densidade lista: vídeo, animacións, exercicios e avaliación.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Preciosa. Agora súbea á aula virtual, con vídeo e subtítulos.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Tres días despois.",
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "agotado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "E se a imprimimos?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

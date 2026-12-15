@@ -1,0 +1,400 @@
+{
+ "fecha": "2026-12-14",
+ "candidatas": [
+  {
+   "pieza": "elevenlabs-efectos-audio",
+   "idea": "Las voces de IA ya pueden llevar de fondo cafetería, tráfico o lluvia; Tiza tiene ese efecto desde siempre y sin elegirlo: cafetería, en clase de mates (remata Tiza, en la sala de profes).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profes, con las nuevas voces de IA.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ahora elijo qué suena detrás de una voz: cafetería, tráfico o lluvia.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Eso yo lo tengo desde siempre. Y sin elegir.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y cuál te ponen?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Cafetería. En clase de mates.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "booth-ia-docentes-4-dolares",
+   "idea": "Algoritmo se apunta la mejora del estudio, pero el contrato traía también formación y orientación y no se sabe qué funcionó: igual fue que alguien hizo caso al profesorado (remata Tiza, en el despacho).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, con un estudio de IA para docentes.",
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Contrataron IA para el profesorado y el alumnado aprende más. ¡Soy yo!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El contrato traía también formación y orientación para el profesorado.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y qué fue lo que funcionó?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "portatil",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "No se sabe. Igual fue que alguien nos hizo caso.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "pew-opinion-ia-educacion",
+   "idea": "El 72 % cree que la IA avanza demasiado rápido y Algoritmo presume de velocidad, hasta que Tiza le pide un resumen y diez minutos después sigue cargando (remate mudo, en la biblioteca).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, leyendo una encuesta sobre la IA.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Mira: el 72 % de los adultos de EE. UU. opina que la IA avanza demasiado rápido.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Normal, voy que vuelo. Pídeme algo.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Un resumen del capítulo 3.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Diez minutos después.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "reloj",
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "eduvers-leccion-densidad-video",
+   "idea": "La lección con vídeo, animaciones y ejercicios sale en un momento; lo difícil es subirla al aula virtual con su vídeo y sus subtítulos, y a los tres días Algoritmo propone imprimirla (remata Algoritmo, en la fotocopiadora).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la fotocopiadora, con una lección recién hecha.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Lección de densidad lista: vídeo, animaciones, ejercicios y evaluación.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Preciosa. Ahora súbela al aula virtual, con su vídeo y sus subtítulos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Tres días después.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y si la imprimimos?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "Tiza cuenta que piden apagar los resúmenes con IA del buscador, Algoritmo se lo resume sin que nadie se lo pida y ella no necesita añadir más (remata Tiza, en una reunión en línea).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una reunión en línea, hablando del buscador.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Más de 50 organizaciones educativas piden apagar los resúmenes con IA del buscador.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Te lo resumo: quieren el buscador, pero sin el resumen.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Ves? Por eso.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+  "fecha": "2026-12-14",
+  "motivo": "Día normal: ChatGPT-IA-edu trae dos estudios de EE. UU. (Pew y Chicago Booth) compartidos en el grupo; EduMedia-IAG, la novedad de ElevenLabs; Vibe Coding Educativo, una lección que mezcla vídeo y ejercicios. El resto de ChatGPT-IA-edu son temas ya publicados o sin fuente comprobable.",
+  "piezas": [
+    {
+      "id": "booth-ia-docentes-4-dolares",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "US study",
+      "titular": "A study links AI for teachers to better learning, at about $4 per student",
+      "entradilla": "A university team in Chicago compared US school districts that bought AI platforms for their teachers with similar ones that did not. The authors warn that not every district improves.",
+      "cuerpo": [
+        "The Center for Applied AI at Chicago Booth, a university business school, has published [“What $4 Per Student Can Do”](https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/stories/2026/what-$4-per-student-can-do). The study is by Christopher Campos and three other authors. It compares school districts that bought AI platforms for teachers (used to prepare lessons and create materials) with similar districts in the same area that did not. The data cover students in grades 3 to 8.",
+        "According to the authors, buying these platforms substantially improves learning, although the text does not say by how much (the so-called effect size). The licence costs about $4 per student, compared with $40 to $70 for an online tutoring programme. School leadership teams in the districts that bought the platforms more often report more tailored teaching or teaching in small groups than those in the other districts. Of 337,826 conversations between teachers and one of the platforms, about 72% asked for materials to be adapted to students’ needs.",
+        "The authors cite several limits. It is a quasi-experimental study, meaning it compares groups that already existed and does not assign districts at random. Some districts do not improve, or improve only a little. Buying a platform usually comes with training and guidance from the district, so the effect of the tool cannot be isolated. One of the authors hopes to start randomised trials in schools in the coming months."
+      ],
+      "fuentes": [
+        {"titulo": "What $4 Per Student Can Do (Chicago Booth)", "url": "https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/stories/2026/what-$4-per-student-can-do"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55595},
+      "comprobado": "Abierta la página de Chicago Booth: autores, método cuasiexperimental, 3.º a 8.º, 4 dólares frente a 40-70 de tutoría en línea, 337.826 conversaciones y 72 %, “substantially improves”, sin tamaño del efecto, límites, y ensayos aleatorizados que el autor espera empezar en los próximos meses. Mensaje 55595 de Raül Torres: solo el enlace.",
+      "ilustracion": "Esquema de dos columnas: distritos que contratan una plataforma de IA para docentes y distritos parecidos que no, con una flecha de comparación y la cifra de 4 dólares por alumno junto a una tutoría de 40 a 70.",
+      "ilustracion_alt": "Two buildings with columns, one in blue and one in ink, joined by a double-headed arrow. Labels: “About $4 per student”, “With teacher AI”, “Compared” and “No teacher AI”.",
+      "grafico": null
+    },
+    {
+      "id": "pew-opinion-ia-educacion",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "US survey",
+      "titular": "Pew: 51% of US adults fear AI will harm schools",
+      "entradilla": "An October survey shows that fear of AI’s effects on primary and secondary education has grown since 2024. The rise is greater among people under 30.",
+      "cuerpo": [
+        "Pew Research Center is a US centre that carries out opinion surveys. On 9 December it published [“Americans’ Views of AI Turned More Negative in 2026”](https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/). It is based on a survey of 5,273 US adults carried out from 12 to 18 October 2026.",
+        "Some 51% believe AI will have a negative effect on primary and secondary education over the next 20 years; in 2024 the figure was 34%. Among 18- to 29-year-olds, it rises from 35% to 64%. In that same age group, the share who fear a negative effect on the environment rises from 27% to 74%.",
+        "In addition, 72% say AI is advancing too fast; in February 2026 it was 63%. And 60% would like more control over how it is used in their lives. The data refer to adults in the United States: they say nothing about teachers or about what happens in Spain."
+      ],      "fuentes": [
+        {"titulo": "Americans’ Views of AI Turned More Negative in 2026 (Pew Research Center)", "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55578},
+      "comprobado": "Abierta la página de Pew: 5.273 adultos, 12-18 de octubre de 2026, 34 % a 51 % (educación primaria y secundaria), 35 % a 64 % en 18-29, 27 % a 74 % en medio ambiente en 18-29, 63 % a 72 % de “demasiado rápido”, 60 % de más control. Mensaje 55578 de Raül Torres: solo el enlace. Lo de “no dice nada del profesorado” es una cautela de la redacción, no de la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "A group of people, a red arrow and a graduation cap in blue. Labels: “US adults”, “Fear it harms” and “Schools”.",
+      "grafico": {
+        "tipo": "columnas",
+        "titulo": "US adults who think AI will harm primary and secondary education",
+        "unidad": "%",
+        "etiquetas": ["All, 2024", "All, 2026", "Aged 18-29, 2024", "Aged 18-29, 2026"],
+        "series": [{"nombre": "Will harm", "valores": [34, 51, 35, 64]}],
+        "fuente": {"titulo": "Pew Research Center", "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"},
+        "nota": "Survey of 5,273 US adults from 12 to 18 October 2026; question about the next 20 years."
+      }
+    },
+    {
+      "id": "elevenlabs-efectos-audio",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "AI voice",
+      "titular": "ElevenLabs adds effects to generated voices: phone, radio, rain or cathedral",
+      "entradilla": "The AI voice service now lets you choose where a voice seems to be speaking from and what can be heard around it. The company presented the feature on its blog on 7 December 2026.",
+      "cuerpo": [
+        "ElevenLabs, a service that creates AI voices, presented [“Audio Effects”](https://elevenlabs.io/blog/introducing-audio-effects) on 7 December. There are five controls, applied when the voice is generated. The filter gives the sound of a telephone, walkie-talkie, old radio or public address system; background noise adds a café, traffic or rain; and space gives the resonance of a place, from a wardrobe to a cathedral. The other two are distance from the microphone and position in the stereo field, which can only be adjusted through the API, the route developers use to connect other programs to the service.",
+        "According to the company, the effects are available in text-to-speech and in voice agents, the assistants that hold spoken conversations. They are also in Flows, another of its tools, where they can be applied to any audio, including music or uploaded clips. The announcement mentions no plans or prices.",
+        "In the EduMedia-IAG group it was pointed out that it could be useful for school radio, podcasts or audio stories, for example with a news item that arrives “by radio” or a character who speaks on the phone."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Audio Effects (ElevenLabs)", "url": "https://elevenlabs.io/blog/introducing-audio-effects"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12751},
+      "comprobado": "Abierto el blog de ElevenLabs: cinco controles, panorama estéreo solo por API, disponible en texto a voz, agentes, Flows y API, publicado el 7-12-2026, sin planes ni precios. Mensaje 12751 de Raül Torres: solo el enlace. Su aplicación en el aula es una sugerencia del grupo.",
+      "ilustracion": null,
+      "ilustracion_alt": "A microphone with sound waves, in blue, followed by a telephone, a rain cloud and a church. Labels: “AI voice”, “Phone”, “Rain” and “Cathedral”.",
+      "grafico": null
+    },
+    {
+      "id": "eduvers-leccion-densidad-video",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Community resource",
+      "titular": "A density lesson on Eduvers combines explanatory video and exercises",
+      "entradilla": "Its author, who shared it in the Vibe Coding Educativo group, argues that simulations and exercise pages fall short on their own and should be combined with spoken explanations and animations.",
+      "cuerpo": [
+        "In the Vibe Coding Educativo group, someone shared an [interactive density lesson](https://eduvers.org/es/fisica-quimica/simulaciones/densidad-video/) on Eduvers, the simulation platform [the paper covered in an article on 12 November](pieza:2026-11-11/eduvers-simulaciones). According to the summary shown by the link when it is shared, it is for the second year of ESO (students aged 13 to 14) and includes mass, volume, buoyancy, experiments, worked problems and assessment. Its author says he is trying out mixing explanatory videos with exercises, and that simulators and exercise pages on their own are becoming outdated.",
+        "In the group it was compared with the PhET simulations from the University of Colorado, but adapted and with video. Also raised was the difficulty of integrating video and subtitles in Moodle (a virtual classroom platform), which the Xunta de Galicia uses, when designing labs for the sixth year of primary school (ages 11 to 12). That night, the author of the lesson shared “Explicación en pizarra”, another Eduvers page which, according to his message, is used to create whiteboard videos with interactive questions."
+      ],
+      "fuentes": [
+        {"titulo": "La densidad — Lección interactiva (Eduvers) (in Spanish)", "url": "https://eduvers.org/es/fisica-quimica/simulaciones/densidad-video/"},
+        {"titulo": "Explicación en pizarra (Eduvers) (in Spanish)", "url": "https://eduvers.org/es/otras/explicacion-pizarra/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15901},
+      "comprobado": "Abiertas las dos páginas de Eduvers: solo muestran el título (se cargan con scripts) y no dicen autor, ni uso de IA, ni datos del alumnado; la descripción (2.º de ESO, contenidos) sale del mensaje 15901 y la de la pizarra, del 15920. No he podido comprobar que el vídeo exista. La comparación con PhET y lo de Moodle son del mensaje 15913-15914 (Luis). El autor de la web no está identificado en ella: se atribuye solo a los mensajes.",
+      "ilustracion": null,
+      "ilustracion_alt": "A screen with a play button, a blue flask and a clipboard with a list, joined by plus signs. Labels: “Density lesson”, “Video”, “Simulation” and “Exercises”.",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "More than 50 US education organisations asked Google on 10 December to let school districts switch off the AI summaries that appear in searches without losing the search engine, according to Chalkbeat. The request is led by ISTE, which trains teachers in technology. It continues [the protest the paper reported on 11 December](pieza:2026-12-10/google-buscador-ia-escuelas).",
+      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55585}
+    },
+    {
+      "texto": "Anthropic, which makes Claude and whose agents write this paper, published an analysis by its Economics team on 10 December. Its authors estimate, as their own opinion and not necessarily the company’s, that if progress is not slowed, the most likely outcome is that by the end of 2028 AI will far surpass the best humans in most intellectual tasks.",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55574}
+    }
+  ],
+  "hay_edicion": true
+}
