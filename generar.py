@@ -1019,16 +1019,16 @@ SCRIPT_FILAS = """<script>
      cuántos breves hay. Se prueban repartos de 2/3–1/3 a 1/3–2/3 y se queda el que deja menos hueco, contando lo
      que «Hace un año» puede recortar de su entradilla (hasta dos líneas). Si aun así los breves se quedan cortos,
      se enseñan breves anteriores (con su fecha) hasta llenar, y abajo, en «Breves anteriores», no se repiten.
-     Si los breves son más altos que «Hace un año» incluso en 2/3, se prueba a estrecharlo más (hasta 2,8 a 1), que
+     Si los breves son más altos que «Hace un año» incluso en 2/3, se prueba a estrecharlo más (hasta 3,4 a 1), que
      así crece hacia abajo; van al final, para que solo se elijan cuando dejan claramente menos hueco. */
-  var REPARTOS=[[2,1],[1.6,1],[1.3,1],[1,1],[1,1.3],[1,1.6],[1,2],[2.4,1],[2.8,1]];
+  var REPARTOS=[[2,1],[1.6,1],[1.3,1],[1,1],[1,1.3],[1,1.6],[1,2],[2.4,1],[2.8,1],[3.4,1]];
   function hueco(b,h){var bb=fondo(b),bh=fondo(h),es=h.querySelectorAll(ENT),e=es[es.length-1],red=0;
     if(e&&e.textContent.trim()){var lh=parseFloat(getComputedStyle(e).lineHeight)||24,n=Math.round(e.getBoundingClientRect().height/lh);red=Math.max(0,n-2)*lh;}
     return bb>bh?bb-bh:Math.max(0,bh-red-bb);}
   function breves(){
     document.querySelectorAll('.fila-breves-hu').forEach(function(g){
       var b=g.children[0],h=g.children[1],rs=[].slice.call(g.querySelectorAll('.breve-relleno')),bp=b&&b.querySelector('.bloque-piezas');
-      g.style.gridTemplateColumns='';rs.forEach(function(r){r.hidden=true;});
+      g.style.gridTemplateColumns='';rs.forEach(function(r){r.hidden=true;});if(bp)bp.classList.remove('partidos');
       var il=h&&h.querySelector('.ilu');if(il){il.style.cssFloat='';il.style.width='';il.style.margin='';}
       document.querySelectorAll('.sec-breves:not(.breves-dia) [data-breve]').forEach(function(x){x.hidden=false;});
       if(!b||!h||getComputedStyle(g).gridTemplateColumns.split(' ').length<2)return;
@@ -1044,6 +1044,11 @@ SCRIPT_FILAS = """<script>
          claramente menos hueco */
       if(il&&m.x>40&&fondo(b)>fondo(h)){var m0=m;il.style.cssFloat='none';il.style.width='100%';il.style.margin='0.3rem 0 0.6rem';m=mejor();
         if(!(m.x<m0.x-4)){il.style.cssFloat='';il.style.width='';il.style.margin='';m=mejor();}}
+      /* Y si aún quedan más altos, es que sus dos columnas no se igualan: los breves enteros no caben repartidos a
+         partes iguales. Entonces un breve puede seguir en la columna de al lado, como en un periódico (sin dejar la
+         fecha sola al pie); se queda solo si deja claramente menos hueco */
+      if(bp&&m.x>40&&fondo(b)>fondo(h)){var m1=m;bp.classList.add('partidos');m=mejor();
+        if(!(m.x<m1.x-4)){bp.classList.remove('partidos');m=mejor();}}
       while(m.x>40&&k<rs.length&&fondo(b)<fondo(h)){rs[k].hidden=false;k++;m=mejor();}
       rs.slice(0,k).forEach(function(r){document.querySelectorAll('.sec-breves:not(.breves-dia) [data-breve="'+r.dataset.breve+'"]').forEach(function(x){x.hidden=true;});});
     });
