@@ -186,3 +186,9 @@ Lo que salió en las pruebas y se corrigió:
   captura era de GitHub y el documentalista la dejó vacía, como pedía el encargo, tras encontrar la web; nadie
   capturaba esa web. Ahora la captura el programa después del documentalista. A los dos artículos se les
   puso la captura de su web a mano el 29-11-2026.
+- Gestor de proyectos (03-12-2026) y Diario de sesiones de Educación Física (15-12-2026) quedaron sin imagen con la
+  captura hecha: el encargo decía «si das una web pública, deja también `captura` vacío», pensado para la ficha que
+  enlaza GitHub, y los agentes lo aplicaron a fichas que ya enlazaban la web; después, la limpieza borraba el archivo.
+  El encargo dice ahora que `captura` lleva siempre el nombre que da la entrada, salvo en ese caso, y el programa
+  (`reponer()`, tras el documentalista y tras el revisor) devuelve la que falte si el artículo enlaza a la misma web.
+  Probado con una entrada de ejemplo: repone la de la web y respeta la de GitHub. A los dos se les puso el 16-12-2026.

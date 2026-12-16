@@ -429,10 +429,36 @@ def main():
     print(f"repositorio: {len(abren)} recurso(s) para el {fecha}, modo {modo} ({', '.join(r['id'] for r in abren)})")
 
 
+def reponer(fecha, carpeta):
+    """Devuelve a cada recurso la captura de su entrada si un agente la ha dejado vacía sin motivo: el artículo
+    enlaza a la misma web que se capturó (Gestor de proyectos, 03-12-2026, y Diario de sesiones, 15-12-2026, que
+    salían sin imagen). Se llama tras el documentalista y tras el revisor, antes de borrar lo que no se usa."""
+    f = RAIZ / carpeta / f"{fecha}.json"
+    ent = RAIZ / "repositorio-entrada" / f"{fecha}.json"
+    if not f.exists() or not ent.exists():
+        return
+    d = json.loads(f.read_text())
+    antes = {r["id"]: r for r in json.loads(ent.read_text()).get("recursos", [])}
+    hechos = []
+    for r in (r for p in d.get("piezas", []) for r in p.get("recursos", [])):
+        a = antes.get(r.get("id")) or {}
+        if (r.get("captura") or not a.get("captura") or a.get("es_codigo")
+                or norm(r.get("url")) not in (norm(a.get("url")), norm(a.get("direccion_final")))
+                or not (RAIZ / "repositorio" / "capturas" / a["captura"]).exists()):
+            continue
+        r["captura"] = a["captura"]
+        r["captura_alt"] = r.get("captura_alt") or f"Página de inicio de «{r.get('titulo') or a.get('titulo')}»."
+        hechos.append(r["captura"])
+    if hechos:
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        print(f"repositorio: captura repuesta, que el agente había dejado vacía ({', '.join(hechos)})")
+
+
 def recapturar(fecha):
     """Cuando el enlace de la ficha es un repositorio de código, el documentalista busca la web que usará el
     lector y deja `captura` vacío. Aquí se captura esa web, para que el artículo no se quede sin imagen
     (Forxa, 28-11-2026); `captura_alt` lo escribe después el revisor, que la mira."""
+    reponer(fecha, "repositorio-borrador")
     bor = RAIZ / "repositorio-borrador" / f"{fecha}.json"
     ent = RAIZ / "repositorio-entrada" / f"{fecha}.json"
     if not bor.exists() or not ent.exists():
@@ -457,5 +483,7 @@ def recapturar(fecha):
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--recapturar"]:
         recapturar(sys.argv[2])
+    elif sys.argv[1:2] == ["--reponer"]:
+        reponer(sys.argv[2], "repositorio")
     else:
         main()

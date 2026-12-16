@@ -87,10 +87,11 @@ contó, di lo que hay de nuevo. No es seguro: compruébalo antes de enlazar y, a
 
 - Abre cada recurso (WebFetch) y mira su captura. Nada de inventar funciones, niveles ni
   cifras.
-- El enlace es siempre el de la web que usará el lector. Si la ficha lleva a un repositorio
-  de código (GitHub), busca si tiene web pública; si no la tiene, se dice que se descarga
-  desde su repositorio, y `captura` queda vacío. Si das una web pública, deja también `captura`
-  vacío: el programa captura esa web después y el revisor la describe.
+- El enlace es siempre el de la web que usará el lector.
+- **`captura` lleva siempre el nombre de archivo que da la entrada**: sin él, el artículo sale sin imagen. Solo
+  queda vacío si el enlace de la ficha es un repositorio de código (GitHub) y la entrada lo avisa. En ese caso,
+  busca si tiene web pública: si la tiene, enlázala, y el programa la captura después y el revisor la describe; si
+  no, se dice que se descarga desde su repositorio.
 - Si el recurso se apoya en un servicio ajeno (un modelo de IA, una API), dilo, con lo que
   exige (cuenta, clave, pago).
 - En `comprobado`, qué abriste y qué viste.

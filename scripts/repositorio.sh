@@ -99,6 +99,8 @@ for intento in 1 2; do
 done
 ids=$(piezas "repositorio/$FECHA.json")
 [ -n "$ids" ] || { log "repositorio: el revisor no da ningún artículo por bueno"; exit 2; }
+# Si el revisor ha vaciado la captura de un recurso sin motivo, vuelve a su sitio antes de borrar las que no se usan
+python3 scripts/repositorio.py --reponer "$FECHA" >> "$REG" 2>&1 || log "AVISO: no se pudo comprobar la captura del repositorio"
 # Lo ya contado en la semana lo pone el programa, no el agente: la pieza del sábado lo lista con el
 # enlace a su artículo (ADR 0008)
 python3 - "$FECHA" <<'PY'
