@@ -1,0 +1,50 @@
+{
+  "fecha": "2099-01-04",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "Flow es una herramienta consolidada de vídeo e imagen con IA, con una versión gratuita que se puede usar en clase y condiciones comprobadas en su ayuda oficial; el diario solo la había nombrado de pasada y por el cambio de sus modelos, nunca la presentó.",
+  "piezas": [{
+    "id": "flow-creditos-diarios",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "Do fondo de EduMedia",
+    "titular": "Google Flow dá 50 créditos ao día sen pagar para crear vídeo con IA a maiores de 18 anos",
+    "entradilla": "Flow, o estudo de Google para crear vídeo e imaxes con intelixencia artificial, pódese probar sen subscrición. Pide ter máis de 18 anos e estar nun país admitido, así que o usa o profesorado e non o alumnado.",
+    "cuerpo": [
+      "[Google Flow](https://flow.google/) é unha web para crear clips de vídeo e imaxes con intelixencia artificial a partir dunha descrición escrita (un *prompt*, é dicir, unha instrución) ou dunha imaxe. Os resultados xéranos modelos de Google, como Veo para o vídeo. Segundo a súa [axuda oficial](https://support.google.com/flow/answer/16353333?hl=en), funciona mellor nun ordenador con Chrome ou un navegador similar. Compartiuse no grupo EduMedia-IAG.",
+      "Na aula, o profesorado pode preparar un vídeo de poucos segundos para abrir unha unidade, como unha escena histórica, ou darlle movemento a unha ilustración para unha lección de lingua. Convén revisar cada resultado antes de o amosar, porque pode ter fallos de detalle.",
+      "Entrase cunha conta de Google, escríbese a descrición ou sóbese unha imaxe, escóllese o modelo e xérase. Antes de xerar, a web indica cantos créditos custa.",
+      "A 16 de decembro de 2026, sen subscrición Google dá 50 créditos ao día, segundo a súa [páxina sobre créditos](https://support.google.com/flow/answer/16526234?hl=en). Renóvanse despois da primeira xeración do día e non se acumulan. Un vídeo de ata 8 segundos con Veo 3.1 Lite, en 720p, custa 10 créditos: uns cinco ao día. Sen subscrición, a xeración de vídeo pode non estar dispoñible entre as 14.00 e as 17.00 UTC (das 15.00 ás 18.00 na España peninsular en inverno).",
+      "A axuda esixe ser maior de 18 anos, coa idade verificada, e estar nun [país ou territorio admitido](https://support.google.com/flow/answer/16353544?hl=en), lista na que figura España; unha VPN non serve para saltar esa limitación. Todos os resultados levan unha marca de auga invisible que os identifica como feitos con IA, e a visible é opcional. Non consta que fai Google co que se sube. Flow cambia os seus modelos con frecuencia, como [recolleu o diario o 18 de novembro](pieza:2026-11-17/flow-retirada-veo-omni)."
+    ],
+    "fuentes": [
+      {"titulo": "Google Flow", "url": "https://flow.google/"},
+      {"titulo": "Primeiros pasos con Google Flow (axuda de Google, en inglés)", "url": "https://support.google.com/flow/answer/16353333?hl=en"},
+      {"titulo": "Xestionar os créditos de Google Flow (axuda de Google, en inglés)", "url": "https://support.google.com/flow/answer/16526234?hl=en"},
+      {"titulo": "Onde se pode usar Google Flow (axuda de Google, en inglés)", "url": "https://support.google.com/flow/answer/16353544?hl=en"}
+    ],
+    "herramienta": {"nombre": "Google Flow", "url": "https://flow.google/"},
+    "mensaje": {"grupo": "edumedia", "id": 20},
+    "comprobado": "A 16-12-2026: flow.google redirige (301) a flow.google.com, que responde (Google Flow, estudio creativo de IA para vídeo, imágenes y herramientas). Ayuda oficial: 50 créditos diarios sin suscripción, que se renuevan tras la primera generación y no se acumulan; Veo 3.1 Lite 720p de 4, 6 u 8 s cuesta 10 créditos (5 en Ultra); en horas punta (14:00-17:00 UTC aprox.) sin suscripción puede no haber vídeo; edad mínima 18 verificada; solo en países admitidos (España figura en la lista) y sin VPN; los resultados de Veo, Omni y Nano Banana llevan SynthID invisible y la marca visible es opcional; navegador recomendado, Chromium (Chrome). La ayuda no dice si los datos se usan para entrenar. Mensaje 20 de EduMedia-IAG: enlace a labs.google/flow/about, sin texto. El diario no había presentado Flow (solo piezas de modelos, créditos y retirada de modelos).",
+    "ilustracion": "Un cuaderno de clase con una descripción escrita a mano a la izquierda, una flecha y a la derecha una pequeña tira de fotogramas de una escena histórica animada, con un contador de cinco fichas de créditos junto a la tira.",
+    "ilustracion_alt": "Un caderno coa descrición escrita (rótulo «Descrición») e unha frecha cara a unha tira de fotogramas dunha escena animada (rótulo «Vídeo curto»); debaixo, cinco fichas de créditos (rótulo «Uns cinco vídeos ao día»)."
+  }],
+  "breves": [],
+  "descartado": [
+    "mensaje 2: es la presentación del grupo, no una herramienta ni una técnica",
+    "mensaje 149: es un canal personal de cine hecho con IA; en la ficha del canal no hay una herramienta ni un uso en el aula",
+    "mensaje 970: el artículo enlazado trata de escribir instrucciones estructuradas para tareas de texto y análisis, y no dice nada de imagen, audio ni vídeo",
+    "mensaje 5537: es un anuncio publicitario hecho con IA, sin herramienta ni técnica que se pueda usar en clase",
+    "mensaje 6101: es un vídeo personal de un miembro del grupo, no una herramienta ni una técnica",
+    "mensaje 7100: es un cortometraje presentado a un festival, no una herramienta ni una técnica",
+    "mensaje 7691: la web enlazada es la página personal de un escritor de novela negra, sin relación con la IA ni con el aula"
+  ],
+  "repaso": [
+    "Cuerpo recortado de unas 350 a unas 240 palabras (límite 150-250).",
+    "«Los vídeos los genera Veo» corregido: la ayuda dice que también generan Omni y Nano Banana.",
+    "Añadido que España figura en la lista de países admitidos (comprobado en la ayuda).",
+    "Quitada la mención a Edge como navegador (la ayuda recomienda Chromium, como Chrome).",
+    "Comprobado: no sale ya en el diario como presentación, mensaje 20 es el del recurso, condiciones y créditos confirmados."
+  ]
+}
