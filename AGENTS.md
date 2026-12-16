@@ -180,7 +180,8 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 - **Repositorio de VCE** (ADR 0008 y 0018): `scripts/repositorio.sh FECHA
   [urls]`; la cola se calcula cada noche; los viernes, «La semana del
   repositorio», con la lista de lo ya contado en la semana; cada día, hasta dos de la cola (`MAX_DIA`); un día flojo con la cola vacía, el fondo. El umbral de día flojo (`UMBRAL=4`) es
-  provisional.
+  provisional. La línea de enlaces de cada recurso lleva también a su ficha en el campus de VCE (ADR 0126, `url_campus()`), con la
+  lista que deja cada noche `scripts/campus-vce.py`.
 - **Dibujos** (ADR 0009 y 0014): `scripts/dibujar.sh FECHA [ids]`, en el NAS
   con `docker exec`. Los iconos de Lucide son un recurso, no una plantilla:
   vigilar que los dibujos no se uniformicen. Al probar un redibujo, quitar

@@ -140,6 +140,7 @@ IDIOMAS = {
         "en_biblioteca": "Ver el documento en la Biblioteca digital de ChatGPT-IA-edu",
         "repositorio_enlace": "Repositorio de recursos", "el_recurso": "El recurso", "rec_titulo": "Nombre", "rec_autoria": "Autoría",
         "rec_licencia": "Licencia", "rec_abrir": "Abrir el recurso", "rec_ficha": "Su ficha en el repositorio",
+        "rec_campus": "Su ficha en el campus",
         "en_repositorio": "Ver el Repositorio de recursos de Vibe Coding Educativo", "ampliar": "Ampliar la imagen", "cerrar": "Cerrar",
         "buscar": "Buscar", "buscar_etiqueta": "Buscar en el diario", "buscar_campo": "Escribe lo que buscas",
         "buscar_txt": "Busca en todo lo publicado en el diario, en castellano: artículos, breves, reportajes y la Biblioteca. Encuentra también las formas de una misma palabra: «evaluar» encuentra «evaluación».",
@@ -285,6 +286,7 @@ IDIOMAS = {
         "en_biblioteca": "Mira el document a la Biblioteca digital de ChatGPT-IA-edu",
         "repositorio_enlace": "Repositori de recursos", "el_recurso": "El recurs", "rec_titulo": "Nom", "rec_autoria": "Autoria",
         "rec_licencia": "Llicència", "rec_abrir": "Obre el recurs", "rec_ficha": "La seva fitxa al repositori",
+        "rec_campus": "La seva fitxa al campus",
         "en_repositorio": "Mira el Repositori de recursos de Vibe Coding Educativo", "ampliar": "Amplia la imatge", "cerrar": "Tanca",
         "buscar": "Cerca", "buscar_etiqueta": "Cerca al diari", "buscar_campo": "Escriu el que cerques",
         "buscar_txt": "Cerca en tot el que s'ha publicat al diari, en català: articles, breus, reportatges i la Biblioteca. Troba també les formes d'una mateixa paraula: «avaluar» troba «avaluació».",
@@ -559,6 +561,27 @@ def url_sala(m):
     if not m or m.get("grupo") != "chatgpt" or not m.get("id") or int(m["id"]) not in _SALA_IDS:
         return None
     return SALA_LECTURA + ("" if L["codigo"] == "es" else f"?lang={L['codigo']}") + f"#libro={int(m['id'])}"
+
+
+CAMPUS_VCE = "https://vibe-coding-educativo.github.io/app_edu/campus/"
+_CAMPUS = None
+
+
+def url_campus(r):
+    """Enlace a un recurso del repositorio en su pared del campus de Vibe Coding Educativo (ADR 0126), si ya la tiene:
+    la lista la deja scripts/campus-vce.py en cache/campus-vce.json. Se busca por la dirección que lleva su ficha
+    («?ids=…»), porque el artículo puede enlazar a otra (la web, y no el código). Si no está, None."""
+    global _CAMPUS
+    def llana(u):
+        return re.sub(r"^https?://(www\.)?", "", (u or "").strip().lower()).rstrip("/")
+    if _CAMPUS is None:
+        try:
+            _CAMPUS = {llana(u): k for u, k in json.loads((RAIZ / "cache" / "campus-vce.json").read_text())["claves"].items()}
+        except (OSError, ValueError, KeyError, AttributeError):
+            _CAMPUS = {}
+    de_ficha = urllib.parse.unquote((r.get("ficha") or "").partition("?ids=")[2])
+    k = _CAMPUS.get(llana(de_ficha)) or _CAMPUS.get(llana(r.get("url")))
+    return f"{CAMPUS_VCE}#{k}" if k else None
 
 
 def url_mensaje(m):
@@ -2579,6 +2602,8 @@ def enlaces_recurso(r):
     partes = [enlace(r["url"], L["rec_abrir"])] if r.get("url") else []
     if r.get("ficha"):
         partes.append(enlace(r["ficha"], L["rec_ficha"]))
+    if url_campus(r):
+        partes.append(enlace(url_campus(r), L["rec_campus"]))
     return " · ".join(partes)
 
 
