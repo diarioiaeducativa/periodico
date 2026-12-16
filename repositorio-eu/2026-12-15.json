@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-15",
+  "piezas": [
+    {
+      "id": "diario-de-sesiones-de-educacion-fisica",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "Gela-egunkari batek Gorputz Hezkuntzarako puntuak, taldeak, jolasak eta tenporizadorea biltzen ditu",
+      "entradilla": "Miguel Ángel Contrerasek web bat sortu du Lehen Hezkuntzako Gorputz Hezkuntzako saioak antolatzeko eta saioak egin bitartean oharrak hartzeko, kategorien arabera jolasak bilatzeko bilatzaile batekin.",
+      "cuerpo": [
+        "Diario de sesiones de Educación Física (Gorputz Hezkuntzako saioen egunkaria) Miguel Ángel Contrerasek Geminiren laguntzarekin sortu du, eta Lehen Hezkuntzako Gorputz Hezkuntzako klaseen erregistroa klaseak egiten diren bitartean eramateko pentsatutako web bat da. Nabigatzailean irekitzen da, gaztelaniaz dago eta, irekitzean ikusten denaren arabera, ez du konturik ez saio-hasierarik eskatzen. Pantailan «Gestor de Sesiones Educativas» izenburua du.",
+        "Klaseka funtzionatzen du. Irakasleak klase bat sortzen du, ikasleak gehitzen ditu eta, saio bakoitzean, puntuak eman ahal dizkie. Egilearen arabera, berak 2,5 puntu jarri zituen saio bakoitzeko, hasierako zatirako jolas bat, zati nagusirako bi eta lasaitasunera itzultzeko beste bat pentsatuta. Orriak, gainera, talde-sorgailu bat dauka, nahi diren talde-kopurua adierazteko, eta minutuak eta segundoak dituen tenporizadore bat, jolas bakoitzaren denbora markatzeko. Botoiak daude puntuak berrezartzeko, saioa hurrengo egunerako bikoizteko eta amaitzeko.",
+        "Jolasen bilatzailea kategoriaka antolatuta dago: lateralitatea, gorputz-eskema, indarra, abiadura, herri-jolasak, koordinazioa, oreka, lankidetza-jolasak eta lasaitasunera itzultzea. Egilearen arabera, bakoitzak hamabost jolas azalduta ditu; horien artean saiorako nahi direnak aukeratzen dira, eta saioan geratzen dira idatzita.",
+        "Amaitzean, orriak saioaren balorazio-formulario bat eskaintzen du: aurpegi-eskala batekin puntuatzen dira konpromisoa, diziplina, gozamena eta helburuen lorpena, eta irakaslearen oharrak gehi daitezke. Fitxaren arabera, gordetako saioak zenbakiaren eta data-ren arabera ordenatuta geratzen dira. Orriak ez du esaten datu horiek non gordetzen diren, ikasleen izenak sartu aurretik kontuan hartzea komeni den zerbait.",
+        "Egileak berak aitortzen du hobekuntzak egin ahal izango liratekeela: ez zuen lortu saio bakoitzeko puntuak beste orri batean batzea. Fitxan adierazitako lizentzia Creative Commons BY-SA da; beraz, berrerabili eta egokitu daiteke, emaitza lizentzia berarekin partekatuz."
+      ],
+      "recursos": [
+        {
+          "id": "diario-de-sesiones-de-educacion-fisica",
+          "titulo": "Diario de sesiones de Educación Física",
+          "autoria": "Miguel Ángel Contreras",
+          "url": "https://caramelo1981.github.io/EF/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://caramelo1981.github.io/EF/",
+          "licencia": "Creative Commons BY-SA (Aitorpena-PartekatuBerdin)",
+          "captura": "2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg",
+          "captura_alt": "«Gestor de Sesiones Educativas» orria, klaseak kudeatzeko, saioko ikasleen, talde-sorgailuaren, jolas-bilatzailearen, tenporizadorearen eta saio-historialaren paneletan banatuta.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Diario de sesiones de Educación Física (gaztelaniaz)", "url": "https://caramelo1981.github.io/EF/"},
+        {"titulo": "Aurkezpena Vibe Coding Educativon (gaztelaniaz)", "url": "https://t.me/vceduca/3404"}
+      ],
+      "comprobado": "Abierta la captura (paneles de clases, alumnos, grupos, buscador, temporizador e historial) y la web con WebFetch (sin JavaScript): confirma los paneles, las categorías, el temporizador y el formulario de valoración con caritas y notas, y que no pide cuenta; no dice dónde se guardan los datos. Los quince juegos por categoría, los 2,5 puntos y la mejora pendiente son del mensaje del autor; el orden del historial, de la ficha. Autoría, licencia, niveles, idioma y plataforma coinciden con la entrada."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado «cinco» de las caritas (la página no permite confirmar cuántas son).",
+    "El orden del historial por número y fecha pasa a atribuirse a la ficha, porque en la página aún vacía no se ve."
+  ]
+}

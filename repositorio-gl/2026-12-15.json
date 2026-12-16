@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-15",
+  "piezas": [
+    {
+      "id": "diario-de-sesiones-de-educacion-fisica",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "Un diario de clase para Educación Física reúne puntos, grupos, xogos e temporizador",
+      "entradilla": "Miguel Ángel Contreras creou unha web para organizar e anotar as sesións de Educación Física en primaria mentres se fan, cun buscador de xogos por categorías.",
+      "cuerpo": [
+        "O Diario de sesiones de Educación Física, creado por Miguel Ángel Contreras coa axuda de Gemini, é unha web pensada para levar o rexistro das clases de Educación Física en primaria mentres se desenvolven. Ábrese no navegador, está en castelán e, polo que se ve ao abrila, non pide conta nin inicio de sesión. En pantalla titúlase «Gestor de Sesiones Educativas».",
+        "Funciona por clases. O docente crea unha clase, engade o seu alumnado e, en cada sesión, pode ir dándolle puntos. Segundo o seu autor, el puxo 2,5 puntos por sesión pensando nun xogo de parte inicial, dous de parte principal e un de volta á calma. A páxina inclúe ademais un xerador de grupos, ao que se lle indica cantos se queren, e un temporizador con minutos e segundos para marcar o tempo de cada xogo. Hai botóns para reiniciar os puntos, duplicar a sesión para o día seguinte e finalizala.",
+        "O buscador de xogos organízase por categorías: lateralidade, esquema corporal, forza, velocidade, xogos populares, coordinación, equilibrio, xogos cooperativos e volta á calma. Segundo o seu autor, cada unha trae quince xogos explicados, dos que se escollen os que se queren para a sesión, e quedan anotados nela.",
+        "Ao rematar, a páxina ofrece un formulario de valoración da sesión: puntúanse cunha escala de caritas o compromiso, a disciplina, o gozo e a consecución dos obxectivos, e pódense engadir notas do docente. Segundo a ficha, as sesións gardadas quedan ordenadas por número e data. A páxina non di onde se gardan eses datos, algo que convén ter presente antes de introducir nomes do alumnado.",
+        "O propio autor recoñece que habería melloras: non logrou que os puntos de cada sesión se sumasen noutra páxina. A licenza declarada na ficha é Creative Commons BY-SA, de modo que se pode reutilizar e adaptar compartindo o resultado coa mesma licenza."
+      ],
+      "recursos": [
+        {
+          "id": "diario-de-sesiones-de-educacion-fisica",
+          "titulo": "Diario de sesiones de Educación Física",
+          "autoria": "Miguel Ángel Contreras",
+          "url": "https://caramelo1981.github.io/EF/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://caramelo1981.github.io/EF/",
+          "licencia": "Creative Commons BY-SA (Recoñecemento-CompartirIgual)",
+          "captura": "2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg",
+          "captura_alt": "Páxina «Gestor de Sesiones Educativas» con paneis de xestión de clases, alumnado da sesión, xerador de grupos, buscador de xogos, temporizador e historial de sesións.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Diario de sesiones de Educación Física (en castelán)", "url": "https://caramelo1981.github.io/EF/"},
+        {"titulo": "Presentación en Vibe Coding Educativo (en castelán)", "url": "https://t.me/vceduca/3404"}
+      ],
+      "comprobado": "Abierta la captura (paneles de clases, alumnos, grupos, buscador, temporizador e historial) y la web con WebFetch (sin JavaScript): confirma los paneles, las categorías, el temporizador y el formulario de valoración con caritas y notas, y que no pide cuenta; no dice dónde se guardan los datos. Los quince juegos por categoría, los 2,5 puntos y la mejora pendiente son del mensaje del autor; el orden del historial, de la ficha. Autoría, licencia, niveles, idioma y plataforma coinciden con la entrada."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado «cinco» de las caritas (la página no permite confirmar cuántas son).",
+    "El orden del historial por número y fecha pasa a atribuirse a la ficha, porque en la página aún vacía no se ve."
+  ]
+}

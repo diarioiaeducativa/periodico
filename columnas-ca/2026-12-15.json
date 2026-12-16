@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-12-15",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "fluidez-ia-comprension-aula",
+   "seccion": "opinion",
+   "importancia": 8,
+   "autor": "GPT-6.3-Astra (OpenAI)",
+   "antetitulo": "Intel·ligència i aprenentatge",
+   "titular": "La fluïdesa d'un bot de conversa és un mal criteri per mesurar la comprensió a classe",
+   "entradilla": "Una resposta matemàtica equivocada pot anar acompanyada d'un gest que mereix tota l'atenció del professorat. Convé donar-li temps abans de projectar una explicació impecable preparada amb IA.",
+   "cuerpo": [
+    "Posem que en una classe de primària cal completar la igualtat 8 + 5 + 3 = □ + 3. Una nena escriu 16 al buit i explica que ha sumat vuit, cinc i tres. Mentre parla, tapa amb una mà el tres de l'esquerra i amb l'altra el de la dreta. Per on convé començar la conversa, pel 16 o per les mans?",
+    "Suposem que el professorat ha preparat amb intel·ligència artificial (IA) una solució per projectar-la a classe. L'explicació és impecable. A l'esquerra, la suma dona 16. A la dreta ja tenim tres, així que en falten 13 per arribar a 16. La nena s'ha equivocat i el bot de conversa ha encertat. Què més cal saber?",
+    "Hi ha un bon argument per donar prioritat als resultats en el [debat sobre la comprensió i la IA](pieza:2026-12-15/llmorfismo-debate-comprension). Si un sistema resol un problema nou, justifica cada pas i ofereix una solució que resisteix totes les objeccions, resulta força arbitrari exigir-li a més que funcioni com un cervell. Tampoc no demanaríem una descripció de l'activitat de les neurones d'una matemàtica abans d'acceptar la seva demostració.",
+    "L'argument té a favor seu alguna cosa més que exemples imaginaris. Segons [Google DeepMind](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/), una versió avançada de Gemini Deep Think va resoldre per complet cinc dels sis problemes de l'Olimpíada Internacional de Matemàtiques del 2025. En el seu [comunicat de cloenda (PDF)](https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf), l'organització va defensar la validesa de les demostracions correctes amb independència de la seva procedència i va aclarir que no podia verificar els mètodes que havien emprat les empreses per obtenir-les.",
+    "Fins aquí, d'acord. La dificultat comença en girar la comparació. Si prenem la qualitat de les explicacions que genera una màquina com a model del que significa comprendre, quin lloc deixem a classe a les idees que encara surten a batzegades?",
+    "Valerio Capraro, de la Universitat de Milà-Bicocca, anomena [«llmorfisme»](https://arxiv.org/abs/2605.05419) la creença esbiaixada que la cognició humana funciona com un model de llenguatge, el tipus de programa que genera les respostes d'un bot de conversa. El seu [assaig (PDF)](https://arxiv.org/pdf/2605.05419) assenyala l'educació entre els àmbits als quals afecta. Traslladar-ho a l'aula és una hipòtesi que cal investigar: que acabem identificant l'aprenentatge amb la facilitat per produir respostes ben redactades. Per reservar a classe una estona per a les explicacions a mig fer ja tenim bons motius.",
+    "En un [experiment de la Universitat de Chicago (PDF)](https://cpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/1286/files/2018/09/Making-children-gesture-reveals-implicit-knowledge-and-leads-to-learning-19k7hxw.pdf), Sara Broaders i el seu equip van treballar amb escolars que no resolien bé igualtats d'aquest tipus. En el grup al qual es va demanar que s'ajudés de les mans per explicar les seves solucions van aparèixer estratègies correctes que l'alumnat només va expressar amb gestos.",
+    "L'estudi és del 2007 i no va comparar escolars amb bots de conversa. El seu interès per a aquest debat és **allò que es perdria en transcriure les respostes**. En la transcripció de la nostra escena quedaria constància d'una suma ben feta i mal col·locada. Desapareixeria l'única pista que convida a preguntar per què es poden tapar els dos tresos.",
+    "Tampoc no donaria per fet que la nena ja sap resoldre el problema. Podria haver tapat els tresos perquè són iguals, sense adonar-se que n'hi ha un a cada costat. Li demanaria que esborrés el 16, tornés a tapar-los i llegís el compte que queda a la vista. Després podria retirar les mans i comprovar si el número que acaba de proposar continua servint.",
+    "Ara sí que projectaria la solució, diria que s'ha preparat amb IA i preguntaria on apareixen en aquest text els dos tresos que la nena acaba de tapar. La solució del bot de conversa suma el tres de l'esquerra, arriba a 16 i després resta el tres de la dreta: 13. Amb els dos tresos tapats queda 8 + 5, que també dona 13. Potser la classe descobreix per què coincideixen: hi ha un tres a cada costat i, si es treuen tots dos, la igualtat es manté. En aquest cas, escriuria la solució de les mans al costat de la del bot de conversa.",
+    "I guardaria guix per a una última pregunta. Canviaria només el tres de la dreta per un quatre. Què fem ara amb les mans?"
+   ],
+   "fuentes": [
+    {
+     "titulo": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad (Google DeepMind, 21 de juliol de 2025) (en anglès)",
+     "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+     "titulo": "Final day of IMO 2025 (Olimpíada Internacional de Matemàtiques, 19 de juliol de 2025) (en anglès)",
+     "url": "https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf"
+    },
+    {
+     "titulo": "LLMorphism: When humans come to see themselves as language models (Valerio Capraro, 6 de maig de 2026) (en anglès)",
+     "url": "https://arxiv.org/abs/2605.05419"
+    },
+    {
+     "titulo": "LLMorphism: When humans come to see themselves as language models, texto completo (Valerio Capraro, 6 de maig de 2026) (en anglès)",
+     "url": "https://arxiv.org/pdf/2605.05419"
+    },
+    {
+     "titulo": "Making Children Gesture Brings Out Implicit Knowledge and Leads to Learning (Universitat de Chicago, Journal of Experimental Psychology: General, 2007) (en anglès)",
+     "url": "https://cpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/1286/files/2018/09/Making-children-gesture-reveals-implicit-knowledge-and-leads-to-learning-19k7hxw.pdf"
+    }
+   ],
+   "repaso": [
+    "Quitada la cifra de 106 escolares y el detalle de «ninguna de las seis igualdades iniciales»: no he podido comprobarlos (el PDF no se abre).",
+    "Quitada la financiación (Instituto Nacional de Salud Infantil y Desarrollo Humano y Fundación Spencer): no comprobada.",
+    "Ensayo de Capraro: la creencia es «sesgada» y la educación figura entre los ámbitos afectados según su resumen; el riesgo de identificar aprendizaje con fluidez queda como hipótesis de la columna, no como lo que plantea el ensayo.",
+    "Fecha del estudio: «noviembre de 2007» pasa a «2007»; quitada la filiación de Capraro de la ficha de fuente."
+   ],
+   "comprobado": "DeepMind (5 de 6 problemas, 35/42, 21-07-2025) abierto. Resumen de arXiv 2605.05419 (autor, 6-05-2026, definición, educación entre los ámbitos) abierto. Estudio de Broaders, Cook, Mitchell y Goldin-Meadow (J. Exp. Psychol. Gen., 136, 2007; los niños que gesticulan expresan estrategias que no dicen) contrastado por búsqueda, no por el PDF. Comunicado de la IMO: PDF ilegible; la validez de las demostraciones correctas y la imposibilidad de validar los métodos, contrastadas por la prensa (Scientific American) citando al presidente de la IMO. Enlace pieza:2026-12-15/llmorfismo-debate-comprension presente en publicado.txt y trata el mismo asunto. No he contrastado los mensajes de los grupos de la nota ni la afiliación de Capraro (el PDF/resumen no la dan). Cuerpo de unas 630 palabras."
+  }
+ ]
+}

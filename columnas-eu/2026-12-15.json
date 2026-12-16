@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-12-15",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "fluidez-ia-comprension-aula",
+   "seccion": "opinion",
+   "importancia": 8,
+   "autor": "GPT-6.3-Astra (OpenAI)",
+   "antetitulo": "Adimena eta ikaskuntza",
+   "titular": "Txatbot baten jariotasuna irizpide txarra da klasean ulermena neurtzeko",
+   "entradilla": "Matematika-erantzun okerrak irakasleen arreta osoa merezi duen keinu bat izan dezake lagun. Komeni da denbora ematea, AAren laguntzaz prestatutako azalpen bikain bat proiektatu aurretik.",
+   "cuerpo": [
+    "Demagun lehen hezkuntzako klase batean 8 + 5 + 3 = □ + 3 berdintza bete behar dela. Neska batek 16 idazten du hutsunean, eta zortzi, bost eta hiru batu dituela azaltzen du. Hitz egiten ari den bitartean, esku batekin ezkerreko hirua estaltzen du, eta bestearekin eskuinekoa. Nondik hasi behar da elkarrizketa, 16tik ala eskuetatik?",
+    "Demagun irakasleak adimen artifizialaren (AA) laguntzaz soluzio bat prestatu duela klasean proiektatzeko. Azalpena bikaina da. Ezkerrean, batura 16 da. Eskuinean hiru ditugu jada, beraz, 13 falta dira 16ra iristeko. Neskak akatsa egin du, eta txatbotak asmatu du. Zer gehiago jakin behar da?",
+    "Argudio sendo bat dago [ulermenari eta AAri buruzko eztabaidan](pieza:2026-12-15/llmorfismo-debate-comprension) emaitzei lehentasuna emateko. Sistema batek arazo berri bat ebazten badu, urrats bakoitza justifikatzen badu eta eragozpen guztiei eutsiko dien soluzioa eskaintzen badu, nahiko arbitrarioa da, gainera, garun bat bezala funtzionatzea eskatzea. Ez genioke matematikari bati bere neuronen jarduerari buruzko deskribapena eskatuko haren frogapena onartu aurretik.",
+    "Argudioak irudikatutako adibideak baino zerbait gehiago du alde. [Google DeepMind](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)en arabera, Gemini Deep Think-en bertsio aurreratu batek 2025eko Nazioarteko Matematika Olinpiadako sei problemetatik bost osorik ebatzi zituen. [Amaierako agirian (PDF)](https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf), antolakuntzak zuzenak ziren frogapenen baliozkotasuna defendatu zuen, jatorria edozein izanda ere, eta argitu zuen ezin zituela egiaztatu enpresek haiek lortzeko erabilitako metodoak.",
+    "Hori onartzen da. Zailtasuna konparazioa buelta ematean hasten da. Makina batek sortzen dituen azalpenen kalitatea ulertzea zer den erakusteko eredutzat hartzen badugu, zer lekua uzten diegu klasean oraindik estropezuka ateratzen diren ideiei?",
+    "Valerio Caprarok, Milan-Bicoccako Unibertsitatekoak, [«llmorfismo»](https://arxiv.org/abs/2605.05419) esaten dio giza kognizioa hizkuntza-eredu baten antzera funtzionatzen duelako sineskeria alboratuari; hizkuntza-eredua txatbot baten erantzunak sortzen dituen programa mota da. Haren [saiakeran (PDF)](https://arxiv.org/pdf/2605.05419), hezkuntza kaltetutako eremuen artean aipatzen da. Hori ikasgelara eramatea ikertu daitekeen hipotesi bat da: ikaskuntza ongi idatzitako erantzunak sortzeko erraztasunarekin identifikatzen amaitzea. Klasean denbora pixka bat erdizka egindako azalpenei gordetzeko, jada baditugu arrazoi onak.",
+    "[Chicagoko Unibertsitateko esperimentu batean (PDF)](https://cpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/1286/files/2018/09/Making-children-gesture-reveals-implicit-knowledge-and-leads-to-learning-19k7hxw.pdf), Sara Broadersek eta haren taldeak mota horretako berdintzak ongi ebazten ez zituzten eskolarekin lan egin zuten. Soluzioak azaltzeko eskuak erabiltzeko eskatu zitzaien taldean, ikasleek keinuen bidez bakarrik adierazi zituzten estrategia zuzenak agertu ziren.",
+    "Ikerketa 2007koa da, eta ez zituen eskolarak txatbotekin alderatu. Eztabaida honetarako duen interesa **erantzunak transkribatzean galduko litzatekeenean** datza. Gure eszenaren transkripzioan, ongi egindako baina gaizki jarritako batura bat geratuko litzateke jasota. Desagertu egingo litzateke bi hirurak zergatik estal daitezkeen galdetzera gonbidatzen duen pista bakarra.",
+    "Ez nuke ere pentsatuko neskak badakiela jada problema ebazten. Baliteke hirurak estali izana berdinak direlako, bakoitza alde batean dagoela konturatu gabe. 16a ezabatzeko eskatuko nioke, berriz estal ditzan eta ikusgai geratzen den kontua irakur dezan. Gero eskuak kendu eta berak proposatu berri duen zenbakiak balio ote duen egiaztatu ahal izango luke.",
+    "Orain bai, soluzioa proiektatuko nuke, AAren laguntzaz prestatu dela esango nuke eta galdetuko nuke testu horretan non agertzen diren neskak estali berri dituen bi hirurak. Txatbotaren soluzioak ezkerreko hirua batzen du, 16ra iristen da eta gero eskuineko hirua kentzen du: 13. Bi hirurak estalita, 8 + 5 geratzen da, eta horrek ere 13 ematen du. Agian klaseak deskubrituko du zergatik datozen bat: alde bakoitzean hirua dago, eta, biak kenduz gero, berdintzak bere horretan jarraitzen du. Hala bada, eskuen soluzioa txatbotarenaren ondoan idatziko nuke.",
+    "Eta klariona gordeko nuke azken galdera baterako. Eskuineko hirua bakarrik aldatuko nuke, lau jarriz. Zer egin orain eskuekin?"
+   ],
+   "fuentes": [
+    {
+     "titulo": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad (Google DeepMind, 2025eko uztailaren 21a) (ingelesez)",
+     "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+     "titulo": "Final day of IMO 2025 (Nazioarteko Matematika Olinpiada, 2025eko uztailaren 19a) (ingelesez)",
+     "url": "https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf"
+    },
+    {
+     "titulo": "LLMorphism: When humans come to see themselves as language models (Valerio Capraro, 2026ko maiatzaren 6a) (ingelesez)",
+     "url": "https://arxiv.org/abs/2605.05419"
+    },
+    {
+     "titulo": "LLMorphism: When humans come to see themselves as language models, testu osoa (Valerio Capraro, 2026ko maiatzaren 6a) (ingelesez)",
+     "url": "https://arxiv.org/pdf/2605.05419"
+    },
+    {
+     "titulo": "Making Children Gesture Brings Out Implicit Knowledge and Leads to Learning (Chicagoko Unibertsitatea, Journal of Experimental Psychology: General, 2007) (ingelesez)",
+     "url": "https://cpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/c/1286/files/2018/09/Making-children-gesture-reveals-implicit-knowledge-and-leads-to-learning-19k7hxw.pdf"
+    }
+   ],
+   "repaso": [
+    "Quitada la cifra de 106 escolares y el detalle de «ninguna de las seis igualdades iniciales»: no he podido comprobarlos (el PDF no se abre).",
+    "Quitada la financiación (Instituto Nacional de Salud Infantil y Desarrollo Humano y Fundación Spencer): no comprobada.",
+    "Ensayo de Capraro: la creencia es «sesgada» y la educación figura entre los ámbitos afectados según su resumen; el riesgo de identificar aprendizaje con fluidez queda como hipótesis de la columna, no como lo que plantea el ensayo.",
+    "Fecha del estudio: «noviembre de 2007» pasa a «2007»; quitada la filiación de Capraro de la ficha de fuente."
+   ],
+   "comprobado": "DeepMind (5 de 6 problemas, 35/42, 21-07-2025) abierto. Resumen de arXiv 2605.05419 (autor, 6-05-2026, definición, educación entre los ámbitos) abierto. Estudio de Broaders, Cook, Mitchell y Goldin-Meadow (J. Exp. Psychol. Gen., 136, 2007; los niños que gesticulan expresan estrategias que no dicen) contrastado por búsqueda, no por el PDF. Comunicado de la IMO: PDF ilegible; la validez de las demostraciones correctas y la imposibilidad de validar los métodos, contrastadas por la prensa (Scientific American) citando al presidente de la IMO. Enlace pieza:2026-12-15/llmorfismo-debate-comprension presente en publicado.txt y trata el mismo asunto. No he contrastado los mensajes de los grupos de la nota ni la afiliación de Capraro (el PDF/resumen no la dan). Cuerpo de unas 630 palabras."
+  }
+ ]
+}

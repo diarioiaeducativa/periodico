@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-15",
+  "piezas": [
+    {
+      "id": "diario-de-sesiones-de-educacion-fisica",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "A class diary for PE brings together points, groups, games and a timer",
+      "entradilla": "Miguel Ángel Contreras created a web page to organise and record primary PE sessions as they happen, with a games finder sorted by category.",
+      "cuerpo": [
+        "The Diario de sesiones de Educación Física (“PE session diary”), created by Miguel Ángel Contreras with the help of Gemini, is a web page designed to keep a record of primary school physical education lessons while they are under way. It opens in the browser, is in Spanish and, as far as can be seen on opening it, asks for no account or login. On screen it is titled “Gestor de Sesiones Educativas” (“Educational Session Manager”).",
+        "It works by class. The teacher creates a class, adds the students and can award them points in each session. According to its author, he gave 2.5 points per session, thinking of one game in the warm-up, two in the main part and one in the cool-down. The page also includes a group generator, to which users say how many groups they want, and a timer with minutes and seconds to mark the time of each game. There are buttons to reset the points, duplicate the session for the next day and finish it.",
+        "The games finder is organised by categories: laterality, body schema, strength, speed, traditional games, coordination, balance, cooperative games and cool-down. According to its author, each one comes with fifteen explained games, from which users choose the ones they want for the session, and they are noted down in it.",
+        "At the end, the page offers a session evaluation form: commitment, discipline, enjoyment and achievement of the objectives are scored on a scale of faces, and teacher's notes can be added. According to the entry in the repository, saved sessions are ordered by number and date. The page does not say where this data is kept, something worth bearing in mind before entering students' names.",
+        "The author himself admits there is room for improvement: he did not manage to get the points from each session to add up on another page. The licence declared in the entry is Creative Commons BY-SA, so it can be reused and adapted as long as the result is shared under the same licence."
+      ],
+      "recursos": [
+        {
+          "id": "diario-de-sesiones-de-educacion-fisica",
+          "titulo": "Diario de sesiones de Educación Física",
+          "autoria": "Miguel Ángel Contreras",
+          "url": "https://caramelo1981.github.io/EF/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://caramelo1981.github.io/EF/",
+          "licencia": "Creative Commons BY-SA (Attribution-ShareAlike)",
+          "captura": "2026-12-15-diario-de-sesiones-de-educacion-fisica.jpg",
+          "captura_alt": "The “Gestor de Sesiones Educativas” page with panels for managing classes, session students, a group generator, a games finder, a timer and a session history.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Diario de sesiones de Educación Física (in Spanish)", "url": "https://caramelo1981.github.io/EF/"},
+        {"titulo": "Presentation in Vibe Coding Educativo (in Spanish)", "url": "https://t.me/vceduca/3404"}
+      ],
+      "comprobado": "Abierta la captura (paneles de clases, alumnos, grupos, buscador, temporizador e historial) y la web con WebFetch (sin JavaScript): confirma los paneles, las categorías, el temporizador y el formulario de valoración con caritas y notas, y que no pide cuenta; no dice dónde se guardan los datos. Los quince juegos por categoría, los 2,5 puntos y la mejora pendiente son del mensaje del autor; el orden del historial, de la ficha. Autoría, licencia, niveles, idioma y plataforma coinciden con la entrada."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado “cinco” de las caritas (la página no permite confirmar cuántas son).",
+    "El orden del historial por número y fecha pasa a atribuirse a la ficha, porque en la página aún vacía no se ve."
+  ]
+}

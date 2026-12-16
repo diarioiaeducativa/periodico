@@ -1,0 +1,127 @@
+{
+ "fecha": "2026-12-15",
+ "elegida": {
+  "n": 3,
+  "pieza": "llmorfismo-debate-comprension",
+  "idea": "Tiza niega indignada parecerse a un modelo de lenguaje que suelta frases hechas; al día siguiente, en la reunión en línea con las familias, suelta la suya (la tercera viñeta pasa a videollamada porque es esa reunión).",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la biblioteca, con un ensayo sobre personas e IA.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "libro",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Dice este ensayo que podéis acabar viéndoos como modelos de lenguaje.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "libro",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Yo? ¿Soltar frases hechas con aplomo y sin pensar?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Al día siguiente, en la reunión con las familias.",
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "centro",
+      "mira": "derecha"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Va bien, pero puede dar más de sí.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 3 es la que más gracia tiene: el chasco se lo lleva Tiza sin que nadie lo diga, con la frase de boletín que todo docente ha dicho alguna vez, y el giro lo da el rótulo de la tercera viñeta. Se entiende sin leer la noticia, porque la segunda viñeta explica qué hace un modelo de lenguaje. La 4 queda muy cerca y sale del centro del debate (resultado o proceso), pero su segunda viñeta es de trámite y el remate es más largo. La 2 tiene un buen remate corto, aunque bromea con el fallo de la aplicación de un miembro del grupo. La 1 es previsible y la 5 repite el chiste más visto del detector. Entre la 3 y la 4, además, la 3 varía más: escenarios libres, la cara «enfadado» y la postura «jarras», que no habían salido, y un molde distinto de los tres números anteriores (Tiza se pasa de lista y remata sola).",
+ "retoques": "Primer bocadillo: «empezáis a veros» pasa a «podéis acabar viéndoos», que es lo que dice el ensayo (advierte de que puede pasar, no de que ya pase), y queda más corto (69 caracteres frente a 72). Segundo: «sin pararme a pensar» pasa a «sin pensar», para que corra más. El remate no se toca. Dibujo: en la primera viñeta, Tiza pasa de neutral y abajo a pensativa y con los brazos cruzados (neutral es de sus caras más repetidas y «cruzar» no había salido); en la tercera, de neutral a orgullosa, que es el aplomo que acaba de negar; se queda «senalar», aunque está repetida, porque es el gesto de quien explica en la reunión. Escenarios: biblioteca y videollamada están libres, y el cambio en la tercera viñeta lo pide el chiste. Algoritmo conserva «sostener» porque lleva el libro. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 52 caracteres; no se cambia. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "gemini-agente-no-espana",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "comentario": "Correcto y fiel a la noticia (cuatro países, aquí aún no), pero el remate se ve venir. Casa de noche, Tiza agotada y Algoritmo contento: el molde de siempre."
+  },
+  {
+   "n": 2,
+   "pieza": "camara-evidencias-lopd",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "comentario": "Remate corto y visual, y los datos son los de la pieza (detecta en el dispositivo, revisa el docente). Respeta las prohibiciones por poco: la ironía va al detector, pero el detector es el de la aplicación de un miembro del grupo, y el fallo que se le atribuye (tomar un sol por una cara) no consta."
+  },
+  {
+   "n": 3,
+   "pieza": "llmorfismo-debate-comprension",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "comentario": "La autoironía de Tiza funciona y nadie explica el chiste: lo hacen el rótulo y la frase de boletín. La segunda viñeta lo anuncia un poco."
+  },
+  {
+   "n": 4,
+   "pieza": "llmorfismo-debate-comprension",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "comentario": "Buena idea, la más pegada al debate (resultado frente a proceso), y reconocible. La segunda viñeta («Visto así, tiene su lógica...») es de relleno y el remate pide menos palabras. Caras de Algoritmo de las más repetidas."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "comentario": "El detector que toma a la persona por IA y a la IA por persona es el chiste más visto del tema; el remate de la reunión lo arregla a medias. No nombra al detector ni a nadie."
+  }
+ ]
+}
