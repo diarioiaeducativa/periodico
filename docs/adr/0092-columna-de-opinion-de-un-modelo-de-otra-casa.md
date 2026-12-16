@@ -123,6 +123,14 @@ Juanjo decidió probar GPT-6.3-Astra, también con razonamiento alto, como colum
   la suscripción parecido al de GPT-6.2-Astra. Si falla, sale la de reserva, como siempre; volver atrás es cambiar
   el modelo en `scripts/columna.sh` (o `MODELO_COLUMNA` y `AUTOR_COLUMNA`).
 
+## El público, en el encargo (16-12-2026)
+
+Juanjo encontró difícil de seguir la primera columna de GPT-6.3-Astra (la del 16-12-2026, con una igualdad de primaria
+como ejemplo) y pidió decirle al columnista para quién escribe. El libro de estilo, que recibe con el material, ya lo
+decía, pero su encargo solo le dedicaba media línea. Ahora `encargos/columna.md` nombra al público, pide un solo hilo y
+que los ejemplos expliquen qué se hace, qué resulta y qué demuestran. Hipótesis sin comprobar: que baste con eso; se verá
+en las próximas columnas.
+
 ## Alternativas descartadas
 
 - **Una columna diaria**: no hay un debate de verdad cada día y la voz de un solo columnista cansa.

@@ -32,7 +32,10 @@ búsqueda en la web.
 ## Cómo es la columna
 
 - En español de España, de 600 a 800 palabras en el cuerpo, sin contar las direcciones de los enlaces.
-  Para profesorado y personas interesadas que no están en los grupos: se entiende sin haberlos leído.
+- **Para quién escribes**: docentes de cualquier materia y etapa, familias y personas que empiezan con la IA.
+  No están en los grupos y leen la columna una sola vez, de corrido. Lleva un solo hilo: en cada párrafo se ve
+  qué tiene que ver con la tesis. Si un ejemplo pide hacer una cuenta o imaginar una escena, di con palabras
+  llanas qué se hace, qué resulta y qué demuestra; no dejes que lo deduzcan.
 - **Dentro de los principios del diario** (van con el material): no dicen qué pensar, sino desde dónde se
   opina. El tema y la postura los eliges tú, pero ninguna columna puede defender algo que vaya contra uno de
   ellos.
