@@ -389,6 +389,8 @@ SOL = '<svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 
 
 WEB_JUANJO = "https://bilateria.org"
+# En el pie, su nombre lleva a su página principal, IES Bilateria (17-12-2026: «a partir de ahora cuando en las paginas ponga mi nombre en el pie pondrá la url del ies bilateria»)
+WEB_JUANJO_PIE = "https://jjdeharo.github.io/"
 WEB_RAUL = "https://raultorres-ia.github.io/apps/raul-torres-ai-portfolio/"
 
 def de_mes(mes):
@@ -1384,7 +1386,7 @@ def pie(prof, eds, actual):
     <div class="pie-creditos">
     <p>{L["redactado"]}</p>
     {trad}
-    <p>© {datetime.date.fromisoformat(eds[-1]["fecha"]).year} {enlace(WEB_JUANJO, "Juan José de Haro")} {L["y"]} {enlace(WEB_RAUL, "Raül Torres")}. {L["licencia"]} {enlace("https://creativecommons.org/licenses/by-sa/4.0/" + L["deed"], "CC BY-SA 4.0")}.</p>
+    <p>© {datetime.date.fromisoformat(eds[-1]["fecha"]).year} {enlace(WEB_JUANJO_PIE, "Juan José de Haro")} {L["y"]} {enlace(WEB_RAUL, "Raül Torres")}. {L["licencia"]} {enlace("https://creativecommons.org/licenses/by-sa/4.0/" + L["deed"], "CC BY-SA 4.0")}.</p>
     <p>{L["letra"]} {enlace("https://github.com/productiontype/Newsreader", "Newsreader")} (Production Type, <a href="{prof}{"../" if L["carpeta"] else ""}fuentes/OFL.txt">OFL</a>). {L["iconos"]} {enlace("https://lucide.dev", "Lucide")} (<a href="{prof}{"../" if L["carpeta"] else ""}LICENSE-LUCIDE.txt">ISC</a>).</p>
     <p>{enlace(url_vcer(), L["vcer"])}.</p>
     </div>
