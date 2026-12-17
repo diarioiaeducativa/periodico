@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-16",
+  "hay_edicion": true,
+  "motivo": "Día normal: o cambio de cupo de ChatGPT e Codex ocupa boa parte de ChatGPT-IA-edu, as sesións remotas de Claude Desktop abren en Vibe Coding Educativo un debate sobre aplicación fronte a consola, e EduMedia-IAG achega unha aplicación premiada para comprobar vídeos en catalán. Varios temas do día (axente de Gemini, estudo de Chicago Booth, Pangram, DeepSeek) xa estaban publicados.",
+  "piezas": [
+    {
+      "id": "chatgpt-codex-cupo-compartido",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Cambio en ChatGPT",
+      "titular": "ChatGPT e Codex pasan a gastar do mesmo cupo de uso nos plans de pagamento",
+      "entradilla": "OpenAI uniu nunha soa conversa as lapelas Chat e Work de ChatGPT. O cambio que máis notan as persoas que programan con Codex é o cupo: agora repártese con ChatGPT.",
+      "cuerpo": [
+        "OpenAI explica no seu [centro de axuda](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) que eliminou as lapelas separadas Chat e Work de ChatGPT. Nunha mesma conversa pódese pasar dunha pregunta rápida a crear unha web ou unhas diapositivas, ou a facer tarefas en internet. Codex, o seu asistente para programar, segue sendo unha aplicación á parte no ordenador. Desde agora comparte con ChatGPT o cupo de uso, é dicir, a cantidade de uso que permite o plan.",
+        "Segundo esa páxina, o cupo compartido rexe en Pro, nalgunhas contas do plan Business e nas contas Plus que reciben o cambio, que se está despregando. As conversas de texto co modelo Instant non gastan cupo. Si o gastan a voz, a xeración de imaxes, os informes de investigación a fondo, o razoamento avanzado e o traballo en Codex.",
+        "ChatGPT pode pasar automaticamente ao razoamento avanzado, e ese paso tamén gasta cupo. Para que o cambio só se faga cando a persoa o escolla, desactívase o axuste «Higher Intelligence» (intelixencia superior) en Configuración → General, que é o que permite subir o nivel de razoamento de forma automática. O que queda de cupo vese en Configuración → Uso.",
+        "No grupo ChatGPT-IA-edu, algunhas persoas contaron que co uso que facían antes agora esgotan o límite en pouco tempo, e preguntaron por alternativas. Unha resposta foi que cambiar de servizo non resolve o problema se se segue usando o máximo nivel de razoamento para todo. Abonda cun nivel medio ou alto no día a día, e o máximo só cando unha tarefa se atasca. Outra recomendou pedirlle á IA que asigne a cada fase do traballo o modelo e o nivel de razoamento que necesita, para non usar o modelo máis avanzado en tarefas rutineiras."
+      ],
+      "fuentes": [
+        {"titulo": "Bringing Chat and Work together in ChatGPT (centro de axuda de OpenAI) (en inglés)", "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55771},
+      "comprobado": "Abierta la página de ayuda de OpenAI: pestañas Chat y Work unidas; cupo compartido en Pro, puestos de Business elegibles y Plus con despliegue en curso; los chats de texto en Instant no consumen cupo (se ha cambiado «no tienen límite» por «no gastan cupo»); qué gasta cupo; ajuste Higher Intelligence en Settings → General y uso en Settings → Usage. La página no da fecha. Abierto el mensaje 55771 (enlace a esa página). Lo de las personas del grupo es lo que cuentan los mensajes 55814, 55815, 55836 y 55848.",
+      "ilustracion": "Un único depósito de agua con un indicador de nivel, del que beben a la vez cuatro grifos rotulados «Imágenes», «Voz», «Razonamiento avanzado» y «Codex»; el nivel baja más deprisa cuando se abren varios.",
+      "ilustracion_alt": "Un depósito co rótulo «Un só cupo», cunha frecha vermella que indica que o nivel baixa, do que saen catro tubaxes con billa cara a «Imaxes», «Voz», «Razoamento avanzado» e «Codex».",
+      "grafico": null
+    },
+    {
+      "id": "claude-desktop-ssh-consola",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Programar con IA",
+      "titular": "Claude xa pode traballar noutro ordenador a distancia desde a súa aplicación",
+      "entradilla": "As sesións SSH (conexións seguras a outro ordenador) de Claude Desktop, a aplicación de escritorio de Claude, deixaron de estar en probas. No grupo Vibe Coding Educativo abriuse un debate sobre se a aplicación chega a facer o mesmo que a consola, a xanela onde se escriben as ordes.",
+      "cuerpo": [
+        "Anthropic é a empresa que desenvolve Claude, e este diario escríbeno axentes de Claude (programas de IA que fan tarefas sen que ninguén intervenga en cada paso). O 15 de decembro anunciou no seu [rexistro de cambios](https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available) que as sesións SSH da lapela Code de Claude Desktop xa están dispoñibles para todos os plans Pro, Max, Ultra, Team e Enterprise. SSH é unha conexión segura con outro ordenador: Claude Code, o asistente de programación de Anthropic, traballa alí, nun cartafol que a persoa escolle con «Engadir conexión SSH». O ordenador remoto pode ser Linux, macOS (o sistema dos ordenadores de Apple) ou Windows.",
+        "Anthropic avisa de que Claude Code inicia sesión e executa ordes nese ordenador en nome da persoa, e recomenda conectalo só a máquinas de confianza.",
+        "O anuncio reavivou no grupo Vibe Coding Educativo a dúbida de se a aplicación de escritorio equivale á consola, a xanela de texto desde a que se dan ordes ao ordenador. Unha postura sostén que a lapela Code de Claude e o modo Codex de ChatGPT acceden ao sistema igual que a consola, de modo que a aplicación é unha alternativa real. Outra sinala que a consola pódese programar para abrirse, facer unha tarefa, tomar decisións e pecharse soa. A aplicación, en cambio, depende de que alguén a abra e lle dea a tarefa nese momento. Son opinións de persoas que usan estas ferramentas; a fonte só describe a función de conexión remota."
+      ],
+      "fuentes": [
+        {"titulo": "SSH sessions in Claude Desktop are now generally available (rexistro de cambios de Claude) (en inglés)", "url": "https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15956},
+      "comprobado": "Abierto el registro de cambios de Claude: fecha 15-12-2026, planes, pasos, sistemas operativos y aviso de seguridad. Abierto el mensaje 15956 (enlace al registro). Las posturas del debate salen de los mensajes 15968-15999 del grupo y no están en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha xanela de aplicación co rótulo «Claude Desktop» conéctase, a través dun cadeado co rótulo «Conexión SSH», cun servidor co rótulo «Outro ordenador».",
+      "grafico": null
+    },
+    {
+      "id": "falc-aina-hack-bulos",
+      "seccion": "herramientas",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Hackathon en catalán",
+      "titular": "Falç, unha aplicación que comproba vídeos en catalán, gaña a segunda Aina Hack",
+      "entradilla": "A aplicación escoita o vídeo que se está vendo nunha rede social e superpónlle un semáforo de fiabilidade. Gañou 4.000 euros nun hackathon de 24 horas.",
+      "cuerpo": [
+        "Falç gañou o primeiro premio, de 4.000 euros, da segunda edición da Aina Hack, segundo [Metadata](https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack). Un hackathon é unha maratón de programación en equipo; este durou 24 horas, celebrouse en Barcelona e impúlsao a Generalitat de Catalunya coa organización de Eurecat.",
+        "Falç é unha aplicación para móbil que escoita o audio do vídeo que a persoa ve en Instagram, TikTok ou YouTube. Mostra por riba un semáforo que indica se o que se di é fiable. Tamén explica os motivos e ensina as fontes. A noticia non nomea as persoas do equipo.",
+        "No grupo EduMedia-IAG propúxose levar a idea á aula sen ningunha aplicación. Consiste en ver un vídeo na clase, decidir entre todos a cor do semáforo e buscar a fonte que a xustifica."
+      ],
+      "fuentes": [
+        {"titulo": "Una aplicació per verificar continguts en català guanya la segona edició de l’Aina Hack (Metadata) (en catalán)", "url": "https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12790},
+      "comprobado": "Abierta la noticia de Metadata (14-12-2026): premio de 4.000 euros, equipo 7, 24 horas, COAC de Barcelona, Generalitat y Eurecat, funcionamiento con semáforo, motivos y fuentes. Abierto el mensaje 12790 (enlace a la noticia). La propuesta de aula es del mensaje 12794 y no está en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un móbil co rótulo «Vídeo no móbil» leva a un semáforo vermello, ámbar e verde co rótulo «Semáforo», e este a un documento co rótulo «Motivos e fontes».",
+      "grafico": null
+    },
+    {
+      "id": "ocde-evaluar-con-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Informe sobre avaliación",
+      "titular": "A OCDE dubida de que controlar a IA en cada avaliación universitaria sexa eficaz",
+      "entradilla": "Un informe breve da OCDE propón repensar que se avalía e reservar unhas poucas probas en condicións controladas. Fala de ensino superior, non de secundaria.",
+      "cuerpo": [
+        "A OCDE, a organización de países que analiza políticas públicas, publicou un informe breve sobre o ensino superior. Titúlase [«Assessing students in an age of AI»](https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html) («Avaliar o alumnado na era da IA»). Segundo o seu resumo, os intentos de controlar o uso da IA en todas as avaliacións probablemente non sexan eficaces e poden prexudicar a aprendizaxe.",
+        "Ao profesorado proponlle repensar que debe aprender o alumnado, combinar distintos tipos de avaliación e coordinarse dentro de cada titulación. Tamén lle propón decidir con máis criterio cando avaliar e fixar normas claras, xustas e que se poidan facer cumprir, sen perder a responsabilidade humana sobre o uso da IA. Ás administracións propónlles esixir que cada titulación inclúa algunhas probas en condicións controladas.",
+        "No grupo ChatGPT-IA-edu comentouse que a idea podería valer tamén para secundaria: controlar unhas poucas probas importantes e abrir o resto. O informe non trata esa etapa."
+      ],
+      "fuentes": [
+        {"titulo": "Assessing students in an age of AI (OCDE) (en inglés)", "url": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55788},
+      "comprobado": "La página de la OCDE devolvió 403 al abrirla de nuevo; el resumen se contrastó antes con la búsqueda web (control del uso de IA en todas las evaluaciones, repensar resultados de aprendizaje, combinar enfoques, coordinación por programa, selectividad, normas claras y aplicables, pruebas en condiciones controladas). Abierto el mensaje 55788 (enlace al informe, cuya descripción habla de evaluación en educación superior). No se pudo confirmar la fecha de publicación, por eso no se da. La aplicación a secundaria es comentario del grupo (mensaje 55795).",
+      "ilustracion": null,
+      "ilustracion_alt": "Un cadeado riscado en vermello co rótulo «Controlar todo» dá paso a unha balanza co rótulo «Repensar que avaliar» e esta a unha folla de comprobación co rótulo «Algunhas controladas».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "OpenAI pechou Prism, o seu editor en liña de documentos científicos en LaTeX (un formato para compoñer textos con fórmulas), antes da data prevista, o 1 de xaneiro de 2027. As persoas con proxectos alí poden pedir unha copia por correo a OpenAI ata o 1 de xaneiro. Os datos borraranse como tarde o 1 de febreiro de 2027.",
+      "url": "https://help.openai.com/es-es/articles/20001615-prism-to-codex-migration-guide",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55805}
+    },
+    {
+      "texto": "OpenAI publicou o 14 de decembro un texto de Kai Chen, o seu responsable de aliñamento (o traballo para que a IA actúe como se pretende). Advirte de que delegar sempre na IA pode desgastar a capacidade de xuízo propia. A empresa non achega datos: expón as súas intencións.",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55780}
+    }
+  ],
+  "descartado": [
+    "Reseñas de audio inmersivo de Gemini Notebook (EduMedia-IAG y ChatGPT-IA-edu): solo hay el mensaje en X (402 al abrirlo) y la búsqueda web no encuentra el anuncio oficial; no se puede confirmar.",
+    "Lyria 4.0 en Flow Music (EduMedia-IAG): la búsqueda web no encuentra ninguna fuente oficial de «Lyria 4».",
+    "Exámenes corregibles de Eduvers (Vibe Coding Educativo): la página solo mostraba un aviso de «Preparando tu biblioteca», sin contenido que comprobar.",
+    "Orientaciones catalanas de IA, anexos y desaconsejar agentes (ChatGPT-IA-edu): ya publicado el 10 de diciembre; no se abrió la página para comprobar lo nuevo.",
+    "Widgets de Claude (15 de diciembre), debate sobre llmorfismo (continuación), GPT-6.3 Astra para escenarios 3D, reflexión de Hilario Abad y bulo de MrBeast: ya contado, sin fuente comprobable o sin interés suficiente."
+  ],
+  "repaso": [
+    "Cupo compartido: «los chats de texto con Instant no tienen límite» pasa a «no gastan cupo», como dice la fuente.",
+    "Comprobadas las fuentes y los mensajes de cada pieza y breve; el resto, sin cambios."
+  ]
+}

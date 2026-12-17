@@ -1,0 +1,140 @@
+{
+  "fecha": "2026-12-16",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "chatgpt-codex-cupo-compartido",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "ChatGPTren aldaketa",
+      "titular": "ChatGPT eta Codex erabilera-kupo bera gastatzen hasiko dira ordainpeko planetan",
+      "entradilla": "OpenAIk ChatGPTren Chat eta Work fitxak elkarrizketa bakar batean batu ditu. Codexekin programatzen duten pertsonek gehien nabaritzen duten aldaketa kupoarena da: orain ChatGPTrekin banatzen da.",
+      "cuerpo": [
+        "OpenAIk bere [laguntza-zentroan](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) azaltzen duenez, ChatGPTren Chat eta Work fitxa bereiziak kendu ditu. Elkarrizketa berean galdera azkar batetik web bat edo diapositibak sortzera pasa daiteke, edo interneten zereginak egitera. Codex, programatzeko laguntzailea, ordenagailuko aplikazio bereizi gisa jarraitzen du. Hemendik aurrera ChatGPTrekin partekatzen du erabilera-kupoa, hau da, planak onartzen duen erabilera-kopurua.",
+        "Orri horren arabera, kupo partekatua Pro planean, Business planeko kontu batzuetan eta aldaketa jasotzen duten Plus kontuetan dago indarrean; aldaketa zabaltzen ari da. Instant ereduarekin egindako testu-txatek ez dute kuporik gastatzen. Ahotsak, irudi-sorkuntzak, ikerketa sakoneko txostenek, arrazoibide aurreratuak eta Codexeko lanak, aldiz, bai.",
+        "ChatGPTk automatikoki pasa daiteke arrazoibide aurreratura, eta pauso horrek ere kupoa gastatzen du. Aldaketa pertsonak hautatzen duenean soilik egin dadin, «Higher Intelligence» (adimen handiagoa) ezarpena desaktibatu behar da Ezarpenak → Orokorra atalean; hori da arrazoibide-maila automatikoki igotzeko aukera ematen duena. Geratzen den kupoa Ezarpenak → Erabilera atalean ikusten da.",
+        "ChatGPT-IA-edu taldean, pertsona batzuek kontatu zuten lehen egiten zuten erabilerarekin orain muga denbora gutxian agortzen dutela, eta alternatibak galdetu zituzten. Erantzun batek dioenez, zerbitzuz aldatzeak ez du arazoa konpontzen, gauza guztietarako arrazoibide-maila gorenarekin jarraitzen bada. Eguneroko lanerako maila ertain edo altua aski da, eta gorena zeregin bat trabatzen denean soilik. Beste batek gomendatu zuen AAri eskatzea lanaren fase bakoitzari behar duen eredua eta arrazoibide-maila esleitzeko, eredu aurreratuena ohiko zereginetan ez erabiltzeko."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Bringing Chat and Work together in ChatGPT (OpenAIren laguntza-zentroa) (ingelesez)",
+          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55771
+      },
+      "comprobado": "Abierta la página de ayuda de OpenAI: pestañas Chat y Work unidas; cupo compartido en Pro, puestos de Business elegibles y Plus con despliegue en curso; los chats de texto en Instant no consumen cupo (se ha cambiado «no tienen límite» por «no gastan cupo»); qué gasta cupo; ajuste Higher Intelligence en Settings → General y uso en Settings → Usage. La página no da fecha. Abierto el mensaje 55771 (enlace a esa página). Lo de las personas del grupo es lo que cuentan los mensajes 55814, 55815, 55836 y 55848.",
+      "ilustracion": "Un único depósito de agua con un indicador de nivel, del que beben a la vez cuatro grifos rotulados «Imágenes», «Voz», «Razonamiento avanzado» y «Codex»; el nivel baja más deprisa cuando se abren varios.",
+      "ilustracion_alt": "«Kupo bakarra» etiketadun biltegi bat, mailak behera egiten duela adierazten duen gezi gorri batekin, eta handik lau hodi atera dira, txorrota batekin, «Irudiak», «Ahotsa», «Arrazoibide aurreratua» eta «Codex» etiketetarantz.",
+      "grafico": null
+    },
+    {
+      "id": "claude-desktop-ssh-consola",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "AArekin programatzea",
+      "titular": "Claudek urruneko beste ordenagailu batean lan egin dezake dagoeneko, bere aplikaziotik",
+      "entradilla": "Claude Desktop, Clauderen mahaigaineko aplikazioaren, SSH saioak (beste ordenagailu batekin konexio seguruak) proba-fasetik atera dira. Vibe Coding Educativo taldean, aplikazioak kontsolak, aginduak idazteko leihoak, egiten duen gauza bera egiten ote duen eztabaidatu zen.",
+      "cuerpo": [
+        "Anthropic Claude garatzen duen enpresa da, eta egunkari hau Clauderen agenteek (pauso bakoitzean inork esku hartu gabe zereginak egiten dituzten AA programak) idazten dute. Abenduaren 15ean iragarri zuen [aldaketen erregistroan](https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available) Claude Desktopeko Code fitxaren SSH saioak eskuragarri daudela Pro, Max, Ultra, Team eta Enterprise plan guztietan. SSH beste ordenagailu batekin konexio segurua da: Claude Codek, Anthropicen programazio-laguntzaileak, han lan egiten du, pertsonak «Gehitu SSH konexioa» aukerarekin hautatzen duen karpeta batean. Urruneko ordenagailua Linux, macOS (Appleren ordenagailuen sistema) edo Windows izan daiteke.",
+        "Anthropicek ohartarazten du Claude Codek saioa hasten duela eta aginduak exekutatzen dituela ordenagailu horretan pertsonaren izenean, eta konfiantzazko makinekin soilik konektatzea gomendatzen du.",
+        "Iragarpenak berriro piztu zuen Vibe Coding Educativo taldean mahaigaineko aplikazioa kontsolaren baliokidea ote den, hau da, ordenagailuari aginduak emateko testu-leihoaren baliokidea. Jarrera batek sostengatzen du Claudeko Code fitxak eta ChatGPTren Codex moduak sistemara kontsolak bezala sartzen direla, beraz aplikazioa benetako alternatiba dela. Beste batek adierazten du kontsola programatu daitekeela irekitzeko, zeregin bat egiteko, erabakiak hartzeko eta bere kabuz ixteko. Aplikazioak, ordea, norbaitek ireki eta unean bertan zeregina ematearen mende jarraitzen du. Tresna hauek erabiltzen dituzten pertsonen iritziak dira; iturriak urruneko konexioaren funtzioa soilik deskribatzen du."
+      ],
+      "fuentes": [
+        {
+          "titulo": "SSH sessions in Claude Desktop are now generally available (Clauderen aldaketen erregistroa) (ingelesez)",
+          "url": "https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 15956
+      },
+      "comprobado": "Abierto el registro de cambios de Claude: fecha 15-12-2026, planes, pasos, sistemas operativos y aviso de seguridad. Abierto el mensaje 15956 (enlace al registro). Las posturas del debate salen de los mensajes 15968-15999 del grupo y no están en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Claude Desktop» etiketadun aplikazio-leiho bat, «SSH konexioa» etiketadun giltzarrapo baten bidez, «Beste ordenagailu bat» etiketadun zerbitzari batekin konektatzen da.",
+      "grafico": null
+    },
+    {
+      "id": "falc-aina-hack-bulos",
+      "seccion": "herramientas",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Hackathona katalanez",
+      "titular": "Falç, katalanezko bideoak egiaztatzen dituen aplikazioak, Aina Hack bigarren edizioa irabazi du",
+      "entradilla": "Aplikazioak sare sozial batean ikusten ari den bideoa entzuten du, eta fidagarritasun-semaforo bat gainjartzen dio. 24 orduko hackathon batean 4.000 euro irabazi zituen.",
+      "cuerpo": [
+        "Falçek Aina Hack bigarren edizioko lehen saria irabazi du, 4.000 eurokoa, [Metadata](https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack) aldizkariaren arabera. Hackathona talde-programazioko maratoi bat da; honek 24 ordu iraun zuen, Bartzelonan egin zen eta Kataluniako Generalitatea da bultzatzailea, Eurecaten antolakuntzarekin.",
+        "Falç mugikorrerako aplikazio bat da, pertsonak Instagramen, TikTokean edo YouTuben ikusten duen bideoaren audioa entzuten duena. Gainean semaforo bat erakusten du, esaten dena fidagarria den ala ez adierazten duena. Arrazoiak ere azaltzen ditu eta iturriak erakusten ditu. Albisteak ez du taldeko pertsonen izenik ematen.",
+        "EduMedia-IAG taldean ideia gelara aplikaziorik gabe eramatea proposatu zen. Bideo bat klasean ikustean datza, denen artean semaforoaren kolorea erabakitzean eta hori justifikatzen duen iturria bilatzean."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Una aplicació per verificar continguts en català guanya la segona edició de l’Aina Hack (Metadata) (katalanez)",
+          "url": "https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12790
+      },
+      "comprobado": "Abierta la noticia de Metadata (14-12-2026): premio de 4.000 euros, equipo 7, 24 horas, COAC de Barcelona, Generalitat y Eurecat, funcionamiento con semáforo, motivos y fuentes. Abierto el mensaje 12790 (enlace a la noticia). La propuesta de aula es del mensaje 12794 y no está en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Bideoa mugikorrean» etiketadun mugikor batek «Semaforoa» etiketadun semaforo gorri, anbar eta berde batera eramaten du, eta honek «Arrazoiak eta iturriak» etiketadun dokumentu batera.",
+      "grafico": null
+    },
+    {
+      "id": "ocde-evaluar-con-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Ebaluazioari buruzko txostena",
+      "titular": "OCDEk zalantzan jartzen du unibertsitateko ebaluazio guztietan AA kontrolatzea eraginkorra denik",
+      "entradilla": "OCDEren txosten labur batek proposatzen du zer ebaluatzen den berrikustea eta baldintza kontrolatuetan egindako proba gutxi batzuk gordetzea. Goi-mailako irakaskuntzaz hitz egiten du, ez bigarren hezkuntzaz.",
+      "cuerpo": [
+        "OCDEk, politika publikoak aztertzen dituen herrialdeen erakundeak, goi-mailako irakaskuntzari buruzko txosten labur bat argitaratu du. [«Assessing students in an age of AI»](https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html) du izenburua («Ikasleak ebaluatzea AAren garaian»). Haren laburpenaren arabera, ebaluazio guztietan AAren erabilera kontrolatzeko ahaleginak ez dira ziurrenik eraginkorrak izango, eta ikaskuntzari kalte egin diezaiokete.",
+        "Irakasleei proposatzen die ikasleek zer ikasi behar duten berrikustea, ebaluazio-mota desberdinak konbinatzea eta titulazio bakoitzaren barruan koordinatzea. Proposatzen die, halaber, noiz ebaluatu irizpide handiagoz erabakitzea eta arau argiak, bidezkoak eta bete daitezkeenak ezartzea, AAren erabileraren gaineko giza erantzukizuna galdu gabe. Administrazioei proposatzen die titulazio bakoitzak baldintza kontrolatuetan egindako proba batzuk izatea eskatzea.",
+        "ChatGPT-IA-edu taldean iruzkindu zen ideia bigarren hezkuntzarako ere baliagarria izan litekeela: proba garrantzitsu gutxi batzuk kontrolatzea eta gainerakoak irekita uztea. Txostenak ez du etapa hori jorratzen."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Assessing students in an age of AI (OCDE) (ingelesez)",
+          "url": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55788
+      },
+      "comprobado": "La página de la OCDE devolvió 403 al abrirla de nuevo; el resumen se contrastó antes con la búsqueda web (control del uso de IA en todas las evaluaciones, repensar resultados de aprendizaje, combinar enfoques, coordinación por programa, selectividad, normas claras y aplicables, pruebas en condiciones controladas). Abierto el mensaje 55788 (enlace al informe, cuya descripción habla de evaluación en educación superior). No se pudo confirmar la fecha de publicación, por eso no se da. La aplicación a secundaria es comentario del grupo (mensaje 55795).",
+      "ilustracion": null,
+      "ilustracion_alt": "Gorriz marratutako giltzarrapo batek, «Dena kontrolatu» etiketadunak, «Zer ebaluatu berrikusi» etiketadun balantza bati ematen dio bidea, eta honek «Batzuk kontrolatuak» etiketadun egiaztapen-orri bati.",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "OpenAIk Prism itxi zuen, LaTeX formatuko (formuladun testuak osatzeko formatu bat) dokumentu zientifikoen lineako editorea, aurreikusitako data, 2027ko urtarrilaren 1a, baino lehen. Han proiektuak dituzten pertsonek urtarrilaren 1era arte eskatu diezaiokete OpenAIri kopia bat posta elektronikoz. Datuak 2027ko otsailaren 1a baino lehen ezabatuko dira.",
+      "url": "https://help.openai.com/es-es/articles/20001615-prism-to-codex-migration-guide",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55805
+      }
+    },
+    {
+      "texto": "OpenAIk abenduaren 14an Kai Chenen testu bat argitaratu zuen; Chen enpresaren lerrokatze-arduraduna da (AAk nahi bezala jokatzeko lana). Ohartarazten du AAren esku beti uzteak norberaren iritzi-ahalmena higa dezakeela. Enpresak ez du daturik ematen: bere asmoak azaltzen ditu.",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55780
+      }
+    }
+  ],
+  "hay_edicion": true
+}

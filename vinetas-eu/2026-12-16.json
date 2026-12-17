@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-16",
+ "elegida": {
+  "n": 3,
+  "pieza": "falc-aina-hack-bulos",
+  "idea": "Algoritmok bere fidagarritasun-semaforoa eskatzen du, berde ateratzeaz ziur; Klarionek datu baten iturriaz galdetzen dio, eta lotsak kolorea jartzen dio.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gelan, bideoak egiaztatzen dituen semaforoarekin.",
+     "escenario": "aula",
+     "objeto": "movil",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Aplikazio batek semaforoa jartzen die bideoei: berdea, esaten dutena fidagarria bada.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Jarri iezadazu niri bat. Berde finkoa.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eginda. Zein iturritatik dator lehen eman zenidan datua?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Gorria.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

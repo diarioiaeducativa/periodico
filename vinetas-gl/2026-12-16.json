@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-16",
+ "elegida": {
+  "n": 3,
+  "pieza": "falc-aina-hack-bulos",
+  "idea": "Algoritmo pide o seu propio semáforo de fiabilidade, seguro de saír verde; Tiza pregúntalle pola fonte dun dato e o rubor póñelle a cor.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na aula, co semáforo que comproba vídeos.",
+     "escenario": "aula",
+     "objeto": "movil",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Unha aplicación pon un semáforo aos vídeos: verde se o que din é fiable.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Pónme un a min. Verde fixo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Feito. De que fonte é o dato que me deches antes?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Vermello.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

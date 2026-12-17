@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-16",
+ "elegida": {
+  "n": 3,
+  "pieza": "falc-aina-hack-bulos",
+  "idea": "Algoritmo pide su propio semáforo de fiabilidad, seguro de salir verde; Tiza le pregunta por la fuente de un dato y el rubor le pone el color.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el aula, con el semáforo que comprueba vídeos.",
+     "escenario": "aula",
+     "objeto": "movil",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Una aplicación pone un semáforo a los vídeos: verde si lo que dicen es fiable.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Ponme uno a mí. Verde fijo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hecho. ¿De qué fuente es el dato que me diste antes?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Rojo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 3 tiene el mejor remate de las cinco: una sola palabra, y el color lo pone el dibujo (el rubor de Algoritmo), así que texto e imagen rematan juntos. Se entiende sin leer la noticia, porque la primera viñeta explica el semáforo, y no inventa nada: la aplicación pone un semáforo de fiabilidad y enseña las fuentes. La 1 (el cupo) queda muy cerca en gracia, pero es el molde más gastado (Algoritmo se pasa de celo y Tiza acaba con las manos en la cabeza) y su remate es hablado; la 4 tiene una buena frase final, pero dos viñetas de lectura de informe; la 2 se apoya en un tópico ajeno a la noticia y la 5 se ve venir desde la segunda viñeta. Gracia de la elegida: 8; no ha hecho falta un afinado a fondo.",
+ "retoques": "Texto: «Saldría verde siempre» pasa a «Verde fijo» y la pregunta de la segunda viñeta se acorta («¿De qué fuente es el dato que me diste antes?»); el primer bocadillo no se toca ni se alarga. Dibujo: en la primera viñeta Tiza lleva el móvil (postura «sostener»), porque la aplicación comprueba vídeos del móvil y así se evita repetir «señalar» en la primera y la tercera; «señalar» se queda solo en el remate, donde apunta al rubor. Algoritmo empieza «orgulloso» en vez de «contento», que es su cara más repetida estos días y además prepara mejor el chasco. Variedad: el aula es escenario libre y no salió en los tres números anteriores; el móvil no repite objeto; salen caras sin usar (cargando, riendo, avergonzado). Remata Tiza, como ayer, pero los dos remates anteriores no son del mismo personaje y hoy el chasco se lo lleva Algoritmo con un remate casi mudo. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 48 caracteres; se deja igual. Ningún bocadillo pasa de 90 caracteres (el más largo, 78).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "chatgpt-codex-cupo-compartido",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena escalada y datos correctos (razonamiento avanzado, informe, voz e imagen gastan cupo). Es el molde más gastado: Algoritmo se pasa de celo y Tiza se desespera."
+  },
+  {
+   "n": 2,
+   "pieza": "claude-desktop-ssh-consola",
+   "gracia": 6.5,
+   "claridad": 7.5,
+   "remate": 6.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El chasco se lo lleva Algoritmo y cualquier docente reconoce el ordenador que se actualiza, pero es un tópico que apenas sale de la noticia; primer bocadillo largo y explicativo."
+  },
+  {
+   "n": 3,
+   "pieza": "falc-aina-hack-bulos",
+   "gracia": 8,
+   "claridad": 8.5,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Remate de una palabra que completa el dibujo. No se ríe de la aplicación ni de sus autores, sino de la IA que no sabe de dónde saca sus datos."
+  },
+  {
+   "n": 4,
+   "pieza": "ocde-evaluar-con-ia",
+   "gracia": 7,
+   "claridad": 6.5,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena frase final y molde poco usado (los dos contra la coordinación), pero la primera viñeta copia el titular y la segunda es una lista; Algoritmo «riendo» al empezar no viene a cuento."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Ironía limpia, con Tiza como la que cae, pero previsible desde la segunda viñeta y con una viñeta central que solo hace tiempo."
+  }
+ ]
+}

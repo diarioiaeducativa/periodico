@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-16",
+ "elegida": {
+  "n": 3,
+  "pieza": "falc-aina-hack-bulos",
+  "idea": "Algorisme demana el seu propi semàfor de fiabilitat, segur que sortirà verd; Guix li pregunta per la font d'una dada i el rubor li posa el color.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A l'aula, amb el semàfor que comprova vídeos.",
+     "escenario": "aula",
+     "objeto": "movil",
+     "lleva": "tiza",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Una aplicació posa un semàfor als vídeos: verd si el que diuen és fiable.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Posa'n un a mi. Verd fix.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Fet. De quina font és la dada que m'has donat abans?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Vermell.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

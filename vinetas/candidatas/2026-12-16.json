@@ -1,0 +1,411 @@
+{
+ "fecha": "2026-12-16",
+ "candidatas": [
+  {
+   "pieza": "chatgpt-codex-cupo-compartido",
+   "idea": "Tiza solo pregunta si mañana llueve y Algoritmo gasta todo el cupo en razonamiento avanzado, informe, voz e imagen antes de contestar.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con el nuevo cupo de uso.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Solo quiero saber si mañana llueve.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Marchando: razonamiento avanzado.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Y un informe de investigación a fondo, con voz y una imagen de la borrasca.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Pero llueve o no?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Eso ya no cabe en el cupo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "claude-desktop-ssh-consola",
+   "idea": "Algoritmo presume de trabajar a distancia en otro ordenador y elige el de la sala de informática, que cuarenta minutos después sigue instalando actualizaciones.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, estrenando el trabajo a distancia.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ya trabajo en otro ordenador a distancia. Entro, ejecuto órdenes y listo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y en cuál vas a entrar?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "En el de la sala de informática. Vuelvo en un segundo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Cuarenta minutos después.",
+      "escenario": "aula",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Sigue instalando actualizaciones.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "falc-aina-hack-bulos",
+   "idea": "Algoritmo pide su propio semáforo de fiabilidad, seguro de salir verde; Tiza le pregunta por la fuente de un dato y el rubor le pone el color.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, con el semáforo que comprueba vídeos.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Una aplicación pone un semáforo a los vídeos: verde si lo que dicen es fiable.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Ponme uno a mí. Saldría verde siempre.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Hecho. ¿De qué fuente sale el dato que me has dado antes?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Rojo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "ocde-evaluar-con-ia",
+   "idea": "Tiza lee lo que propone la OCDE en vez de controlar la IA en todo; al llegar a «coordinarse dentro de cada titulación», Algoritmo admite que era más fácil controlarlo a él.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, con el informe de la OCDE.",
+      "escenario": "despacho",
+      "objeto": "folio",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La OCDE: controlar la IA en toda evaluación universitaria difícilmente funcionará.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Ya era hora. ¿Y qué propone?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "folio",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Unas pocas pruebas controladas, repensar qué se aprende...",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "...y coordinarnos dentro de cada titulación.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Era más fácil controlarme a mí.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-2",
+   "idea": "Tiza lee que delegar siempre en la IA puede desgastar el juicio propio, duda si será para tanto y acaba preguntándole a Algoritmo qué opina.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, leyendo sobre delegar en la IA.",
+      "escenario": "casa_noche",
+      "objeto": "movil",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "«Delegar siempre en la IA puede desgastar la capacidad de juicio propia.»",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Será para tanto? Esto hay que meditarlo bien...",
+        "tipo": "piensa"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Algoritmo, ¿tú qué opinas?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-16",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "chatgpt-codex-cupo-compartido",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Canvi a ChatGPT",
+      "titular": "ChatGPT i Codex passen a gastar de la mateixa quota d'ús als plans de pagament",
+      "entradilla": "OpenAI ha unit en una sola conversa les pestanyes Chat i Work de ChatGPT. El canvi que més noten les persones que programen amb Codex és la quota: ara es reparteix amb ChatGPT.",
+      "cuerpo": [
+        "OpenAI explica al seu [centre d'ajuda](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) que ha eliminat les pestanyes separades Chat i Work de ChatGPT. En una mateixa conversa es pot passar d'una pregunta ràpida a crear un web o unes diapositives, o a fer tasques a internet. Codex, el seu assistent per programar, continua sent una aplicació a part a l'ordinador. A partir d'ara comparteix amb ChatGPT la quota d'ús, és a dir, la quantitat d'ús que permet el pla.",
+        "Segons aquesta pàgina, la quota compartida regeix a Pro, en alguns comptes del pla Business i en els comptes Plus que reben el canvi, que s'està desplegant. Les converses de text amb el model Instant no gasten quota. Sí que en gasten la veu, la generació d'imatges, els informes d'investigació a fons, el raonament avançat i el treball a Codex.",
+        "ChatGPT pot passar automàticament al raonament avançat, i aquest pas també gasta quota. Perquè el canvi només es faci quan la persona ho triï, es desactiva l'ajust «Higher Intelligence» (intel·ligència superior) a Configuració → General, que és el que permet pujar el nivell de raonament de manera automàtica. El que queda de quota es veu a Configuració → Ús.",
+        "Al grup ChatGPT-IA-edu, algunes persones van explicar que amb l'ús que feien abans ara esgoten el límit en poc temps, i van preguntar per alternatives. Una resposta va ser que canviar de servei no resol el problema si se segueix fent servir el nivell de raonament màxim per a tot. N'hi ha prou amb un nivell mitjà o alt en el dia a dia, i el màxim només quan una tasca s'encalla. Una altra va recomanar demanar a la IA que assigni a cada fase del treball el model i el nivell de raonament que necessita, per no fer servir el model més avançat en tasques rutinàries."
+      ],
+      "fuentes": [
+        {"titulo": "Bringing Chat and Work together in ChatGPT (centre d'ajuda d'OpenAI) (en anglès)", "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55771},
+      "comprobado": "Abierta la página de ayuda de OpenAI: pestañas Chat y Work unidas; cupo compartido en Pro, puestos de Business elegibles y Plus con despliegue en curso; los chats de texto en Instant no consumen cupo (se ha cambiado «no tienen límite» por «no gastan cupo»); qué gasta cupo; ajuste Higher Intelligence en Settings → General y uso en Settings → Usage. La página no da fecha. Abierto el mensaje 55771 (enlace a esa página). Lo de las personas del grupo es lo que cuentan los mensajes 55814, 55815, 55836 y 55848.",
+      "ilustracion": "Un único depósito de agua con un indicador de nivel, del que beben a la vez cuatro grifos rotulados «Imágenes», «Voz», «Razonamiento avanzado» y «Codex»; el nivel baja más deprisa cuando se abren varios.",
+      "ilustracion_alt": "Un dipòsit amb el rètol «Una sola quota», amb una fletxa vermella que indica que el nivell baixa, del qual surten quatre canonades amb aixeta cap a «Imatges», «Veu», «Raonament avançat» i «Codex».",
+      "grafico": null
+    },
+    {
+      "id": "claude-desktop-ssh-consola",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Programar amb IA",
+      "titular": "Claude ja pot treballar en un altre ordinador a distància des de la seva aplicació",
+      "entradilla": "Les sessions SSH (connexions segures a un altre ordinador) de Claude Desktop, l'aplicació d'escriptori de Claude, han deixat de ser en proves. Al grup Vibe Coding Educativo es va obrir un debat sobre si l'aplicació arriba a fer el mateix que la consola, la finestra on s'escriuen les ordres.",
+      "cuerpo": [
+        "Anthropic és l'empresa que desenvolupa Claude, i aquest diari l'escriuen agents de Claude (programes d'IA que fan tasques sense que ningú intervingui en cada pas). El 15 de desembre va anunciar al seu [registre de canvis](https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available) que les sessions SSH de la pestanya Code de Claude Desktop ja estan disponibles per a tots els plans Pro, Max, Ultra, Team i Enterprise. SSH és una connexió segura amb un altre ordinador: Claude Code, l'assistent de programació d'Anthropic, hi treballa, en una carpeta que la persona tria amb «Afegir connexió SSH». L'ordinador remot pot ser Linux, macOS (el sistema dels ordinadors d'Apple) o Windows.",
+        "Anthropic adverteix que Claude Code inicia sessió i executa ordres en aquest ordinador en nom de la persona, i recomana connectar-lo només a màquines de confiança.",
+        "L'anunci va reavivar al grup Vibe Coding Educativo el dubte de si l'aplicació d'escriptori equival a la consola, la finestra de text des de la qual es donen ordres a l'ordinador. Una postura sosté que la pestanya Code de Claude i el mode Codex de ChatGPT accedeixen al sistema igual que la consola, de manera que l'aplicació és una alternativa real. Una altra assenyala que la consola es pot programar perquè s'obri, faci una tasca, prengui decisions i es tanqui sola. L'aplicació, en canvi, depèn que algú l'obri i li doni la tasca en aquell moment. Són opinions de persones que fan servir aquestes eines; la font només descriu la funció de connexió remota."
+      ],
+      "fuentes": [
+        {"titulo": "SSH sessions in Claude Desktop are now generally available (registre de canvis de Claude) (en anglès)", "url": "https://claude.com/es/changelog/ssh-sessions-in-claude-desktop-are-generally-available"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 15956},
+      "comprobado": "Abierto el registro de cambios de Claude: fecha 15-12-2026, planes, pasos, sistemas operativos y aviso de seguridad. Abierto el mensaje 15956 (enlace al registro). Las posturas del debate salen de los mensajes 15968-15999 del grupo y no están en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una finestra d'aplicació amb el rètol «Claude Desktop» es connecta, a través d'un cadenat amb el rètol «Connexió SSH», amb un servidor amb el rètol «Un altre ordinador».",
+      "grafico": null
+    },
+    {
+      "id": "falc-aina-hack-bulos",
+      "seccion": "herramientas",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Hackató en català",
+      "titular": "Falç, una aplicació que comprova vídeos en català, guanya la segona Aina Hack",
+      "entradilla": "L'aplicació escolta el vídeo que s'està veient en una xarxa social i hi superposa un semàfor de fiabilitat. Va guanyar 4.000 euros en una hackató de 24 hores.",
+      "cuerpo": [
+        "Falç ha guanyat el primer premi, de 4.000 euros, de la segona edició de l'Aina Hack, segons [Metadata](https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack). Una hackató és una marató de programació en equip; aquesta va durar 24 hores, es va celebrar a Barcelona i la impulsa la Generalitat de Catalunya amb l'organització d'Eurecat.",
+        "Falç és una aplicació per al mòbil que escolta l'àudio del vídeo que la persona veu a Instagram, TikTok o YouTube. Hi mostra a sobre un semàfor que indica si el que es diu és fiable. També explica els motius i ensenya les fonts. La notícia no anomena les persones de l'equip.",
+        "Al grup EduMedia-IAG es va proposar portar la idea a l'aula sense cap aplicació. Consisteix a veure un vídeo a classe, decidir entre tots el color del semàfor i buscar la font que el justifica."
+      ],
+      "fuentes": [
+        {"titulo": "Una aplicació per verificar continguts en català guanya la segona edició de l’Aina Hack (Metadata)", "url": "https://www.metadata.cat/noticia/6685/aplicacio-verificar-continguts-catala-guanya-segona-edicio-aina-hack"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12790},
+      "comprobado": "Abierta la noticia de Metadata (14-12-2026): premio de 4.000 euros, equipo 7, 24 horas, COAC de Barcelona, Generalitat y Eurecat, funcionamiento con semáforo, motivos y fuentes. Abierto el mensaje 12790 (enlace a la noticia). La propuesta de aula es del mensaje 12794 y no está en la fuente.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un mòbil amb el rètol «Vídeo al mòbil» porta a un semàfor vermell, ambre i verd amb el rètol «Semàfor», i aquest a un document amb el rètol «Motius i fonts».",
+      "grafico": null
+    },
+    {
+      "id": "ocde-evaluar-con-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Informe sobre avaluació",
+      "titular": "L'OCDE dubta que controlar la IA en cada avaluació universitària sigui eficaç",
+      "entradilla": "Un informe breu de l'OCDE proposa repensar què s'avalua i reservar unes poques proves en condicions controlades. Parla d'ensenyament superior, no de secundària.",
+      "cuerpo": [
+        "L'OCDE, l'organització de països que analitza polítiques públiques, ha publicat un informe breu sobre l'ensenyament superior. Es titula [«Assessing students in an age of AI»](https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html) («Avaluar l'alumnat en l'era de la IA»). Segons el seu resum, els intents de controlar l'ús de la IA en totes les avaluacions probablement no siguin eficaços i poden perjudicar l'aprenentatge.",
+        "Al professorat li proposa repensar què ha d'aprendre l'alumnat, combinar diferents tipus d'avaluació i coordinar-se dins de cada titulació. També li proposa decidir amb més criteri quan avaluar i fixar normes clares, justes i que es puguin fer complir, sense perdre la responsabilitat humana sobre l'ús de la IA. A les administracions els proposa exigir que cada titulació inclogui algunes proves en condicions controlades.",
+        "Al grup ChatGPT-IA-edu es va comentar que la idea podria valer també per a secundària: controlar unes poques proves importants i obrir la resta. L'informe no tracta aquesta etapa."
+      ],
+      "fuentes": [
+        {"titulo": "Assessing students in an age of AI (OCDE) (en anglès)", "url": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55788},
+      "comprobado": "La página de la OCDE devolvió 403 al abrirla de nuevo; el resumen se contrastó antes con la búsqueda web (control del uso de IA en todas las evaluaciones, repensar resultados de aprendizaje, combinar enfoques, coordinación por programa, selectividad, normas claras y aplicables, pruebas en condiciones controladas). Abierto el mensaje 55788 (enlace al informe, cuya descripción habla de evaluación en educación superior). No se pudo confirmar la fecha de publicación, por eso no se da. La aplicación a secundaria es comentario del grupo (mensaje 55795).",
+      "ilustracion": null,
+      "ilustracion_alt": "Un cadenat ratllat en vermell amb el rètol «Controlar-ho tot» dona pas a una balança amb el rètol «Repensar què avaluar» i aquesta a un full de comprovació amb el rètol «Algunes de controlades».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "OpenAI va tancar Prism, el seu editor en línia de documents científics en LaTeX (un format per compondre textos amb fórmules), abans de la data prevista, l'1 de gener del 2027. Les persones amb projectes allà poden demanar una còpia per correu a OpenAI fins a l'1 de gener. Les dades s'esborraran com a màxim l'1 de febrer del 2027.",
+      "url": "https://help.openai.com/es-es/articles/20001615-prism-to-codex-migration-guide",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55805}
+    },
+    {
+      "texto": "OpenAI va publicar el 14 de desembre un text de Kai Chen, el seu responsable d'alineament (el treball perquè la IA actuï com es pretén). Adverteix que delegar sempre en la IA pot desgastar la capacitat de judici pròpia. L'empresa no aporta dades: exposa les seves intencions.",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55780}
+    }
+  ]
+}
