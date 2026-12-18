@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-17",
+  "piezas": [
+    {
+      "id": "ia-investigacion-cientifica-libro",
+      "seccion": "biblioteca",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Libro de acceso abierto",
+      "titular": "Un libro enseña a investigar con IA qué delegar, qué comprobar y cómo declarar su uso, con un caso simulado",
+      "entradilla": "Dos docentes de la Universidad Nacional Mayor de San Marcos siguen una misma pregunta, desde la búsqueda de fuentes hasta la declaración de uso, con sesenta registros inventados. El libro es de 2026 y se puede descargar gratis.",
+      "cuerpo": [
+        "«Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento» es un libro de 114 páginas de Ronald Jesús Alarcón Anco y Ada Lucía Gallegos Ruiz Conejo, ambos de la Universidad Nacional Mayor de San Marcos (Perú). Lo publica en 2026 la editorial ecuatoriana Oriente-Manabí (OM Editorial), que dice que sus libros pasan una evaluación por pares doble ciego, con licencia CC BY-NC-SA 4.0. No es una guía de una administración educativa: es una obra académica, pensada según su introducción para estudiantes de posgrado, docentes y equipos de investigación.",
+        "Su tesis es que la IA no cambia qué es investigar, sino cuántas decisiones pasan por una herramienta, y que cada una necesita una comprobación y una persona que responda. Para ello propone distinguir, antes de pedir nada, si se busca «una propuesta, una transformación o una ejecución». La tabla 1 lo resume por tareas (delimitar el problema, revisar literatura, preparar datos, analizar, comunicar): el apoyo posible de la IA, la comprobación necesaria, la decisión que sigue siendo humana y el límite. Entre esos límites: «Una referencia plausible puede ser falsa» y «La fluidez no demuestra validez».",
+        "El hilo conductor es un caso didáctico. Un archivo de 60 registros inventados, de S001 a S060, relaciona las horas semanales de estudio autónomo con una puntuación. Los autores insisten en que no hay estudiantes reales y en que la relación positiva la puso el propio generador, con un coeficiente de 1,1. Por eso el libro no extrae ninguna conclusión sobre cuánto estudiar: el análisis (Pearson 0,8492, Spearman 0,8438) sirve para enseñar el procedimiento, que se contrasta con una segunda implementación y con una prueba que retira una observación cada vez.",
+        "La parte más útil para entender cómo se revisa es el error que el libro introduce a propósito. Una copia de trabajo conservó sesenta filas pero solo cincuenta y nueve códigos únicos tras perder una ausencia, y daba un coeficiente de 0,1511. La auditoría del capítulo IV (tabla 13) lo detecta y calcula la huella SHA-256 del archivo para comprobar que es el del capítulo 3. Ese resultado se marca como no aceptable.",
+        "El capítulo IV trata la ética con marco legal peruano, y el propio libro avisa de que la persona que lo lea en otro país debe mirar su normativa. Aun así, el consejo práctico vale en cualquier sitio: minimizar antes de enviar. Se trabaja primero con el diccionario de variables y no con los registros, porque pedir al mismo asistente que elimine información que ya recibió «desplaza la protección a una fase posterior a la exposición que se quería evitar».",
+        "El capítulo V cierra con la comunicación y la autoría. Recoge la posición del Committee on Publication Ethics: una herramienta de IA no puede figurar como autora, y las personas que firman responden también de las partes asistidas. Propone una declaración de uso por actividades, no un «se utilizó IA» genérico. La del propio libro dice que se usó ChatGPT para apoyar la estructura y redacción, que los números se ejecutaron en Python y que no consta el identificador exacto del modelo.",
+        "Tiene límites. El caso es simulado, así que no aporta evidencia sobre cómo estudia el alumnado ni sobre la eficacia de ninguna herramienta, y el libro lo dice varias veces. El marco jurídico es peruano y el tono es denso, de modo que se lee mejor por capítulos. Tampoco trata el alumnado de secundaria: su ámbito es la investigación universitaria y de posgrado.",
+        "Un docente que dirija un trabajo de investigación puede empezar por la tabla 1 y por la 15, la de las tareas y controles de una declaración de uso, como plantilla para pedir al alumnado qué hizo la IA, qué comprobó él y qué registro conserva. El diario ya contó cómo [Cataluña propone acompañar el Trabajo de Investigación de bachillerato con IA](pieza:2026-12-11/cat-treball-recerca-ia), con cuaderno y declaración de uso. Si interesa la evaluación, enlaza con [los detectores de IA que no sirven como prueba](pieza:2026-11-14/detectores-ia-evaluar-proceso): el libro cita el estudio de Liang et al. (2023) sobre los errores con textos de autores no nativos de inglés y propone juzgar la integridad por fuentes, registros y correspondencia entre afirmaciones y evidencia."
+      ],
+      "documento": {
+        "titulo": "Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento",
+        "autoria": "Ronald Jesús Alarcón Anco y Ada Lucía Gallegos Ruiz Conejo (Universidad Nacional Mayor de San Marcos); Oriente-Manabí Editorial",
+        "anyo": "2026",
+        "idioma": "castellano",
+        "licencia": "CC BY-NC-SA 4.0",
+        "url": "https://doi.org/10.63618/omeditorial/l43"
+      },
+      "fuentes": [
+        {"titulo": "Libro en el catálogo de OM Editorial (DOI 10.63618/omeditorial/l43)", "url": "https://doi.org/10.63618/omeditorial/l43"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55919},
+      "comprobado": "Contrastado con el texto completo del PDF de la entrada: autoría, año, 114 páginas, licencia, evaluación por pares, citas literales (propuesta/transformación/ejecución, tabla 1, desplaza la protección), cifras del caso (60 registros, 1,1, 0,8492, 0,8438, 0,1511, 59 códigos), tabla 13, tabla 15, COPE y Liang et al., y la declaración de uso. El DOI redirige al catálogo de OM Editorial (no he podido abrir la ficha final). No he comprobado las normas peruanas ni los estudios que el libro cita: se atribuyen al libro. Enlaces a lo publicado comprobados en publicado.txt.",
+      "ilustracion_alt": "Una escalera de cinco peldaños sube de «Pregunta» a «Declaración de uso»; a la derecha, un documento marcado «Caso simulado» y debajo una copia tachada en rojo con el rótulo «Copia rechazada».",
+      "ilustracion": "Un esquema en cinco peldaños, de la pregunta a la declaración de uso, con a un lado un fichero de sesenta filas con un sello «simulado» y, junto a él, una lupa sobre una copia con una fila menos que se aparta con una cruz.",
+      "repaso": [
+        "Recortado de unas 1.150 a unas 690 palabras (límite 700): quitados los detalles de leyes peruanas, la recta de regresión, la fecha de la revisión normativa y la frase sobre la formación de los autores, que no se pudo confirmar entera.",
+        "Citas literales y cifras comprobadas con el PDF; corregido «retira un registro cada vez» a «una observación cada vez» y la declaración de uso a lo que dice el texto («apoyar la estructura y redacción»).",
+        "Enlaces a cat-treball-recerca-ia y detectores-ia-evaluar-proceso: claves en publicado.txt y tema coherente."
+      ]
+    }
+  ],
+  "ya_contado": [],
+  "descartado": []
+}

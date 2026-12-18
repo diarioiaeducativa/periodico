@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-17",
+ "elegida": {
+  "n": 1,
+  "pieza": "google-buscador-sin-ia-centros",
+  "idea": "El buscador del centro podrá ir sin resúmenes de IA y a Algoritmo lo que le asusta es que el alumnado se acostumbre a leer los resultados.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el despacho, configurando el buscador del centro.",
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "El buscador del centro se podrá poner sin resúmenes de IA.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Sin resúmenes? ¿Y qué hará el alumnado con los resultados?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Leerlos.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Y si se acostumbran?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (8): se entiende sin haber leído la noticia, el «Leerlos.» de Tiza prepara y el remate de Algoritmo, corto, da la vuelta al miedo de siempre (que el alumnado no lea) sin explicarlo. No se inventa nada: la versión sin resúmenes de IA para centros está en el artículo. Además remata Algoritmo, como pide el resumen tras dos remates de Tiza, y el chasco se lo lleva él, no el molde gastado de Tiza harta. La 2 y la 3 se quedan en 6,5: la 2 explica su remate y se ríe del claustro; la 3 tiene un buen remate mudo, pero la pregunta de Algoritmo está forzada para prepararlo. La 5 repite la mecánica de la 1 con un remate que se anuncia («Por una vez…») y la 4 no se entiende sola.",
+ "retoques": "Texto: fuera «Google» del primer bocadillo (la ironía va a la tecnología, no a una empresa por su nombre) y más corto; el primer bocadillo de la viñeta 2 también se acorta («qué hará» por «qué va a hacer»), no se alarga. Remate intacto. Dibujo: Tiza acaba «orgulloso» en vez de «riendo», que fue su cara final en el número anterior; lo demás se queda, porque Algoritmo acaba con cara y postura que no habían salido (preocupado, manos a la cabeza) y Tiza usa pensar, encoger y cruzar, que tampoco. Escenario despacho, libre, y es donde se configura el buscador. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 52 caracteres; no se toca. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "google-buscador-sin-ia-centros",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "El mejor remate: breve, inesperado y de Algoritmo. Nombraba a Google sin necesidad; quitado."
+  },
+  {
+   "n": 2,
+   "pieza": "gemini-live-duplex",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Buena idea (en el claustro ya se habla a la vez), pero el remate la explica en dos frases y la broma cae sobre el profesorado, al límite de reírse de un colectivo."
+  },
+  {
+   "n": 3,
+   "pieza": "intef-microcurso-vibe-coding",
+   "gracia": 6.5,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate mudo eficaz, pero «¿Y quién sabe aquí corregir?» está puesto solo para servirlo y Algoritmo enfadado no es el personaje."
+  },
+  {
+   "n": 4,
+   "pieza": "breve-1",
+   "gracia": 4.5,
+   "claridad": 5,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Primer bocadillo que es una lista; el «cargando» una hora después no deja claro que el chiste es que no tiene palabras propias."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Misma mecánica que la 1 con remate anunciado («Por una vez…»); que haya que leer los cinco anexos antes de usar la IA no lo dice la noticia."
+  }
+ ]
+}

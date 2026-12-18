@@ -1,0 +1,396 @@
+{
+ "fecha": "2026-12-17",
+ "candidatas": [
+  {
+   "pieza": "google-buscador-sin-ia-centros",
+   "idea": "El buscador del centro podrá ir sin resúmenes de IA y a Algoritmo lo que le asusta es que el alumnado se acostumbre a leer los resultados.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, configurando el buscador del centro.",
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Google dejará poner el buscador del centro sin resúmenes de IA.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Sin resúmenes? ¿Y qué va a hacer el alumnado con los resultados?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Leerlos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y si se acostumbran?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gemini-live-duplex",
+   "idea": "Tiza presume de que en el claustro ya se habla a la vez desde hace años y Algoritmo le recuerda que el modelo nuevo, además, escucha.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, esperando a que empiece la reunión.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Ya hay un modelo de voz que escucha y habla a la vez!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Bah. En este claustro llevamos años haciéndolo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Hablar a la vez, sí. El modelo además escucha.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "intef-microcurso-vibe-coding",
+   "idea": "El microcurso enseña a corregir lo que hace la IA; Algoritmo pregunta ofendido quién sabe aquí corregir y Tiza, sin decir nada, señala su montón de exámenes.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, entre exámenes y un microcurso.",
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El microcurso dice que lo que hace la IA hay que probarlo y corregirlo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Corregirme? ¿A mí? ¿Y quién sabe aquí corregir?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "De los tres hábitos para usar la IA, Algoritmo promete el tercero, explicarlo con palabras propias, y una hora después sigue cargando.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, con la IA en el orden del día.",
+      "escenario": "claustro",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Tres hábitos con la IA: preguntar bien, contrastar y explicarlo con palabras propias.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Los cumplo yo! Empiezo por el tercero: te lo explico con palabras propias.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Una hora después.",
+      "escenario": "claustro",
+      "objeto": "reloj",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": []
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-2",
+   "idea": "Ante los cinco anexos de las orientaciones sobre IA, por una vez es Algoritmo el que pide que le hagan el resumen.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, con las orientaciones sobre IA.",
+      "escenario": "despacho",
+      "objeto": "papeles",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Las orientaciones sobre IA traen cinco anexos: infografías, autorización familiar...",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "papeles",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Cinco? ¿Y hay que leérselos todos antes de usarme?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Enteros.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "papeles",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Por una vez, el resumen lo pido yo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

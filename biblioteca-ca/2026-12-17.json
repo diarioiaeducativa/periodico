@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-17",
+  "piezas": [
+    {
+      "id": "ia-investigacion-cientifica-libro",
+      "seccion": "biblioteca",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Llibre d'accés obert",
+      "titular": "Un llibre ensenya a investigar amb IA què delegar, què comprovar i com declarar-ne l'ús, amb un cas simulat",
+      "entradilla": "Dos docents de la Universitat Nacional Major de San Marcos segueixen una mateixa pregunta, des de la cerca de fonts fins a la declaració d'ús, amb seixanta registres inventats. El llibre és del 2026 i es pot descarregar gratis.",
+      "cuerpo": [
+        "«Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento» és un llibre de 114 pàgines de Ronald Jesús Alarcón Anco i Ada Lucía Gallegos Ruiz Conejo, tots dos de la Universitat Nacional Major de San Marcos (Perú). El publica el 2026 l'editorial equatoriana Oriente-Manabí (OM Editorial), que diu que els seus llibres passen una avaluació per parells de doble cec, amb llicència CC BY-NC-SA 4.0. No és una guia d'una administració educativa: és una obra acadèmica, pensada segons la introducció per a estudiants de postgrau, docents i equips de recerca.",
+        "La tesi és que la IA no canvia què és investigar, sinó quantes decisions passen per una eina, i que cadascuna necessita una comprovació i una persona que en respongui. Per a això proposa distingir, abans de demanar res, si es busca «una proposta, una transformació o una execució». La taula 1 ho resumeix per tasques (delimitar el problema, revisar la literatura, preparar dades, analitzar, comunicar): el suport possible de la IA, la comprovació necessària, la decisió que continua sent humana i el límit. Entre aquests límits: «Una referència plausible pot ser falsa» i «La fluïdesa no demostra validesa».",
+        "El fil conductor és un cas didàctic. Un arxiu de 60 registres inventats, de S001 a S060, relaciona les hores setmanals d'estudi autònom amb una puntuació. Els autors insisteixen que no hi ha estudiants reals i que la relació positiva la va posar el mateix generador, amb un coeficient d'1,1. Per això el llibre no n'extreu cap conclusió sobre quant cal estudiar: l'anàlisi (Pearson 0,8492, Spearman 0,8438) serveix per ensenyar el procediment, que es contrasta amb una segona implementació i amb una prova que retira una observació cada vegada.",
+        "La part més útil per entendre com es revisa és l'error que el llibre introdueix a propòsit. Una còpia de treball va conservar seixanta files però només cinquanta-nou codis únics després de perdre una absència, i donava un coeficient de 0,1511. L'auditoria del capítol IV (taula 13) ho detecta i calcula l'empremta SHA-256 de l'arxiu per comprovar que és el del capítol 3. Aquest resultat es marca com a no acceptable.",
+        "El capítol IV tracta l'ètica amb marc legal peruà, i el mateix llibre avisa que qui el llegeixi en un altre país ha de mirar-ne la normativa. Tot i això, el consell pràctic val a qualsevol lloc: minimitzar abans d'enviar. Es treballa primer amb el diccionari de variables i no amb els registres, perquè demanar al mateix assistent que elimini informació que ja ha rebut «desplaça la protecció a una fase posterior a l'exposició que es volia evitar».",
+        "El capítol V tanca amb la comunicació i l'autoria. Recull la posició del Committee on Publication Ethics: una eina d'IA no pot figurar com a autora, i qui signa respon també de les parts assistides. Proposa una declaració d'ús per activitats, no un «s'ha utilitzat IA» genèric. La del mateix llibre diu que es va utilitzar ChatGPT per donar suport a l'estructura i la redacció, que els nombres es van executar en Python i que no consta l'identificador exacte del model.",
+        "Té límits. El cas és simulat, de manera que no aporta evidència sobre com estudia l'alumnat ni sobre l'eficàcia de cap eina, i el llibre ho diu diverses vegades. El marc jurídic és peruà i el to és dens, per la qual cosa es llegeix millor per capítols. Tampoc no tracta l'alumnat de secundària: el seu àmbit és la recerca universitària i de postgrau.",
+        "Un docent que dirigeixi un treball de recerca pot començar per la taula 1 i per la 15, la de les tasques i controls d'una declaració d'ús, com a plantilla per demanar a l'alumnat què va fer la IA, què va comprovar ell i quin registre conserva. El diari ja va explicar com [Catalunya proposa acompanyar el Treball de Recerca de batxillerat amb IA](pieza:2026-12-11/cat-treball-recerca-ia), amb quadern i declaració d'ús. Si interessa l'avaluació, enllaça amb [els detectors d'IA que no serveixen com a prova](pieza:2026-11-14/detectores-ia-evaluar-proceso): el llibre cita l'estudi de Liang et al. (2023) sobre els errors amb textos d'autors no nadius d'anglès i proposa jutjar la integritat per fonts, registres i correspondència entre afirmacions i evidència."
+      ],
+      "documento": {
+        "titulo": "Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento",
+        "autoria": "Ronald Jesús Alarcón Anco i Ada Lucía Gallegos Ruiz Conejo (Universitat Nacional Major de San Marcos); Oriente-Manabí Editorial",
+        "anyo": "2026",
+        "idioma": "castellà",
+        "licencia": "CC BY-NC-SA 4.0",
+        "url": "https://doi.org/10.63618/omeditorial/l43"
+      },
+      "fuentes": [
+        {"titulo": "Llibre al catàleg d'OM Editorial (DOI 10.63618/omeditorial/l43) (en castellà)", "url": "https://doi.org/10.63618/omeditorial/l43"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55919},
+      "comprobado": "Contrastado con el texto completo del PDF de la entrada: autoría, año, 114 páginas, licencia, evaluación por pares, citas literales (propuesta/transformación/ejecución, tabla 1, desplaza la protección), cifras del caso (60 registros, 1,1, 0,8492, 0,8438, 0,1511, 59 códigos), tabla 13, tabla 15, COPE y Liang et al., y la declaración de uso. El DOI redirige al catálogo de OM Editorial (no he podido abrir la ficha final). No he comprobado las normas peruanas ni los estudios que el libro cita: se atribuyen al libro. Enlaces a lo publicado comprobados en publicado.txt.",
+      "ilustracion_alt": "Una escala de cinc graons puja de «Pregunta» a «Declaració d'ús»; a la dreta, un document marcat «Cas simulat» i a sota una còpia ratllada en vermell amb el rètol «Còpia rebutjada».",
+      "ilustracion": "Un esquema en cinco peldaños, de la pregunta a la declaración de uso, con a un lado un fichero de sesenta filas con un sello «simulado» y, junto a él, una lupa sobre una copia con una fila menos que se aparta con una cruz.",
+      "repaso": [
+        "Recortado de unas 1.150 a unas 690 palabras (límite 700): quitados los detalles de leyes peruanas, la recta de regresión, la fecha de la revisión normativa y la frase sobre la formación de los autores, que no se pudo confirmar entera.",
+        "Citas literales y cifras comprobadas con el PDF; corregido «retira un registro cada vez» a «una observación cada vez» y la declaración de uso a lo que dice el texto («apoyar la estructura y redacción»).",
+        "Enlaces a cat-treball-recerca-ia y detectores-ia-evaluar-proceso: claves en publicado.txt y tema coherente."
+      ]
+    }
+  ],
+  "ya_contado": [],
+  "descartado": []
+}

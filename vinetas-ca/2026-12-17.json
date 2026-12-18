@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-17",
+ "elegida": {
+  "n": 1,
+  "pieza": "google-buscador-sin-ia-centros",
+  "idea": "El cercador del centre podrà anar sense resums d'IA i el que espanta Algorisme és que l'alumnat s'acostumi a llegir els resultats.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Al despatx, configurant el cercador del centre.",
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "El cercador del centre es podrà posar sense resums d'IA.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Sense resums? I què farà l'alumnat amb els resultats?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Llegir-los.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "I si s'hi acostumen?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

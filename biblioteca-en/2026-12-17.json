@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-17",
+  "piezas": [
+    {
+      "id": "ia-investigacion-cientifica-libro",
+      "seccion": "biblioteca",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Open-access book",
+      "titular": "A book teaches how to research with AI: what to delegate, what to check and how to declare its use, with a simulated case",
+      "entradilla": "Two lecturers at the National University of San Marcos follow a single question, from the search for sources to the declaration of use, using sixty invented records. The book dates from 2026 and can be downloaded free of charge.",
+      "cuerpo": [
+        "“Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento” (“Artificial intelligence applied to scientific research: tools, ethics and new ways of producing knowledge”) is a 114-page book by Ronald Jesús Alarcón Anco and Ada Lucía Gallegos Ruiz Conejo, both of the National University of San Marcos (Peru). It was published in 2026 by the Ecuadorian publisher Oriente-Manabí (OM Editorial), which says its books undergo double-blind peer review, under a CC BY-NC-SA 4.0 licence. It is not a guide from an education authority: it is an academic work, intended, according to its introduction, for postgraduate students, lecturers and research teams.",
+        "Its thesis is that AI does not change what research is, but how many decisions pass through a tool, and that each one needs checking and a person who answers for it. To that end it proposes distinguishing, before asking for anything, whether one is looking for “a proposal, a transformation or an execution”. Table 1 summarises it by task (defining the problem, reviewing the literature, preparing data, analysing, communicating): the support AI can offer, the check required, the decision that remains human and the limit. Among those limits: “A plausible reference can be false” and “Fluency does not demonstrate validity”.",
+        "The thread running through the book is a teaching case. A file of 60 invented records, from S001 to S060, relates weekly hours of independent study to a score. The authors insist that there are no real students and that the positive relationship was built in by the generator itself, with a coefficient of 1.1. For that reason the book draws no conclusion about how much to study: the analysis (Pearson 0.8492, Spearman 0.8438) serves to teach the procedure, which is cross-checked against a second implementation and against a test that removes one observation at a time.",
+        "The most useful part for understanding how a review works is the error the book introduces on purpose. A working copy kept sixty rows but only fifty-nine unique codes after losing an absence, and gave a coefficient of 0.1511. The audit in chapter IV (table 13) detects it and calculates the file’s SHA-256 fingerprint to check that it is the one from chapter 3. That result is marked as not acceptable.",
+        "Chapter IV deals with ethics within a Peruvian legal framework, and the book itself warns that readers in another country should check their own regulations. Even so, the practical advice holds anywhere: minimise before sending. Work first with the data dictionary and not with the records, because asking the same assistant to remove information it has already received “shifts the protection to a stage after the exposure one wanted to avoid”.",
+        "Chapter V closes with communication and authorship. It sets out the position of the Committee on Publication Ethics: an AI tool cannot be listed as an author, and those who sign are also answerable for the assisted parts. It proposes a declaration of use broken down by activity, not a generic “AI was used”. The book’s own says that ChatGPT was used to support the structure and drafting, that the numbers were run in Python and that the exact model identifier is not recorded.",
+        "It has limits. The case is simulated, so it provides no evidence about how students study or about the effectiveness of any tool, and the book says so several times. The legal framework is Peruvian and the tone is dense, so it is better read chapter by chapter. Nor does it cover secondary school students: its scope is university and postgraduate research.",
+        "A teacher supervising a research project can start with table 1 and table 15, the one on the tasks and checks of a declaration of use, as a template for asking students what the AI did, what they checked themselves and what record they keep. The paper has already reported how [Catalonia proposes supporting the Bachillerato research project with AI](pieza:2026-12-11/cat-treball-recerca-ia), with a notebook and a declaration of use. If assessment is the interest, it links with [AI detectors that do not work as proof](pieza:2026-11-14/detectores-ia-evaluar-proceso): the book cites the study by Liang et al. (2023) on errors with texts by non-native English authors and proposes judging integrity by sources, records and the match between claims and evidence."
+      ],
+      "documento": {
+        "titulo": "Inteligencia artificial aplicada a la investigación científica: herramientas, ética y nuevas formas de producir conocimiento",
+        "autoria": "Ronald Jesús Alarcón Anco and Ada Lucía Gallegos Ruiz Conejo (National University of San Marcos); Oriente-Manabí Editorial",
+        "anyo": "2026",
+        "idioma": "Spanish",
+        "licencia": "CC BY-NC-SA 4.0",
+        "url": "https://doi.org/10.63618/omeditorial/l43"
+      },
+      "fuentes": [
+        {"titulo": "Book in the OM Editorial catalogue (DOI 10.63618/omeditorial/l43) (in Spanish)", "url": "https://doi.org/10.63618/omeditorial/l43"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55919},
+      "comprobado": "Contrastado con el texto completo del PDF de la entrada: autoría, año, 114 páginas, licencia, evaluación por pares, citas literales (propuesta/transformación/ejecución, tabla 1, desplaza la protección), cifras del caso (60 registros, 1,1, 0,8492, 0,8438, 0,1511, 59 códigos), tabla 13, tabla 15, COPE y Liang et al., y la declaración de uso. El DOI redirige al catálogo de OM Editorial (no he podido abrir la ficha final). No he comprobado las normas peruanas ni los estudios que el libro cita: se atribuyen al libro. Enlaces a lo publicado comprobados en publicado.txt.",
+      "ilustracion_alt": "A staircase of five steps rises from “Question” to “Declaration of use”; on the right, a document marked “Simulated case” and below it a copy crossed out in red with the label “Rejected copy”.",
+      "ilustracion": "Un esquema en cinco peldaños, de la pregunta a la declaración de uso, con a un lado un fichero de sesenta filas con un sello “simulado” y, junto a él, una lupa sobre una copia con una fila menos que se aparta con una cruz.",
+      "repaso": [
+        "Recortado de unas 1.150 a unas 690 palabras (límite 700): quitados los detalles de leyes peruanas, la recta de regresión, la fecha de la revisión normativa y la frase sobre la formación de los autores, que no se pudo confirmar entera.",
+        "Citas literales y cifras comprobadas con el PDF; corregido “retira un registro cada vez” a “una observación cada vez” y la declaración de uso a lo que dice el texto (“apoyar la estructura y redacción”).",
+        "Enlaces a cat-treball-recerca-ia y detectores-ia-evaluar-proceso: claves en publicado.txt y tema coherente."
+      ]
+    }
+  ],
+  "ya_contado": [],
+  "descartado": []
+}

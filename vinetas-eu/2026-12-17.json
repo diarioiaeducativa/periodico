@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-17",
+ "elegida": {
+  "n": 1,
+  "pieza": "google-buscador-sin-ia-centros",
+  "idea": "Ikastetxeko bilatzailea AAren laburpenik gabe jarri ahal izango da, eta Algoritmori beldurra ematen diona da ikasleak emaitzak irakurtzera ohitzea.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Bulegoan, ikastetxeko bilatzailea konfiguratzen.",
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Ikastetxeko bilatzailea AAren laburpenik gabe jarri ahal izango da.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Laburpenik gabe? Eta zer egingo dute ikasleek emaitzekin?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Irakurri.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "despacho",
+     "objeto": "portatil",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Eta ohitzen badira?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

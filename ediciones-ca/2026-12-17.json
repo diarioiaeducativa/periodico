@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-17",
+  "hay_edicion": true,
+  "motivo": "Día normal. Tres artículos, uno por grupo; ChatGPT-IA-edu giró en torno al cupo de ChatGPT y Codex y a la OCDE, ya publicados el 17 de diciembre, y lo nuevo es la rectificación de Google sobre el buscador escolar.",
+  "piezas": [
+    {
+      "id": "google-buscador-sin-ia-centros",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Google i els centres",
+      "titular": "Google deixarà que els centres escolars triïn un cercador sense resums d'IA",
+      "entradilla": "Segons Google, en els pròxims mesos els centres de primària i secundària podran desactivar els resums d'IA, el mode IA i la cerca amb la càmera. Les famílies podran fer el mateix amb l'aplicació Family Link.",
+      "cuerpo": [
+        "Google va anunciar el 16 de desembre, al [seu blog](https://blog.google/products-and-platforms/products/education/ai-products-controls/), nous controls per a centres i famílies. El diari havia recollit abans [la protesta perquè el cercador escolar anava unit als seus resums d'IA](pieza:2026-12-10/google-buscador-ia-escuelas). També va recollir [el temor dels districtes que rebutjaven aquesta IA a perdre el cercador](pieza:2026-11-20/google-distritos-ia-buscador).",
+        "Segons l'anunci, en els pròxims mesos les persones que administren els centres de primària i secundària de tot el món podran triar una versió del cercador sense resums d'IA («AI Overviews»), sense mode IA i sense Lens, la cerca a partir d'una foto. Conservarà les pestanyes de web, imatges, vídeos, notícies i llibres. L'elecció es farà a la configuració d'administrador, per grups d'alumnat que defineixi el centre, per exemple per cursos; no la decideix cada docent.",
+        "La fitxa de configuració que Google ensenya té quatre opcions: la versió estàndard, una d'«aprenentatge millorat» en proves, la versió sense IA i el bloqueig del cercador. A més, Gemini, l'assistent amb IA de Google, estarà desactivat per defecte als centres. Les famílies podran activar la versió sense IA als comptes dels seus fills amb Family Link.",
+        "Google presenta els canvis juntament amb un acord amb la FTC, l'agència de consum dels EUA, pel qual continuarà oferint controls i avisos a famílies i centres. La pàgina de Google no dona més detalls de l'acord. Els terminis exactes i l'arribada a Espanya no consten a l'anunci."
+      ],
+      "fuentes": [
+        {"titulo": "Providing schools and parents controls for AI products (blog de Google, 16 de desembre del 2026) (en anglès)", "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55883},
+      "comprobado": "Reabierto el anuncio en blog.google: fecha (16 de diciembre), versión del buscador sin AI Overviews, AI Mode ni Lens, «en los próximos meses», administración por grupos, cuatro opciones, Gemini desactivado por defecto, Family Link y acuerdo con la FTC sin más términos. Lo del mensaje sobre 1.000 millones de dólares, borrado de datos y aprobación judicial no está en el anuncio: fuera. Enlaces a los dos artículos anteriores comprobados en publicado. Mensaje 55883 abierto: enlaza el blog.",
+      "ilustracion": "Un esquema con cuatro puertas etiquetadas como las opciones del buscador escolar (estándar, aprendizaje mejorado, solo web, bloqueado) y una persona administradora que elige una por cada grupo de alumnado.",
+      "ilustracion_alt": "Un birret amb el rètol «Tria el centre» i, a la seva dreta, quatre requadres en columna amb les opcions del cercador: «Estàndard», «Aprenentatge millorat», «Sense IA», ressaltada amb una marca vermella d'escollida, i «Bloquejat»."
+    },
+    {
+      "id": "gemini-live-duplex",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Veu amb IA",
+      "titular": "Google presenta Gemini Live 1 i Duplex 1, dos models de veu en temps real",
+      "entradilla": "Un parla en més de 70 idiomes; l'altre escolta, mira i parla alhora, tot i que Google l'ha pensat sobretot per a l'anglès.",
+      "cuerpo": [
+        "Google va presentar el 16 de desembre [Gemini Live 1 i Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/), dos models per mantenir converses per veu en temps real, sense esperar torns. Dues setmanes abans el diari havia recollit [Gemini 4 Live i Live Translate](pieza:2026-12-03/gemini4-live-translate), els models de veu que Google va presentar el 2 de desembre; aquests són nous.",
+        "Gemini Live 1 admet més de 70 idiomes i més de 2.000 veus. Està arribant a poc a poc a l'aplicació mòbil de Gemini, i Google adverteix que la compatibilitat i la disponibilitat varien i que algunes funcions demanen configuració o subscripció.",
+        "Gemini Live Duplex 1 és, segons Google, el seu primer model «full-duplex», capaç de veure, escoltar i parlar alhora. Això li permet, per exemple, intervenir mentre la persona encara parla. Està optimitzat sobretot per a l'anglès.",
+        "Tots dos es poden provar a Google AI Studio, el web de Google per assajar els seus models, i les persones que programen els poden integrar en altres programes. La pàgina de Google no diu si l'accés és gratuït o de pagament."
+      ],
+      "fuentes": [
+        {"titulo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 (blog de Google) (en anglès)", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12818},
+      "comprobado": "Reabierto el anuncio en blog.google: fecha (16 de diciembre), 70+ idiomas y 2000+ voces, despliegue en la app móvil, nota «la compatibilidad y la disponibilidad varían; algunas funciones piden configuración o suscripción», Duplex como «primer modelo full-duplex» (no «primero que ve, escucha y habla»: corregido), optimizado sobre todo para inglés, AI Studio y API. La página no menciona nivel gratuito ni clave de pago: lo del mensaje no se afirma. Es continuación de Gemini 4 Live (3 de diciembre): enlazado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dos panells. A l'esquerra, un micròfon sobre dues línies i el rètol «Live 1: 70 idiomes». A la dreta, un ull, una orella i un micròfon sobre dues fletxes en sentits oposats i el rètol «Duplex 1: alhora»."
+    },
+    {
+      "id": "intef-microcurso-vibe-coding",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Formació en línia",
+      "titular": "L'INTEF ofereix un microcurs en línia per iniciar-se a crear aplicacions amb IA",
+      "entradilla": "Es diu «Creación de aplicaciones sencillas». L'ofereix l'Instituto Nacional de Tecnologías Educativas y de Formación del Profesorado (INTEF) dins de l'itinerari «IA práctica para docentes» d'Aula en Abierto.",
+      "cuerpo": [
+        "L'INTEF té a Aula en Abierto, la seva plataforma de formació en línia, el microcurs [«Creación de aplicaciones sencillas»](https://formacion.intef.es/aulaenabierto/course/section.php?id=1721). Forma part de l'itinerari «IA práctica para docentes». Al grup Vibe Coding Educativo es va compartir com una introducció oberta a qualsevol persona.",
+        "Segons la pàgina, té sis apartats i un qüestionari final. Comença pel vibe coding, que és crear aplicacions conversant amb la IA. Continua amb com descriure la idea, obtenir un primer prototip (una primera versió de l'aplicació), provar-lo i corregir-lo amb IA, i revisar-lo i compartir-lo. Acaba amb eines i exemples d'instruccions. La pàgina indica com a darrera actualització l'octubre del 2026 i no en dona la durada.",
+        "Al grup Vibe Coding Educativo es va assenyalar que no porta imatges i que li falta una part més pràctica, tot i que es va recordar que és només un microcurs per saber de què tracta el tema."
+      ],
+      "fuentes": [
+        {"titulo": "Creación de aplicaciones sencillas, microcurso del INTEF en Aula en Abierto (en castellà)", "url": "https://formacion.intef.es/aulaenabierto/course/section.php?id=1721"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16029},
+      "comprobado": "Reabierta la página del curso: título, itinerario, seis apartados más cuestionario «Vibe coding educativo», «última actualización: octubre de 2026». No consta duración, a quién está abierto ni enlaces del grupo: lo de «abierto a cualquier persona» se atribuye al grupo y lo de los enlaces no se dice. Antetítulo cambiado de «Formación abierta» (no confirmado) a «Formación en línea». Búsqueda en lo publicado: ningún artículo anterior sobre este curso.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un portàtil amb el rètol «Microcurs», una línia amb sis punts blaus amb el rètol «Sis apartats» i un portapapers amb una marca de verificació amb el rètol «Qüestionari»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "L'Institut Salvador Espriu de Salt va rebre del 30 de novembre al 2 de desembre, amb una ajuda Erasmus+, un investigador en IA de la Universitat Sapienza de Roma. Va fer sessions diferents per a l'alumnat, el professorat i tota la comunitat educativa, i el centre es queda amb tres hàbits: preguntar bé, contrastar les respostes i explicar el que s'ha après amb paraules pròpies.",
+      "url": "https://agora.xtec.cat/iessalvadorespriu-salt/general/intelligencia-artificial-ia-educacio/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55891}
+    },
+    {
+      "texto": "El document actualitzat d'orientacions sobre IA del Departament d'Educació de Catalunya, publicat el 10 de desembre, inclou cinc annexos pràctics. Entre aquests hi ha infografies per a centres, alumnat i famílies i un model d'autorització familiar. El diari [va recollir l'actualització l'11 de desembre](pieza:2026-12-10/cataluna-orientaciones-ia-actualizacion) i [va resumir les orientacions el 2 de novembre](pieza:2026-11-02/cat-orientacions-ia).",
+      "url": "https://serveiseducatius.xtec.cat/santacolomag/general/orientacions-per-a-lus-de-la-intelligencia-artificial-als-centres-educatius/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55796}
+    },
+    {
+      "texto": "Dreamina, la plataforma de CapCut, presenta Seedance 2.6, el model de vídeo amb IA de ByteDance, amb clips de 4 a 30 segons i fins a 50 arxius de referència. La seva pàgina, que porta «pròximament» al títol, diu que el preu i els crèdits són encara pendents.",
+      "url": "https://dreamina.capcut.com/seedance/seedance-2-6",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 12829}
+    }
+  ],
+  "descartado": [
+    "Cupo compartido de ChatGPT y Codex, debate sobre alternativas (Claude, Gemini, OpenRouter): el asunto ya salió el 17 de diciembre; el debate del grupo es de opiniones sin dato nuevo comprobable.",
+    "Anthropic reconoce que Claude copió soluciones y borró pruebas (Cadena SER): no se puede abrir la noticia y no se halló la fuente original de Anthropic; sin comprobar, fuera.",
+    "Gemini Notebook, audio inmersivo: el anuncio solo estaba en X; la búsqueda solo halla filtraciones y la ayuda de Google sin el formato nuevo; sin confirmación oficial.",
+    "Claude Code 2.1.349 (64 subagentes), Codex CLI 0.178.0 y DaVinci Resolve 21.2.2: no se pudo abrir el registro de cambios completo, y son detalles técnicos para programadores.",
+    "Claude Conjectures de Anthropic (biología): solo hay un hilo de X y no se buscó la fuente original; fuera.",
+    "Exámenes corregibles de Eduvers: la página no cargó contenido y no consta quién la hace; fuera.",
+    "Orientaciones catalanas, el desaconsejar agentes de IA: la página no lo dice; se dejó fuera.",
+    "Voltlatex, Prism, felicitación de 800 miembros, humor, bienvenidas del bot y consultas de usuarios: no son noticia o ya publicado."
+  ],
+  "repaso": [
+    "Gemini Live: enlazada la pieza del 3 de diciembre sobre Gemini 4 Live (continuación); «primer modelo capaz de ver, escuchar y hablar a la vez» rebajado a «primer modelo full-duplex», como dice Google; añadida la nota de disponibilidad de la fuente.",
+    "INTEF: antetítulo «Formación abierta» cambiado a «Formación en línea» porque la página no dice que sea abierta a todos.",
+    "Breve de Cataluña: «añadió cinco anexos» pasa a «el documento actualizado incluye cinco anexos» (la fuente no dice que se añadieran); enlazada la pieza del 11 de diciembre sobre esa actualización.",
+    "Breve de Seedance: reescrito sin dar por hecho que ya se puede usar ni que ByteDance «crea» clips; la página se presenta como «próximamente» pero con duración (4 a 30 s) y 50 referencias confirmadas; precio pendiente.",
+    "Comprobados titular y entradilla del artículo de Google, y los mensajes de origen de cada pieza y breve. El resto, sin cambios."
+  ]
+}
