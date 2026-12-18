@@ -56,3 +56,9 @@ del 05-11 en una copia, en tema claro, oscuro y anchura de móvil.
 
 - Que el guionista fuerce un escenario que no pega para cumplir. El encargo pone la gracia por
   delante; vigilarlo en los números siguientes.
+
+## Cambio del 18-12-2026
+
+`encargos/pasos/3-guiones.md` pide que al menos dos de los cinco guiones acaben con una frase de Tiza o con remate mudo, y
+el resumen de los números anteriores puede decir que ese día no remata Tiza. El guionista lo apuntó como contradicción. El
+encargo aclara ahora que, en ese caso, esos dos van con remate mudo.

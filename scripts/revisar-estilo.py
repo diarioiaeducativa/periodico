@@ -14,7 +14,7 @@ escrito cada noche.
    inglesa si al menos una de cada cinco de sus palabras es de las más corrientes del inglés.
 3. **Vocabulario y forma** (ADR 0083), solo en castellano y fuera de las citas y las direcciones: «hoy», «ayer» y
    «esta semana» (salvo en «Hace un año», que compara con el presente, y en los avisos, que salen ese mismo día);
-   «pieza» ante el lector; «el diario cuenta» o «contó»; «app», «online» y «link» en minúscula (los nombres propios
+   «pieza» ante el lector; «el diario cuenta» o «contó», también con «ya» en medio; «app», «online» y «link» en minúscula (los nombres propios
    van con mayúscula); «la AI»; el condicional de rumor («habría lanzado»); el porcentaje sin espacio («25%»), y
    el nombre antiguo de un producto («NotebookLM», salvo «antes NotebookLM» o en «Hace un año»), y el cargo de una persona
    en el diario («responsable de este diario»), que solo va si el artículo trata del propio diario.
@@ -56,7 +56,7 @@ NORMAS = [
      ("hace-un-ano", "avisos")),
     ("«pieza»: ante el lector, «artículo»", re.compile(r"\b[Pp]iezas?\b"), ()),
     ("«el diario cuenta»: mejor «publica» o «recoge»",
-     re.compile(r"\b(?:[Ee]l|[Ee]ste) diario (?:cuenta|contó|contaba|ha contado|contará)\b"), ()),
+     re.compile(r"\b(?:[Ee]l|[Ee]ste) diario (?:ya |también )?(?:l[oae]s? )?(?:cuenta|contó|contaba|ha contado|había contado|contará)\b"), ()),
     ("«app», «online» o «link»: mejor «aplicación», «en línea», «enlace»", re.compile(r"\b(?:apps?|online|links?)\b"), ()),
     ("«AI»: en castellano, «IA»", re.compile(r"\b(?:la|una|de la|con la|por la) AI\b"), ()),
     ("condicional de rumor: mejor «según…, ha…»",

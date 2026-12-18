@@ -56,7 +56,7 @@ esa frase, no los rótulos del dibujo). No cambies nada más de los JSON.
   - la clase de color va en el `<g>` (`t`, `a` o `r`), no en cada forma; las formas del
     icono se copian sin tocar, y las que traen `class="ft"` la conservan;
   - el comentario con el nombre del icono, que acredita su origen.
-- Cada archivo, válido y de menos de 12 KB (unos 12.000 caracteres). No tienes terminal: no busques un programa
-  para validarlo; repásalo al leerlo (etiquetas cerradas, comillas) y no metas detalles que no se ven.
+- Cada archivo, de menos de 12 KB (unos 12.000 caracteres): no metas detalles que no se ven. Que el SVG esté bien
+  formado lo comprueba después un programa, y te lo devuelve si falla: no tienes que validarlo tú.
 
 Al terminar, responde con la lista de archivos y una línea por dibujo con la idea.

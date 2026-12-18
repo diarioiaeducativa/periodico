@@ -59,3 +59,7 @@ que cuestan de entender, cuando el diario es para un público amplio, no para ex
   pide el reportaje («participaron los autores de este diario»), y el corrector lo quita si el artículo no trata del
   propio diario. Con `--todo`, tras corregir ese artículo, no queda ningún caso; la expresión, probada con siete
   frases (también «el editor del Diario de Navarra», que no salta).
+- «El diario ya contó» (18-12-2026): la expresión solo buscaba el verbo justo detrás de «diario», y por eso la Biblioteca
+  publicó tres casos con «ya» en medio (dos el 11-12 y uno el 17-12). Ahora admite «ya», «también» y un pronombre. Con
+  `--dia` salen los tres, y con `--todo` todo lo que señala es esa frase. Un aviso aparte al redactor, propuesto en la
+  revisión semanal de la experiencia, no hace falta: la frase se corrige después.

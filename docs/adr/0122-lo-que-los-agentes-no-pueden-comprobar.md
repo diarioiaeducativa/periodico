@@ -35,3 +35,10 @@ un programa marque las caras y posturas repetidas de la viñeta, no: el juez ya 
 - `revisar-dibujos.py 2026-12-10 es` entero, con el navegador: los seis dibujos, bien.
 - `preparar.py` del 07-12-2026: ja.cat/app-traces, buff.ly y youtu.be llevan su destino; la segunda vez sale de la
   caché.
+
+## Cambio del 18-12-2026
+
+Siete encargos de dibujo seguían pidiendo «comprueba que el SVG es XML correcto», y el ilustrador apuntaba casi cada
+noche que no podía hacerlo. Aprobado por Juanjo en la revisión semanal, se quita esa orden, y `encargos/ilustraciones.md`
+dice que el archivo lo comprueba después un programa. Antes de quitarla se miró que `revisar_dibujos` pasa por los
+dibujos del número, la Biblioteca, «Hace un año», el fondo de EduMedia y el reportaje; los de reserva, al usarse.
