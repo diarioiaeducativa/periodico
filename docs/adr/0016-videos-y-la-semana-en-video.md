@@ -8,7 +8,7 @@ El 05-11-2026 se publicó en Instagram (@comunidad.iaeducativa) un primer reel s
 los grupos, el bot, los boletines y el diario, hecho por programa y con música propia. Juanjo, ese
 día: «cada semana se puede hacer un reel resumen de la semana, estos reels, el de hoy y los
 próximos, ¿cómo pueden ir en el diario?». Antes (04-11) se había hecho un prototipo de vídeo
-semanal a partir de una idea de Raül Torres (`prototipos/video-semanal/`), sin voz y con música
+semanal a partir de una idea de Raül Torres (borrado el 19-12-2026), sin voz y con música
 compuesta por programa, que gustó a los dos. Juanjo también pidió que la música no se repita:
 «no puede ser siempre la misma».
 
