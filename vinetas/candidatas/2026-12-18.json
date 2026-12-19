@@ -1,0 +1,428 @@
+{
+ "fecha": "2026-12-18",
+ "candidatas": [
+  {
+   "pieza": "walz-agente-titulo-universitario",
+   "idea": "A Algoritmo le parece una injusticia lo del título sacado por una IA: tendría que ir a nombre del programa.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Antes del claustro, comentando una noticia.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Un ingeniero dice que una IA le sacó un título universitario y que él no estudió nada.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿A ti qué te parece?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Una injusticia.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "El título tendría que ir a nombre del programa.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "walz-agente-titulo-universitario",
+   "idea": "Tiza exige ver la pantalla de cada examinado en sus orales en línea y empieza por Algoritmo, que es la pantalla (videollamada: la noticia ocurre justo allí).",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Preparando los exámenes orales por videollamada.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Un ingeniero dice que en sus orales una IA le ponía las respuestas en la pantalla.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Así que en los míos, antes de empezar, todo el mundo me enseña su pantalla.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Muy bien pensado.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Empiezo por ti. ¿Y tu pantalla?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "La pantalla soy yo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "elevenlabs-voice-changer-v2",
+   "idea": "Con un cambiador de voz, Tiza por fin puede pedir silencio con una voz a la que hagan caso: la del timbre del recreo.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profes, con un cambiador de voz nuevo.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Grabas la frase con tu entonación y yo le cambio solo la voz.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Llevo años pidiendo silencio con la mía. Igual con otra me hacen caso.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Cuál te pongo?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "La del timbre del recreo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "luis-videotutoriales-ia",
+   "idea": "Veintiún vídeos sin abrir un editor, pero revisando todos los guiones: del editor se libra uno, de corregir no.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con exámenes por corregir.",
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Un docente ha conseguido 21 vídeos tutoriales sin abrir un editor de vídeo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y qué hizo él?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Escribir el encargo, elegir la voz y revisar todos los guiones antes.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "O sea, que del editor se libró. De corregir, no.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-2",
+   "idea": "Unas 270 hipótesis redactadas con «puede» o «podría»: Tiza adopta el método cuando Algoritmo le pide las notas.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Junto a la fotocopiadora, con una lista muy larga.",
+      "escenario": "fotocopiadora",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Una web de una empresa de IA reúne unas 270 hipótesis sobre genomas.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y están comprobadas?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "La página no lo dice. Todas van con «puede» o «podría».",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Un rato después",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "harto",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Por cierto, ¿me pasas ya las notas del trimestre?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Podría.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

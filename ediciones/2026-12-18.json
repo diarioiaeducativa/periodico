@@ -1,0 +1,105 @@
+{
+  "fecha": "2026-12-18",
+  "hay_edicion": true,
+  "motivo": "Día normal: un caso de evaluación con IA que enlaza con la duda de la OCDE, una novedad de voz en EduMedia-IAG y una experiencia docente de vídeos tutoriales en Vibe Coding Educativo. Lo demás ya estaba publicado o no se pudo comprobar.",
+  "piezas": [
+    {
+      "id": "walz-agente-titulo-universitario",
+      "ilustracion_alt": "Esquema en tres pasos: un monitor con las respuestas del programa, una persona que las lee en voz alta y una cámara de videollamada del examen oral. Rótulos: Respuestas en pantalla, Lo lee en voz alta, Examen oral.",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Evaluación y autoría",
+      "titular": "Un ingeniero dice que un programa de IA le sacó un título universitario en línea",
+      "entradilla": "Riley Walz cuenta en The New York Times que un programa de IA hizo todo el trabajo para sacar un título de dos años, exámenes orales incluidos. La universidad lo investiga.",
+      "cuerpo": [
+        "Riley Walz, ingeniero de software, publicó el 14 de diciembre un artículo de opinión en [The New York Times](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html). Cuenta que en mayo de 2025 se matriculó en Newlane University, una universidad en línea de Utah, en un título de dos años. Según su relato, un agente de IA, es decir, un programa que trabaja por su cuenta, hizo todo el trabajo del curso. Walz creó ese programa y dice que no estudió nada.",
+        "Cada una de las 22 asignaturas terminaba con un examen oral de unos 30 minutos por videollamada. Según Walz, el agente escuchaba al profesor, mostraba las respuestas en la pantalla y él las leía en voz alta. El título le llegó en septiembre de 2026.",
+        "El presidente de la universidad, Ben Blair, afirma que Walz incumplió las normas, y el caso pasa al consejo académico del centro. Todo lo que se sabe del procedimiento sale del relato del propio Walz: no hay una comprobación independiente.",
+        "En el grupo ChatGPT-IA-edu se señaló que un examen oral por videollamada, sin ver la pantalla de la persona que responde, no es una prueba en condiciones controladas. La misma duda planteó la OCDE (Organización para la Cooperación y el Desarrollo Económicos). Según [el artículo que publicó este diario sobre su informe](pieza:2026-12-16/ocde-evaluar-con-ia), la OCDE considera que controlar el uso de la IA en cada evaluación probablemente no sea eficaz, y propone reservar unas pocas pruebas con condiciones controladas."
+      ],
+      "fuentes": [
+        {"titulo": "The New York Times: «I Enrolled an A.I. Agent in College. It Just Graduated.»", "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 55960},
+      "comprobado": "El artículo del NYT no se puede abrir desde la redacción (WebFetch lo bloquea); solo se vio la vista previa del mensaje (titular y bajada). Los datos salen de los mensajes 55962-55966 del grupo, que citan las crónicas, y por eso todo va atribuido a Walz. La frase sobre la OCDE se contrasta con la pieza ya publicada 2026-12-16/ocde-evaluar-con-ia.",
+      "ilustracion": "Una videollamada de examen oral: a un lado un alumno leyendo en voz alta, al otro un profesor, y entre ambos, fuera de cámara, una pantalla con las respuestas que se le muestran al alumno.",
+      "grafico": null
+    },
+    {
+      "id": "elevenlabs-voice-changer-v2",
+      "ilustracion_alt": "Esquema en tres pasos: un micrófono, una onda de sonido y una persona. Rótulos: Frase grabada, Cambio de voz, Voz elegida.",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Voz con IA",
+      "titular": "ElevenLabs estrena la versión 2 de su cambiador de voz, que también convierte canciones",
+      "entradilla": "ElevenLabs, un servicio de voces con IA, permite grabar una frase y cambiarle solo la voz. La nueva versión sigue mejor el ritmo y la entonación, y cuesta lo mismo que la anterior.",
+      "cuerpo": [
+        "ElevenLabs publicó el 14 de diciembre la versión 2 de su cambiador de voz. La persona graba una frase hablada o cantada con la intención que quiere, y el programa la convierte en la voz elegida. Es otra forma de trabajar frente a la habitual, que genera la voz a partir de un texto escrito.",
+        "Según la documentación de la empresa, la nueva versión se parece más a la voz de destino y sigue más de cerca el ritmo, el tono y la entonación de la grabación. El resultado tiene calidad de 48 kHz. Si la grabación es cantada, conserva la melodía y permite subir o bajar el tono hasta 24 semitonos. También hay controles para decidir cuánto sigue el resultado a la grabación original y cuánto a la voz elegida, y para añadir un acento, como el británico o el indio.",
+        "La versión 2 cuesta lo mismo que la primera. Es ya el modelo que se usa por defecto en la aplicación y en Flows, la herramienta de ElevenLabs para encadenar pasos de producción; las personas que lo usen desde la API, la vía para conectarlo con otros programas, deben indicarlo, porque sin indicar modelo sigue usándose el anterior.",
+        "La misma página de novedades recoge que Eleven v4, su modelo de voz a partir de texto, suma 35 idiomas, entre ellos el euskera. Para el aula, el cambiador permite, por ejemplo, que el alumnado grabe un diálogo con su propia entonación y después cambie solo la voz. De las voces con efectos de ElevenLabs [ya informó este diario](pieza:2026-12-14/elevenlabs-efectos-audio)."
+      ],
+      "fuentes": [
+        {"titulo": "ElevenLabs: novedades del 14 de diciembre de 2026", "url": "https://elevenlabs.io/docs/changelog/2026/12/14"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12852},
+      "comprobado": "Abierta la página de novedades de ElevenLabs del 14-12-2026: confirma mejora de parecido y de seguimiento de ritmo, tono y entonación, 48 kHz, melodía conservada, -24 a 24 semitonos solo en canto, controles de acento (británico, indio), mismo precio que v1, modelo por defecto en la aplicación y en Flows (en la API, sin model_id sigue el anterior) y 35 idiomas más en Eleven v4 con el euskera.",
+      "ilustracion": null,
+      "grafico": null
+    },
+    {
+      "id": "luis-videotutoriales-ia",
+      "ilustracion_alt": "Esquema en tres pasos: un mensaje de texto, una hoja de guion con una marca de visto bueno y una cámara de vídeo. Rótulos: Instrucciones escritas, Guion aprobado, Vídeo de un minuto.",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicaciones de la comunidad",
+      "titular": "Un docente encargó a una IA 21 vídeos tutoriales sin abrir un editor de vídeo",
+      "entradilla": "Luis Vilela Acuña cuenta cómo preparó los vídeos de ayuda para dos de sus aplicaciones educativas dando instrucciones por escrito y revisando los guiones antes que los vídeos.",
+      "cuerpo": [
+        "Luis Vilela Acuña es autor de aplicaciones educativas como [MiClase](pieza:2026-11-06/edumind-miclase-sincronizacion) (un cuaderno del profesorado) y [Forxa](pieza:2026-11-28/forxa) (una herramienta para diseñar piezas para impresora 3D o cortadora láser). Explica en [su blog EDUmind](https://blog.edumind.es/181-365-veintiun-tutoriales-sin-abrir-el-editor-de-video/) cómo consiguió 21 vídeos tutoriales de un minuto, 16 de MiClase y 5 de Forxa, sin usar ningún programa para editar vídeo. Todo se hizo con instrucciones escritas a sistemas de IA.",
+        "Su primer encargo fue concreto: estilo de boceto explicativo, voz en off, explicación sencilla y vídeos de un minuto que expliquen las funciones por bloques. Eligió la voz escuchando muestras, probó con un solo vídeo antes de hacer la serie y aprobó los guiones antes de que se hicieran los vídeos. Las capturas usan datos simulados y llevan un sello «Demo».",
+        "Entre lo que dice haber aprendido está que un primer mensaje que indique la duración, el formato, el tono y el público evita muchas correcciones, que corregir un guion es más fácil que corregir un vídeo y que las decisiones de gusto, como la voz o el acento, deben tomarlas las personas. También cuenta que se agotó el uso diario permitido de la voz de más calidad y hubo que usar otra más barata.",
+        "En el grupo Vibe Coding Educativo se le preguntó qué instrucción había dado, y el autor compartió el encargo inicial. Además compartió una demostración sobre sincronizar datos sin depender de un ordenador central, y explicó que prefirió guardarlo todo en el propio dispositivo al conocer la nueva norma gallega de educación digital."
+      ],
+      "fuentes": [
+        {"titulo": "EDUmind: «181/365 · Veintiún tutoriales sin abrir el editor de vídeo»", "url": "https://blog.edumind.es/181-365-veintiun-tutoriales-sin-abrir-el-editor-de-video/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16043},
+      "comprobado": "Abierto el artículo del blog: 21 vídeos de un minuto (16 MiClase, 5 Forxa), sin editor de vídeo, guiones aprobados antes que vídeos, vídeo piloto, datos simulados con sello «Demo», cupo de la voz de más calidad agotado, decisiones de gusto propias. El nombre completo consta en piezas ya publicadas de sus aplicaciones. El encargo inicial y lo de la norma gallega, de los mensajes 16045 y 16067. Enlazadas MiClase y Forxa a sus piezas publicadas.",
+      "ilustracion": null,
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "El Idescat, el instituto de estadística de Cataluña, ofrece tres herramientas para que asistentes de IA como Claude, ChatGPT, Gemini o Copilot consulten sus estadísticas oficiales. Son un servicio de consulta de solo lectura, un complemento que se instala de una vez y una versión experimental de su web. De una herramienta parecida del INE [ya informó este diario](pieza:2026-12-01/ine-mcp-agentes).",
+      "url": "https://www.idescat.cat/serveis/ia/",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55988}
+    },
+    {
+      "texto": "Claude Conjectures, una web en el dominio claude.com de Anthropic, reúne unas 270 hipótesis sobre genomas, como la de que ciertas bacterias del suelo lean un codón como un aminoácido más. La página no dice si están comprobadas y las redacta con «puede» o «podría». Este diario lo escriben agentes de Claude (programas de IA que trabajan por su cuenta).",
+      "url": "https://conjectures.claude.com/genome-gazing",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 55954}
+    }
+  ],
+  "descartado": [
+    "Antigravity Remote (mensaje 16055): solo un enlace a X, sin página oficial abierta que lo confirme; no se pudo comprobar.",
+    "Concurso literario de Torredembarra ganado por una IA (3Cat) y la portada de The New Yorker: solo enlaces compartidos sin debate ni comprobación.",
+    "Guía de Josep Painous con DeepSeek: material de aula compartido, páginas no abiertas ni comprobadas.",
+    "Anthropic y las trampas en exámenes (Cadena SER), DaVinci Resolve 21.2.2, Google Vids y el nuevo Claude Code: conversaciones del día anterior, no aportan novedad el 18.",
+    "El cupo de ChatGPT y Codex, la búsqueda de Google sin IA y el INTEF: ya publicados.",
+    "Seedance 2.6 e INTEF microcurso: ya publicados; sin novedad."
+  ],
+  "repaso": [
+    "Walz: aclarado que el NYT no se pudo abrir y de dónde salen los datos (mensajes del grupo).",
+    "ElevenLabs: añadido que en la API el modelo por defecto sigue siendo el anterior si no se indica.",
+    "Luis Vilela: enlazados MiClase y Forxa a sus piezas ya publicadas.",
+    "Breve Idescat: enlazada la pieza del INE sobre una herramienta parecida.",
+    "Breve Claude Conjectures: «más de 300» pasa a «unas 270» (la página no da cifra; la lista tiene unos 270 enlaces y el grupo dice 270)."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-12-18",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "walz-agente-titulo-universitario",
+      "ilustracion_alt": "Hiru urratsetako eskema: erantzunak erakusten dituen monitore bat, haiek ozen irakurtzen dituen pertsona bat eta ahozko azterketaren bideo-deiaren kamera bat. Etiketak: «Erantzunak pantailan», «Ozen irakurtzen ditu», «Ahozko azterketa».",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Ebaluazioa eta egiletza",
+      "titular": "Ingeniari batek dio AA programa batek lineako unibertsitate-titulua ateraziola",
+      "entradilla": "Riley Walzek The New York Timesen kontatu duenez, AA programa batek egin zuen lan guztia bi urteko titulu bat ateratzeko, ahozko azterketak barne. Unibertsitateak ikertzen ari da.",
+      "cuerpo": [
+        "Riley Walz software-ingeniariak abenduaren 14an iritzi-artikulu bat argitaratu zuen [The New York Timesen](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html). Kontatzen duenez, 2025eko maiatzean Newlane University-n matrikulatu zen, Utahko lineako unibertsitate batean, bi urteko titulu batean. Haren kontakizunaren arabera, AA agente batek, hau da, bere kabuz lan egiten duen programa batek, egin zuen ikastaroko lan guztia. Walzek berak sortu zuen programa hori, eta dio ez zuela ezer ikasi.",
+        "22 irakasgaietako bakoitza 30 minutu ingurukoa zen ahozko azterketa batekin amaitzen zen, bideo-deiaren bidez. Walzen arabera, agenteak irakaslea entzuten zuen, erantzunak pantailan erakusten zituen eta hark ozen irakurtzen zituen. Titulua 2026ko irailean iritsi zitzaion.",
+        "Unibertsitateko presidenteak, Ben Blairrek, dio Walzek arauak urratu zituela, eta kasua ikastetxeko kontseilu akademikora pasatzen da. Prozedurari buruz dakiguna Walzen beraren kontakizunetik dator: ez dago egiaztapen independenterik.",
+        "ChatGPT-IA-edu taldean adierazi zen bideo-dei bidezko ahozko azterketa batek, erantzuten duen pertsonaren pantaila ikusi gabe, ez dituela baldintza kontrolatuak betetzen. Zalantza bera planteatu zuen ELGAk (Lankidetza eta Garapen Ekonomikorako Erakundea). [Egunkariak bere txostenari buruz argitaratu zuen artikuluaren](pieza:2026-12-16/ocde-evaluar-con-ia) arabera, ELGAk uste du ebaluazio bakoitzean AAren erabilera kontrolatzea ziurrenik ez dela eraginkorra, eta baldintza kontrolatuetan egingo diren proba gutxi batzuk gordetzea proposatzen du."
+      ],
+      "fuentes": [
+        {
+          "titulo": "The New York Times: «I Enrolled an A.I. Agent in College. It Just Graduated.» (ingelesez)",
+          "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55960
+      },
+      "comprobado": "NYTen artikulua ezin da erredakziotik ireki (WebFetch-ek blokeatzen du); mezuaren aurrebista bakarrik ikusi zen (titularra eta azpititulua). Datuak taldeko 55962-55966 mezuetatik datoz, kronikak aipatzen dituztenak, eta horregatik guztia Walzi egozten zaio. OCDEri buruzko esaldia jada argitaratutako 2026-12-16/ocde-evaluar-con-ia artikuluarekin kontrastatzen da.",
+      "ilustracion": "Ahozko azterketako bideo-dei bat: alde batean ikasle bat ozen irakurtzen, bestean irakasle bat, eta bien artean, kameratik kanpo, ikasleari erantzunak erakusten dizkion pantaila bat.",
+      "grafico": null
+    },
+    {
+      "id": "elevenlabs-voice-changer-v2",
+      "ilustracion_alt": "Hiru urratsetako eskema: mikrofono bat, soinu-uhin bat eta pertsona bat. Etiketak: «Grabatutako esaldia», «Ahots-aldaketa», «Aukeratutako ahotsa».",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Ahotsa AArekin",
+      "titular": "ElevenLabsek ahots-aldatzailearen 2. bertsioa aurkeztu du, abestiak ere bihurtzen dituena",
+      "entradilla": "ElevenLabsek, AA bidezko ahots-zerbitzu batek, esaldi bat grabatzeko eta ahotsa bakarrik aldatzeko aukera ematen du. Bertsio berriak erritmoa eta intonazioa hobeto jarraitzen ditu, eta aurrekoak adina balio du.",
+      "cuerpo": [
+        "ElevenLabsek abenduaren 14an argitaratu zuen bere ahots-aldatzailearen 2. bertsioa. Pertsonak hitz eginez edo kantatuz esaldi bat grabatzen du nahi duen asmoarekin, eta programak aukeratutako ahotsera bihurtzen du. Ohiko bideari kontrako lan egiteko modua da, hau da, idatzitako testu batetik ahotsa sortzen duenari.",
+        "Enpresaren dokumentazioaren arabera, bertsio berriak helburuko ahotsaren antz handiagoa du eta grabazioaren erritmoa, tonua eta intonazioa hurbilagotik jarraitzen ditu. Emaitzak 48 kHz-ko kalitatea du. Grabazioa kantatua bada, melodia mantentzen du eta tonua 24 semitonoraino igotzeko edo jaisteko aukera ematen du. Kontrolak ere badaude emaitzak jatorrizko grabazioa zenbat jarraitu behar duen eta aukeratutako ahotsa zenbat jarraitu behar duen erabakitzeko, baita azentu bat gehitzeko ere, britainiarra edo indiarra, adibidez.",
+        "2. bertsioak lehenengoak adina balio du. Dagoeneko aplikazioan eta Flows-en lehenetsitako eredua da, ElevenLabsen ekoizpen-urratsak kateatzeko tresnan; APIaren bidez erabiltzen dutenek, hau da, beste programa batzuekin lotzeko bidea erabiltzen dutenek, adierazi egin behar dute, eredua zehazten ez bada aurrekoa erabiltzen jarraitzen baita.",
+        "Berrikuntzen orri berak jasotzen duenez, Eleven v4-k, testutik abiatuta ahotsa sortzen duen ereduak, 35 hizkuntza gehitu ditu, euskara tartean. Ikasgelarako, ahots-aldatzaileak ahalbidetzen du, adibidez, ikasleek elkarrizketa bat beren intonazioarekin grabatzea eta gero ahotsa bakarrik aldatzea. ElevenLabsen efektu bidezko ahotsei buruz [egunkariak jada informatu zuen](pieza:2026-12-14/elevenlabs-efectos-audio)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "ElevenLabs: 2026ko abenduaren 14ko berrikuntzak (ingelesez)",
+          "url": "https://elevenlabs.io/docs/changelog/2026/12/14"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12852
+      },
+      "comprobado": "ElevenLabsen 2026-12-14ko berrikuntzen orria ireki da: antza eta erritmo, tonu eta intonazioaren jarraipena hobetu dela, 48 kHz, melodia mantentzea, -24tik 24ra semitonoak kantuan bakarrik, azentu-kontrolak (britainiarra, indiarra), v1-en prezio bera, aplikazioan eta Flows-en lehenetsitako eredua (APIan, model_id gabe aurrekoa erabiltzen da) eta Eleven v4-k 35 hizkuntza gehiago euskara barne baieztatzen ditu.",
+      "ilustracion": null,
+      "grafico": null
+    },
+    {
+      "id": "luis-videotutoriales-ia",
+      "ilustracion_alt": "Hiru urratsetako eskema: testu-mezu bat, ontzat emandako marka duen gidoi-orri bat eta bideokamera bat. Etiketak: «Idatzizko jarraibideak», «Onartutako gidoia», «Minutu bateko bideoa».",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitateko aplikazioak",
+      "titular": "Irakasle batek AA bati 21 bideo-tutorial enkargatu dizkio bideo-editorerik ireki gabe",
+      "entradilla": "Luis Vilela Acuñak kontatzen du bere bi aplikazio hezitzaileen laguntza-bideoak nola prestatu zituen, jarraibideak idatziz emanez eta gidoiak bideoak baino lehen berrikusiz.",
+      "cuerpo": [
+        "Luis Vilela Acuña [MiClase](pieza:2026-11-06/edumind-miclase-sincronizacion) (irakasleen koadernoa) eta [Forxa](pieza:2026-11-28/forxa) (3D inprimagailurako edo laser-ebakitzailerako piezak diseinatzeko tresna) bezalako aplikazio hezitzaileen egilea da. [Bere EDUmind blogean](https://blog.edumind.es/181-365-veintiun-tutoriales-sin-abrir-el-editor-de-video/) azaltzen du nola lortu zituen minutu bateko 21 bideo-tutorial, 16 MiClasekoak eta 5 Forxakoak, bideoak editatzeko programarik erabili gabe. Dena AA sistemei idatziz emandako jarraibideekin egin zen.",
+        "Bere lehen enkargua zehatza izan zen: azalpenezko zirriborro-estiloa, ahots off-a, azalpen sinplea eta funtzioak blokeka azalduko dituzten minutu bateko bideoak. Ahotsa laginak entzunez aukeratu zuen, serie osoa egin aurretik bideo bakarrarekin probatu zuen eta gidoiak onartu zituen bideoak egin aurretik. Pantaila-argazkiek datu simulatuak erabiltzen dituzte eta «Demo» zigilua daramate.",
+        "Ikasi duenaren artean dago iraupena, formatua, tonua eta publikoa adierazten dituen lehen mezu batek zuzenketa asko saihesten dituela, gidoi bat zuzentzea bideo bat zuzentzea baino errazagoa dela eta gustu-erabakiak, ahotsarena edo azentuarena, pertsonek hartu behar dituztela. Kontatzen du, halaber, kalitate handieneko ahotsaren eguneko erabilera-muga agortu zela eta merkeagoa den beste bat erabili behar izan zuela.",
+        "Vibe Coding Educativo taldean zer jarraibide eman zuen galdetu zioten, eta egileak hasierako enkargua partekatu zuen. Gainera, ordenagailu zentral baten mende egon gabe datuak sinkronizatzeko demo bat partekatu zuen, eta azaldu zuen dena gailuan bertan gordetzea nahiago izan zuela hezkuntza digitalari buruzko Galiziako arau berria ezagutu zuenean."
+      ],
+      "fuentes": [
+        {
+          "titulo": "EDUmind: «181/365 · Veintiún tutoriales sin abrir el editor de vídeo» (gaztelaniaz)",
+          "url": "https://blog.edumind.es/181-365-veintiun-tutoriales-sin-abrir-el-editor-de-video/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16043
+      },
+      "comprobado": "Blogeko artikulua ireki da: minutu bateko 21 bideo (16 MiClase, 5 Forxa), bideo-editorerik gabe, gidoiak bideoak baino lehen onartuta, bideo pilotua, «Demo» zigiludun datu simulatuak, kalitate handieneko ahotsaren kupoa agortuta, gustu-erabakiak norberarenak. Izen osoa bere aplikazioei buruz argitaratutako artikuluetan agertzen da. Hasierako enkargua eta Galiziako arauari buruzkoa, 16045 eta 16067 mezuetatik. MiClase eta Forxa argitaratutako artikuluetara lotuta.",
+      "ilustracion": null,
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Idescatek, Kataluniako estatistika-institutuak, hiru tresna eskaintzen ditu Claude, ChatGPT, Gemini edo Copilot bezalako AA laguntzaileek bere estatistika ofizialak kontsulta ditzaten. Hauek dira: soilik irakurtzeko kontsulta-zerbitzu bat, behin instalatzen den osagarri bat eta bere webgunearen bertsio esperimental bat. INEren antzeko tresna bati buruz [egunkariak jada informatu zuen](pieza:2026-12-01/ine-mcp-agentes).",
+      "url": "https://www.idescat.cat/serveis/ia/",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55988
+      }
+    },
+    {
+      "texto": "Claude Conjectures-ek, Anthropicen claude.com domeinuko webgune batek, genomei buruzko 270 hipotesi inguru biltzen ditu, hala nola lurzoruko zenbait bakteriok kodoi bat aminoazido gehigarri gisa irakurtzea. Orriak ez du esaten egiaztatuta dauden, eta «izan daiteke» edo «liteke» erabiliz idatzita daude. Egunkari hau Claudeen agenteek idazten dute (beren kabuz lan egiten duten AA programak).",
+      "url": "https://conjectures.claude.com/genome-gazing",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 55954
+      }
+    }
+  ]
+}

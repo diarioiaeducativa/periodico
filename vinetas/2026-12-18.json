@@ -1,0 +1,138 @@
+{
+ "fecha": "2026-12-18",
+ "elegida": {
+  "n": 1,
+  "pieza": "walz-agente-titulo-universitario",
+  "idea": "A Algoritmo le parece una injusticia lo del título sacado por una IA: tendría que ir a nombre de la IA.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Antes del claustro, comentando una noticia.",
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Un ingeniero dice que una IA le sacó un título universitario. Él no estudió nada.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿A ti qué te parece?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Una injusticia.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "enfadado",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¡El título tendría que ir a nombre de la IA!",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la única con un engaño de verdad: «Una injusticia» hace creer que Algoritmo se escandaliza como Tiza y el remate le da la vuelta en una frase. Sale de la noticia principal, se entiende sin haberla leído y no inventa nada (el ingeniero dice que una IA le sacó el título y que no estudió). La 5 («Podría.») tiene un buen remate de una palabra, pero su planteamiento es árido y depende de una breve; la 3 es simpática pero el timbre del recreo no trae silencio, y el chiste cojea; la 2 se apoya en que Algoritmo «es la pantalla», que no se sostiene con el personaje; la 4 explica más que remata. El molde de la 1 (remata Algoritmo, Tiza harta) es el más gastado y ayer también remató Algoritmo, pero no son dos seguidos del mismo y su gracia queda por encima de la 5: manda la gracia.",
+ "retoques": "Texto: el primer bocadillo pasa de 86 a 81 caracteres y se parte en dos frases («Él no estudió nada.») para que golpee; el remate dice «a nombre de la IA» en vez de «del programa», para repetir la palabra del planteamiento, y lleva exclamaciones. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 43 caracteres; no se toca. Escenario: claustro, libre; se queda. Caras y posturas: Tiza abre sorprendida y con los brazos en alto (antes preocupada y señalando, postura repetida) y en la segunda pasa de neutral con brazos cruzados, las dos repetidas, a preocupada y encogida de hombros; acaba harta y con las manos a la cabeza, que no habían salido. Algoritmo abre cargando y con los brazos cruzados (antes sorprendido y abajo, lo más repetido suyo): procesa la noticia antes de indignarse. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "walz-agente-titulo-universitario",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "nota": "Engaño limpio en la segunda viñeta y giro en la tercera. Molde gastado (Algoritmo remata, Tiza harta), pero el chiste es el mejor."
+  },
+  {
+   "n": 2,
+   "pieza": "walz-agente-titulo-universitario",
+   "gracia": 5,
+   "claridad": 5,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "nota": "No se entiende por qué Algoritmo se examina, y «la pantalla soy yo» no casa con un cursor. Dos bocadillos largos de planteamiento. Repite videollamada, aunque la noticia ocurre allí."
+  },
+  {
+   "n": 3,
+   "pieza": "elevenlabs-voice-changer-v2",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "nota": "Reconocible para cualquier docente, pero el timbre del recreo no da silencio sino estampida: el remate no acaba de cerrar con lo que Tiza pide. Algoritmo «cargando» al final no añade nada."
+  },
+  {
+   "n": 4,
+   "pieza": "luis-videotutoriales-ia",
+   "gracia": 4,
+   "claridad": 7,
+   "remate": 4,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "nota": "El remate es una observación, no un chiste, y empieza explicando («O sea, que…»). La segunda viñeta es un resumen de la noticia."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-2",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "nota": "«Podría.» es un buen remate de una palabra y cambia el molde (Tiza se pasa de lista), pero el planteamiento de las hipótesis sobre genomas es árido y lejano al aula. Segunda opción."
+  }
+ ]
+}

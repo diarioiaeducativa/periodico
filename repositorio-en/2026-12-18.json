@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-18",
+  "piezas": [
+    {
+      "id": "tabla-periodica-colaborativa",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "Students fill in a blank periodic table together, in a shared room",
+      "entradilla": "Physics and chemistry teacher Rodrigo Alcaraz de la Osa created, with the help of AI, a periodic table that several people can edit in real time by sharing a password. It is on his blog, FisiQuímicamente.",
+      "cuerpo": [
+        "The [Tabla Periódica Colaborativa](https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/) (“Collaborative Periodic Table”) does not arrive filled in: every element appears in grey, with its atomic number and a question mark, and it is the students who complete it. Clicking on an element opens a form with atomic number, symbol, name, atomic mass, electron configuration, classification and state at room temperature. It also accepts the year and the person who discovered the element, physical properties, applications, risks and curiosities, plus a linked image. It is compulsory to record who has edited each entry.",
+        "What sets this resource apart is that the work is shared. According to the page, the information is saved in real time and entering the same password is enough to join a common room, where the whole group sees and edits the same table; the data is protected by encryption in the browser. The room can be given its own title, and offers a search by atomic number, symbol, name or classification, and exporting and importing the data as JSON. It can also be used in local mode, without a room: each browser keeps its own version during the session and, when joining a room later, users decide whether to upload that data or discard it.",
+        "For the classroom, the page suggests that each student focus on one element and fill in all its fields, or take one field and complete it for every element. Hovering over an element, or tapping it on a phone, brings up a card with the expanded information, useful for looking things up or revising. Before the room has any elements, teachers can set a code that allows it to be emptied.",
+        "It was created by Rodrigo Alcaraz de la Osa, who holds a doctorate in physics and teaches at IES Peñacastillo, a secondary school in Cantabria. In the message with which he shared it in Vibe Coding Educativo, he explained that he had not found a way in Canva to share information between several accounts, and that this was why he created it with the help of AI; at the time it was in a testing phase. The repository entry places it in secondary education and Bachillerato (the final two years of secondary school, ages 16 to 18), in Spanish and under a CC BY-SA licence. The entry mentions no registration or account. Its author warns that heavy use may involve costs and asks those who use it regularly in class to buy him a coffee."
+      ],
+      "recursos": [
+        {
+          "id": "tabla-periodica-colaborativa",
+          "titulo": "Tabla Periódica Colaborativa",
+          "autoria": "Rodrigo Alcaraz de la Osa",
+          "url": "https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/",
+          "licencia": "CC BY-SA",
+          "captura": "2026-12-18-tabla-periodica-colaborativa.jpg",
+          "captura_alt": "Post “Tabla Periódica Colaborativa” on the FisiQuímicamente blog, with the headline, the subtitle “Una tabla periódica viva y colaborativa” (“A living, collaborative periodic table”) and a box presenting the resource.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Tabla Periódica Colaborativa (FisiQuímicamente) (in Spanish)", "url": "https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/"},
+        {"titulo": "Presentation in Vibe Coding Educativo (in Spanish)", "url": "https://t.me/vceduca/6234"}
+      ],
+      "comprobado": "Se miró la captura (cabecera de la entrada del blog, con su titular y el recuadro de presentación) y se leyó la página con WebFetch y el texto visible de la entrada: funcionamiento del formulario, sala con contraseña, modo local, buscador, exportación JSON, control docente, autoría y licencia CC BY-SA. La captura solo muestra el principio de la entrada, no la tabla en funcionamiento, que no se ha podido ver; lo que se cuenta de ella sale del texto de la página y se atribuye a ella. Se leyó el mensaje de su autor y se cotejaron la ficha y los artículos ya publicados: ninguno trata este recurso.",
+      "repaso": [
+        "Titular acortado a menos de 90 caracteres.",
+        "Cuerpo reducido de unas 430 a unas 330 palabras (el encargo pide 250-350).",
+        "Quitados los “quien” relativos.",
+        "Enlazado el recurso en su primera mención."
+      ]
+    }
+  ],
+  "descartado": []
+}

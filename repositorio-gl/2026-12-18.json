@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-18",
+  "piezas": [
+    {
+      "id": "tabla-periodica-colaborativa",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "O alumnado énchea entre todos unha táboa periódica en branco, nunha sala compartida",
+      "entradilla": "O profesor de Física e Química Rodrigo Alcaraz de la Osa creou, coa axuda da IA, unha táboa periódica editable en tempo real por varias persoas que comparten un contrasinal. Está no seu blog FisiQuímicamente.",
+      "cuerpo": [
+        "A [Tabla Periódica Colaborativa](https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/) non chega chea: cada elemento aparece en gris, co seu número atómico e un signo de interrogación, e complétaa o alumnado. Ao facer clic nun elemento ábrese un formulario con número atómico, símbolo, nome, masa atómica, configuración electrónica, clasificación e estado a temperatura ambiente. Tamén admite o ano e a persoa que descubriu o elemento, propiedades físicas, aplicacións, riscos e curiosidades, ademais dunha imaxe vinculada. É obrigatorio deixar constancia de quen editou cada ficha.",
+        "O propio deste recurso é que o traballo se comparte. Segundo a páxina, a información gárdase en tempo real e abonda con introducir o mesmo contrasinal para entrar nunha sala común, onde todo o grupo ve e edita a mesma táboa; os datos van protexidos por cifrado no navegador. A sala admite un título propio, un buscador por número atómico, símbolo, nome ou clasificación, e exportar e importar os datos en JSON. Tamén se pode usar en modo local, sen sala: cada navegador conserva a súa versión durante a sesión e, ao entrar despois nunha sala, decídese se se suben eses datos ou se descartan.",
+        "Para a aula, a páxina propón que cada estudante se centre nun elemento e cubra todos os seus campos, ou que tome un campo e o complete para todos os elementos. Ao pasar o rato por un elemento, ou ao tocalo no móbil, aparece unha ficha coa información ampliada, útil para consultar ou repasar. Antes de que a sala teña elementos, o profesorado pode definir un código que permita baleirala.",
+        "Creouna Rodrigo Alcaraz de la Osa, doutor en Física e profesor no IES Peñacastillo, en Cantabria. Na mensaxe coa que a compartiu en Vibe Coding Educativo explicou que non atopara en Canva a forma de compartir a información entre varias contas, e que por iso a creou coa axuda da IA; daquela estaba en fase de probas. A ficha do repositorio sitúaa en secundaria e bacharelato, en castelán e con licenza CC BY-SA. A entrada non menciona ningún rexistro nin conta. O seu autor avisa de que un uso intensivo pode supoñer custos e pídelles ás persoas que a usen habitualmente na aula que o conviden a un café."
+      ],
+      "recursos": [
+        {
+          "id": "tabla-periodica-colaborativa",
+          "titulo": "Tabla Periódica Colaborativa",
+          "autoria": "Rodrigo Alcaraz de la Osa",
+          "url": "https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/",
+          "licencia": "CC BY-SA",
+          "captura": "2026-12-18-tabla-periodica-colaborativa.jpg",
+          "captura_alt": "Entrada «Tabla Periódica Colaborativa» do blog FisiQuímicamente, co titular, o subtítulo «Una tabla periódica viva y colaborativa» e un cadro que presenta o recurso.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Tabla Periódica Colaborativa (FisiQuímicamente) (en castelán)", "url": "https://fisiquimicamente.com/blog/2025/10/29/tabla-periodica-colaborativa/"},
+        {"titulo": "Presentación en Vibe Coding Educativo (en castelán)", "url": "https://t.me/vceduca/6234"}
+      ],
+      "comprobado": "Se miró la captura (cabecera de la entrada del blog, con su titular y el recuadro de presentación) y se leyó la página con WebFetch y el texto visible de la entrada: funcionamiento del formulario, sala con contraseña, modo local, buscador, exportación JSON, control docente, autoría y licencia CC BY-SA. La captura solo muestra el principio de la entrada, no la tabla en funcionamiento, que no se ha podido ver; lo que se cuenta de ella sale del texto de la página y se atribuye a ella. Se leyó el mensaje de su autor y se cotejaron la ficha y los artículos ya publicados: ninguno trata este recurso.",
+      "repaso": [
+        "Titular acortado a menos de 90 caracteres.",
+        "Cuerpo reducido de unas 430 a unas 330 palabras (el encargo pide 250-350).",
+        "Quitados los «quien» relativos.",
+        "Enlazado el recurso en su primera mención."
+      ]
+    }
+  ],
+  "descartado": []
+}
