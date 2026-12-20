@@ -19,8 +19,8 @@ propia y dejó elegir el nombre al agente.
   que guarda lo que llega y lo reenvía al correo de Juanjo. Así se responde con la dirección del diario: está dada
   de alta en su programa de correo, que envía por `smtp.ionos.es` (puerto 587, TLS) y contesta desde la dirección a
   la que se escribió.
-- Hasta entonces fue un reenvío, que no guardaba nada y no permitía escribir desde ella. Se cambió al llegar el
-  primer mensaje de un medio ajeno al que había que contestar.
+- Hasta entonces fue un reenvío, que no guardaba nada y no permitía escribir desde ella. Se cambió al llegar un
+  mensaje de otra publicación al que había que contestar.
 
 ## Alternativas descartadas
 
