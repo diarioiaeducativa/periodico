@@ -308,7 +308,7 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
 - **Saltar al contenido** (ADR 0059): lo pone `cabecera()`, y `escribir()` marca el `<main>` como destino; una
   página nueva con cabecera lo lleva sola. Las fuentes de «Comprobado en» van en rejilla, no con `columns`, y la
   tabla de un reportaje corta las columnas al imprimir: no volver atrás sin probar Firefox, Safari y el papel.
-- **Contacto** (ADR 0051 y 0064): `contacto.html`, con el correo (`CORREO_CONTACTO`, un reenvío de IONOS) y enlace en el pie de todas las
+- **Contacto** (ADR 0051 y 0064): `contacto.html`, con el correo (`CORREO_CONTACTO`, un buzón de IONOS que reenvía) y enlace en el pie de todas las
   páginas; es la dirección de la declaración de noticias de Google Play: no se renombra ni se quita del pie.
 - **Normas editoriales** (ADR 0088): `normas.html`, enlazada en el pie de todas las páginas como «Normas editoriales»;
   es la dirección de las directrices editoriales de la declaración de Google Play: no se renombra ni se quita del pie.
