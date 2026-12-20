@@ -1,0 +1,178 @@
+{
+  "fecha": "2026-12-19",
+  "hay_edicion": true,
+  "motivo": "Egun arrunta, hiru taldeetan materiala dagoela: New Yorkeko AA prestakuntzaren ebaluazio bat, bi eredu berri (Google eta OpenAI), unibertsitate-gida bat ebaluazioari buruz eta irakasle batek egindako ikasgelako jarduerak. Ez da sartu dagoeneko argitaratutakoa (Idescat, ElevenLabs, Gemini Live Duplex).",
+  "piezas": [
+    {
+      "id": "nueva-york-90-minutos-60-horas",
+      "ilustracion_alt": "90 minutuko erloju txiki bat, «90 min ikasleak» etiketarekin, «Aski al da?» etiketadun balantza bat eta 60 orduko erloju handi bat, «60 h irakasleak» etiketarekin.",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "AA prestakuntza",
+      "titular": "New Yorkek 90 minutuko AA prestakuntza ematen die ikasleei, eta ikerketa batek zalantzan jartzen du aski izatea",
+      "entradilla": "New Yorkeko institutu publikoek AAri buruzko derrigorrezko bi saioetatik lehena hasi dute. AA prestakuntza 60 orduz jaso zuten irakasleei buruzko ikerketa batek adierazten du, hala ere, haien ikasleetako batzuek ez dutela konfiantzarik tresna bat segurua den ebaluatzeko gai direnez.",
+      "cuerpo": [
+        "New Yorkeko institutu publikoek AAri buruzko 45 minutuko derrigorrezko bi saioetatik lehena ematen hasi dira: zer den, zer alborapen dituen eta desinformazioa nola ezagutzen den. [Chalkbeat](https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/) hedabideak jaso zuen abenduaren 17an. Lehen Hezkuntzan eta Bigarren Hezkuntzako lehen mailetan urtebeteko moratoriak jarraitzen du. Moratoria horrek ikasleei debekatzen die ikasgelan AA sortzailea (testuak edo irudiak sortzen dituena) erabiltzea; institutuetan zenbait kasutan onartzen da, irakasleen gainbegiratzepean. Egunkariak [abenduaren 10ean argitaratu zuen](pieza:2026-12-10/nueva-york-encuesta-ia) erabaki horretan eragina izan zuen inkesta.",
+        "Aldi berean, New Yorkeko Unibertsitateko Research Alliance for New York City Schools erakundearen txosten batek hiriko hezkuntza-sailaren beka-programa bat jarraitu du. Programa horretan, 120 irakasle baino gehiagok 60 ordu inguru eman zituzten, zortzi hilabetetan zehar, AA aztertzen. Ia guztiek diote seguruago sentitzen direla AAren arriskuak ebaluatzeko eta haren kontzeptuak irakasteko.",
+        "Hala ere, inkestari erantzun zioten irakasle horien ikasleen % 30 inguruk oraindik ez zuen konfiantzarik AA tresna bat segurua den juzgatzeko gaitasunean. Erdiak baino gehiagok egunero edo astean hainbat aldiz erabiltzen du AA. Batez ere etxeko lanak berrikusteko (% 60) eta ideiak sortzeko (% 57) erabiltzen dute, eta laurdena baino gehiagok dio etxeko lanak egiteko erabiltzen duela. Gehien kezkatzen dituena pribatutasuna eta informazio faltsua dira, % 86 bakoitza.",
+        "Ikerketa-taldeak iradokitzen du 90 minutu agian ez direla aski eta ikasleek, irakasleek eta familiek orientabide gehiago behar dituztela. Chalkbeaten arabera, Research Alliance erakundeko zuzendari exekutibo Cheri Fancsalik esan zuen dena ezin dela moratoria batean geratu. Irakasleen 60 orduko prestakuntzaren eta ikasleen 90 minutuen arteko kontrasteak laburbiltzen du ikerketak uzten duen galdera."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Chalkbeat: NYC schools roll out AI literacy classes as students lean on generative tools for homework (ingelesez)",
+          "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56025
+      },
+      "comprobado": "Chalkbeaten 2026-12-17ko artikulua eta 56025 mezua ireki dira: 45 minutuko bi saio (lehena hasi da), moratoria (osoa lehen hezkuntzan eta bigarren hezkuntzan, institutuetan gainbegiratzearekin), Research Alliance-ren txostena (NYU), 120 irakasle baino gehiago, 60 ordu, zortzi hilabete, «ia guztiak seguruago», % 30 konfiantzarik gabe, erdiak baino gehiagok egunero, % 60, % 57, laurdena baino gehiagok etxeko lanak egiteko, % 86, Fancsali zuzendari exekutiboaren aipua. Aurreko inkestarako esteka jada argitaratutako artikulua da.",
+      "ilustracion": "Bi balantza desorekatu: plater batean, erloju txiki bat, «90 min» duena, ikasleentzat; bestean, erloju handi bat, «60 h» duena, irakasleentzat.",
+      "grafico": null
+    },
+    {
+      "id": "gemini-helium",
+      "ilustracion_alt": "Tximista bat «Eredu azkarra» etiketarekin, egiaztapen-zerrenda bat «Hautatzaile automatikoa» etiketarekin eta mugikor bat «Gemini aplikazioa» etiketarekin, geziz lotuta.",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Googleren eredu berria",
+      "titular": "Googlek Gemini Helium aurkeztu du, erantzun azkarrak emateko pentsatutako eredua",
+      "entradilla": "Abenduaren 18an Googlek Gemini Helium aurkeztu zuen, bolumen handiko zereginetarako eta erantzun azkarretarako pentsatutako eredua. Gemini aplikazioaren doako planean, eredu-hautatzaile automatikoak kontsultarako aukeratzen badu bakarrik erabiltzen da.",
+      "cuerpo": [
+        "Googlek [abenduaren 18an aurkeztu zuen Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), bolumen handiko zereginetarako eta erantzun azkarrerako pentsatutako AA eredua. Programatzeko, urrats askotako lanetarako eta aldi berean lan egiten duten azpiagenteetarako (programa laguntzaileak) balio du. Googlek Gemini Hydrogenen hobekuntza gisa aurkezten du; egunkariak Hydrogen jaso zuen [Antigravityk gehitu zuenean](pieza:2026-11-15/gemini4-hydrogen-orchestrator).",
+        "Googleren arabera, Hydrogenen gehieneko nota berdintzen du, bere erantzunetan % 40 baino testu gutxiago erabilita. Programazioko barne-probetan, kostu estimatua % 20 eta % 30 artean murrizten du. Enpresaren beraren zifrak dira.",
+        "Aplikazioak garatzen dituztenentzat, jasotzen duen milioi token bakoitzeko (testu-zatiak) 1,50 dolar kostatzen du, eta sortzen duen milioi bakoitzeko 7,50 dolar. Haren testuingurua, hau da, aldi berean kontuan hartu dezakeen testu-kantitatea, milioi bat tokenekoa da, eta Googlek berriro eskaintzen du gutxieneko arrazoibide-maila bat bere APIan (programentzako sarbidea), erantzun azkarragoetarako.",
+        "Eguneroko erabilerarako, Gemini aplikazioan dago. Doako planean, eredu-hautatzaile automatikoak kontsultarako aukeratzen duenean bakarrik erabiltzen da. Google AI Studiora eta Antigravityra ere iristen da, Googleren programatzeko bi tresnetara, eta Google Workspaceko zenbait funtziotara, apurka-apurka baldintzak betetzen dituzten harpidetzetan.",
+        "Irakasle batentzat, berrikuntza praktikoa mugatua da: ez du aldatzen ikasgelan egin daitekeena, lehendik egiten zenaren azkartasuna eta kostua baizik."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Google: Introducing Gemini Helium (ingelesez)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56017
+      },
+      "comprobado": "Googleren blogaren 2026-12-18ko sarrera ireki da: prezioak, testuingurua, % 40, % 20-30, erabilgarritasuna, hautaketa automatikodun doako plana, APIko gutxieneko maila. Blogak ez du esaten Hydrogen «ordezkatzen» duenik: kendu da. Argitaratutako Hydrogen artikulura lotuta.",
+      "ilustracion": null,
+      "grafico": null
+    },
+    {
+      "id": "gpt-live-1-2-video",
+      "ilustracion_alt": "Mikrofono bat «Entzun egiten du» etiketarekin, kamera bat «Kamera ikusten du» etiketarekin eta elkarrizketa-globo bat «Hitzez erantzuten du» etiketarekin.",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "ChatGPTren ahotsa",
+      "titular": "OpenAIk GPT-Live-1.2 aurkeztu du, hitz egiten duen bitartean kamera erabiltzen duen ChatGPTren ahotsa",
+      "entradilla": "ChatGPTren ahots-sistema berriak aldi berean entzun, hitz egin eta mugikorreko kamera edo pantaila ikusten ditu. Plus, Pro, Business eta Enterprise planetan ahots lehenetsia da; Free eta Go planek beste bertsio bat jasotzen dute.",
+      "cuerpo": [
+        "OpenAIk [abenduaren 18an aurkeztu zuen GPT-Live-1.2](https://openai.com/es-ES/index/introducing-gpt-live-1-2/), ChatGPTrekin hitz egiteko AA eredua, aldi berean entzuten, hitz egiten eta ikusten duena. GPT-Live-1.2k erantzuten duen bitartean kamerak edo partekatutako pantailak erakusten duena ikus dezake, urratsez urratseko jarraibideak emateko, ikusten duena komentatzeko edo testu bat unean bertan itzultzeko. Bideoa pertsonak erabakitzen duenean bakarrik aktibatzen da.",
+        "Plus, Pro, Business eta Enterprise planetan ahots lehenetsia da, eta zuzeneko bideoa eta pantaila partekatua iOS eta Android aplikazioetan daude, ahots-elkarrizketa batean. Free eta Go planek beste bertsio bat jasotzen dute, GPT-Live-1.2 Quip, eta OpenAIren orriak ez du zehazten zertan desberdintzen den ezta bideoa barne hartzen duen ere. GPT-Live-1.2 APIan ere badago (programentzako sarbidea), bideoarekin.",
+        "OpenAIk ez du adierazten zein herrialdetan dagoen erabilgarri. EduMedia-IAG taldean Europan Plus kontu batekin egindako egiaztapen bat partekatu zen, non dagoeneko funtzionatzen zuen; ez da enpresaren baieztapena.",
+        "Egunkariak abenduaren 18an beste denbora errealeko ahots-eredu bat jaso zuen, Googleren [Gemini Live Duplex](pieza:2026-12-17/gemini-live-duplex)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "OpenAI: Presentamos GPT-Live-1.2 con vídeo dúplex completo (gaztelaniaz)",
+          "url": "https://openai.com/es-ES/index/introducing-gpt-live-1-2/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12871
+      },
+      "comprobado": "OpenAIren orria ireki da (2026-12-18): planak, Quip, bideodun APIa, aukerako bideoa, erabilerak; herrialdeei buruzko daturik ez. Entradilla zuzendu da: ordainpeko planak Plus, Pro, Business eta Enterprise dira, eta Go-k ere Quip du. «Espainia» «Europa» bihurtu da, taldeko mezuak dioena.",
+      "ilustracion": null,
+      "grafico": null
+    },
+    {
+      "id": "painous-actividades-html",
+      "ilustracion_alt": "Dokumentu bat «Jarraibideak» etiketarekin, kode-ikur bat «Web-jarduera» etiketarekin eta arkatz bat «Besteek egokitzen dute» etiketarekin, geziz lotuta.",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitateko aplikazioak",
+      "titular": "Irakasle batek AArekin katalanezko jarduerak sortzen ditu ikasgelarako eta jarraibideak partekatzen ditu",
+      "entradilla": "Josep Painousek matematika eta hizkuntzako jarduera interaktiboak argitaratu ditu, Gemini Notebook eta DeepSeek erabilita eginak, eta AAri horietako bitarako eman zizkion jarraibideak, beste irakasleek egokitu ditzaten.",
+      "cuerpo": [
+        "Josep Painous irakasleak [bere webgunean](https://jpainous.github.io/mates/FM_series_alumnes.html) katalanezko jarduera interaktibo batzuk partekatu ditu, bakoitza web-orri bakar batean. Bat detektibe-istorio bat da, zenbaki-segiden inguruko 24 jarduerarekin, lehen eta bigarren hezkuntzarako. Gai horri buruzko PDF batetik abiatu zen, eta Gemini Notebookekin (lehen NotebookLM) sortu zuen, dokumentuen gainean lan egiten duen Googleren laguntzailearekin. Orriaren beraren kredituek Gironako Unibertsitateko lau pertsona aipatzen dituzte.",
+        "Beste bi DeepSeekekin egin zituen, AA laguntzaile batekin. Bat [banatzen eta zatitzen ikasteko jarduera](https://jpainous.github.io/mates/FM_divisio.html) da, lehen hezkuntzarako, kutxetara arrastatzen diren objektuekin. Bestea 9 eta 12 urte arteko ikasleentzako [asmakizun-sortzaile](https://jpainous.github.io/catala/FLLCendevinalles.html) bat da. Segiden orrian, ikasleak bere izen-abizenak, maila eta hasiera-data jartzen ditu, eta aurrerapena gorde dezake. Orriak adierazten du datuak pertsona bakoitzaren nabigatzailean gordetzen direla.",
+        "Aprobetxagarriena da AAri azken bi jardueretarako eman zizkion idatzizko jarraibideak partekatzen dituela. Beste irakasle batek kopia ditzake eta gaiz edo hizkuntzaz alda ditzake. Painousek jarduerak hobetzea proposatzen du zatiketako kutxei zenbakiak jarriz eta ikasleek beren bertsioak sor ditzaten eginez. Dio aurkezpena asko hobetu daitekeela."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Zenbaki- eta geometria-segiden jarduera ikasleentzat (katalanez)",
+          "url": "https://jpainous.github.io/mates/FM_series_alumnes.html"
+        },
+        {
+          "titulo": "Zatiketa-jarduera (katalanez)",
+          "url": "https://jpainous.github.io/mates/FM_divisio.html"
+        },
+        {
+          "titulo": "Asmakizun-sortzailea (katalanez)",
+          "url": "https://jpainous.github.io/catala/FLLCendevinalles.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16083
+      },
+      "comprobado": "Hiru orriak ireki dira: segidak (24 proba, UdGren kredituak, datuak eskatuta, gordetze lokala), zatiketa (lehen hezkuntza, objektuak eta kutxak, egoera-mota 5) eta asmakizunak (nabigatzailean gordeta; 9 eta 12 urte arteko adina berak taldean partekatzen duen enkargukoa da). Egilea da taldean orriak bere izen osoarekin argitaratzen dituena; bakoitzaren tresna (Gemini Notebook edo DeepSeek) berak dioena da.",
+      "ilustracion": null,
+      "grafico": null
+    },
+    {
+      "id": "radboud-sin-ia",
+      "ilustracion_alt": "Egiaztapen-zerrenda bat «Zer neurtu» etiketarekin, balantza bat «AA onartzen bada» etiketarekin eta mikrofono bat «Ahozko azterketa» etiketarekin, geziz lotuta.",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Unibertsitate-gida",
+      "titular": "Herbehereetako unibertsitate batek eskatzen du erabakitzeko zer jakin behar duten egiten ikasleek AArik gabe",
+      "entradilla": "Radbouden Unibertsitateak bere irakasleei eskatzen die finkatzeko zer frogatu behar duten ikasleek AArik gabe, eta hori jada egiaztatzen ez duten probak birdiseinatzeko.",
+      "cuerpo": [
+        "Herbehereetako Radbouden Unibertsitateak abenduaren 2an AAri eta ebaluazioari buruzko gida bat banatu zien bere irakasleei, [ETIH hezkuntza-teknologiako hedabidearen](https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai) arabera. Titulazio bakoitzari eskatzen dio erabakitzeko zer trebetasun frogatu behar dituzten ikasleek AArik gabe. Eskatzen du, halaber, proba bakoitzean lehenengo zer neurtu nahi den erabaki dadila, eta gero bakarrik AA onartzen den eta nola.",
+        "Ebaluatzeko, ahozko azterketak, faseka egindako lanak eta gainbegiratutako idazketa gomendatzen ditu, eta irakasleek azal dezatela noiz erabil daitekeen AA eta zergatik. Gidaren hitzetan, erabakiak helburu pedagogikoek markatzen dituzte eta ez ilusio teknologikoak. 2027ko urtarriletik aurrera, proiektu batek parte hartzen duten programei lagunduko die aztertzen non zailtzen duen AAk ikasleen lana juzgatzea. Unibertsitate-gida bat bada ere, abiapuntuko galdera edozein etaparako balio du."
+      ],
+      "fuentes": [
+        {
+          "titulo": "ETIH: Radboud asks course teams to spell out what students must do without AI (ingelesez)",
+          "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56034
+      },
+      "comprobado": "ETIHren albistea ireki da (2026-12-18): abenduaren 2ko data, gomendioak, helburu pedagogikoei buruzko aipua (itzulia), 2027ko urtarriletik aurrerako proiektua (AAk lana juzgatzea non zailtzen duen aztertzen laguntzen du; lehen «ebaluazioak berrikusiko ditu» zioen). Jatorrizko gida ez da ikusi.",
+      "ilustracion": null,
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Salamancako Unibertsitateak abenduaren 18an egin zuen Adimen Artifizialarekin Irakaskuntza-praktika Onen Topaketaren bigarren edizioa. 220 irakasle inguru bildu zituen eta 54 esperientzia aurkeztu zituen; hirugarren edizioa 2027ko azarora aurreratu da.",
+      "url": "https://salamancartvaldia.es/noticia/2026-12-18-el-valor-de-la-ia-depende-de-nuestra-capacidad-para-integrarla-con-sentido-critico-rigor-etico-y-vocacion-pedagogica-402887",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56042
+      }
+    },
+    {
+      "texto": "Codex CLI 0.179.0, abenduaren 17an argitaratua, OpenAIren programazio-laguntzailearen bertsio bat da terminalerako (komando-leihoa). Zuzenketen artean, bik eragiten diete komandoak exekutatzen diren ingurune isolatuari: komando bat hortik kanpo berriro saiatzeak orain baimen bereizi bat eskatzen du, eta irakurtzeko soilik diren mugek, fitxategiak aldatzea eragozten dutenek, bere horretan jarraitzen dute esteka sinbolikoetatik igarotzean ere (beste fitxategi edo karpeta batzuetarako sarbide zuzenak). Horrez gain, erosotasun-hobekuntza txikiak gehitzen ditu.",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16076
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-19",
+  "hay_reportaje": true,
+  "motivo": "Segundo balance del año de diciembre (ADR 0108, encargos/balance.md): Vibe Coding Educativo. Sigue el tema y el enfoque del jefe de reportajes: en 2026 el grupo pasó de copiar código del lienzo de Gemini o de AI Studio a encargar el trabajo a agentes que actúan en el ordenador desde la terminal, y ese salto trajo dos cosas que en enero no estaban: la responsabilidad de la persona que publica (datos del alumnado, seguridad, licencia) y la dependencia de planes de pago. Los hilos vuelven de enero a diciembre en el historial del grupo.",
+  "id": "balance-2026-vibe-coding-educativo",
+  "antetitulo": "Vibe Coding Educativoren 2026ko balantzea",
+  "titular": "Agenteekin, aplikazioak sortzea errazagoa izan zen, baina garestiagoa eta erantzukizun handiagokoa",
+  "entradilla": "Vibe Coding Educativo, adimen artifizialaren laguntzaz hezkuntza-aplikazioak sortzen dituzten irakasleen Telegrameko taldea, 2026a txatetik kodea kopiatzen hasi zuen eta urtea ordenagailuan bakarrik jarduten duten agenteei lana eskatzen amaitzen du. Bidean, gela baterako softwarea argitaratzen duen pertsonak egiten dituen galderak agertu ziren: nora doaz ikasleen datuak, aplikazioa segurua al den, zer lizentziarekin partekatzen den eta zenbat kostatzen den hori guztia.",
+  "apartados": [
+    {
+      "ladillo": "Martxoak 765 mezu bildu zituen, urteko hilabeterik aktiboena",
+      "parrafos": [
+        "Vibe Coding Educativo 2025eko maiatzaren 5ean sortu zen. 2026ko urtarrilaren 1etik abenduaren 19ra arte, 4 690 mezu idatzi dira taldean, botenak kontatu gabe, eta 203 pertsona desberdinek idatzi dute, 126 lehen aldiz. Abenduaren 19an 1 859 kide zituen, 475 2026an sartuak. Egunkari honen egileek balantze honek jasotzen dituen elkarrizketa askotan parte hartu zuten; beste ahotsak ere jasotzen dira.",
+        "Hilik aktiboena martxoa izan zen, 765 mezurekin: jende askok terminalarekin lehen probak egin zituen hilabetea izan zen, eta ebaluaziorako hainbat tresna agertu ziren. Lasaiena uztaila izan zen, 159rekin. Mezu gehien izan zituen eguna azaroaren 12ko osteguna izan zen, 91rekin, eta agenteekin kontsolatik ala haien mahaigaineko aplikaziotik lan egitea komeni ote den eztabaidatu zen. Urteko erantzun gehien izan zituen elkarrizketa, 19 erantzunekoa, maiatzaren 9an hasi zen eta AAz egindako aplikazioen segurtasunari buruzkoa izan zen; elkarrizketa batean pertsona desberdin gehien, zazpi, hiru elkarrizketak lortu zuten, haien artean [ikasgelarako talde-sortzaile bati](https://t.me/vceduca/7674/10867) buruzkoak."
+      ],
+      "grafico": {
+        "tipo": "columnas",
+        "titulo": "Vibe Coding Educativon 2026ko hilabete bakoitzean idatzitako mezuak",
+        "unidad": "mensajes",
+        "etiquetas": ["Urt", "Ots", "Mar", "Api", "Mai", "Eka", "Uzt", "Abu", "Ira", "Urr", "Aza", "Abe"],
+        "series": [{"nombre": "Mezuak", "valores": [421, 408, 765, 533, 324, 314, 159, 191, 416, 381, 525, 253]}],
+        "fuente": {"titulo": "Mensajes del grupo Vibe Coding Educativo contados por el Diario de IA Educativa", "url": "https://t.me/vceduca"},
+        "nota": "Pertsonen mezuak, botenak kontatu gabe, 2026ko urtarrilaren 1etik abenduaren 19ra: abenduak 19ra arte bakarrik dihardu. Guztira, 4 690 mezu."
+      }
+    },
+    {
+      "ladillo": "Terminaleko agenteak Geminiren oihal-ordez jarri ziren",
+      "parrafos": [
+        "Urtarrilean, arazo tipikoa aplikazio bat egin zen tokitik ateratzea zen. Norbaitek galdetu zuen nola argitaratu Vercelen, web-ostatu zerbitzu batean, [Google AI Studion sortutako aplikazio bat](https://t.me/vceduca/8559), Geminirekin konektatu behar zena. Erantzuna izan zen AA erabiltzen duen aplikazio orok [huts egiten duela sortu zen ingurunetik kanpo](https://t.me/vceduca/8563) eta APIaren gako propio batekin egokitu behar dela; API enpresa bakoitzak bere ereduetara emandako ordainpeko edo mugatutako sarbidea da.",
+        "Otsailean terminaleko bertsioetara pasatzea gomendatzen hasi ziren, hau da, ordenagailuari aginduak idazten zaizkion testu-leihora. Horietan, agenteak karpeta bateko fitxategiak irakurri eta aldatzen ditu: [«Esan besterik ez dago: egin hau, eta egiten du»](https://t.me/vceduca/7674/9084). Martxoan, pertsona batek [«CLIrekin bataioa»](https://t.me/vceduca/9659) iragarri zuen, lan egiteko modu horren sigla ingelesa, eta urrian [«pantaila beltzaren» beldurra gainditzeaz](https://t.me/vceduca/13739) hitz egin zen: horren ondoren, esaten zenez, weba kontsultetarako geratzen da.",
+        "Googlek maiatzaren 19an iragarri zuen, [garatzaileentzako blogean](https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) (ingelesez), terminalerako bere tresna, Gemini CLI, Antigravity CLI izatera pasatzen zela, Antigravityren parte, agenteekin programatzeko bere ingurunea, eta ekainaren 18tik aurrera kontu pertsonal doakoei eta Google AI Pro eta Ultra planei ez ziela zerbitzurik emango. Azaroko eztabaida berdinketan amaitu zen: weba, aplikazioa eta terminala [hiru bide dira ia emaitza berera](https://t.me/vceduca/14918), eta bat aukeratzea lehentasunen kontua da. Hasten ari den irakasleekiko distantzia hor dago oraindik: ordenagailu eramangarri zahar batean agenteak bakarrik lanean jartzeko ideiaren aurrean, pertsona batek erantzun zuen bazuela bat, baina [«ez zeukala ideiarik»](https://t.me/vceduca/6993/15567) nondik hasi. Abiapuntu horretarako, Hezkuntza Teknologien eta Irakasleen Prestakuntzaren Institutu Nazionalak (INTEF) [lineako mikroikastaro bat](pieza:2026-12-17/intef-microcurso-vibe-coding) ireki zuen AArekin aplikazioak sortzen hasteko."
+      ]
+    },
+    {
+      "ladillo": "Erantzun gehien izan zituen elkarrizketa segurtasunari buruzkoa izan zen",
+      "parrafos": [
+        "Maiatzaren 9an, taldean albiste bat partekatu zen datuak agerian uzten zituzten *vibe coding* bidez (nahi dena AA bati deskribatuz programatzea) egindako aplikazioei buruz. RedAccess Israelgo zibersegurtasun-enpresaren arabera, [Security Boulevard-ek](https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/) (ingelesez) jasota, Lovable, Base44, Netlify eta Replit-ekin egindako 380 000 bat aplikazio eta bestelako baliabide internetetik eskuragarri zeuden, eta 5 000 bat enpresa-informazio sentikorra zuten. Plataformek erantzun zuten txostenak ez zituela egiaztatzeko beharrezko helbideak barne hartzen.",
+        "Astebete geroago, taldeko pertsona batek galdera bere kasura ekarri zuen: han partekatutako aplikazioak [Gemini edo Claude-ren oihaletatik GitHub Pagesko proiektu osoetara pasatu ziren](https://t.me/vceduca/11590), eta askok datuak Google-ren kalkulu-orrietan gordetzen zituzten. Argitu zen ez dela gauza bera [internetera argitaratutako orri bat eta programak erakutsi gabe atzitzen duen bat](https://t.me/vceduca/11591), eta ohartarazi zen erantzunak [nabigatzailean egiaztatzen dituen](https://t.me/vceduca/11596) galdetegia, eta ez zerbitzarian, ez dela fidagarria ebaluatzeko. Pertsona berak [zuzenketa zerbitzarian egiten zuen galdetegi bat](https://t.me/vceduca/11602) proposatu zuen; AAz egindako segurtasun-berrikuspen batek [akatsak aurkitu zizkion](https://t.me/vceduca/11611), eta hurrengo bertsioak zuzendu zituen. Elkarrizketaren ikasgaia praktikoa izan zen: **pertsonen datuak jasotzen dituen aplikazio batek berrikuspena behar du gelara iritsi aurretik**, eta AAk lehen bat egin dezake."
+      ]
+    },
+    {
+      "ladillo": "Galiziak baimendutako tresnak eskatzen ditu abenduaren 21etik aurrera",
+      "parrafos": [
+        "Gehien eraiki zirenak irakaskuntzaren alde administratiborako tresnak izan ziren: [ikaskuntza-egoeren sortzaile bat](https://t.me/vceduca/7674/8294), [ebaluazio-txostenak familiei automatikoki bidaltzea](https://t.me/vceduca/7674/10491) edo [ordenagailuan bertan funtzionatzen duen notak aztertzeko tresna bat](https://t.me/vceduca/8895). Ia guztiek notak edo ikasle-zerrendak ukitzen dituzte. Urtarrilean jada eragozpena zen [datu horiek Googleren zerbitzarietan edukitzea](https://t.me/vceduca/7674/8240); irailean, pertsona batek azaldu zuen agenteei [«privacy-first eta local-first»](https://t.me/vceduca/7674/13263) (pribatutasuna lehenik, eta datuak gailuan bertan) arau gisa ezartzen diela, eta urrian ohartarazi zen Claude-rentzako jarraibide batzuek [ikasleen izenak, notak eta hezkuntza-premiak bidaltzen zituztela kontu pertsonal batetik](https://t.me/vceduca/7674/13807). Proposatutako konponbidea: [ikasle bakoitzeko kode bat eta egokitzapenak premia-motaren arabera eskatzea](https://t.me/vceduca/7674/13808).",
+        "Abenduan, pertsona batek kontatu zuen [bere aplikazioa tokian-tokian lan egitera bideratu zuela Galiziako lege berriagatik](https://t.me/vceduca/16067). [Galiziako hezkuntza digitalari buruzko azaroaren 25eko 5/2026 Legea](https://laadministracionaldia.inap.es/noticia.asp?id=1271694) (gaztelaniaz), abenduaren 1ean Galiziako Aldizkari Ofizialean argitaratua, astelehenean, 21ean, sartzen da indarrean. Ikastetxe publikoetan, irakasleek kontseilaritzak emandako edo baimendutako zerbitzu digitalak soilik erabiliko dituzte, eta hark katalogo bat mantenduko du (31. artikulua); berrikuntza-proiektu bateko beste plataforma batek zuzendaritzaren baimena behar du eta, datu pertsonalak tratatzen baditu, kontseilaritzarena. 60. artikuluak hezkuntza-administrazioak homologatu gabeko AA-tresnak debekatzen ditu. Kasura aplikatuta, **Galiziako ikastetxe publiko bateko irakasle batek ezin du bere kabuz gelara eraman ikasleen datuak tratatzen dituen aplikazio propiorik**: baimen horiek behar ditu. Galiziatik kanpo, egunkariak [Datuak Babesteko Espainiako Agentziaren (AEPD) gidari buruzko erreportajean](pieza:2026-11-30/guia-aepd-datos-ambito-educativo) jaso zuen bezala, ikasleen datuekin irakasleak ere ez du bakarrik erabakitzen."
+      ]
+    },
+    {
+      "ladillo": "Qwenek doako sarbidea itxi zuen eta Codexek bere sarbidea ireki",
+      "parrafos": [
+        "Urteko beste haria dirua izan zen. Otsailean jada galdetzen zen terminaleko bertsioek [ordainpeko AA behar duten beti](https://t.me/vceduca/7674/9117). Martxoan, OpenAIren Codex [«denbora mugatuz» doako planean](https://t.me/vceduca/10298) sartzen zela kontatu zen. Kontrako noranzkoan, Alibabak apirilaren 15ean Qwen Coderen doako sarbidea itxi zuen, haren [autentifikazio-dokumentazioaren](https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/bundled/qc-helper/docs/configuration/auth.md) (ingelesez) arabera, eta taldean alternatiba hori [«gero eta gutxiago da doakoa»](https://t.me/vceduca/6993/12023) dela salatu zen. Maiatzean, segurtasunari buruzko eztabaidako galdetegia [txatetik kodea kopiatuz eta itsatsiz egin zen, «hasieran egiten genuen bezala»](https://t.me/vceduca/11605), egin zuen pertsonak Antigravityko kredituak amaitu zitzaizkiolako.",
+        "2026ko abenduaren 20an, [OpenAIren ChatGPTko Codexi buruzko laguntzak](https://help.openai.com/en/articles/11369540-codex-in-chatgpt) (ingelesez) dioenez, Codex plan guztietan dago barne, baita doakoan eta Go-n ere, erabilera-mugekin, planaren araberakoak, eta hodeiko zereginik gabe, ordainpeko planetarako gordeta baitaude. Irailean taldean esan zen ordainpeko tresna bat probatu ondoren doakoekin [«azkar ukitzen da sabaia»](https://t.me/vceduca/13175), eta abenduan gogorarazi zen APIa erabiltzea [harpidetza baino askoz garestiagoa](https://t.me/vceduca/15998) dela. Prezioari buruzko bi jarrera horiek taldean defendatu ziren; beste hau ere esan zen: irakasleek duten doakoa, prestakuntzarekin eta laguntzarekin, [gehiengo handiarentzat nahikoa](https://t.me/vceduca/13173) dela."
+      ]
+    },
+    {
+      "ladillo": "AGPL kodearentzat eta CC BY-SA edukientzat",
+      "parrafos": [
+        "Partekatzea taldearen ohitura da: apirilean, iritsi berri zen pertsona bati gogorarazi zitzaion han [guztiek askatasunez partekatzen dituztela beren sorkuntzak](https://t.me/vceduca/11092), eta [taldearen biltegia, ia 300 aplikaziorekin](https://t.me/vceduca/11093) erakutsi zitzaion. Abuztuan, aplikazio bat partekatu aurretik [erregistratu behar ote zen](https://t.me/vceduca/7674/13076) zalantzan, erantzuna [egilearen izena eta lizentzia bat jartzea](https://t.me/vceduca/7674/13084) izan zen. Irailean AGPL v3 gomendatu zen kodearentzat, [CC BY-SA lizentziaren antzekoena](https://t.me/vceduca/13524): edonork alda dezake, baina bere aldaketak lizentzia berarekin argitaratu behar ditu. Hala azaltzen du Juan José de Haroren «[Licencias libres para docentes: apps educativas y materiales didácticos](https://educacion.bilateria.org/licencias-libres-para-docentes-apps-educativas-y-materiales-didacticos)» artikuluak (gaztelaniaz), zeinak AGPL v3 proposatzen baitu kodearentzat eta [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.eu) edukientzat; azken horrek kreditua ematera eta lan eratorriak lizentzia berarekin partekatzera behartzen du.",
+        "Urteko hiru galderak [Vibe coding arduratsua](https://vibe-coding-educativo.github.io/vibe-responsable/eu/) gidak biltzen ditu, hori ere Juan José de Haroren lana, [urrian 1. bertsio gisa argitaratu zena](https://t.me/vceduca/13768) eta 4.0an doana: izenik ez eskatzea behar ez bada eta, behar bada, gailuan bakarrik gordetzea; nabigatzailera iristen den kodean gakorik ez jartzea, eta bi lizentzia horiekin argitaratzea.",
+        "2027rako galdera irekiak geratzen dira: doakoa txikitzen jarraituko den ala programatzeko agenteak ikastetxeen kontuetara iritsiko diren; Galiziako katalogoa irakasleek beraiek egindako aplikazioei nola aplikatuko zaien; zer gertatuko den Firebase Studioko proiektuekin, Googleren ingurune horrek, [migrazio-gidaren](https://firebase.google.com/docs/studio/migrating-project) (ingelesez) arabera, 2027ko martxoaren 22an ixten baitu, eta ikasleak nola zainduko diren haiek ere *vibe coding* egiten dutenean. Bitartean, hasten den irakasle bati urteak uzten diona gutxi batean laburbiltzen da: txatean probatu, proiektuak eskatzen duenean agentera pasatu eta, argitaratu aurretik, galdetu nora doazen datuak, nork ikus ditzakeen eta zer lizentziarekin partekatzen den."
+      ]
+    }
+  ],
+  "claves": [
+    "Vibe Coding Educativon, 2026a txatetik kopiatutako aplikazioekin hasi zen eta ordenagailuan terminaletik fitxategiak irakurri eta aldatzen dituzten agenteekin amaitzen da; weba, aplikazioa eta terminala antzeko emaitzetara eramaten dute.",
+    "Urteko erantzun gehien izan zituen elkarrizketa segurtasunari buruzkoa izan zen: pertsonen datuak jasotzen dituen aplikazio batek berrikuspena behar du gelara iritsi aurretik.",
+    "Ikasleen datuetarako, taldeak gailuan gordetzea eta izenen ordez kodeekin lan egitea proposatzen du; Galizian, 2026ko abenduaren 21etik, ikastetxe publikoek kontseilaritzak baimendutako zerbitzu digitalak eta AA-tresnak soilik erabil ditzakete.",
+    "Qwen Codek 2026ko apirilaren 15ean itxi zuen doako sarbidea; Codex, OpenAIren arabera, ChatGPTren plan guztietan dago, doakoan barne, erabilera-mugekin.",
+    "Taldearen ohitura lizentzia librearekin partekatzea da: AGPL v3 kodearentzat eta CC BY-SA 4.0 edukientzat."
+  ],
+  "relacionadas": [
+    {"fecha": "2026-11-12", "id": "cli-app-claude-debate"},
+    {"fecha": "2026-11-18", "id": "galicia-ley-educacion-digital"},
+    {"fecha": "2026-11-25", "id": "vibe-responsable-4"},
+    {"fecha": "2026-12-09", "id": "campus-vce-3d"},
+    {"fecha": "2026-12-17", "id": "intef-microcurso-vibe-coding"}
+  ],
+  "fuentes": [
+    {"titulo": "Mensajes del grupo Vibe Coding Educativo contados por el Diario de IA Educativa (gaztelaniaz)", "url": "https://t.me/vceduca"},
+    {"titulo": "An important update: Transitioning Gemini CLI to Antigravity CLI (Google Developers Blog, 19-5-2026) (ingelesez)", "url": "https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/"},
+    {"titulo": "Thousands of Vibe-Coded Apps Exposing Corporate, Personal Data: RedAccess (Security Boulevard, 7-5-2026) (ingelesez)", "url": "https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/"},
+    {"titulo": "Ley 5/2026, de 25 de noviembre, de educación digital de Galicia (texto íntegro en La Administración al Día, INAP) (gaztelaniaz)", "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1271694"},
+    {"titulo": "Qwen Code, documentación de autenticación (Alibaba, paquete 0.17.0) (ingelesez)", "url": "https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/bundled/qc-helper/docs/configuration/auth.md"},
+    {"titulo": "Codex in ChatGPT (ayuda de OpenAI) (ingelesez)", "url": "https://help.openai.com/en/articles/11369540-codex-in-chatgpt"},
+    {"titulo": "Licencias libres para docentes: apps educativas y materiales didácticos (Juan José de Haro, Bilateria) (gaztelaniaz)", "url": "https://educacion.bilateria.org/licencias-libres-para-docentes-apps-educativas-y-materiales-didacticos"},
+    {"titulo": "Aitortu-PartekatuBerdin 4.0 Nazioartekoa, CC BY-SA 4.0 (Creative Commons)", "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.eu"},
+    {"titulo": "Vibe coding arduratsua (Juan José de Haro)", "url": "https://vibe-coding-educativo.github.io/vibe-responsable/eu/"},
+    {"titulo": "Firebase Studio sunset and project migration (Google) (ingelesez)", "url": "https://firebase.google.com/docs/studio/migrating-project"}
+  ],
+  "mensaje": {"grupo": "vce", "id": 11590},
+  "comprobado": "Verificador, con WebFetch, WebSearch y los buscadores del diario. (Detalle de la comprobación en el original en castellano.)",
+  "ilustracion": "Un camino en tres tramos de izquierda a derecha. En el primero, una ventana de chat con un bocadillo de código, rotulado «Enero: copiar del chat». En el segundo, una ventana negra de terminal con un pequeño robot que ordena carpetas, rotulado «Octubre: el agente trabaja». Al final del camino, una puerta con el rótulo «Publicar» y, delante, tres señales: un candado sobre una silueta de alumno («¿Dónde van los datos?»), un escudo («¿Es segura?») y una etiqueta con las letras CC («¿Con qué licencia?»). Junto al camino, una hucha con monedas que se vacía, rotulada «Lo gratuito se encoge».",
+  "ilustracion_alt": "Ezkerretik eskuinera doan bidea: kodea duen txat-globo bat, «Urtarrila: kopiatu txatetik»; terminal bat, «Urria: agenteak lan egiten du»; eta ate bat, «Argitaratu». Atearen azpian, hiru seinale: giltzarrapo bat duen ikasle baten silueta, «Non doaz datuak?»; egiaztapen-marka duen ezkutu bat, «Segurua al da?»; eta balantza bat, «Zer lizentziarekin?». Eskuinean, behera begira dagoen gezi gorri bat duen txantxetako txerritxo bat, «Doakoa txikitzen ari da».",
+  "repaso": [
+    "Traducción del reportaje al euskera; el repaso del original queda en castellano."
+  ]
+}

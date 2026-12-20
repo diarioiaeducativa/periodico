@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-19",
+  "hay_reportaje": true,
+  "motivo": "Véase el original en castellano.",
+  "id": "balance-2026-vibe-coding-educativo",
+  "antetitulo": "Balance de 2026 de Vibe Coding Educativo",
+  "titular": "Cos axentes, crear aplicacións foi máis doado, pero máis caro e de máis responsabilidade",
+  "entradilla": "Vibe Coding Educativo, o grupo de Telegram de docentes que crean aplicacións educativas coa axuda da intelixencia artificial, comezou 2026 copiando código do chat e remata o ano encargando o traballo a axentes que actúan sós no ordenador. Polo camiño apareceron as preguntas que se fai a persoa que publica software para unha aula: onde van os datos do alumnado, se a aplicación é segura, con que licenza se comparte e canto custa todo iso.",
+  "apartados": [
+    {
+      "ladillo": "Marzo reuniu 765 mensaxes, o mes máis activo do ano",
+      "parrafos": [
+        "Vibe Coding Educativo creouse o 5 de maio de 2025. Do 1 de xaneiro ao 19 de decembro de 2026 escribíronse nel 4 690 mensaxes, sen contar as dos bots, e escribiron 203 persoas distintas, 126 delas por primeira vez. O 19 de decembro tiña 1 859 membros, 475 deles entrados en 2026. Os autores deste diario participaron en boa parte das conversas que recolle este balance; tamén se recollen as demais voces.",
+        "O mes máis activo foi marzo, con 765 mensaxes, o das primeiras probas de moita xente co terminal e o de varias ferramentas para a avaliación. O máis tranquilo, xullo, con 159. O día con máis mensaxes, o xoves 12 de novembro, con 91, foi o dun debate sobre se convén traballar cos axentes desde a consola ou desde a súa aplicación de escritorio. A conversa con máis respostas do ano, 19, comezou o 9 de maio e tratou da seguridade das aplicacións feitas con IA; o máximo de persoas distintas nunha conversa, sete, alcanzárono tres, entre elas a dun [xerador de equipos para a clase](https://t.me/vceduca/7674/10867)."
+      ],
+      "grafico": {
+        "tipo": "columnas",
+        "titulo": "Mensaxes escritas en Vibe Coding Educativo cada mes de 2026",
+        "unidad": "mensajes",
+        "etiquetas": ["Xan", "Feb", "Mar", "Abr", "Mai", "Xuñ", "Xul", "Ago", "Set", "Out", "Nov", "Dec"],
+        "series": [{"nombre": "Mensaxes", "valores": [421, 408, 765, 533, 324, 314, 159, 191, 416, 381, 525, 253]}],
+        "fuente": {"titulo": "Mensajes del grupo Vibe Coding Educativo contados por el Diario de IA Educativa", "url": "https://t.me/vceduca"},
+        "nota": "Mensaxes de persoas, sen as dos bots, do 1 de xaneiro ao 19 de decembro de 2026: decembro só chega ata o día 19. En total, 4 690 mensaxes."
+      }
+    },
+    {
+      "ladillo": "O axente no terminal substituíu o lenzo de Gemini",
+      "parrafos": [
+        "En xaneiro, o problema típico era sacar unha aplicación do sitio onde se fixera. Alguén preguntaba como publicar en Vercel, un servizo de aloxamento web, [unha aplicación creada en Google AI Studio](https://t.me/vceduca/8559) que tiña que conectarse con Gemini. A resposta foi que toda aplicación que usa IA [falla fóra da contorna onde se creou](https://t.me/vceduca/8563) e hai que adaptala cunha clave propia da API, o acceso de pagamento ou limitado que dá cada empresa aos seus modelos.",
+        "En febreiro comezouse a aconsellar o paso ás versións para o terminal, a xanela de texto onde se escriben ordes ao ordenador. Nelas, o axente le e cambia os ficheiros dun cartafol: [«Abonda con dicirlle: fai isto, e fágao»](https://t.me/vceduca/7674/9084). En marzo, unha persoa anunciaba [o seu «bautizo con CLI»](https://t.me/vceduca/9659), a sigla inglesa desa forma de traballar, e en outubro falábase de [vencer o reparo á «pantalla negra»](https://t.me/vceduca/13739): despois diso, dicíase, a web queda para as consultas.",
+        "Google anunciou o 19 de maio, no seu [blog para desenvolvedores](https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/), que a súa ferramenta para o terminal, Gemini CLI, pasaba a ser Antigravity CLI, parte de Antigravity, o seu contorno de programación con axentes, e que desde o 18 de xuño deixaría de atender as contas persoais gratuítas e dos plans Google AI Pro e Ultra. O debate de novembro rematou en táboas: web, aplicación e terminal [son tres camiños cara a practicamente o mesmo resultado](https://t.me/vceduca/14918), e elixir un é cuestión de preferencias. A distancia co profesorado que comeza segue aí: ante a idea de ter axentes traballando sós nun portátil vello, unha persoa respondeu que tiña un, pero [«nin idea» de por onde empezar](https://t.me/vceduca/6993/15567). Para ese punto de partida, o Instituto Nacional de Tecnoloxías Educativas e de Formación do Profesorado (INTEF) abriu [un microcurso en liña para iniciarse en crear aplicacións con IA](pieza:2026-12-17/intef-microcurso-vibe-coding)."
+      ]
+    },
+    {
+      "ladillo": "A conversa con máis respostas foi sobre seguridade",
+      "parrafos": [
+        "O 9 de maio compartiuse no grupo unha noticia sobre aplicacións feitas con *vibe coding* (programar describíndolle a unha IA o que se quere) que deixaban datos ao descuberto. Segundo a empresa israelí de ciberseguridade RedAccess, recollida por [Security Boulevard](https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/), unhas 380 000 aplicacións e outros recursos feitos con Lovable, Base44, Netlify e Replit estaban accesibles en internet, e unhas 5 000 contiñan información empresarial sensible. As plataformas responderon que o informe non incluía as direccións necesarias para comprobalo.",
+        "Unha semana despois, unha persoa do grupo trasladou a pregunta ao propio: as aplicacións compartidas alí [pasaran dos lenzos de Gemini ou Claude a proxectos completos en GitHub Pages](https://t.me/vceduca/11590), e moitas gardaban datos en follas de cálculo de Google. Matizouse que non é o mesmo [unha folla publicada en internet que unha á que o programa accede sen amosala](https://t.me/vceduca/11591), e advertiuse de que un cuestionario que [comproba as respostas no navegador](https://t.me/vceduca/11596), e non no servidor, non é fiable para avaliar. A mesma persoa propuxo [un cuestionario coa corrección no servidor](https://t.me/vceduca/11602); unha revisión de seguridade feita con IA [atopoulle fallos](https://t.me/vceduca/11611), e a versión seguinte corrixiunos. A lección da conversa foi práctica: **unha aplicación que recolle datos de persoas necesita unha revisión antes de chegar á aula**, e a IA pode facer unha primeira."
+      ]
+    },
+    {
+      "ladillo": "Galicia pide ferramentas autorizadas desde o 21 de decembro",
+      "parrafos": [
+        "O que máis se construíu foron ferramentas para a parte administrativa da docencia: [un xerador de situacións de aprendizaxe](https://t.me/vceduca/7674/8294), [o envío automático dos informes de avaliación ás familias](https://t.me/vceduca/7674/10491) ou [un analizador das notas que funciona no propio ordenador](https://t.me/vceduca/8895). Case todas tocan notas ou listas de alumnos. En xaneiro xa incomodaba [ter eses datos en servidores de Google](https://t.me/vceduca/7674/8240); en setembro, unha persoa explicaba que aos axentes lles fixa como norma [«privacy-first e local-first»](https://t.me/vceduca/7674/13263) (a privacidade, primeiro, e os datos, no propio dispositivo), e en outubro advertiuse de que unhas instrucións para Claude [enviaban nomes, notas e necesidades educativas do alumnado desde unha conta persoal](https://t.me/vceduca/7674/13807). A solución proposta: [un código por alumno e as adaptacións pedidas por tipo de necesidade](https://t.me/vceduca/7674/13808).",
+        "En decembro, unha persoa contou que [concentrara a súa aplicación no local pola nova lei galega](https://t.me/vceduca/16067). A [Lei 5/2026, do 25 de novembro, de educación dixital de Galicia](https://laadministracionaldia.inap.es/noticia.asp?id=1271694), publicada no Diario Oficial de Galicia o 1 de decembro, entra en vigor o luns 21. Nos centros públicos, o profesorado usará só os servizos dixitais facilitados ou autorizados pola consellaría, que manterá un catálogo (artigo 31); outra plataforma, nun proxecto de innovación, esixe permiso da dirección e, se trata datos persoais, da consellaría. O artigo 60 prohibe as ferramentas de IA non homologadas pola Administración educativa. Aplicado ao caso, **un docente dun centro público galego non pode levar á aula pola súa conta unha aplicación propia que trate datos do alumnado**: necesita eses permisos. Fóra de Galicia, como recolleu o diario no seu [reportaxe sobre a guía da Axencia Española de Protección de Datos (AEPD)](pieza:2026-11-30/guia-aepd-datos-ambito-educativo), cos datos do alumnado o docente tampouco decide só."
+      ]
+    },
+    {
+      "ladillo": "Qwen pechou o seu acceso gratuíto e Codex abriu o seu",
+      "parrafos": [
+        "O outro fío do ano foi o diñeiro. En febreiro xa se preguntaba se as versións para o terminal [esixen sempre IA de pagamento](https://t.me/vceduca/7674/9117). En marzo, Codex, de OpenAI, incluíase [«por tempo limitado» no plan gratuíto](https://t.me/vceduca/10298), segundo se contou. En sentido contrario, Alibaba pechou o 15 de abril o acceso gratuíto a Qwen Code, segundo a súa [documentación de autenticación](https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/bundled/qc-helper/docs/configuration/auth.md), e no grupo laiouse de que esa alternativa [«cada vez é menos gratuíta»](https://t.me/vceduca/6993/12023). En maio, o cuestionario do debate sobre seguridade fíxose [copiando e pegando código do chat, «como facíamos ao principio»](https://t.me/vceduca/11605), porque á persoa que o fixo se lle esgotaran os créditos de Antigravity.",
+        "A 20 de decembro de 2026, a [axuda de OpenAI sobre Codex en ChatGPT](https://help.openai.com/en/articles/11369540-codex-in-chatgpt) di que Codex está incluído en todos os plans, tamén no gratuíto e en Go, con límites de uso que dependen do plan e sen as tarefas na nube, reservadas aos plans de pagamento. En setembro dixose no grupo que, en canto se proba unha ferramenta de pagamento, coas gratuítas [«tocas teito axiña»](https://t.me/vceduca/13175), e en decembro lembrouse que usar a API sae [moito máis caro que a subscrición](https://t.me/vceduca/15998). Estas dúas posturas sobre o prezo defendéronse no grupo; tamén se sostivo que o gratuíto que teñen os docentes, con formación e axuda, [abonda para a gran maioría](https://t.me/vceduca/13173)."
+      ]
+    },
+    {
+      "ladillo": "AGPL para o código e CC BY-SA para os contidos",
+      "parrafos": [
+        "Compartir é a costume do grupo: en abril lembrábaselle a unha persoa recén chegada que alí [todos comparten as súas creacións de forma libre](https://t.me/vceduca/11092), e ensinábaselle [o repositorio do grupo, con case 300 aplicacións](https://t.me/vceduca/11093). En agosto, ante a dúbida de se había que [rexistrar unha aplicación antes de compartila](https://t.me/vceduca/7674/13076), a resposta foi [poñerlle o nome do autor e unha licenza](https://t.me/vceduca/7674/13084). En setembro recomendouse a AGPL v3 para o código, [a máis parecida á CC BY-SA](https://t.me/vceduca/13524): calquera pode modificalo, pero debe publicar os seus cambios coa mesma licenza. Explícao o artigo «[Licencias libres para docentes: apps educativas y materiales didácticos](https://educacion.bilateria.org/licencias-libres-para-docentes-apps-educativas-y-materiales-didacticos)», de Juan José de Haro, que propón AGPL v3 para o código e [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), que obriga a dar crédito e a compartir as obras derivadas coa mesma licenza, para os contidos.",
+        "As tres preguntas do ano resúmeas a guía [Vibe coding responsable](https://vibe-coding-educativo.github.io/vibe-responsable/es/), tamén de Juan José de Haro, que [se publicou como versión 1 en outubro](https://t.me/vceduca/13768) e vai pola 4.0: non pedir nomes se non fan falta e, se fan falta, gardalos só no dispositivo; non poñer claves no código que chega ao navegador, e publicar con esas dúas licenzas.",
+        "Para 2027 quedan preguntas abertas: se o gratuíto seguirá encollendo ou chegarán axentes de programación ás contas dos centros; como se aplicará o catálogo galego ás aplicacións que fan os propios docentes; que pasará cos proxectos de Firebase Studio, o contorno de Google que, segundo a súa [guía de migración](https://firebase.google.com/docs/studio/migrating-project), pecha o 22 de marzo de 2027, e como se coidará o alumnado cando tamén el faga *vibe coding*. Mentres tanto, o que o ano lle deixa a un docente que comece cabe en pouco: probar no chat, pasar ao axente cando o proxecto o pida e, antes de publicar, preguntarse onde van os datos, quen pode velos e con que licenza se comparte."
+      ]
+    }
+  ],
+  "claves": [
+    "En Vibe Coding Educativo, 2026 comezou con aplicacións copiadas do chat e remata con axentes que len e cambian ficheiros no ordenador desde o terminal; web, aplicación e terminal levan a resultados parecidos.",
+    "A conversa con máis respostas do ano foi sobre seguridade: unha aplicación que recolle datos de persoas necesita unha revisión antes de chegar á aula.",
+    "Para os datos do alumnado, o grupo propón gardalos no dispositivo e traballar con códigos en lugar de nomes; en Galicia, desde o 21 de decembro de 2026, os centros públicos só poden usar servizos dixitais e ferramentas de IA autorizados pola consellaría.",
+    "Qwen Code pechou o seu acceso gratuíto o 15 de abril de 2026; Codex, segundo OpenAI, está en todos os plans de ChatGPT, incluído o gratuíto, con límites de uso.",
+    "A costume do grupo é compartir con licenza libre: AGPL v3 para o código e CC BY-SA 4.0 para os contidos."
+  ],
+  "relacionadas": [
+    {"fecha": "2026-11-12", "id": "cli-app-claude-debate"},
+    {"fecha": "2026-11-18", "id": "galicia-ley-educacion-digital"},
+    {"fecha": "2026-11-25", "id": "vibe-responsable-4"},
+    {"fecha": "2026-12-09", "id": "campus-vce-3d"},
+    {"fecha": "2026-12-17", "id": "intef-microcurso-vibe-coding"}
+  ],
+  "fuentes": [
+    {"titulo": "Mensajes del grupo Vibe Coding Educativo contados por el Diario de IA Educativa (en castelán)", "url": "https://t.me/vceduca"},
+    {"titulo": "An important update: Transitioning Gemini CLI to Antigravity CLI (Google Developers Blog, 19-5-2026) (en inglés)", "url": "https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/"},
+    {"titulo": "Thousands of Vibe-Coded Apps Exposing Corporate, Personal Data: RedAccess (Security Boulevard, 7-5-2026) (en inglés)", "url": "https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/"},
+    {"titulo": "Ley 5/2026, de 25 de noviembre, de educación digital de Galicia (texto íntegro en La Administración al Día, INAP) (en castelán)", "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1271694"},
+    {"titulo": "Qwen Code, documentación de autenticación (Alibaba, paquete 0.17.0) (en inglés)", "url": "https://cdn.jsdelivr.net/npm/@qwen-code/qwen-code@0.17.0/bundled/qc-helper/docs/configuration/auth.md"},
+    {"titulo": "Codex in ChatGPT (axuda de OpenAI) (en inglés)", "url": "https://help.openai.com/en/articles/11369540-codex-in-chatgpt"},
+    {"titulo": "Licencias libres para docentes: apps educativas y materiales didácticos (Juan José de Haro, Bilateria) (en castelán)", "url": "https://educacion.bilateria.org/licencias-libres-para-docentes-apps-educativas-y-materiales-didacticos"},
+    {"titulo": "Atribución-CompartirIgual 4.0 Internacional, CC BY-SA 4.0 (Creative Commons) (en castelán)", "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es"},
+    {"titulo": "Vibe coding responsable (Juan José de Haro) (en castelán)", "url": "https://vibe-coding-educativo.github.io/vibe-responsable/es/"},
+    {"titulo": "Firebase Studio sunset and project migration (Google) (en inglés)", "url": "https://firebase.google.com/docs/studio/migrating-project"}
+  ],
+  "mensaje": {"grupo": "vce", "id": 11590},
+  "comprobado": "Véase el original en castellano.",
+  "ilustracion": "Véase el original en castellano.",
+  "ilustracion_alt": "Camiño de esquerda a dereita: un bocadillo de chat con código, «Xaneiro: copiar do chat»; un terminal, «Outubro: o axente traballa»; e unha porta, «Publicar». Debaixo da porta, tres sinais: unha silueta de alumno cun cadeado, «Onde van os datos?»; un escudo cunha marca de verificación, «É segura?»; e unha balanza, «Con que licenza?». Á dereita, un cofre de aforro con moedas e unha frecha vermella cara abaixo, «O gratuíto encolle».",
+  "repaso": [
+    "Véase el original en castellano."
+  ]
+}

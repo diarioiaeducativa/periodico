@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-19",
+ "elegida": {
+  "n": 3,
+  "pieza": "gpt-live-1-2-video",
+  "idea": "La voz que también ve repasa el salón de Tiza, y Tiza recuerda que el vídeo solo se activa cuando ella quiere.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, probando a voz que tamén ve.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Coa voz nova vexo pola cámara mentres falamos!",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "A ver, que ves?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Exames sen corrixir desde novembro. E un sofá coa túa forma.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "O vídeo só se activa cando eu quero. E xa non quero.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

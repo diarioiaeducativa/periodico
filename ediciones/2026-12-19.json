@@ -1,0 +1,153 @@
+{
+  "fecha": "2026-12-19",
+  "hay_edicion": true,
+  "motivo": "Día normal con material en los tres grupos: una evaluación de la formación en IA en Nueva York, dos modelos nuevos (Google y OpenAI), una guía universitaria sobre evaluación y actividades de aula hechas por un docente. Se deja fuera lo ya publicado (Idescat, ElevenLabs, Gemini Live Duplex).",
+  "piezas": [
+    {
+      "id": "nueva-york-90-minutos-60-horas",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Formación en IA",
+      "titular": "Nueva York da 90 minutos de formación en IA al alumnado y un estudio duda de que basten",
+      "entradilla": "Los institutos públicos de Nueva York han empezado la primera de dos sesiones obligatorias sobre IA. Un estudio sobre docentes que recibieron 60 horas de formación señala que, aun así, una parte de su alumnado no confía en saber valorar si una herramienta es segura.",
+      "cuerpo": [
+        "Los institutos públicos de Nueva York han empezado a impartir la primera de dos sesiones obligatorias de 45 minutos sobre IA: qué es, qué sesgos tiene y cómo se reconoce la desinformación. Lo recogió el medio [Chalkbeat](https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/) el 17 de diciembre. En primaria y en los primeros cursos de secundaria sigue la moratoria de un año. Esa moratoria prohíbe al alumnado usar IA generativa (la que crea textos o imágenes) en el aula; en los institutos se permite en algunos casos, con supervisión docente. El diario [publicó el 10 de diciembre](pieza:2026-12-10/nueva-york-encuesta-ia) la encuesta que influyó en esa decisión.",
+        "Al mismo tiempo, un informe de la Research Alliance for New York City Schools, de la Universidad de Nueva York, ha seguido un programa de becas del departamento educativo de la ciudad. En él, más de 120 docentes dedicaron unas 60 horas, a lo largo de ocho meses, a estudiar la IA. Casi todos dicen sentirse más seguros para valorar sus riesgos y enseñar sus conceptos.",
+        "Aun así, alrededor del 30 % del alumnado de esos docentes que respondió a la encuesta seguía sin confiar en su capacidad para juzgar si una herramienta de IA es segura. Más de la mitad usa la IA a diario o varias veces por semana. La usa sobre todo para revisar deberes (60 %) y generar ideas (57 %), y más de una cuarta parte dice usarla para hacerlos. Lo que más les preocupa es la privacidad y la información falsa, con un 86 % cada una.",
+        "El equipo investigador sugiere que 90 minutos pueden no bastar y que alumnado, docentes y familias necesitan más orientación. Según Chalkbeat, la directora ejecutiva de la Research Alliance, Cheri Fancsali, dijo que no se puede quedar todo en una moratoria. El contraste entre las 60 horas de formación del profesorado y los 90 minutos del alumnado resume la pregunta que deja el estudio."
+      ],
+      "fuentes": [
+        {"titulo": "Chalkbeat: NYC schools roll out AI literacy classes as students lean on generative tools for homework", "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56025},
+      "comprobado": "Abierto el artículo de Chalkbeat del 17-12-2026 y el mensaje 56025: dos sesiones de 45 minutos (empieza la primera), moratoria (total en primaria y secundaria, con supervisión en institutos), informe de la Research Alliance (NYU), más de 120 docentes, 60 horas, ocho meses, «casi todos más seguros», 30 % sin confianza, más de la mitad a diario, 60 %, 57 %, más de una cuarta parte para hacer deberes, 86 %, cita de la directora ejecutiva Fancsali. El enlace a la encuesta anterior es la pieza ya publicada.",
+      "ilustracion": "Dos balanzas desiguales: en un platillo, un reloj pequeño con «90 min» para el alumnado; en el otro, un reloj grande con «60 h» para el profesorado.",
+      "ilustracion_alt": "Un reloj pequeño con el rótulo «90 min alumnado», una balanza con el rótulo «¿Basta?» y un reloj grande con el rótulo «60 h profesorado».",
+      "grafico": null
+    },
+    {
+      "id": "gemini-helium",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Nuevo modelo de Google",
+      "titular": "Google presenta Gemini Helium, un modelo pensado para dar respuestas rápidas",
+      "entradilla": "El 18 de diciembre Google presentó Gemini Helium, un modelo pensado para tareas de mucho volumen y respuestas rápidas. En el plan gratuito de la aplicación de Gemini solo se usa si el selector automático de modelo lo elige para la consulta.",
+      "cuerpo": [
+        "Google [presentó el 18 de diciembre Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), un modelo de IA pensado para tareas de mucho volumen y respuesta rápida. Sirve para programar, para trabajos de varios pasos y para subagentes (programas auxiliares) que trabajan a la vez. Google lo presenta como mejora de Gemini Hydrogen, que el diario recogió cuando [Antigravity lo incorporó](pieza:2026-11-15/gemini4-hydrogen-orchestrator).",
+        "Según Google, iguala la nota máxima de Hydrogen con más de un 40 % menos de texto en sus respuestas. En sus pruebas internas de programación, reduce el coste estimado entre un 20 % y un 30 %. Son cifras de la propia empresa.",
+        "Para las personas que desarrollan aplicaciones, cuesta 1,50 dólares por cada millón de tokens (fragmentos de texto) que recibe y 7,50 dólares por cada millón que genera. Su contexto, la cantidad de texto que puede tener en cuenta a la vez, es de un millón de tokens, y Google vuelve a ofrecer un nivel de razonamiento mínimo en su API (el acceso para programas), para respuestas más rápidas.",
+        "Para el uso diario, está en la aplicación de Gemini. En el plan gratuito solo se usa cuando el selector automático de modelo lo elige para la consulta. También llega a Google AI Studio y a Antigravity, dos herramientas de Google para programar, y a algunas funciones de Google Workspace, de forma gradual en las suscripciones que cumplen las condiciones.",
+        "Para un docente, la novedad práctica es limitada: no cambia lo que se puede hacer en el aula, sino la rapidez y el coste de lo que ya se hacía."
+      ],
+      "fuentes": [
+        {"titulo": "Google: Introducing Gemini Helium", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56017},
+      "comprobado": "Abierto el blog de Google del 18-12-2026: precios, contexto, 40 %, 20-30 %, disponibilidad, plan gratuito con selección automática, nivel mínimo en la API. El blog no dice que «sustituya» a Hydrogen: quitado. Enlazada la pieza de Hydrogen publicada.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un rayo con el rótulo «Modelo rápido», una lista de comprobación con el rótulo «Selector automático» y un móvil con el rótulo «App de Gemini», unidos por flechas.",
+      "grafico": null
+    },
+    {
+      "id": "gpt-live-1-2-video",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Voz de ChatGPT",
+      "titular": "OpenAI estrena GPT-Live-1.2, una voz de ChatGPT que usa la cámara mientras habla",
+      "entradilla": "El nuevo sistema de voz de ChatGPT escucha, habla y mira a la vez la cámara o la pantalla del móvil. Es la voz por defecto en los planes Plus, Pro, Business y Enterprise; los planes Free y Go reciben una versión distinta.",
+      "cuerpo": [
+        "OpenAI [presentó el 18 de diciembre GPT-Live-1.2](https://openai.com/es-ES/index/introducing-gpt-live-1-2/), un modelo de IA para hablar con ChatGPT que escucha, habla y ve a la vez. GPT-Live-1.2 puede mirar lo que enseña la cámara o la pantalla compartida mientras responde, para dar indicaciones paso a paso, comentar lo que ve o traducir un texto en el momento. El vídeo solo se activa cuando la persona lo decide.",
+        "En los planes Plus, Pro, Business y Enterprise es la voz por defecto, y el vídeo en directo y la pantalla compartida están en las aplicaciones de iOS y Android, durante una conversación de voz. Los planes Free y Go reciben otra versión, GPT-Live-1.2 Quip, y la página de OpenAI no detalla en qué se diferencia ni si incluye vídeo. GPT-Live-1.2 también está en la API (el acceso para programas) con vídeo.",
+        "OpenAI no indica en qué países está disponible. En el grupo EduMedia-IAG se compartió una comprobación hecha en Europa con una cuenta Plus, donde ya funcionaba; no es una confirmación de la empresa.",
+        "El diario recogió el 18 de diciembre otro modelo de voz en tiempo real, [Gemini Live Duplex](pieza:2026-12-17/gemini-live-duplex), de Google."
+      ],
+      "fuentes": [
+        {"titulo": "OpenAI: Presentamos GPT-Live-1.2 con vídeo dúplex completo", "url": "https://openai.com/es-ES/index/introducing-gpt-live-1-2/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12871},
+      "comprobado": "Abierta la página de OpenAI (18-12-2026): planes, Quip, API con vídeo, vídeo opcional, usos; sin dato de países. Entradilla corregida: los planes de pago son Plus, Pro, Business y Enterprise, y Go también tiene Quip. «España» pasa a «Europa», que es lo que dice el mensaje del grupo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un micrófono con el rótulo «Escucha», una cámara con el rótulo «Mira la cámara» y una burbuja de conversación con el rótulo «Responde hablando».",
+      "grafico": null
+    },
+    {
+      "id": "painous-actividades-html",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicaciones de la comunidad",
+      "titular": "Un docente crea con IA actividades en catalán para el aula y comparte las instrucciones",
+      "entradilla": "Josep Painous ha publicado actividades interactivas de matemáticas y lengua, hechas con Gemini Notebook y DeepSeek, y las instrucciones que dio a la IA para dos de ellas, para que otros docentes las adapten.",
+      "cuerpo": [
+        "El docente Josep Painous ha compartido en [su web](https://jpainous.github.io/mates/FM_series_alumnes.html) varias actividades interactivas en catalán, cada una en una sola página web. Una es una historia de detectives con 24 actividades sobre sucesiones numéricas, para primaria y secundaria. Partió de un PDF sobre ese tema y la generó con Gemini Notebook (antes NotebookLM), el asistente de Google que trabaja sobre documentos. Los créditos de la propia página nombran a cuatro personas de la Universitat de Girona.",
+        "Otras dos las hizo con DeepSeek, un asistente de IA. Una es una [actividad para aprender a repartir y dividir](https://jpainous.github.io/mates/FM_divisio.html) en primaria, con objetos que se arrastran a cajas. La otra es un [creador de adivinanzas](https://jpainous.github.io/catala/FLLCendevinalles.html) para alumnado de 9 a 12 años. En la página de las sucesiones, el alumnado pone su nombre y apellidos, el nivel y la fecha de inicio, y puede guardar el avance. La página indica que los datos se guardan en el navegador de cada persona.",
+        "Lo más aprovechable es que comparte las instrucciones escritas que dio a la IA para las dos últimas. Otro docente puede copiarlas y cambiarlas de materia o de lengua. Painous propone mejorar las actividades poniendo números en las cajas de la división y haciendo que el alumnado cree sus propias versiones. Dice que la presentación se podría mejorar mucho."
+      ],
+      "fuentes": [
+        {"titulo": "Actividad de sucesiones numéricas y geométricas para el alumnado", "url": "https://jpainous.github.io/mates/FM_series_alumnes.html"},
+        {"titulo": "Actividad de división", "url": "https://jpainous.github.io/mates/FM_divisio.html"},
+        {"titulo": "Creador de adivinanzas en catalán", "url": "https://jpainous.github.io/catala/FLLCendevinalles.html"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16083},
+      "comprobado": "Abiertas las tres páginas: sucesiones (24 pruebas, créditos de la UdG, datos pedidos, guardado local), división (primaria, objetos y cajas, 5 tipos de situación) y adivinanzas (guardado en el navegador; la edad de 9 a 12 años es la del encargo que él comparte en el grupo). El autor es quien publica las páginas con su nombre completo en el grupo; el instrumento de cada una (Gemini Notebook o DeepSeek) es lo que él dice.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un documento con el rótulo «Instrucciones», un símbolo de código con el rótulo «Actividad web» y un lápiz con el rótulo «Otros la adaptan», unidos por flechas.",
+      "grafico": null
+    },
+    {
+      "id": "radboud-sin-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Guía universitaria",
+      "titular": "Una universidad neerlandesa pide decidir qué debe saber hacer el alumnado sin IA",
+      "entradilla": "La Universidad de Radboud pide a su profesorado fijar qué debe demostrar el alumnado sin IA y rediseñar las pruebas que ya no lo comprueban.",
+      "cuerpo": [
+        "La Universidad de Radboud, en los Países Bajos, distribuyó el 2 de diciembre a su profesorado una guía sobre IA y evaluación, según [el medio de tecnología educativa ETIH](https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai). Pide a cada titulación que decida qué habilidades debe demostrar el alumnado sin IA. Pide también que, en cada prueba, se decida primero qué se quiere medir y solo después si se permite la IA y cómo.",
+        "Para evaluar recomienda exámenes orales, trabajos por fases y escritura supervisada, y que el profesorado explique cuándo se puede usar la IA y por qué. En palabras de la guía, las decisiones las marcan los objetivos pedagógicos y no el entusiasmo tecnológico. Desde enero de 2027, un proyecto ayudará a los programas participantes a examinar dónde la IA dificulta juzgar el trabajo del alumnado. Aunque es una guía universitaria, la pregunta de partida sirve para cualquier etapa."
+      ],
+      "fuentes": [
+        {"titulo": "ETIH: Radboud asks course teams to spell out what students must do without AI", "url": "https://www.edtechinnovationhub.com/news/radboud-asks-course-teams-to-spell-out-what-students-must-do-without-ai"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56034},
+      "comprobado": "Abierta la noticia de ETIH (18-12-2026): fecha del 2 de diciembre, recomendaciones, cita de los objetivos pedagógicos (traducida), proyecto desde enero de 2027 (ayuda a examinar dónde la IA dificulta juzgar el trabajo; antes decía «revisará las evaluaciones»). No se ha visto la guía original.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una lista de comprobación con el rótulo «Qué medir», una balanza con el rótulo «Si se permite IA» y un micrófono con el rótulo «Examen oral», unidos por flechas.",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "La Universidad de Salamanca celebró el 18 de diciembre la segunda edición de su Encuentro de Buenas Prácticas Docentes con Inteligencia Artificial. Reunió a unos 220 docentes y presentó 54 experiencias; la tercera edición se adelanta a noviembre de 2027.",
+      "url": "https://salamancartvaldia.es/noticia/2026-12-18-el-valor-de-la-ia-depende-de-nuestra-capacidad-para-integrarla-con-sentido-critico-rigor-etico-y-vocacion-pedagogica-402887",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56042}
+    },
+    {
+      "texto": "Codex CLI 0.179.0, publicada el 17 de diciembre, es una versión del asistente de programación de OpenAI para el terminal (la ventana de comandos). Entre sus correcciones, dos afectan al entorno aislado donde se ejecutan los comandos: reintentar uno fuera de él pide ahora un permiso aparte y los límites de solo lectura, que impiden modificar archivos, se mantienen también al pasar por enlaces simbólicos (accesos directos a otros archivos o carpetas). Añade además pequeñas mejoras de comodidad.",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16076}
+    }
+  ],
+  "descartado": [
+    "Idescat y sus herramientas para asistentes de IA: ya publicado en un breve.",
+    "ElevenLabs Voice Changer v2 y Gemini Live Duplex: ya publicados el 18 y el 17 de diciembre.",
+    "Concurso literario de Torredembarra ganado por una IA: no se ha podido abrir la noticia de 3Cat; no se confirma.",
+    "Novedades de Antigravity Remote, Talos y los mensajes sobre estafas con MrBeast: sin fuente comprobable abierta o sin relación educativa.",
+    "Guía de la UNESCO «La IA responde. Tú decides»: ya publicada en la Biblioteca el 12 de noviembre.",
+    "Artículo de The New York Times sobre el título universitario con agente de IA: ya fue noticia del número 48.",
+    "Grupo EduMedia-IAG: lo publicable es GPT-Live-1.2; el resto del día fueron enlaces sin contenido."
+  ],
+  "repaso": [
+    "Nueva York: la primera de dos sesiones empieza ahora; moratoria precisada (en el aula; con supervisión en institutos); el 30 % «sigue sin confiar» y no «no sabe»; «más seguros» en lugar de «más preparados»; cita de Fancsali ajustada a lo que dijo y cargo de directora ejecutiva; frase final sobre «punto central del debate» rebajada.",
+    "Gemini Helium: quitado que «sustituye» a Hydrogen, que el blog no dice.",
+    "GPT-Live-1.2: entradilla y cuerpo ya no llaman «planes de pago» a Plus/Pro/Business/Enterprise sin contar Go; la prueba del grupo es en Europa, no en España; el artículo de Gemini Live Duplex salió el 18 de diciembre, no «el día anterior».",
+    "Radboud: el proyecto de enero de 2027 ayuda a examinar dónde la IA dificulta juzgar el trabajo, no «revisa las evaluaciones».",
+    "Breve de Codex: la página no tiene sección de seguridad; se describen las dos correcciones del entorno aislado y la fecha. Breve de Salamanca: añadida la fecha del encuentro.",
+    "Painous: abiertas también las páginas de división y adivinanzas; sin cambios de texto."
+  ]
+}

@@ -1,0 +1,427 @@
+{
+ "fecha": "2026-12-19",
+ "candidatas": [
+  {
+   "pieza": "nueva-york-90-minutos-60-horas",
+   "idea": "Tiza, en la hora 59 de su formación de 60, no está para decir si 90 minutos de IA bastan al alumnado.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Formación en línea sobre IA: hora 59 de 60.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "En Nueva York dan al alumnado 90 minutos de clase sobre IA.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Un estudio sugiere que 90 minutos pueden no bastar. ¿Cuánto haría falta?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Pregúntamelo en la hora 60.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gemini-helium",
+   "idea": "Algoritmo presume de que también sabe abreviar y, media hora después, Tiza calcula cuánto quedaría con un 40 % menos.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la fotocopiadora, hablando de un modelo nuevo.",
+      "escenario": "fotocopiadora",
+      "objeto": "folio",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Google dice que su modelo nuevo iguala la nota del anterior con un 40 % menos de texto.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¡Yo también sé abreviar!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "En primer lugar, y a modo de introducción, cabe destacar tres ideas previas…",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Media hora después.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "…y, en resumen, para concluir brevemente…",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Con un 40 % menos, aún le quedarían dieciocho minutos.",
+        "tipo": "piensa"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": false,
+   "no_cabe": [
+    "viñeta 3: habla primero quien está a la derecha, pero uno encima del otro los globos no caben ni con el de arriba a todo el ancho (sobran 13 px)"
+   ]
+  },
+  {
+   "pieza": "gpt-live-1-2-video",
+   "idea": "La voz que también ve repasa el salón de Tiza, y Tiza recuerda que el vídeo solo se activa cuando ella quiere.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, probando la voz que también ve.",
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¡Con la voz nueva puedo mirar por la cámara mientras hablamos!",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "A ver, ¿qué ves?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Exámenes sin corregir desde noviembre. Y un sofá con tu forma.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El vídeo solo se activa cuando yo quiero. Y ya no quiero.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "radboud-sin-ia",
+   "idea": "Tiza presume de saber hacerlo todo sin IA y diez minutos después pregunta cómo era la media ponderada.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, con una guía universitaria.",
+      "escenario": "biblioteca",
+      "objeto": "folio",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Esta guía pide decidir qué debe saber hacer el alumnado sin IA.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y tú qué sabes hacer sin mí?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¡Todo! Llevo media vida en el aula.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Diez minutos después.",
+      "escenario": "biblioteca",
+      "objeto": "movil",
+      "lleva": "tiza",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Oye… ¿la media ponderada cómo era?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "painous-actividades-html",
+   "idea": "Tiza adapta las instrucciones compartidas cambiando una sola palabra y le sale un reparto de verbos en cajas.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala de profes, adaptando una actividad.",
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Un docente comparte las instrucciones que dio a la IA para una actividad de dividir.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Para que cada cual las adapte a su materia.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "sala_profes",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Pues cambio «división» por «sintaxis» y ya tengo la mía.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Con la actividad ya hecha.",
+      "escenario": "sala_profes",
+      "objeto": "folio",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "«Reparte doce verbos entre cuatro cajas. ¿Cuántos sobran?»",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

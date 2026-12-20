@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-19",
+ "elegida": {
+  "n": 3,
+  "pieza": "gpt-live-1-2-video",
+  "idea": "La voz que también ve repasa el salón de Tiza, y Tiza recuerda que el vídeo solo se activa cuando ella quiere.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, probando la voz que también ve.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¡Con la voz nueva veo por la cámara mientras hablamos!",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "A ver, ¿qué ves?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Exámenes sin corregir desde noviembre. Y un sofá con tu forma.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "El vídeo solo se activa cuando yo quiero. Y ya no quiero.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "Es la que más gracia tiene de las cinco (7,5) y la más redonda: se entiende sin leer la noticia, la segunda viñeta ya hace reír («un sofá con tu forma») y el remate sale de un dato cierto del artículo (el vídeo solo se activa cuando la persona lo decide), dicho en dos golpes cortos. Remata Tiza, como pide la variedad después de dos números con la última frase de Algoritmo, y el chasco se lo lleva él. Cabe, y casa_noche está libre. La 2 (Gemini Helium) tiene un buen remate, pero es el molde más gastado (Algoritmo con exceso de celo y Tiza agotada), su primer bocadillo roza el tope y no cabe. La 5 (actividades compartidas) tiene un remate casi igual de bueno, pero tarda dos viñetas de explicación en llegar y su primer bocadillo es un titular. La 4 se ve venir desde la segunda viñeta y la 1 no remata.",
+ "retoques": "Texto: el primer bocadillo, más corto («¡Con la voz nueva veo por la cámara mientras hablamos!», antes «puedo mirar por la cámara»); los otros tres, sin tocar. Dibujo: en la viñeta 1, Tiza pasa de «abajo» a «cruzar» (el «a ver» escéptico) y Algoritmo de «contento» a «orgulloso» (presume; «contento» es el recurso fácil), con los brazos en alto, que el entusiasmo pide; en la 3, Algoritmo acaba «sorprendido» y no «preocupado», que es como acabó el día 17, y se encoge de hombros, postura que no había usado. Escenario casa_noche, libre, y los exámenes en el suelo, que son parte del chiste: sin cambios. Rótulo de la primera viñeta: está, sitúa la escena sin adelantar el chiste y tiene 50 caracteres; no se toca. Ningún bocadillo pasa de 90 caracteres (el más largo, 62).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "nueva-york-90-minutos-60-horas",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El chiste está en el rótulo (hora 59 de 60) y el remate solo lo repite. La segunda viñeta es la noticia leída en voz alta. Tiza, agotada y casi inmóvil las tres viñetas."
+  },
+  {
+   "n": 2,
+   "pieza": "gemini-helium",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": false,
+   "comentario": "Buen remate con la cuenta (el 60 % de media hora son dieciocho minutos), pero es el molde gastado: Algoritmo se pasa de celo y Tiza acaba agotada. Primer bocadillo de 87 caracteres, que nombra a la empresa sin necesidad, y la tercera viñeta no cabe."
+  },
+  {
+   "n": 3,
+   "pieza": "gpt-live-1-2-video",
+   "gracia": 7.5,
+   "claridad": 9,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Dos golpes: el inventario del salón y el remate con el dato cierto del artículo. Se entiende sola, remata Tiza y el chasco es de Algoritmo. La ironía va a la tecnología que mira demasiado."
+  },
+  {
+   "n": 4,
+   "pieza": "radboud-sin-ia",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Molde poco usado (Tiza se pasa de lista), pero el remate se adivina en cuanto presume en la segunda viñeta. Correcta y previsible."
+  },
+  {
+   "n": 5,
+   "pieza": "painous-actividades-html",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El remate («Reparte doce verbos entre cuatro cajas. ¿Cuántos sobran?») es bueno y no se ríe del autor, sino del atajo de Tiza. Pero la primera viñeta es un titular de 84 caracteres más una aclaración, y el rótulo de la tercera hace de muleta."
+  }
+ ]
+}
