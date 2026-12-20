@@ -61,4 +61,12 @@ del 05-11 en una copia, en tema claro, oscuro y anchura de móvil.
 
 `encargos/pasos/3-guiones.md` pide que al menos dos de los cinco guiones acaben con una frase de Tiza o con remate mudo, y
 el resumen de los números anteriores puede decir que ese día no remata Tiza. El guionista lo apuntó como contradicción. El
-encargo aclara ahora que, en ese caso, esos dos van con remate mudo.
+encargo aclara ahora que, en ese caso, esos dos van con remate mudo. (Cambiado el 20-12-2026.)
+
+## Cambio del 20-12-2026
+
+Los remates mudos dejan de ser obligatorios: uno como mucho entre los cinco, y solo si se entiende sin un rótulo que lo
+explique. Si ese día no remata Tiza, rematan los guiones de Algoritmo. En las 165 propuestas que puntuó el juez del 17-11 al
+19-12-2026, los 30 remates mudos sacaron de media un 6,2 en remate, frente al 6,8 de los que acaban en una frase, y salió
+elegido uno de cada ocho, frente a uno de cada cinco. La regla del 18-12 pedía dos cada día que no remataba Tiza: cumplía la
+variedad gastando dos propuestas en lo que peor sale. La variedad de quién remata se mantiene.
