@@ -1,0 +1,23 @@
+{"fecha": "2026-12-26", "hay_pieza": true,
+ "piezas": [{"id": "moodle-chatbot-base-conocimiento",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "vce", "fecha_original": "2025-12-27",
+             "ilustracion_alt": "Díptico da mesma páxina dun curso. Á esquerda, «Dec. 2025»: a páxina sen chat, co rótulo «Sen chatbot». Á dereita, «Hoxe»: a mesma páxina cun chat flotante en azul na esquina, co rótulo «Complemento».",
+             "antetitulo": "Chatbots na aula virtual",
+             "titular": "Buscábase un chatbot de curso para Moodle; un ano despois, Moodle segue sen traelo",
+             "entradilla": "En decembro de 2025 buscábase un asistente que resolvese dúbidas cos materiais do curso. Moodle sumou provedores de IA, pero ese asistente segue chegando por complementos.",
+             "cuerpo": [
+               "O 27 de decembro de 2025, en [Vibe Coding Educativo](https://t.me/vceduca), buscábase para un curso de mecánica e electrónica en [Moodle](https://moodle.org) un chatbot cunha base de coñecemento propia que resolvese dúbidas, e non se vía ningún de uso estendido. Outra persoa probara a integración de IA da plataforma, pero tíñaa desactivada: pide a clave dun servizo de IA e, nunha web aberta, suponía un risco de gasto.",
+               "Moodle trae unha integración de IA desde a versión 4.5 que, segundo a súa [documentación](https://docs.moodle.org/503/en/AI_subsystem), resume e explica os contidos do curso. En 2026 sumou provedores: [Moodle 5.2](https://docs.moodle.org/502/en/New_for_administrators), do 20 de abril, admite Gemini, de Google, e Amazon Bedrock; [Moodle 5.3](https://moodledev.io/general/releases/5.3), do 5 de outubro, engade outro e un informe do uso da IA por parte dos usuarios. Ningunha das dúas menciona nas súas notas un asistente así.",
+               "Para iso seguen os complementos. Na conta de Microsoft en GitHub publicouse en 2026 [Moodle AI Chat](https://github.com/microsoft/moodle-ai-assistant), un complemento libre que engade ás páxinas de cada curso un chat flotante que responde cos seus contidos. Está en versión alfa e só funciona con Azure OpenAI, o servizo de Microsoft ao que envía as mensaxes do alumnado."
+             ],
+             "fuentes": [
+               {"titulo": "AI subsystem (documentación de Moodle) (en inglés)", "url": "https://docs.moodle.org/503/en/AI_subsystem"},
+               {"titulo": "New for administrators, Moodle 5.2 (documentación de Moodle) (en inglés)", "url": "https://docs.moodle.org/502/en/New_for_administrators"},
+               {"titulo": "Moodle 5.3 release notes (5 de outubro de 2026) (en inglés)", "url": "https://moodledev.io/general/releases/5.3"},
+               {"titulo": "Moodle releases: datas de cada versión (en inglés)", "url": "https://moodledev.io/general/releases"},
+               {"titulo": "Moodle AI Chat (microsoft/moodle-ai-assistant, GitHub) (en inglés)", "url": "https://github.com/microsoft/moodle-ai-assistant"},
+               {"titulo": "Moodle AI Chat: Features & Configuration (en inglés)", "url": "https://microsoft.github.io/moodle-ai-assistant/features/"}
+             ],
+             "mensaje": {"grupo": "vce", "id": 7792},
+             "comprobado": "Contrastado por el verificador con las fuentes: fechas 5.2.0 (20-4-2026) y 5.3.0 (5-10-2026) en moodledev.io/general/releases; Gemini y Amazon Bedrock en las notas de 5.2; en 5.3, proveedor de Anthropic e informes de uso de la IA por usuarios (MDL-80893; la página no dice «por curso»); integración de IA desde 4.5 con resumir y explicar contenidos, sin mención de chatbot de curso. Moodle AI Chat: repositorio de microsoft creado el 21-4-2026, versión 0.1.0 alfa, MIT, solo Azure OpenAI, RAG sobre el contenido del curso, mensajes enviados a Azure OpenAI. Mensajes #7785-7794 y #7819 del grupo vce del 27-12-2025 coinciden con lo contado (lo de la clave y el riesgo de gasto, en #7791). El día es el justo; no se repite ninguna pieza de «Hace un año» del último mes (los Gems del 30-11 son otro tema). Sin enlaces a lo ya publicado. 231 palabras con la entradilla."}]}

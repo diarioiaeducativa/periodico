@@ -1,0 +1,23 @@
+{"fecha": "2026-12-26", "hay_pieza": true,
+ "piezas": [{"id": "moodle-chatbot-base-conocimiento",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "vce", "fecha_original": "2025-12-27",
+             "ilustracion_alt": "Díptic de la mateixa pàgina d'un curs. A l'esquerra, «Des. 2025»: la pàgina sense xat, amb el rètol «Sense bot de conversa». A la dreta, «Avui»: la mateixa pàgina amb un xat flotant en blau a la cantonada, amb el rètol «Complement».",
+             "antetitulo": "Bots de conversa a l'aula virtual",
+             "titular": "Es buscava un bot de conversa de curs per a Moodle; un any després, Moodle encara no el porta",
+             "entradilla": "Al desembre de 2025 es buscava un assistent que resolgués dubtes amb els materials del curs. Moodle ha sumat proveïdors d'IA, però aquest assistent continua arribant per complements.",
+             "cuerpo": [
+               "El 27 de desembre de 2025, a [Vibe Coding Educativo](https://t.me/vceduca), es buscava per a un curs de mecànica i electrònica a [Moodle](https://moodle.org) un bot de conversa amb una base de coneixement pròpia que resolgués dubtes, i no se'n veia cap d'ús estès. Una altra persona havia provat la integració d'IA de la plataforma, però la tenia desactivada: demana la clau d'un servei d'IA i, en una web oberta, suposava un risc de despesa.",
+               "Moodle porta una integració d'IA des de la versió 4.5 que, segons la seva [documentació](https://docs.moodle.org/503/en/AI_subsystem), resumeix i explica els continguts del curs. El 2026 ha sumat proveïdors: [Moodle 5.2](https://docs.moodle.org/502/en/New_for_administrators), del 20 d'abril, admet Gemini, de Google, i Amazon Bedrock; [Moodle 5.3](https://moodledev.io/general/releases/5.3), del 5 d'octubre, n'afegeix un altre i un informe de l'ús de la IA per part dels usuaris. Cap de les dues esmenta en les seves notes un assistent així.",
+               "Per a això continuen els complements. Al compte de Microsoft a GitHub s'ha publicat el 2026 [Moodle AI Chat](https://github.com/microsoft/moodle-ai-assistant), un complement lliure que afegeix a les pàgines de cada curs un xat flotant que respon amb els seus continguts. Està en versió alfa i només funciona amb Azure OpenAI, el servei de Microsoft al qual envia els missatges de l'alumnat."
+             ],
+             "fuentes": [
+               {"titulo": "AI subsystem (documentació de Moodle) (en anglès)", "url": "https://docs.moodle.org/503/en/AI_subsystem"},
+               {"titulo": "New for administrators, Moodle 5.2 (documentació de Moodle) (en anglès)", "url": "https://docs.moodle.org/502/en/New_for_administrators"},
+               {"titulo": "Moodle 5.3 release notes (5 d'octubre de 2026) (en anglès)", "url": "https://moodledev.io/general/releases/5.3"},
+               {"titulo": "Moodle releases: dates de cada versió (en anglès)", "url": "https://moodledev.io/general/releases"},
+               {"titulo": "Moodle AI Chat (microsoft/moodle-ai-assistant, GitHub) (en anglès)", "url": "https://github.com/microsoft/moodle-ai-assistant"},
+               {"titulo": "Moodle AI Chat: Features & Configuration (en anglès)", "url": "https://microsoft.github.io/moodle-ai-assistant/features/"}
+             ],
+             "mensaje": {"grupo": "vce", "id": 7792},
+             "comprobado": "Contrastado por el verificador con las fuentes: fechas 5.2.0 (20-4-2026) y 5.3.0 (5-10-2026) en moodledev.io/general/releases; Gemini y Amazon Bedrock en las notas de 5.2; en 5.3, proveedor de Anthropic e informes de uso de la IA por usuarios (MDL-80893; la página no dice «por curso»); integración de IA desde 4.5 con resumir y explicar contenidos, sin mención de chatbot de curso. Moodle AI Chat: repositorio de microsoft creado el 21-4-2026, versión 0.1.0 alfa, MIT, solo Azure OpenAI, RAG sobre el contenido del curso, mensajes enviados a Azure OpenAI. Mensajes #7785-7794 y #7819 del grupo vce del 27-12-2025 coinciden con lo contado (lo de la clave y el riesgo de gasto, en #7791). El día es el justo; no se repite ninguna pieza de «Hace un año» del último mes (los Gems del 30-11 son otro tema). Sin enlaces a lo ya publicado. 231 palabras con la entradilla."}]}

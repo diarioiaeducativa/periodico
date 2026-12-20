@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-26",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "moodle-chatbot-base-conocimiento",
+   "seccion": "hace-un-ano",
+   "importancia": 3,
+   "grupo": "vce",
+   "fecha_original": "2025-12-27",
+   "ilustracion_alt": "Diptikoa, ikastaro bateko orri beraren irudiarekin. Ezkerrean, «2025 abe.»: txatik gabeko orria, «Txatbotik gabe» errotuluarekin. Eskuinean, «Gaur»: orri bera, txat mugikor urdin bat izkinan, «Osagarria» errotuluarekin.",
+   "antetitulo": "Txatbotak ikasgela birtualean",
+   "titular": "Moodlerako ikastaroko txatbot bat bilatzen zen; urtebete geroago, Moodlek ez du oraindik ekarri",
+   "entradilla": "2025eko abenduan, ikastaroko materialekin zalantzak argituko zituen laguntzaile bat bilatzen zen. Moodlek AA hornitzaileak gehitu ditu, baina laguntzaile hori osagarrien bidez iristen da oraindik.",
+   "cuerpo": [
+    "2025eko abenduaren 27an, [Vibe Coding Educativo](https://t.me/vceduca) taldean, [Moodle](https://moodle.org)n mekanika- eta elektronika-ikastaro baterako txatbot bat bilatzen zen, ezagutza-oinarri propio batekin zalantzak argituko zituena, eta ez zen zabalduta zegoen bat ere ikusten. Beste pertsona batek plataformaren AA integrazioa probatu zuen, baina desgaituta zeukan: AA zerbitzu baten gakoa eskatzen du, eta web irekian gastu-arriskua zekarren.",
+    "Moodlek 4.5 bertsiotik dakar AA integrazio bat, eta, haren [dokumentazioaren](https://docs.moodle.org/503/en/AI_subsystem) arabera, ikastaroko edukiak laburbildu eta azaltzen ditu. 2026an hornitzaileak gehitu ditu: apirilaren 20ko [Moodle 5.2](https://docs.moodle.org/502/en/New_for_administrators)k Googleren Gemini eta Amazon Bedrock onartzen ditu; urriaren 5eko [Moodle 5.3](https://moodledev.io/general/releases/5.3)k beste bat gehitzen du, eta erabiltzaileek AA erabili izanaren txosten bat. Bietako ezein bertsioren oharretan ez da halako laguntzailerik aipatzen.",
+    "Horretarako, osagarriek jarraitzen dute. GitHubeko Microsoften kontuan, 2026an [Moodle AI Chat](https://github.com/microsoft/moodle-ai-assistant) argitaratu da, osagarri librea, ikastaro bakoitzeko orrietan txat mugikor bat gehitzen duena, ikastaroaren edukiekin erantzuten duena. Alfa bertsioan dago, eta Azure OpenAIrekin soilik funtzionatzen du, Microsoften zerbitzu horrek ikasleen mezuak jasotzen ditu."
+   ],
+   "fuentes": [
+    {"titulo": "AI subsystem (Moodleren dokumentazioa) (ingelesez)", "url": "https://docs.moodle.org/503/en/AI_subsystem"},
+    {"titulo": "New for administrators, Moodle 5.2 (Moodleren dokumentazioa) (ingelesez)", "url": "https://docs.moodle.org/502/en/New_for_administrators"},
+    {"titulo": "Moodle 5.3 release notes (2026ko urriaren 5a) (ingelesez)", "url": "https://moodledev.io/general/releases/5.3"},
+    {"titulo": "Moodle releases: bertsio bakoitzaren datak (ingelesez)", "url": "https://moodledev.io/general/releases"},
+    {"titulo": "Moodle AI Chat (microsoft/moodle-ai-assistant, GitHub) (ingelesez)", "url": "https://github.com/microsoft/moodle-ai-assistant"},
+    {"titulo": "Moodle AI Chat: Features & Configuration (ingelesez)", "url": "https://microsoft.github.io/moodle-ai-assistant/features/"}
+   ],
+   "mensaje": {"grupo": "vce", "id": 7792},
+   "comprobado": "Contrastado por el verificador con las fuentes: fechas 5.2.0 (20-4-2026) y 5.3.0 (5-10-2026) en moodledev.io/general/releases; Gemini y Amazon Bedrock en las notas de 5.2; en 5.3, proveedor de Anthropic e informes de uso de la IA por usuarios (MDL-80893; la página no dice «por curso»); integración de IA desde 4.5 con resumir y explicar contenidos, sin mención de chatbot de curso. Moodle AI Chat: repositorio de microsoft creado el 21-4-2026, versión 0.1.0 alfa, MIT, solo Azure OpenAI, RAG sobre el contenido del curso, mensajes enviados a Azure OpenAI. Mensajes #7785-7794 y #7819 del grupo vce del 27-12-2025 coinciden con lo contado (lo de la clave y el riesgo de gasto, en #7791). El día es el justo; no se repite ninguna pieza de «Hace un año» del último mes (los Gems del 30-11 son otro tema). Sin enlaces a lo ya publicado. 231 palabras con la entradilla."
+  }
+ ]
+}

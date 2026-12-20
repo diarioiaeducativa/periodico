@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-26",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "moodle-chatbot-base-conocimiento",
+   "seccion": "hace-un-ano",
+   "importancia": 3,
+   "grupo": "vce",
+   "fecha_original": "2025-12-27",
+   "ilustracion_alt": "Diptych of the same course page. On the left, “Dec. 2025”: the page with no chat, labelled “No chatbot”. On the right, “Today”: the same page with a floating blue chat in the corner, labelled “Plugin”.",
+   "antetitulo": "Chatbots in the virtual classroom",
+   "titular": "A course chatbot for Moodle was wanted; a year on, Moodle still does not offer one",
+   "entradilla": "In December 2025, people were looking for an assistant that could answer questions using the course materials. Moodle has added AI providers, but that assistant still arrives through plugins.",
+   "cuerpo": [
+    "On 27 December 2025, in [Vibe Coding Educativo](https://t.me/vceduca), someone was looking for a chatbot with its own knowledge base to answer questions on a mechanics and electronics course in [Moodle](https://moodle.org), and no widely used one could be found. Another member had tried the platform’s AI integration but had switched it off: it requires a key for an AI service and, on an open website, it posed a risk of running up costs.",
+    "Moodle has had an AI integration since version 4.5 which, according to its [documentation](https://docs.moodle.org/503/en/AI_subsystem), summarises and explains course content. In 2026 it has added providers: [Moodle 5.2](https://docs.moodle.org/502/en/New_for_administrators), released on 20 April, supports Google’s Gemini and Amazon Bedrock; [Moodle 5.3](https://moodledev.io/general/releases/5.3), released on 5 October, adds another and a report on users’ use of AI. Neither mentions an assistant of this kind in its release notes.",
+    "That is where plugins come in. On Microsoft’s GitHub account, [Moodle AI Chat](https://github.com/microsoft/moodle-ai-assistant) was published in 2026, a free plugin that adds a floating chat to each course page, which answers using the course’s contents. It is in alpha and works only with Azure OpenAI, the Microsoft service to which it sends students’ messages."
+   ],
+   "fuentes": [
+    {"titulo": "AI subsystem (Moodle documentation)", "url": "https://docs.moodle.org/503/en/AI_subsystem"},
+    {"titulo": "New for administrators, Moodle 5.2 (Moodle documentation)", "url": "https://docs.moodle.org/502/en/New_for_administrators"},
+    {"titulo": "Moodle 5.3 release notes (5 October 2026)", "url": "https://moodledev.io/general/releases/5.3"},
+    {"titulo": "Moodle releases: dates of each version", "url": "https://moodledev.io/general/releases"},
+    {"titulo": "Moodle AI Chat (microsoft/moodle-ai-assistant, GitHub)", "url": "https://github.com/microsoft/moodle-ai-assistant"},
+    {"titulo": "Moodle AI Chat: Features & Configuration", "url": "https://microsoft.github.io/moodle-ai-assistant/features/"}
+   ],
+   "mensaje": {"grupo": "vce", "id": 7792},
+   "comprobado": "Contrastado por el verificador con las fuentes: fechas 5.2.0 (20-4-2026) y 5.3.0 (5-10-2026) en moodledev.io/general/releases; Gemini y Amazon Bedrock en las notas de 5.2; en 5.3, proveedor de Anthropic e informes de uso de la IA por usuarios (MDL-80893; la página no dice «por curso»); integración de IA desde 4.5 con resumir y explicar contenidos, sin mención de chatbot de curso. Moodle AI Chat: repositorio de microsoft creado el 21-4-2026, versión 0.1.0 alfa, MIT, solo Azure OpenAI, RAG sobre el contenido del curso, mensajes enviados a Azure OpenAI. Mensajes #7785-7794 y #7819 del grupo vce del 27-12-2025 coinciden con lo contado (lo de la clave y el riesgo de gasto, en #7791). El día es el justo; no se repite ninguna pieza de «Hace un año» del último mes (los Gems del 30-11 son otro tema). Sin enlaces a lo ya publicado. 231 palabras con la entradilla."
+  }
+ ]
+}
