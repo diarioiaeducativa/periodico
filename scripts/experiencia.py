@@ -77,6 +77,9 @@ TIPOS = {"redactor": ["quien-relativo", "jerga-sin-explicar", "frase-comprimida"
          "ilustrador": ["rotulo-no-cabe", "rotulo-confuso", "contradice-el-texto", "numero-equivocado", "mancha-o-tapado",
                         "objeto-irreconocible", "solo-decorativo"],
          "guionista": ["remate-flojo", "demasiado-texto", "no-se-entiende-solo", "molde-repetido", "dato-inventado"]}
+# El juez explica cada noche por qué descarta cuatro de los cinco guiones, así que los fallos del guionista no bajan nunca aunque
+# mejore: sus lecciones se miden con la nota que le pone el juez, en lo que trata cada una (las demás, en gracia)
+NOTAS = {"guionista": {"remate-flojo": "remate", "no-se-entiende-solo": "claridad", "demasiado-texto": "claridad"}}
 # Para las correcciones de estilo sin tipo (las anteriores al ADR 0119), por cómo las explica el corrector
 CLASES = [("quien-relativo", r"\bquien(es)?»"), ("titular-largo", r"\d+ caracteres"), ("un-miembro", r"un (miembro|participante)"),
           ("ingles-sin-traducir", r"en inglés"), ("titular-dice-mas", r"titular (no puede )?dec[ií]"),
@@ -298,21 +301,67 @@ def del_corrector(fecha, dia=None):
 
 # ── La revisión ───────────────────────────────────────────────────────────
 
-def medida(x, aps=None):
-    """Fallos del tipo de esa lección por semana: antes de ponerla y desde que está (o en los últimos 28 días)."""
-    dias = min(VENTANA, (hoy() - datetime.date.fromisoformat(x["desde"])).days)
-    if dias < 1:
-        return x.get("antes"), None
-    return x.get("antes"), round(len(fallos(apuntes(dias), x["agente"], x["tipo"])) * 7 / dias, 1)
+def inicios(agente):
+    """Desde qué día apunta cada fuente de las que apuntan sobre ese agente (el corrector, el revisor, el juez…). Antes de ese
+    día no hay fallos porque nadie los apuntaba, no porque no los hubiera."""
+    d, suyas = {}, set()
+    for f in sorted(APUNTES.glob("????-??.jsonl")):
+        for linea in f.read_text(encoding="utf-8").splitlines():
+            try:
+                a = json.loads(linea)
+                d[a["de"]] = min(d.get(a["de"], a["dia"]), a["dia"])
+                if a["agente"] == agente:
+                    suyas.add(a["de"])
+            except (ValueError, KeyError, TypeError):
+                continue
+    if "juanjo" in d:      # él no apunta cada noche: cuenta desde que hay apuntes
+        d["juanjo"] = min(d.values())
+    return {de: dia for de, dia in d.items() if de in suyas}
 
 
-def por_semana(agente, tipo):
-    """Fallos de ese tipo por semana en los últimos 28 días, o desde el primer apunte si hay menos."""
-    aps = apuntes()
-    if not aps:
-        return 0
-    dias = max(7, (hoy() - datetime.date.fromisoformat(min(a["dia"] for a in aps))).days + 1)
-    return round(len(fallos(aps, agente, tipo)) * 7 / min(dias, VENTANA), 1)
+def ritmo(agente, tipo=None, hasta=None, dias=VENTANA, fuentes=None):
+    """Fallos por semana en los `dias` que acaban en `hasta`. Cada fuente se reparte solo entre los días en que ya apuntaba:
+    repartir cinco noches de apuntes entre cuatro semanas daba un «antes» demasiado bajo, y parecía que todo empeoraba."""
+    hasta = hasta or hoy()
+    desde, total, hay = hasta - datetime.timedelta(days=dias - 1), 0, False
+    aps = fallos(apuntes(dias, hasta), agente, tipo)
+    for de, inicio in inicios(agente).items():
+        if inicio > hasta.isoformat() or (fuentes is not None and de not in fuentes):
+            continue
+        n = (hasta - max(desde, datetime.date.fromisoformat(inicio))).days + 1
+        veces = sum(1 for a in aps if a["de"] == de)
+        hay = hay or veces > 0 or de != "juanjo"
+        total += veces * 7 / n
+    return round(total, 1) if hay else None
+
+
+def nota_del_juez(que, hasta, dias=VENTANA):
+    """La nota media (de 0 a 10) que da el juez a las cinco propuestas del guionista, en los números que salieron en los `dias`
+    que acaban en `hasta` (el número de FECHA se hace la madrugada siguiente)."""
+    v = []
+    for n in range(1, dias + 1):
+        d = leer(RAIZ / "vinetas" / f"{hasta - datetime.timedelta(days=n)}.json", {})
+        v += [x[que] for x in (d.get("puntuaciones") if isinstance(d, dict) else None) or []
+              if isinstance(x, dict) and isinstance(x.get(que), (int, float))]
+    return round(sum(v) / len(v), 2) if v else None
+
+
+def medida(x):
+    """Cómo iba lo que trata esa lección en los 28 días anteriores a ponerla y cómo va desde entonces (28 días como mucho).
+    En fallos por semana, de las fuentes que ya apuntaban antes; en el guionista, en la nota del juez."""
+    desde = datetime.date.fromisoformat(x["desde"])
+    dias = min(VENTANA, (hoy() - desde).days)
+    if x["agente"] in NOTAS:
+        que = NOTAS[x["agente"]].get(x["tipo"], "gracia")
+        return nota_del_juez(que, desde), nota_del_juez(que, hoy(), dias) if dias > 0 else None
+    fuentes = {de for de, inicio in inicios(x["agente"]).items() if inicio <= x["desde"]}
+    return (ritmo(x["agente"], x["tipo"], desde, fuentes=fuentes),
+            ritmo(x["agente"], x["tipo"], hoy(), dias, fuentes or None) if dias > 0 else None)
+
+
+def en_que(x):
+    """En qué se mide esa lección, para quien lee la cifra."""
+    return f"nota del juez en {NOTAS[x['agente']].get(x['tipo'], 'gracia')}, mejor cuanto más alta" if x["agente"] in NOTAS else "fallos por semana"
 
 
 def semana():
@@ -329,7 +378,7 @@ def semana():
         if de_juanjo or (len(v) >= REPETIDO and (ag, tipo) not in cubiertos | espera):
             nuevas.append({"agente": ag, "tipo": tipo, "veces": len(v), "dias": len({a["dia"] for a in v}),
                            "de": sorted({a["de"] for a in v})})
-    a_prueba = [{"id": x["id"], "agente": x["agente"], "tipo": x["tipo"], "antes": medida(x)[0], "ahora": medida(x)[1]}
+    a_prueba = [{"id": x["id"], "agente": x["agente"], "tipo": x["tipo"], "antes": medida(x)[0], "ahora": medida(x)[1], "en": en_que(x)}
                 for x in ls if x["clase"] == "leccion" and (hoy() - datetime.date.fromisoformat(x["desde"])).days >= VENTANA]
     informe = rev.get("informe", "") < hoy().isoformat()[:7]
     return {"revisar": bool(nuevas or a_prueba or informe), "nuevas": nuevas[:15], "a_prueba": a_prueba, "informe": informe,
@@ -399,7 +448,7 @@ def poner(agente, tipo, texto, clase, titulo=""):
     ls, rev, tipo = lecciones(), leer(REVISION, {}), tipo_limpio(tipo)
     n = max([x["id"] for x in ls + archivadas()], default=0) + 1
     ls.append({"id": n, "agente": agente, "tipo": tipo, "clase": clase, "desde": hoy().isoformat(),
-               "texto": valida(texto, TOPE_NOTA if clase == "nota" else None), "antes": por_semana(agente, tipo),
+               "texto": valida(texto, TOPE_NOTA if clase == "nota" else None),
                **({"titulo": valida(titulo, TOPE_TITULO, 1)} if clase == "nota" else {})})
     guardar_lecciones(ls, agente)
     if clase == "nota":
@@ -415,28 +464,29 @@ def textos(dia):
     return sum(len(d.get(k) or []) for k in ("piezas", "breves", "piezas_reserva")) if isinstance(d, dict) else 0
 
 
-def por_texto(v):
-    """Correcciones del corrector al redactor por texto escrito: la media por noche sube sola si hay más artículos."""
-    v = [a for a in v if a["de"] == "corrector"]
-    n = sum(textos(d) for d in {a["dia"] for a in v})
-    return f"{len(v) / n:.2f}" if n else "sin datos"
+def por_texto(hasta):
+    """Correcciones del corrector al redactor por texto escrito, en los 28 días que acaban en `hasta`: la media por noche sube
+    sola si hay más artículos. Cuentan también las noches sin correcciones."""
+    inicio = inicios("redactor").get("corrector", "9")
+    dias = [d for k in range(VENTANA) if (d := (hasta - datetime.timedelta(days=k)).isoformat()) >= inicio]
+    n = sum(textos(d) for d in dias)
+    return f"{sum(1 for a in fallos(apuntes(VENTANA, hasta), 'redactor') if a['de'] == 'corrector') / n:.2f}" if n else "sin datos"
 
 
 def informe():
-    aps = apuntes()
-    previos = apuntes(hasta=hoy() - datetime.timedelta(days=VENTANA))
-    def noches(v):
-        return max(1, len({a["dia"] for a in v}))
-    t = [f"Correcciones por noche, en los últimos {VENTANA} días (y en los {VENTANA} anteriores):"]
-    for ag in sorted({a["agente"] for a in aps + previos}):
-        a, b = fallos(aps, ag), fallos(previos, ag)
-        mas = {}
-        for x in a:
+    aps, antes = apuntes(), hoy() - datetime.timedelta(days=VENTANA)
+    t = [f"Correcciones por semana, en los últimos {VENTANA} días (y en los {VENTANA} anteriores):"]
+    for ag in sorted({a["agente"] for a in aps + apuntes(hasta=antes)}):
+        mas, b = {}, ritmo(ag, hasta=antes)
+        for x in fallos(aps, ag):
             mas[x["tipo"]] = mas.get(x["tipo"], 0) + 1
-        t.append(f"- {ag}: {len(a) / noches(a):.1f} en {noches(a) if a else 0} noches (antes, {f'{len(b) / noches(b):.1f}' if b else 'sin datos'})"
-                 + (f"; del corrector, por texto, {por_texto(a)} (antes, {por_texto(b)})" if ag == "redactor" else "")
+        t.append(f"- {ag}: {ritmo(ag)} (antes, {'sin datos' if b is None else b})"
+                 + (f"; del corrector, por texto, {por_texto(hoy())} (antes, {por_texto(antes)})" if ag == "redactor" else "")
+                 + ("; nota del juez, " + ", ".join(f"{q} {nota_del_juez(q, hoy()) or 'sin datos'} (antes, {nota_del_juez(q, antes) or 'sin datos'})"
+                                                  for q in ("gracia", "remate", "claridad")) if ag in NOTAS else "")
                  + (": " + ", ".join(f"{k} {n}" for k, n in sorted(mas.items(), key=lambda kv: -kv[1])[:4]) if mas else ""))
-    t.append("Para el redactor, la que vale es la del corrector por texto: con más artículos, la de la noche sube aunque escriba mejor.")
+    t.append("Para el redactor, la que vale es la del corrector por texto: con más artículos, la otra sube aunque escriba mejor. Para el "
+             "guionista, la nota del juez: cada noche explica por qué descarta cuatro guiones, así que sus correcciones no bajan.")
     return "\n".join(t)
 
 
@@ -445,7 +495,7 @@ def ver(agente=None):
     for x in sorted(lecciones(), key=lambda x: (x["agente"], x["clase"])):
         if agente in (None, x["agente"]):
             antes, ahora = medida(x)
-            t.append(f"{x['id']}. [{x['agente']} · {x['clase']} · {x['tipo']} · desde {x['desde']} · por semana: {antes} → {'?' if ahora is None else ahora}] {x['titulo'] + ': ' if x.get('titulo') else ''}{x['texto']}")
+            t.append(f"{x['id']}. [{x['agente']} · {x['clase']} · {x['tipo']} · desde {x['desde']} · {en_que(x)}: {'?' if antes is None else antes} → {'?' if ahora is None else ahora}] {x['titulo'] + ': ' if x.get('titulo') else ''}{x['texto']}")
     return "\n".join(t) or "Ninguna lección."
 
 
@@ -488,7 +538,7 @@ def main(a):
         x = una(ls, r[0])
         previa = dict(x)
         if orden == "cambiar":
-            x.update(texto=valida(r[1], TOPE_NOTA if x["clase"] == "nota" else None), desde=hoy().isoformat(), antes=por_semana(x["agente"], x["tipo"]))
+            x.update(texto=valida(r[1], TOPE_NOTA if x["clase"] == "nota" else None), desde=hoy().isoformat())
         else:
             x["clase"] = "costumbre"
         guardar_lecciones(ls, x["agente"])
@@ -502,7 +552,7 @@ def main(a):
             x.update(clase="nota", titulo=valida(r[1], TOPE_TITULO, 1))
         else:
             archivar(dict(x), "nota del cuaderno que sube a la hoja")
-            x.update(clase="leccion", texto=valida(r[1]), desde=hoy().isoformat(), antes=por_semana(x["agente"], x["tipo"]))
+            x.update(clase="leccion", texto=valida(r[1]), desde=hoy().isoformat())
             x.pop("titulo", None)
         guardar_lecciones(ls, x["agente"])
         if orden == "bajar":
@@ -516,7 +566,7 @@ def main(a):
         if not viejas or any(str(x["id"]) == r[0] for x in ls):
             sys.exit("No está en el archivo o ya está en la hoja.")
         x = {k: v for k, v in viejas[-1].items() if k not in ("archivada", "motivo")}
-        x.update(clase="leccion" if x["clase"] == "costumbre" else x["clase"], desde=hoy().isoformat(), antes=por_semana(x["agente"], x["tipo"]))
+        x.update(clase="leccion" if x["clase"] == "costumbre" else x["clase"], desde=hoy().isoformat())
         ls.append(x)
         guardar_lecciones(ls, x["agente"])
     elif orden == "aplazar":

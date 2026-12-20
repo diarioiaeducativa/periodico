@@ -97,6 +97,7 @@ class Experiencia(unittest.TestCase):
         self.assertIn("Explica cada sigla", e.hoja("1-redaccion"))
 
     def test_a_los_28_dias_se_mira_si_ha_servido(self):
+        e.apuntar("redactor", "corrector", "siglas", "antes de la lección", (e.hoy() - datetime.timedelta(days=40)).isoformat())
         orden("poner", "redactor", "siglas", "Explica siempre las siglas")
         ls = e.lecciones()
         ls[0]["desde"] = (e.hoy() - datetime.timedelta(days=30)).isoformat()
@@ -105,6 +106,40 @@ class Experiencia(unittest.TestCase):
         orden("costumbre", "1")
         self.assertEqual(e.semana()["a_prueba"], [])
         self.assertIn("Costumbres", e.hoja("1-redaccion"))
+
+    def test_el_antes_se_reparte_entre_los_dias_en_que_ya_se_apuntaba(self):
+        dia = lambda n: (e.hoy() - datetime.timedelta(days=n)).isoformat()
+        e.apuntar("redactor", "corrector", "siglas", "la fuente más antigua", dia(40))
+        for n in (13, 12, 11, 10, 9, 8, 7, 5, 3, 1):      # el verificador empieza hace 13 días; la lección, hace 7
+            e.apuntar("cronista", "verificador", "atribucion", "un fallo", dia(n))
+        orden("poner", "cronista", "atribucion", "Copia el verbo de la fuente")
+        ls = e.lecciones()
+        ls[0]["desde"] = dia(7)
+        e.guardar(e.LECCIONES, ls)
+        self.assertEqual(e.medida(e.lecciones()[0]), (7.0, 3.0))
+        self.assertIn("fallos por semana: 7.0 → 3.0", orden("ver", "cronista"))
+        self.assertIsNone(e.ritmo("cronista", hasta=e.hoy() - datetime.timedelta(days=30)))   # aún no apuntaba nadie sobre él
+        self.assertIn("cronista: 5.0 (antes, sin datos)", orden("informe"))
+
+    def test_una_fuente_nueva_no_cuenta_como_empeorar(self):
+        dia = lambda n: (e.hoy() - datetime.timedelta(days=n)).isoformat()
+        for n in (13, 1):
+            e.apuntar("redactor", "corrector", "titular", "un fallo", dia(n))
+        for n in (5, 4, 3, 2):
+            e.apuntar("redactor", "revisor", "titular", "un fallo", dia(n))
+        self.assertEqual(e.medida({"agente": "redactor", "tipo": "titular", "desde": dia(7)}), (1.0, 1.0))
+
+    def test_el_guionista_se_mide_con_la_nota_del_juez(self):
+        d = e.RAIZ / "vinetas"
+        d.mkdir(exist_ok=True)
+        for n, nota in ((9, 6), (8, 6), (7, 8), (1, 8)):   # la lección, hace 7 días: el número de ese día ya la lleva
+            f = e.hoy() - datetime.timedelta(days=n)
+            (d / f"{f}.json").write_text(json.dumps({"puntuaciones": [{"n": 1, "remate": nota, "gracia": 5}, {"n": 2, "remate": nota + 1}]}))
+        x = {"agente": "guionista", "tipo": "remate-flojo", "desde": (e.hoy() - datetime.timedelta(days=7)).isoformat()}
+        self.assertEqual(e.medida(x), (6.5, 8.5))
+        self.assertEqual(e.medida({**x, "tipo": "dato-inventado"}), (5.0, 5.0))
+        e.apuntar("guionista", "juez-humor", "remate-flojo", "se ve venir")
+        self.assertIn("remate 7.5 (antes, sin datos)", orden("informe"))
 
     def test_en_la_noche_nunca_falla(self):
         e.EXP.mkdir(exist_ok=True)

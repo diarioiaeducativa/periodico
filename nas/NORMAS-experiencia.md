@@ -36,10 +36,15 @@ más grave (un dato falso antes que el estilo) y lo que más se repite.
 
 Como mucho, cinco lecciones nuevas cada semana: con más no se sabe cuál ha servido.
 
-## 2. Lo que está a prueba (en `a_prueba`: fallos por semana antes y ahora)
+## 2. Lo que está a prueba (en `a_prueba`: antes y ahora; `en` dice en qué se mide)
 
-- **Ha bajado a la mitad o menos**: `costumbre`. Si las costumbres pasan del tope, junta dos que digan lo mismo.
-- **No ha bajado**: `cambiar` la redacción una vez; si a los 28 días tampoco, al cuaderno o `quitar`, y di por qué.
+Casi todo se mide en fallos por semana: mejora si baja. **El guionista, en la nota media que el juez da a sus cinco guiones**
+(de 0 a 10): mejora si sube. No cuentes sus correcciones: el juez explica cada noche por qué descarta cuatro, escriba como
+escriba. Para saber qué cambiar en sus lecciones, compara los guiones con más y con menos nota (`vinetas/` y
+`vinetas/candidatas/`, ADR 0119).
+
+- **Ha bajado a la mitad o menos, o la nota ha subido medio punto o más**: `costumbre`. Si las costumbres pasan del tope, junta dos que digan lo mismo.
+- **No ha mejorado**: `cambiar` la redacción una vez; si a los 28 días tampoco, al cuaderno o `quitar`, y di por qué.
 - **El agente ya no hace ese trabajo, o la lección era falsa**: `quitar`.
 
 ## 3. Las reglas fijas (`encargos/`)

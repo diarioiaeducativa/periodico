@@ -30,8 +30,8 @@ Cómo se aprende:
 2. **Decidir.** Una vez por semana un programa cuenta. Lo repetido tres veces en 28 días, o lo que haya dicho Juanjo una, lo
    estudia el Mochuelo, el agente del NAS (`nas/NORMAS-experiencia.md`), que lo convierte en una lección o, si se puede
    buscar con un programa, propone una comprobación. Lo convoca el cartero de Vilamussol.
-3. **Medir.** Cada lección guarda los fallos por semana de su tipo. A los 28 días, si han bajado, pasa a costumbre; si no,
-   se reescribe, baja al cuaderno o se quita. Lo que funciona no se olvida por llevar tiempo sin fallar.
+3. **Medir.** Cada lección se compara con los 28 días anteriores a ponerla: en fallos por semana de su tipo o, el guionista, en
+   la nota del juez. A los 28 días, si ha mejorado, pasa a costumbre; si no, se reescribe, baja al cuaderno o se quita. Lo que funciona no se olvida por llevar tiempo sin fallar.
 
 4. **Cambiar las reglas.** Juanjo pidió que, con la experiencia, cambien también las reglas fijas, «como en la memoria
    extendida que ya usamos conmigo». El Mochuelo las cambia y lo cuenta después, con el antes y el después. Pregunta antes
@@ -83,3 +83,26 @@ con tres «que», y metáforas). Lección que no se pueda comprobar así, mejor 
 concretas siguen funcionando; la jerga (0,65) y las frases comprimidas (0,61) no bajan. El redactor no abría el cuaderno,
 leía la hoja al final del encargo y casi nunca hacía el repaso que le pedía: se cambia cómo le llega la experiencia
 (ADR 0125).
+
+**Cómo se mide, corregido** (20-12-2026, aprobado por Juanjo). Había dos errores:
+
+- **El «antes» salía demasiado bajo.** Se repartían entre cuatro semanas los pocos días en que una fuente llevaba apuntando
+  (el juez, el revisor y el verificador empezaron el 07-12; el corrector tiene apuntes desde el 17-11). La lección del remate
+  flojo pasaba así de 2,2 a 9,3 fallos por semana, cuando por noche eran casi los mismos (1,6 y 1,3). Ahora cada fuente se
+  reparte entre los días en que ya apuntaba, el «ahora» solo cuenta las que ya apuntaban antes, y las dos cifras se calculan
+  al mirarlas, no se guardan. La lección 13, del cronista, pasa de «1,4 → 1,6» a «7,0 → 1,6»: sí funciona. El informe da las
+  correcciones por semana y cuenta también las noches sin ninguna.
+- **Al guionista no se le podía medir por fallos.** El juez explica cada noche por qué descarta cuatro de sus cinco guiones:
+  son unas cuatro correcciones por noche, escriba como escriba. Se mide con la nota media que el juez da a los cinco (remate,
+  claridad o gracia, según la lección), que ya se guardaba en `vinetas/FECHA.json`. Es sensible: al pasar de Opus a Fable
+  (ADR 0086), el remate subió de 6,15 a 6,72. Con las primeras lecciones, de 6,65 a 6,78: sin cambio claro.
+
+Los tipos de las correcciones anteriores al 06-12 están deducidos de la explicación del corrector: el «antes» de los que casi
+no reconocía (el titular que dice más que el cuerpo, la IA como persona) puede quedarse corto.
+
+**La lección del remate, rehecha con datos** (20-12-2026). En las 165 propuestas puntuadas del 17-11 al 19-12-2026, la última
+frase de seis palabras o menos saca un 7,2 de media en remate (52 propuestas); la de siete a nueve, un 6,9 (43); la de diez o
+más, un 6,4 (40), y el remate mudo, un 6,2 (30). La lección pedía tapar la última viñeta; ahora pide además una medida que se
+puede contar, como las que le funcionaron al redactor. El encargo deja de obligar a los remates mudos (ADR 0024). Es una
+relación, no una prueba de causa: se valida a los 28 días (17-01-2027) con la nota media del remate, que tiene que subir
+medio punto desde 6,7; si no, se cambia el enfoque.
