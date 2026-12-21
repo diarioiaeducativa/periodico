@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-20",
+ "elegida": {
+  "n": 1,
+  "pieza": "claude-voz-dictado-traduccion",
+  "idea": "Tiza dicta un correo indignado y el dictado, que «limpia lo dicho», lo deja en «Un saludo».",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Na sala do profesorado, ditando un correo ao portátil.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "O ditado novo pasa a voz a texto e limpa o dito. A ver.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "…e é a terceira reunión do mes que cabía nun correo, e ademais á última hora…",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "E que quedou, xa limpo?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "«Un saúdo.»",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-20",
+ "elegida": {
+  "n": 1,
+  "pieza": "claude-voz-dictado-traduccion",
+  "idea": "Klarionek haserre dagoen mezu bat diktatzen du, eta «esandakoa garbitzen» duen diktaketak «Agur bero bat» utzten du.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Irakasle-gelan, ordenagailuari mezu bat diktatzen.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Diktaketa berriak ahotsa testu bihurtzen du eta esandakoa garbitzen du. Ea.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "…eta hilabeteko hirugarren bilera da, mezu batean sar zitekeena, eta gainera azken orduan…",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta zer gelditu da, garbituta?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "«Agur bero bat.»",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

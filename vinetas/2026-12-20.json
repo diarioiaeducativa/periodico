@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-20",
+ "elegida": {
+  "n": 1,
+  "pieza": "claude-voz-dictado-traduccion",
+  "idea": "Tiza dicta un correo indignado y el dictado, que «limpia lo dicho», lo deja en «Un saludo».",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, dictando un correo al portátil.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "El dictado nuevo pasa la voz a texto y limpia lo dicho. A ver.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "…y es la tercera reunión del mes que cabía en un correo, y encima a última hora…",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y qué ha quedado, ya limpio?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "«Un saludo.»",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 tiene el mejor remate del día: dos palabras, sorpresa de verdad y se entiende sin leer la noticia (cualquier docente reconoce el correo indignado por la reunión que cabía en un correo). Sale de un dato real de la pieza: el dictado «limpia lo dicho». La 2 es correcta y da el chasco a Algoritmo, pero su remate se ve venir; la 5 acaba en una constatación, la 3 es una frase ingeniosa con mucho texto delante y la 4 no tiene chiste: es la moraleja de la noticia. El molde (Algoritmo remata por exceso de celo) es el gastado, pero ayer remató Tiza y la diferencia de gracia con la 2 es clara: manda la gracia.",
+ "retoques": "Escenario y objeto: la noticia dice que el dictado que limpia lo dicho es el del ordenador, así que el móvil en la cola de la fotocopiadora pasa a ser el portátil en la sala de profesores (escenario libre; el portátil no salió en el número anterior). Rótulo reescrito para el sitio nuevo (53 caracteres), sin adelantar el chiste. Texto: primer bocadillo más corto (sin «Dicen que»); la pregunta de la tercera viñeta, de «¿Qué ha quedado después de limpiarlo?» a «¿Y qué ha quedado, ya limpio?», para llegar antes al remate. Caras y posturas: sin móvil en la mano, Tiza deja el «sostener» de las tres viñetas y pasa a señalar el portátil, ponerse en jarras mientras despotrica y llevarse las manos a la cabeza en el chasco; en la primera viñeta, Tiza neutral en vez de pensativo (repetida) y Algoritmo neutral en vez de contento (el recurso fácil). Se mantienen el enfado de Tiza y el orgullo de Algoritmo señalando la pantalla, que el chiste necesita. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "claude-voz-dictado-traduccion",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate de dos palabras, sorprendente y reconocible. Ponía el dictado de ordenador en un móvil: corregido."
+  },
+  {
+   "n": 2,
+   "pieza": "eff-just-the-links",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "El chasco se lo lleva Algoritmo, molde menos gastado, pero el remate se adivina desde la segunda viñeta."
+  },
+  {
+   "n": 3,
+   "pieza": "perfiles-docentes-catalunya",
+   "gracia": 6,
+   "claridad": 6,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Dos viñetas de exposición con cifras para una frase ingeniosa; Tiza acaba harta y de brazos cruzados, lo más repetido."
+  },
+  {
+   "n": 4,
+   "pieza": "nano-banana-3-selfi-wired",
+   "gracia": 4,
+   "claridad": 7,
+   "remate": 4,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "No hay giro: el remate es el consejo de la noticia. Tema delicado para poco chiste."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "La plataforma de las notas es reconocible, pero el chiste se gasta en la segunda viñeta y el remate solo lo confirma."
+  }
+ ]
+}

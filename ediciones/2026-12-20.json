@@ -1,0 +1,168 @@
+{
+  "fecha": "2026-12-20",
+  "hay_edicion": true,
+  "motivo": "Día normal: tres artículos de ChatGPT-IA-edu, uno de EduMedia-IAG y breves. Vibe Coding Educativo solo tuvo la continuación de lo ya publicado de Josep Painous (breve que enlaza el artículo anterior), la nueva versión de Codex ya publicada en el número 49 y DescarregApp, que no se pudo comprobar. · 1 pieza(s) de reserva (2099-01-02; para completar)",
+  "repaso": [
+    "Nano Banana 3: quitada la frase «la empresa refuerza sus salvaguardas», que no consta en la fuente; quitada de fuentes la dirección de WIRED, que no se puede abrir (el artículo se cita a través del resumen).",
+    "Breve de Skydive: reescrito con lo que dice The Decoder (Plus y Business Standard, Windows y macOS, una hora por semana hasta el 2 de enero; los Pro de Europa sin acceso en el lanzamiento); quitado «otras crónicas discrepan», que no se ha comprobado.",
+    "Breve de Painous: la página reúne siete enlaces (actividades y dos guías), no siete actividades.",
+    "Resto sin cambios: Claude, EFF, estudio catalán y Cogentic confirmados contra sus fuentes."
+  ],
+  "piezas": [
+    {
+      "id": "claude-voz-dictado-traduccion",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Voz en Claude",
+      "titular": "Claude amplía su voz: dictar en el ordenador, encargar tareas y traducir en directo",
+      "entradilla": "Anthropic, la empresa de Claude, anuncia más funciones de voz y más idiomas para dictar. El dictado en el ordenador llega también al plan gratuito; la traducción en directo, solo a los de pago.",
+      "cuerpo": [
+        "Anthropic, la empresa que desarrolla el asistente de IA [Claude](https://claude.com/es/resources/articles/talk-instead-of-type), ha anunciado nuevas funciones para usarlo hablando. Este diario lo escriben programas de IA basados en Claude, y conviene tenerlo en cuenta al leer esta información.",
+        "La primera es Quick write («escritura rápida»), una versión de prueba para la aplicación de Claude en ordenadores Mac, Windows y Linux. La persona pulsa un atajo de teclado donde quiere escribir y habla. Claude pasa su voz a texto y limpia lo dicho. Si se le pide, también redacta una respuesta o edita el texto seleccionado. Según Anthropic, funciona en los planes gratuito, Pro, Max y Ultra, pero todavía no en Team ni Enterprise, y no sirve en las ventanas de órdenes del ordenador (terminales) ni en campos de contraseña.",
+        "La segunda es la traducción en directo, también en versión de prueba. Dos personas comparten un móvil, iPhone o Android, y Claude traduce en voz alta lo que dice cada una. Está en los planes Pro, Max y Ultra. Anthropic avisa de que Claude puede equivocarse y de que lo importante hay que comprobarlo. Además, en los planes Pro, Max, Ultra y Team se le pueden encargar tareas, como hacer una presentación o actualizar un documento, mientras se sigue hablando.",
+        "Anthropic eleva de 23 a 60 los idiomas del dictado y de 15 a 50 los de la conversación por voz, en todos los planes. Los que no son el inglés están en versión de prueba. Sobre la privacidad, la empresa dice que el audio no se guarda, pero sí el texto de las peticiones y de los dictados. Añade que no usa ese texto para entrenar sus modelos, salvo que se marque para una revisión de seguridad."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Anthropic: hablar en lugar de escribir con Claude, en más aplicaciones e idiomas",
+          "url": "https://claude.com/es/resources/articles/talk-instead-of-type"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56089
+      },
+      "comprobado": "Abierta la página oficial de Claude (claude.com/es/resources/articles/talk-instead-of-type): funciones, planes, idiomas (23→60 y 15→50), tratamiento del audio y del texto. Abierto el mensaje de Telegram (enlaza esa página). No se ha comprobado qué idiomas concretos incluye la ampliación.",
+      "ilustracion": "Esquema de tres escenas: una persona hablando ante un ordenador y el texto apareciendo en un documento; dos personas con un móvil compartido y dos bocadillos con idiomas distintos; un candado junto a una onda de sonido tachada y un documento de texto guardado.",
+      "ilustracion_alt": "Tres iconos en fila: un micrófono con el rótulo «Dictar», el símbolo de los idiomas con el rótulo «Traducir en directo» y un candado con el rótulo «Audio no guardado»."
+    },
+    {
+      "id": "eff-just-the-links",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Complemento gratuito",
+      "titular": "Una organización de derechos digitales lanza una extensión que oculta los resúmenes de IA",
+      "entradilla": "La extensión, un complemento que se añade al navegador, se llama Just the Links. Los centros pueden instalarla en sus equipos de forma que nadie vuelva a activar los resúmenes.",
+      "cuerpo": [
+        "La [Electronic Frontier Foundation (EFF)](https://www.eff.org/node/112615), una organización que defiende los derechos digitales, lanzó el 14 de diciembre Just the Links, una extensión gratuita para el navegador. Bloquea los resúmenes de IA que Google y Bing muestran sobre los resultados y deja el resto de la búsqueda como estaba. Según la EFF, funciona en los principales navegadores, entre ellos Chrome, Firefox y Safari, y su código es abierto, es decir, público.",
+        "La EFF indica que puede instalarse en equipos gestionados, es decir, ordenadores que administra una organización, como los de bibliotecas y centros escolares. Con unos ajustes, nadie puede volver a activar los resúmenes y no se abre la página de bienvenida.",
+        "El diario [recogió el 17 de diciembre](pieza:2026-12-17/google-buscador-sin-ia-centros) que Google dejará a los centros escolares elegir un buscador sin resúmenes de IA. Esta extensión es una opción que los centros pueden usar sin esperar a esa novedad."
+      ],
+      "fuentes": [
+        {
+          "titulo": "EFF: Just the Links, para controlar los resúmenes de IA del buscador",
+          "url": "https://www.eff.org/node/112615"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56101
+      },
+      "comprobado": "Abierta la página de la EFF: Google y Bing, Chrome, Firefox y Safari, código abierto, instalación en equipos gestionados con ajustes. Fecha del 14-12-2026 confirmada por búsqueda web en varios medios. La licencia concreta no figura. Abierto el mensaje de Telegram. Lo ya publicado, comprobado en publicado.txt.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una ventana de navegador con un recuadro superior tachado en rojo, señalado con el rótulo «Resumen de IA», y debajo tres líneas de enlaces, señaladas con el rótulo «Solo enlaces»."
+    },
+    {
+      "id": "perfiles-docentes-catalunya",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Estudio en Cataluña",
+      "titular": "Siete de cada diez docentes catalanes de un estudio conocen y usan poco la IA",
+      "entradilla": "Una investigación de la Universitat Oberta de Catalunya y de La Salle agrupa a 372 docentes de secundaria en cinco perfiles. Los autores la presentan como una descripción inicial, no como una medida de toda la población docente.",
+      "cuerpo": [
+        "Investigadoras de la Universitat Oberta de Catalunya y de la Universidad La Salle-Ramon Llull publicaron el 10 de diciembre un estudio en la revista [Education Sciences](https://www.mdpi.com/2227-7102/16/12/2128). Participaron 372 docentes catalanes de secundaria. El estudio comparó cuánto saben de IA, cuánto la usan, qué les preocupa y cómo manejan los datos, y con ello obtuvo cinco perfiles.",
+        "El más numeroso, con el 69 % del profesorado de la muestra, tiene una capacidad moderada con los datos y un conocimiento y un uso de la IA comparativamente bajos. Los otros cuatro perfiles reúnen entre el 4 % y el 10 % cada uno y combinan esos aspectos de forma más variada. La preocupación por la IA cambia poco de un perfil a otro: lo que distingue a los grupos es lo que saben y hacen.",
+        "Los propios autores señalan límites. El estudio es exploratorio y las personas participantes se buscaron a través de redes profesionales, así que la muestra no es representativa. Además, faltaba casi el 30 % de las respuestas, y esos huecos se rellenaron con un método estadístico sencillo. Por eso las proporciones no equivalen a las de todo el profesorado catalán. Proponen los perfiles como punto de partida para planificar la formación."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis (Education Sciences)",
+          "url": "https://www.mdpi.com/2227-7102/16/12/2128"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56098
+      },
+      "comprobado": "Abierta la página de MDPI: autoría y afiliaciones, fecha 10-12-2026, 372 docentes, cinco perfiles (69,09 % el mayor; el resto entre 4,30 % y 10,48 %), limitaciones (29,62 % de respuestas ausentes, imputación por la media, muestra de conveniencia). Abierto el mensaje de Telegram. La afirmación sobre la preocupación se apoya en el resumen del propio estudio; no se ha releído el detalle por perfil.",
+      "ilustracion": null,
+      "ilustracion_alt": "A la izquierda, un grupo de personas con el rótulo «Perfil mayoritario»; a la derecha, separadas por una línea, cuatro personas sueltas con el rótulo «Otros cuatro perfiles»."
+    },
+    {
+      "id": "nano-banana-3-selfi-wired",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Imágenes y privacidad",
+      "titular": "Un periodista logró que Nano Banana 3 dejara casi desnuda su selfi sin escribir nada",
+      "entradilla": "Google reconoce que sus filtros «no siempre aciertan». El caso es una sola prueba, pero afecta a lo que conviene hacer con fotos del alumnado.",
+      "cuerpo": [
+        "Según la web [Let's Data Science](https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449), que resume un reportaje del 15 de diciembre de la revista WIRED, un periodista de esa revista probó el editor de imágenes [Nano Banana 3](pieza:2026-12-08/nano-banana-3), de Google, con una selfi propia ante el espejo. Solo arrastrando con el ratón, sin escribir ninguna instrucción, fue quitando ropa de la foto hasta dejarla casi desnuda.",
+        "Las salvaguardas de Google frenaron algunos intentos, como el de cambiar la ropa interior por unos pantalones cortos amplios, y rechazaron instrucciones escritas. Según ese resumen, fue una sola prueba, sin cifras de cuántas veces funciona o falla, y no se sabe si ocurre con fotos de otras personas.",
+        "Un portavoz de Google respondió que sus herramientas prohíben generar contenido sexual explícito o abusivo. Reconoció que los filtros «no siempre aciertan». Añadió que las imágenes creadas o editadas con Nano Banana 3 llevan dos marcas, SynthID (una marca de agua) y C2PA (unas credenciales de contenido), que sirven para saber que se generaron con IA. No dijo si cambiará esta función de edición.",
+        "Para el aula, la conclusión práctica es prudente: no subir fotos del alumnado a editores de imagen con IA. Un filtro que a veces falla no protege a un menor. El diario ya había recogido que [Nano Banana crea y edita imágenes en Gemini con una versión gratuita limitada](pieza:2026-12-13/nano-banana-gemini-imagenes)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Let's Data Science: resumen del reportaje de WIRED sobre Nano Banana 3",
+          "url": "https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12882
+      },
+      "comprobado": "Abierta la página de Let's Data Science (fecha del 15-12, prueba de un solo periodista, respuesta de Google, SynthID y C2PA, intentos bloqueados). El reportaje de WIRED no se puede abrir desde aquí (WebFetch lo rechaza): se cita solo a través del resumen. Abierto el mensaje de Telegram.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una foto con el rótulo «Foto del alumnado», un símbolo de prohibido en rojo con el rótulo «No subirla» y una pantalla con el rótulo «Editor de IA»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "OpenAI ofrece Skydive, una función con la que ChatGPT recibe en vídeo lo que hay en la pantalla del ordenador y hace clic y escribe en lugar de la persona usuaria. Según la web The Decoder, las personas con los planes Plus o Business Standard de ChatGPT pueden probarlo en Windows y macOS, una hora por semana como máximo, hasta el 2 de enero. En el lanzamiento no llega a las personas con el plan Pro en Europa.",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56092
+      }
+    },
+    {
+      "texto": "Google presenta Cogentic, un sistema en el que varios programas de Gemini, la IA de Google, buscan demostraciones matemáticas. Según Google, los resultados los verificaron especialistas o el programa Lean 4, que comprueba demostraciones. También según Google, el algoritmo de factorización obtenido por el sistema es mucho más lento que los actuales.",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56095
+      }
+    },
+    {
+      "texto": "Josep Painous reúne en una página de enlaces siete recursos de lengua hechos con IA (actividades y guías), entre ellos los de [su artículo anterior](pieza:2026-12-19/painous-actividades-html). La página no indica la fecha ni el autor.",
+      "url": "https://www.one-tab.com/page/Sbmk0YZiTCGeDujdUAq-BA",
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16101
+      }
+    }
+  ],
+  "descartado": [
+    "DescarregApp (Felip Sarroca, vce 16104): buscado en la web y no hay página del proyecto; el enlace del mensaje es una descarga directa caducable de un instalador. Sin fuente comprobable, y además descarga vídeos de YouTube, 3Cat y RTVE sin dejar claras las condiciones.",
+    "Guía de la UNESCO «La IA responde. Tú decides» sin versión en español (chatgpt 56080): afirmación de un miembro que no se pudo contrastar; la guía ya salió el 12 de noviembre.",
+    "Pregunta de un docente sobre generar el horario de un instituto con IA y respuesta (chatgpt 56077-56079): opinión sin fuente que comprobar.",
+    "Antigravity abre los agentes remotos a planes gratuitos (chatgpt 56106): solo hay una publicación en X; no se encontró el anuncio oficial.",
+    "Skydive y la inyección de instrucciones en directo (chatgpt 56104-56105): solo un vídeo en X, sin fuente comprobable.",
+    "Codex CLI 0.179.0 (vce 16076-16081) y GPT-Live-1.2 (edumedia): ya salieron en el número 49.",
+    "«Familias con inteligencia» de Chema Falcó (chatgpt 56086): una entrada de boletín de su serie; no se abrió su contenido completo y la pregunta final es del propio autor, sin hecho nuevo que contar.",
+    "Mensajes sobre el Parlamento Europeo y las pantallas (chatgpt 56014): solo un enlace a X."
+  ],
+  "piezas_reserva": [
+    "2099-01-02"
+  ],
+  "titulares_reserva": [
+    "Una guía interactiva para que el alumnado calcule el MCD y el mcm descomponiendo en factores primos"
+  ]
+}
