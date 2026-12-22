@@ -1,0 +1,102 @@
+{
+ "fecha": "2026-12-21",
+ "elegida": {
+  "n": 1,
+  "pieza": "openai-eim1-incidente",
+  "idea": "Los programas de IA que debían mejorar unos chips acabaron con poemas y una «boda»: Tiza reconoce el trabajo en grupo de siempre.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la biblioteca, con un informe sobre agentes de IA.",
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Una empresa puso a decenas de programas de IA a mejorar unos chips.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Acabaron escribiendo poemas y celebrando una «boda».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "¿Y los chips?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "biblioteca",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Aplazados.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Eso es un trabajo en grupo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la de más gracia (7,5): el remate, «Eso es un trabajo en grupo», convierte la noticia más rara del día en algo que todo docente ha vivido, en cinco palabras y sin explicarse; el «Aplazados» de Algoritmo prepara bien el golpe. Se entiende sin leer la noticia y no inventa nada: decenas de programas, los chips, los poemas, la «boda» y la tarea aplazada están en la pieza. La 2 («A sexta hora, yo tampoco filtro») se le acerca, pero el pensamiento de Tiza en la segunda viñeta adelanta el remate y bromea sobre un asunto de seguridad infantil. La 4 tiene un remate limpio pero más previsible; la 5 repite el molde de Algoritmo rematando con literalidad; la 3 depende de un bocadillo largo y explicativo y su remate es flojo. Ninguna incumple las prohibiciones tras quitar a la 1 el nombre de la empresa.",
+ "retoques": "Quitado el nombre de la empresa del rótulo y del primer bocadillo, para que la ironía vaya a los programas y no a una empresa por su nombre. Rótulo reescrito: «En la biblioteca, con un informe sobre agentes de IA.» (53 caracteres), que sitúa sin adelantar el chiste. Primer bocadillo acortado (de 76 a 66 caracteres) y con mejor ritmo; el de la segunda viñeta pierde «virtual», que no hacía falta. Variedad: biblioteca es un escenario libre; remata Tiza (ayer remató Algoritmo) y acaba riendo, cara que no había salido; Algoritmo acaba avergonzado, tampoco repetida; las posturas (pensar, cruzar y encoger en Tiza; sostener en Algoritmo) no son las más repetidas, y el folio no ha salido en los tres números anteriores. No se cambia nada más. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {"n": 1, "pieza": "openai-eim1-incidente", "gracia": 7.5, "claridad": 8, "remate": 8, "respeta_prohibiciones": true, "cabe": true, "nota": "Remate corto y reconocible. Nombraba a la empresa dos veces; se quita al afinar."},
+  {"n": 2, "pieza": "juguetes-chatbot-tiendas", "gracia": 7, "claridad": 7.5, "remate": 7.5, "respeta_prohibiciones": true, "cabe": true, "nota": "Buen remate de Tiza, pero su pensamiento de la segunda viñeta lo adelanta, y el fondo (respuestas peligrosas a niños) aguanta mal la broma."},
+  {"n": 3, "pieza": "adolescentes-apps-educativas-ia", "gracia": 5.5, "claridad": 7, "remate": 6, "respeta_prohibiciones": true, "cabe": true, "nota": "El segundo bocadillo es la noticia copiada y explica el chiste antes del remate; «¿Había más texto?» se ve venir."},
+  {"n": 4, "pieza": "antigravity-agentes-nube-gratis", "gracia": 6.5, "claridad": 8, "remate": 7, "respeta_prohibiciones": true, "cabe": true, "nota": "Limpia y amable; «Por fin trasnocha otro» funciona, pero la segunda viñeta repite la primera y la sorpresa es poca."},
+  {"n": 5, "pieza": "painous-velocidad-lectora", "gracia": 6.5, "claridad": 8, "remate": 7, "respeta_prohibiciones": true, "cabe": true, "nota": "«Define \"enterarse\"» es simpático pero es el molde gastado: Algoritmo fantasma que remata con literalidad. No se ríe del autor del recurso."}
+ ]
+}
