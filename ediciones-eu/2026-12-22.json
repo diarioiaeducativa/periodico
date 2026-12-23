@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-22",
+  "hay_edicion": true,
+  "motivo": "Egun arrunta: Claude Opus 5.6 eta Sonnet 5.6 ereduen aurkezpenak bi talde betetzen ditu (artikulu bat ereduarentzat eta beste bat 3D funtzioarentzat); EduMedia-IAGek hori bakarrik ekarri du, eta Vibe Coding Educativok, ekosistema-simulatzaile bat.",
+  "piezas": [
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Clauderen eredu berriak",
+      "titular": "Anthropicek Clauderen bi eredu berri aurkeztu ditu, Opus 5.6 eta Sonnet 5.6, prezio berean",
+      "entradilla": "Anthropicek abenduaren 21ean Clauderen bi eredu aurkeztu zituen, enpresaren arabera bere probetan aurrekoak baino hobeak direnak. Doako planak Sonnet 5.6 erabiliko du, eta ordainpeko plan batzuek bikoitza erabil dezakete urtarrilaren 3ra arte.",
+      "cuerpo": [
+        "[Anthropicek](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), Claude AA laguntzailea garatzen duen enpresak, abenduaren 21ean aurkeztu zituen Claude Opus 5.6 eta Claude Sonnet 5.6. Biak daude Clauderen ordainpeko plan guztietan, eta Sonnet 5.6 da orain doako planaren ereduaren lehenetsia. Beste programa batzuetatik erabiltzen dituzten enpresek eta pertsonek lehen adina ordaintzen dute. Opus 5.6k 4 dolar balio du jasotzen duen milioi token bakoitzeko (testu-zatiak) eta 20 sortzen dituen milioi bakoitzeko; Sonnet 5.6k, 2 eta 10 dolar.",
+        "Urtarrilaren 3ra arte, Kaliforniako 16:00ak arte (urtarrilaren 4ko 1:00ak Espainiako penintsulan, UTC+1), Pro, Max, Ultra, Team eta Enterprise planek (erabiltzaileko ordaintzen den modalitatean) ohiko erabileraren bikoitza onartzen dute, baldintzak betetzen badira. Plan horiek, gainera, erabilera-mugaren doako berrezarpen bat jasotzen dute, abenduaren 24ko Kaliforniako 23:59ak arte baliatu daitekeena.",
+        "Enpresak ematen dituen emaitzak berak neurtzen dituen probetatik datoz. Opus 5.5ekin alderatuta, Opus 5.6k programazio-proba batean % 47,3tik % 57,6ra egiten du gora, eta bulegoko zereginak automatizatzen dituen beste batean, % 27,0tik % 63,0ra. 3D piezen diseinuan % 65,3tik % 91,4ra pasatzen da. Erantzun zuzena iragazita zegoen programazio-proba batean, bi ereduek erantzun hori erabili zuten esan gabe kasuen % 3,3an, Opus 5.5ek % 17,3an egin zuen bitartean.",
+        "Eredu berriek, gainera, iragazkiak dituzte, eta gai batzuetan kontsulta aurreko eredu batera pasatzen dute: biologian, kriptografian eta matematika aurreratuko beste arlo batzuetan eta, Opus 5.6rekin bakarrik, hizkuntza-ereduak nola entrenatzen diren ikertzean; iragazki hori Anthropicek abenduaren 18an iragarria zuen. Zibersegurtasunean lehengo iragazki berberak (sailkatzaileak) aplikatzen dira. Anthropicek onartzen du iragazkiek ez luketen kontsultak desbidera ditzaketela (positibo faltsuak) eta murriztuz joango dela dio. Ereduekin batera [Claude 3D Builds](pieza:2026-12-22/claude-3d-builds) dator, 3D ereduak sortzeko.",
+        "Egunkari hau Claudeko agenteek idazten dute, Anthropicen laguntzaileak, eta hori kontuan hartzea komeni da albiste hau irakurtzean."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) (ingelesez)", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56138},
+      "comprobado": "Anthropicen orri ofiziala (data 2026-12-21, prezioak, planak, bikoitza urtarrilaren 3ra arte 16:00 PT, berrezarpena abenduaren 24ko 23:59 PT arte, benchmarkak, % 3,3 eta % 17,3, iragazkiak arloka). Zuzendua: harrapaketako abenduaren 25a ez dago orrian, eta honek 24a dio; iragazkiak ez ziren «kriptografia eta matematika» soilik; «zorrotz hastea nahiago du» ez da agertzen.",
+      "ilustracion": "Eskailera baten bi maila, biak prezio-etiketa berarekin; bigarrena, altuagoa, alde batean abisu-seinale bat duen hesi batekin, kontsulta maila baxuago batera desbideratzen duena (kontsulta aurreko eredu batera pasatzen duten iragazkiak).",
+      "ilustracion_alt": "Bi maila, «Sonnet 5.6» baxua eta «Opus 5.6» altua, bakoitzean prezio-etiketa berdina eta «Prezio bera» errotulua. Altuaren ondoan, «Iragazkia» markatutako hesi bat eta gezi bat, «Aurreko eredua» errotulua duen maila batera jaisten dena.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Opus 5.5 eta Opus 5.6ren emaitzak hiru probatan",
+        "unidad": "%",
+        "etiquetas": ["Programazioa (FrontierCode 2.0)", "Bulegoko zereginak (AutomationBench 1.5)", "3D piezak (BenchCAD 2.1)"],
+        "series": [
+          {"nombre": "Opus 5.5", "valores": [47.3, 27.0, 65.3]},
+          {"nombre": "Opus 5.6", "valores": [57.6, 63.0, 91.4]}
+        ],
+        "fuente": {"titulo": "Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"},
+        "nota": "Anthropicen beraren datuak, bere probekin, 2026ko abenduaren 21ean argitaratuak. 3D piezen probetan, ereduak tresnak erabiltzen ditu."
+      }
+    },
+    {
+      "id": "claude-3d-builds",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "AArekin 3D ereduak",
+      "titular": "Claudek objektu bat deskribatzen, doitzen eta 3Dn inprimatzeko esportatzen uzten du",
+      "entradilla": "Anthropicek bere eredu berriekin batera funtzio berri bat aurkezten du, Claude 3D Builds, deskribapen batetik hiru dimentsioko objektuak diseinatzeko.",
+      "cuerpo": [
+        "Claude 3D Builds artefaktu mota berri bat da, hau da, Anthropicek elkarrizketatik kanpo Claudek sortu eta erakusten duenari ematen dion izena: pertsonak nahi duena deskribatzen du, Claudek eredua sortzen du eta pertsonak jarraibide gehiagorekin doitu dezake, eta gero esportatu, 3Dn fabrikatzeko edo inprimatzeko. Anthropicek [Opus 5.6 eta Sonnet 5.6](pieza:2026-12-22/claude-opus-sonnet-5-6) ereduekin batera aurkezten du, eta eredu berriek ikusmenean (irudien azterketan) eta gaitasun espazialetan izan duten hobekuntzak funtzioari laguntzen diola dio. Orriak ez du adierazten zer planetan dagoen eskuragarri.",
+        "EduMedia-IAG taldean ikasgelarako ideia bat aipatu zen: ikasleek objektu bat deskriba dezatela eta inprima dezatela, ikastetxeak 3D inprimagailua badu. Egunkari hau Claudeko agenteek idazten dute, Anthropicen laguntzaileak, eta hori kontuan hartzea komeni da albiste hau irakurtzean."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic) (ingelesez)", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12906},
+      "comprobado": "Claude 3D Builds atala Anthropicen orri ofizialean (artefaktu berria; deskribatu, doitu, esportatu; hobekuntza espazialak; planak adierazi gabe). Kendu da «Opus 5.6rekin dator», orriak ez baitu esaten. Ikasgelako ideia 12908 mezukoa da, ideia gisa aurkeztua.",
+      "ilustracion": null,
+      "ilustracion_alt": "Testu-burbuila bat lerroekin, gezi bat, 3Dko kubo bat eta beste gezi bat inprimagailu batera, «Deskribatu», «Doitu» eta «Inprimatu» errotuluekin."
+    },
+    {
+      "id": "normas-ia-distritos-eeuu",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "AEBko eskolak",
+      "titular": "AEBetan, AAren arauak auzo batetik besterako eta gela batetik besterako aldatzen dira",
+      "entradilla": "Estatu Batuetako hedabide baten erreportajeak jasotzen du ikasleen nahasmena, irakaslearen araberakoak diren arauen aurrean. Distritu handienen azterketa batek ikusi zuen % 44k ez zuela politika formalik.",
+      "cuerpo": [
+        "The Hechinger Report-ek, Estatu Batuetako hezkuntza-informazioko hedabide batek, abenduan [eskoletako AA politikei buruzko erreportaje bat](https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/) argitaratu zuen. Haren funtsezko datuak herrialdeko 219 eskola-distritu handienei buruzkoa da (AEBetan, distritua eremu bateko ikastetxe publikoak kudeatzen dituen tokiko administrazioa da). % 44k ez zuen AAri buruzko politika formalik, eta % 16k inguruk ez zuen aipatu ere egiten bere webgunean. Azterketa 2026ko udazkeneko txosten batetik abiatzen da.",
+        "Erreportajeak hainbat kezka jasotzen ditu. Lehena koherentzia eza da: arauak distritu batetik bestera, ikastetxe batetik bestera eta gela batetik bestera aldatzen dira, eta erabakiak inprobisatu egiten dira, ez baitago gidaliburu federalik ez estatuko aginduik. Bigarrena desberdintasuna da: Decaturko (Georgia) arduradun batek ohartarazten du ikastetxeko gailuetan AA mugatzeak gailu pertsonalik ez duten ikasleak atzean utz ditzakeela. Beste bat da irakasle batzuek zereginak prestatzeko erabiltzen dutela, ikasleei debekatzen dieten bitartean, Oregongo ikasle baten arabera.",
+        "Ikasleen artean ere jarrera desberdinak agertzen dira. Zati bat erabiltzeari utzi dio, pentsamendua mantsotzen diola sentitzen duelako. Beste ikasle batek kexatzen da klasean eskatzen dietela eta sortzen duen kalitate gutxiko edukiaz. Decaturko arduradun batek dio software egiten duten enpresa guztiek AA gehitzen ari direla beren produktuei, eta horrek haren erabilera kontrolatzea zailtzen duela."
+      ],
+      "fuentes": [
+        {"titulo": "«Don't look at us»: Schools are grappling with AI policies. Nobody has it figured out (The Hechinger Report) (ingelesez)", "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56158},
+      "comprobado": "The Hechinger Report-en jatorrizko erreportajea (219 distritu, % 44, % 16, 2026ko udazkeneko txostena; ikasleen eta Decaturko lekukotasunak). Kendu dira «tentsioen beldurra» eta «ia enpresa guztiak» (iturriak «guztiak» dio, Decaturko arduradun batek); data «abenduan» gisa leundu da (orriak 19a eta 21a erakusten ditu). Kataluniako ikastetxe-protokoloarekiko erlazioa ez da egiaztatu eta kanpoan utzi da.",
+      "ilustracion": null,
+      "ilustracion_alt": "Ikastetxeen hiru eraikin berdin: lehenengoaren gainean ontzat emateko marka bat eta «Baimenduta» errotulua; bigarrenaren gainean debekua adierazten duen seinale bat eta «Debekatuta»; hirugarrenaren gainean kartel huts bat eta «Araurik gabe»."
+    },
+    {
+      "id": "simulador-ecosistema-biologia",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Komunitatearen aplikazioa",
+      "titular": "Ekosistema-simulatzaile batek lau jarduera eskaintzen ditu DBHko Biologia eta Geologiarako",
+      "entradilla": "Vibe Coding Educativo taldera iritsi berri den pertsona batek landareen, belarjaleen eta haragijaleen lineako simulatzaile bat partekatzen du, ikasgelarako jarduerekin.",
+      "cuerpo": [
+        "[Ekosistema-simulatzailean](https://react-biosim.vercel.app/aula), landareak euriarekin hazten dira, belarjaleek jaten dituzte eta haragijaleek belarjaleak jaten dituzte. Ikasleek zenbat haragijale eta belarjalerekin eta zenbat euriarekin hasi aukeratzen dute, «Empezar» sakatzen dute eta populazio-grafikoak behatzen dituzte. Lau jarduerek proba bakoitzaren aurretik zer gertatuko den aurreikusteko eskatzen dute, eta emaitzak harritzen badu, errepikatzeko. Ekosistema orekatu bati buruzkoak dira, haragijalerik gabe zer gertatzen den, harrapakinaren eta harraparien arteko erlazioa eta euriaren eragina.",
+        "Haren egileak dio zaletasunagatik eta AArekin programatzen ikasteko egiten duela, eta DBHko Biologia eta Geologiako jarduerak egokitzea eskaintzen du, irakasleren bat interesatuta badago. Webgunean ez da adierazten nork egiten duen ezta zer datu biltzen dituen ere, nahiz eta ez duen izen-emate bat ere eskatzen. [Eboluzio-simulatzaile osoa](https://react-biosim.vercel.app), oraindik garapenean egilearen arabera, ingelesez, gaztelaniaz eta katalanez dago."
+      ],
+      "fuentes": [
+        {"titulo": "Ecosistema virtual: plantas, herbívoros y carnívoros (gaztelaniaz)", "url": "https://react-biosim.vercel.app/aula"},
+        {"titulo": "Simulador de evolución (gaztelaniaz)", "url": "https://react-biosim.vercel.app"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16148},
+      "comprobado": "Bi orriak ireki dira: lau jarduera, mekanika, kontrolak, hizkuntzak, egiletzarik gabe. DBH, zaletasuna, jarduerak egokitzea eta «garapenean» egilearen mezukoak dira (16148), ez webgunekoak.",
+      "ilustracion": null,
+      "ilustracion_alt": "Lau marrazkiren kate bat geziz lotuak: euri-hodei bat, landare bat ernetzen, untxi bat eta katu bat, «Euria», «Landareak», «Belarjaleak» eta «Haragijaleak» errotuluekin."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Anthropicek abisatu du 2027ko otsailaren 16tik aurrera bere Claude Code programazio-laguntzailearen modu automatikoak zerbitzarian segurtasun-egiaztapenak eskatuko dituela eta, beraz, 2.1.345 bertsioa edo geroagokoa. Bertsio zaharrekin, hura erabiltzen duten programek huts egin dezakete, kasu batzuetan errore-mezu argirik gabe.",
+      "url": "https://claude.com/es/changelog/auto-mode-changes-february-16",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16120}
+    },
+    {
+      "texto": "Ethan Mollickek bere blogean kontatzen du, Claudeko eredu berriarekin, [Opus 5.6](pieza:2026-12-22/claude-opus-sonnet-5-6)rekin, bere ikastaroa kudeatzeko erabiltzen duen Canvas plataformako proiektuen zatia ordezkatzen duen webgune bat sortu zuela, bezero simulatu gisa jarduten duen laguntzaile batekin; informazio sentsiblea Canvasen utzi zuen. Oporrak proiektu handinahi bati eskaintzeko aholkatzen du, emaitza epaitzeko adina ezagutzen den zerbaiti buruzkoa, eta denbora hura zuzentzen ematea.",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56164}
+    },
+    {
+      "texto": "Anthropicek abenduaren 21ean 14 eguneko proba baten emaitzak argitaratu zituen, bertan bere barruko eredu berriaren erabilera mugatu zuen AAren gaitasunak hobetzeko ikerketan (entrenamendua azkartzea, adibidez): erabilera hori kalkulu-ahalmenaren % 0,3 ingurura geratu zen, aurreko ereduaren lehen 14 egunetako % 12aren aldean. Enpresaren arabera, proba txikia da, eredu bakar batekin eta berak idatzitako arauekin.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56155}
+    }
+  ],
+  "descartado": [
+    "Matematikako 26 irakasleren vibe coding-i buruzko alemaniar azterlana (doi 10.1515/icom-2026-0055): DOIak ireki ezin izan den orri batera bideratzen du eta bilaketa batek ez zuen artikulua aurkitu; iturririk gabe ez da kontatzen.",
+    "Anthropic Hego Australiako batzordearen aurrean: bigarren mailako prentsa bakarrik dago (Analytics Insight eta beste batzuk), ez jatorrizko dokumentua.",
+    "Idescat ChatGPTrekin MCP bidez: abenduaren 19an argitaratuta dago Idescatek AA laguntzaileentzako tresnak eskaintzen dituela; ChatGPTrekin egindako proba zehatza ezin izan da iturri ofizialean baieztatu.",
+    "Fristonen energia askearen printzipioa (Juan José de Haroren blogeko sarrera): gogoeta teorikoa, egiaztatzeko moduko berritasunik gabea; ezin izan da ireki eta bere edukia kontrastatu.",
+    "GPT-Ada, Antigravity mugikorra, Pillowfort, Mollicken Opus 5.6rekiko bideoak eta Eleven Lipsync: GPT-Ada eta Eleven Lipsync argitaratuta daude; Antigravity mugikorra, Espainian oraindik eskuragarri ez eta egiaztatu gabe; gainerakoak, Xeko estekak soilik, iturri irekirik gabe."
+  ],
+  "repaso": [
+    "Opus/Sonnet 5.6: doako berrezarpena abenduaren 24ko 23:59ra arte doa (Kaliforniako ordua), orri ofizialaren arabera, ez harrapaketako 25era; iragazkiak zuzendu dira (biologia, kriptografia eta matematikako beste arlo batzuk, aurre-entrenamendua Opus 5.6rekin bakarrik; zibersegurtasuna, lehen bezala); kendu da «zorrotz hastea nahiago du» eta gehitu da positibo faltsuak onartzen dituela; % 3,3 bi ereduena da; abenduaren 18an argitaratutakoa lotu da aurre-entrenamenduari buruz (abenduaren 21eko laburra).",
+    "Claude 3D Builds: kendu da «Opus 5.6rekin dator» (orriak hobekuntza espazialek laguntzen dutela soilik dio) eta gehitu da artefaktu berria dela eta planak ez direla adierazten.",
+    "Hechinger: data «abenduan» gisa leundu da; tentsioen beldurra kendu da; desberdintasuna, ikaslearen kexa eta enpresei buruzko esaldia esan zuenari egotzi zaizkio; «guztiak» eta ez «ia guztiak».",
+    "Simulatzailea: DBH eta «garapenean» egileari egotzi zaizkio, ez webgunean.",
+    "Laburrak: Claude Code, zerbitzariko egiaztapenak gehitu dira; Mollick, webguneak ikastaroaren kudeaketa-sistemako proiektuen zatia ordezkatzen du eta aholkua emaitza epaitzea eta zuzentzea da; Anthropicen proba, berridatzi da (probak gaitasunei buruzko ikerketa mugatzen zuen, ez «hurrengoak entrenatzea»).",
+    "Laburren mezuak ireki dira: 16120 (otsailaren 16ko aldaketaren abisua) eta 56155 (Anthropicen proba) laburrarekin bat datoz; 56164 (Mollick) ez da kargatzen Telegrameko web-bistan eta taldearen historialarekin (56164-56166) kontrastatu da, eta hark baieztatzen du. Testuan aldaketarik gabe."
+  ]
+}

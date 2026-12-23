@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-22",
+ "elegida": {
+  "n": 2,
+  "pieza": "normas-ia-distritos-eeuu",
+  "idea": "Tiza propone en el claustro prohibir la IA al alumnado, y la norma se la ha redactado Algoritmo. La escena ocurre en el claustro porque es donde se votan las normas del centro.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el claustro, votando las normas de IA del centro.",
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Propongo: «El alumnado no usará la IA en sus tareas».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Clara y bien redactada. ¿Quién la ha escrito?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "claustro",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Tú. Anoche.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 2 tiene el mejor remate de las cinco: dos palabras («Tú. Anoche.») que dan la vuelta a toda la tira, y sale de un dato de la noticia (docentes que usan la IA para preparar tareas mientras se la prohíben al alumnado). Se entiende sin haber leído la pieza, la ironía cae sobre la propia Tiza y sobre lo que nos pasa con la tecnología, no sobre nadie con nombre, y no inventa datos. Varía el molde: es Tiza la que queda en evidencia, y no Algoritmo con su exceso de celo. La 4 (la impresora 3D) y la 3 (el filtro de biología) son correctas pero más previsibles; la 3 pide además conocer la noticia y acaba con Algoritmo avergonzado, como ayer. La 1 enumera bien pero su remate es flojo, y la 5 acaba exactamente como el número anterior (Tiza riendo, Algoritmo avergonzado).",
+ "retoques": "Primer bocadillo acortado («Propongo esta norma:» pasa a «Propongo:»), sin cambiar la idea. Algoritmo, en la viñeta 1, de neutral a pensativo (neutral es de sus caras más repetidas) y, en la 2, de señalar a brazos en alto (señalar estaba repetida y el elogio entusiasta gana con el gesto). El «sorprendido» de Algoritmo en el remate se queda, aunque está repetido, porque el chasco lo pide; va con las manos a la cabeza, postura que no había salido. Escenario claustro: libre y es donde ocurre la escena. El rótulo está, sitúa sin adelantar el chiste y tiene 52 caracteres: no se toca. Ningún bocadillo pasa de 90 caracteres. Cabe.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "normas-ia-distritos-eeuu",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 5,
+   "prohibiciones": true,
+   "nota": "Fiel a la noticia (prohibida, pedida, sin norma), pero es una enumeración: «Ahí no hay norma» informa más que sorprende. Tres viñetas con el mismo esquema de pregunta y respuesta."
+  },
+  {
+   "n": 2,
+   "pieza": "normas-ia-distritos-eeuu",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 9,
+   "prohibiciones": true,
+   "nota": "Remate en dos palabras, con giro completo. Tiza queda en evidencia: molde distinto de los números anteriores."
+  },
+  {
+   "n": 3,
+   "pieza": "claude-opus-sonnet-5-6",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 7,
+   "prohibiciones": true,
+   "nota": "Dato exacto (el filtro de biología pasa la consulta al modelo anterior) y no nombra a la empresa, pero sin la noticia no se entiende por qué no contesta. Primer bocadillo largo (82). Algoritmo acaba avergonzado, como ayer."
+  },
+  {
+   "n": 4,
+   "pieza": "claude-3d-builds",
+   "gracia": 7,
+   "claridad": 9,
+   "remate": 7,
+   "prohibiciones": true,
+   "nota": "Limpio y reconocible para cualquier docente; el remate se ve venir desde la segunda viñeta. Tiza acaba «contento», la cara fácil."
+  },
+  {
+   "n": 5,
+   "pieza": "simulador-ecosistema-biologia",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "nota": "Simpático, pero el remate es suave y la tira acaba igual que la del número anterior (Tiza riendo, Algoritmo avergonzado). El «Mira la gráfica» obliga a imaginar lo que no se ve."
+  }
+ ]
+}

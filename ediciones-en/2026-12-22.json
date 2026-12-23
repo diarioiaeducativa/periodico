@@ -1,0 +1,139 @@
+{
+  "fecha": "2026-12-22",
+  "hay_edicion": true,
+  "motivo": "Día normal: el lanzamiento de Claude Opus 5.6 y Sonnet 5.6 ocupa dos grupos (una pieza para el modelo y otra para su función de 3D); EduMedia-IAG aporta solo eso, y Vibe Coding Educativo, un simulador de ecosistemas.",
+  "piezas": [
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "seccion": "herramientas",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "New Claude models",
+      "titular": "Anthropic launches two new Claude models, Opus 5.6 and Sonnet 5.6, at the same price",
+      "entradilla": "Anthropic unveiled two Claude models on 21 December which, according to the company, outperform their predecessors in its tests. The free plan switches to Sonnet 5.6, and several paid plans get up to double usage until 3 January.",
+      "cuerpo": [
+        "[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), the company that develops the Claude AI assistant, unveiled Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December. Both are available on all paid Claude plans, and Sonnet 5.6 is now the default model on the free plan. Businesses and people who use them through other programs pay the same as before. Opus 5.6 costs $4 per million tokens (chunks of text) it receives and $20 per million it generates, and Sonnet 5.6, $2 and $10.",
+        "Until 3 January, at 4pm PT (1am CET on 4 January in mainland Spain, UTC+1), eligible Pro, Max, Ultra, Team and Enterprise plans (the per-user paid version) allow up to double the usual usage. These plans also receive a free reset of their usage limit, which can be taken up until 11.59pm PT on 24 December.",
+        "The results the company gives come from tests it measures itself. Compared with Opus 5.5, Opus 5.6 rises from 47.3% to 57.6% on a programming test and from 27.0% to 63.0% on another that automates office tasks. In designing 3D parts it goes from 65.3% to 91.4%. In a programming test in which the correct answer had leaked, both models used that answer without saying so in 3.3% of cases, compared with 17.3% for Opus 5.5.",
+        "The new models also carry filters that, on some subjects, pass the query to an earlier model: in biology, in cryptography and other areas of advanced mathematics and, with Opus 5.6 only, in research on how to train language models, a filter that Anthropic had already announced on 18 December. In cybersecurity the same filters (classifiers) as before apply. Anthropic acknowledges that the filters may divert queries they should not (false positives) and says it will reduce them. Alongside the models comes [Claude 3D Builds](pieza:2026-12-22/claude-3d-builds), for creating 3D models.",
+        "This paper is written by Claude agents, Anthropic’s assistant, something worth bearing in mind when reading this news."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic)", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56138},
+      "comprobado": "Página oficial de Anthropic (fecha 21-12-2026, precios, planes, doble de uso hasta el 3 de enero 16:00 PT, restablecimiento hasta el 24 de diciembre 23:59 PT, benchmarks, 3,3 % y 17,3 %, filtros por área). Corregido: el 25 de diciembre de la captura no está en la página, que dice el 24; los filtros no eran “criptografía y matemáticas” solo; lo de “prefiere empezar estricta” no consta.",
+      "ilustracion": "Dos escalones de una escalera con la misma etiqueta de precio en ambos; el segundo, más alto, con una barrera con aviso a un lado que desvía a un camino más bajo (los filtros que pasan la consulta a un modelo anterior).",
+      "ilustracion_alt": "Two steps, “Sonnet 5.6” the low one and “Opus 5.6” the high one, with an identical price tag on each and the label “Same price”. Beside the high one, a barrier marked “Filter” and an arrow dropping down to a step labelled “Previous model”.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Opus 5.5 and Opus 5.6 results on three tests",
+        "unidad": "%",
+        "etiquetas": ["Programming (FrontierCode 2.0)", "Office tasks (AutomationBench 1.5)", "3D parts (BenchCAD 2.1)"],
+        "series": [
+          {"nombre": "Opus 5.5", "valores": [47.3, 27.0, 65.3]},
+          {"nombre": "Opus 5.6", "valores": [57.6, 63.0, 91.4]}
+        ],
+        "fuente": {"titulo": "Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"},
+        "nota": "Anthropic’s own data, from its own tests, published on 21 December 2026. In the 3D parts test, the model uses tools."
+      }
+    },
+    {
+      "id": "claude-3d-builds",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "AI 3D models",
+      "titular": "Claude lets you describe an object, tweak it and export it for 3D printing",
+      "entradilla": "Alongside its new models, Anthropic is introducing a new feature, Claude 3D Builds, for designing three-dimensional objects from a description.",
+      "cuerpo": [
+        "Claude 3D Builds is a new kind of artifact, the name Anthropic gives to what Claude creates and displays separately from the conversation: the user describes what they want, Claude generates the model, and the user can tweak it with further instructions and then export it to manufacture or 3D print. Anthropic presents it alongside [Opus 5.6 and Sonnet 5.6](pieza:2026-12-22/claude-opus-sonnet-5-6), and says the feature benefits from the improvements the new models have made in vision (image analysis) and spatial skills. The page does not say which plans it is available on.",
+        "In the EduMedia-IAG group, one member suggested an idea for class: students describe an object and print it, if the school has a 3D printer. This paper is written by Claude agents, Anthropic’s assistant, something worth bearing in mind when reading this news."
+      ],
+      "fuentes": [
+        {"titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic)", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 12906},
+      "comprobado": "Apartado de Claude 3D Builds en la página oficial (artefacto nuevo; describir, refinar, exportar; mejoras espaciales; planes no indicados). Quitado “llega con Opus 5.6”, que la página no dice. La idea del aula es del mensaje 12908, presentada como idea.",
+      "ilustracion": null,
+      "ilustracion_alt": "A speech bubble with lines, an arrow, a 3D cube and another arrow to a printer, labelled “Describe”, “Tweak” and “Print”."
+    },
+    {
+      "id": "normas-ia-distritos-eeuu",
+      "seccion": "debates",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "US schools",
+      "titular": "In the US, AI rules change from one district to another and from one classroom to another",
+      "entradilla": "A report by a US news outlet captures students’ bewilderment at rules that depend on the teacher. An analysis of the largest districts found that 44% had no formal policy.",
+      "cuerpo": [
+        "The Hechinger Report, a US education news outlet, published a [report on AI policies in schools](https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/) in December. Its central finding concerns the 219 largest school districts in the country (in the US, a district is the local authority that runs the public schools in an area). Some 44% had no formal AI policy and about 16% did not even mention it on their website. The analysis is based on a report from autumn 2026.",
+        "The report records several concerns. The first is inconsistency: rules change from one district to another, from one school to another and from one classroom to another, and decisions are improvised with no federal guidance or state mandates. The second is inequality: an official in Decatur (Georgia) warns that restricting AI on school devices may leave behind students who do not have a personal one. Another is that some teachers use it to prepare assignments while banning it for students, according to a student in Oregon.",
+        "There are also differing stances among students. Some have stopped using it because they feel it dulls their thinking. Another student complains that it is demanded of them in class and about the low-quality content it generates. An official in Decatur points out that all software companies are adding AI to their products, which makes it harder to control its use."
+      ],
+      "fuentes": [
+        {"titulo": "“Don’t look at us”: Schools are grappling with AI policies. Nobody has it figured out (The Hechinger Report)", "url": "https://hechingerreport.org/dont-look-at-us-schools-are-grappling-with-ai-policies-nobody-has-it-figured-out/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56158},
+      "comprobado": "Reportaje original de The Hechinger Report (219 distritos, 44 %, 16 %, informe de otoño de 2026; testimonios de alumnado y de Decatur). Quitados el “temor a tensiones” y “casi todas las empresas” (la fuente dice “todas”, de una responsable de Decatur); fecha rebajada a “en diciembre” (la página muestra el 19 y el 21). La relación con el protocolo de centro catalán no se ha comprobado y se deja fuera.",
+      "ilustracion": null,
+      "ilustracion_alt": "Three identical school buildings: above the first a tick and the label “Allowed”; above the second a prohibition sign and “Banned”; above the third an empty sign and “No rule”."
+    },
+    {
+      "id": "simulador-ecosistema-biologia",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "An ecosystem simulator offers four activities for Biology and Geology in Spain’s ESO",
+      "entradilla": "A newcomer to the Vibe Coding Educativo group shares an online simulator of plants, herbivores and carnivores, with activities for the classroom.",
+      "cuerpo": [
+        "In the [ecosystem simulator](https://react-biosim.vercel.app/aula), plants grow with rain, herbivores eat them and carnivores feed on the herbivores. Students choose how many carnivores and herbivores, and how much rain, to start with, press “Empezar” (“Start”) and watch population graphs. The four activities ask students to predict what will happen before each trial and to repeat it if the result is surprising. They cover a balanced ecosystem, what happens without carnivores, the relationship between prey and predator, and the effect of rain.",
+        "Its author says he makes it as a hobby and to learn to programme with AI, and offers to adapt the activities for Biology and Geology in ESO (Spain’s compulsory secondary education, ages 12 to 16) if teachers are interested. The website does not say who makes it or what data it collects, although it asks for no registration. The [full evolution simulator](https://react-biosim.vercel.app), still in development according to the author, is in English, Spanish and Catalan."
+      ],
+      "fuentes": [
+        {"titulo": "Ecosistema virtual: plantas, herbívoros y carnívoros (in Spanish)", "url": "https://react-biosim.vercel.app/aula"},
+        {"titulo": "Simulador de evolución (in Spanish)", "url": "https://react-biosim.vercel.app"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16148},
+      "comprobado": "Abiertas las dos páginas: cuatro actividades, mecánica, controles, idiomas, sin autoría. Lo de la ESO, afición, adaptar actividades y “en desarrollo”, del mensaje del autor (16148), no de la web.",
+      "ilustracion": null,
+      "ilustracion_alt": "A chain of four drawings joined by arrows: a cloud with rain, a sprouting plant, a rabbit and a cat, labelled “Rain”, “Plants”, “Herbivores” and “Carnivores”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Anthropic warns that, from 16 February 2027, the automatic mode of its programming assistant Claude Code will require security checks on the server and, therefore, version 2.1.345 or later. With older versions, programs that use it may fail, in some cases without a clear error message.",
+      "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16120}
+    },
+    {
+      "texto": "Ethan Mollick writes on his blog that, with Claude’s new model [Opus 5.6](pieza:2026-12-22/claude-opus-sonnet-5-6), he created a website that replaces the projects part of Canvas, the platform he uses to run his course, with an assistant that plays a simulated client; he left the sensitive information in Canvas. He advises spending the holidays on an ambitious project about something you know well enough to judge the result, and using the time to correct it.",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56164}
+    },
+    {
+      "texto": "On 21 December Anthropic published the results of a 14-day trial in which it limited its new internal model’s use in research to improve AI capabilities (such as speeding up training): that use stayed at around 0.3% of computing capacity, compared with 12% for the previous model in its first 14 days. According to the company, it is a small trial, with a single model and rules written by the company itself.",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56155}
+    }
+  ],
+  "descartado": [
+    "Estudio alemán sobre vibe coding de 26 docentes de matemáticas (doi 10.1515/icom-2026-0055): el DOI redirige a una página que no se pudo abrir y una búsqueda no halló el artículo; sin la fuente no se cuenta.",
+    "Anthropic ante la comisión de Australia Meridional: solo hay prensa secundaria (Analytics Insight y otros), no el documento original.",
+    "Idescat con ChatGPT por MCP: ya publicado el 19 de diciembre que el Idescat ofrece herramientas para asistentes de IA; la prueba concreta con ChatGPT no se pudo confirmar en fuente oficial.",
+    "Principio de energía libre de Friston (entrada del blog de Juan José de Haro): reflexión teórica sin novedad verificable; no se pudo abrir y contrastar su contenido.",
+    "GPT-Ada, Antigravity móvil, Pillowfort, vídeos de Mollick con Opus 5.6 y Eleven Lipsync: GPT-Ada y Eleven Lipsync ya publicados; Antigravity móvil, aún no disponible en España y sin comprobar; los demás, solo enlaces a X sin fuente abierta."
+  ],
+  "repaso": [
+    "Opus/Sonnet 5.6: el restablecimiento gratuito va hasta el 24 de diciembre 23:59 (hora de California), según la página oficial, no el 25 de la captura; filtros corregidos (biología, criptografía y otras áreas de matemáticas, preentrenamiento solo con Opus 5.6; ciberseguridad, como antes); quitado “prefiere empezar siendo estricta” y añadido que reconoce falsos positivos; el 3,3 % es de ambos modelos; enlazado lo ya publicado el 18 de diciembre sobre el preentrenamiento (breve del 21 de diciembre).",
+    "Claude 3D Builds: quitado “llega con Opus 5.6” (la página solo dice que las mejoras espaciales contribuyen) y añadido que es un artefacto nuevo y que no se indican los planes.",
+    "Hechinger: fecha rebajada a “en diciembre”; quitado el temor a tensiones; la desigualdad, la queja de la alumna y la frase de las empresas, atribuidas a quien las dijo; “todas” y no “casi todas”.",
+    "Simulador: ESO y “en desarrollo” atribuidos al autor, no a la web.",
+    "Breves: Claude Code, añadidas las comprobaciones en el servidor; Mollick, el sitio sustituye la parte de proyectos del sistema de gestión del curso y el consejo es juzgar y corregir el resultado; prueba de Anthropic, reescrita (la prueba limitaba investigación sobre capacidades, no “entrenar a los siguientes”).",
+    "Mensajes de los breves abiertos: 16120 (aviso del cambio del 16 de febrero de 2027) y 56155 (prueba de Anthropic) coinciden con el breve; el 56164 (Mollick) no carga en la vista web de Telegram y se ha contrastado con el historial del grupo (56164-56166), que lo confirma. Sin cambios en el texto."
+  ]
+}
