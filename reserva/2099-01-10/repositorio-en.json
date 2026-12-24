@@ -1,0 +1,46 @@
+{
+  "fecha": "2099-01-10",
+  "piezas": [
+    {
+      "id": "simulador-interactivo-plano-inclinado-co",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "An inclined-plane simulator shows how forces change as mass and angle vary",
+      "entradilla": "Antonio González García has created a physics simulation that draws the forces on a block and calculates its motion. It opens in the browser, needs no registration, and is in Spanish.",
+      "cuerpo": [
+        "“Simulador Interactivo: Plano inclinado con rozamiento” is a physics web application for Bachillerato (the final two years of secondary school, ages 16 to 18) and university, created by Antonio González García with ChatGPT, according to its entry in the repository. When opened, it shows a block on a ramp, with the forces drawn as arrows: weight (p), the normal force (N) and friction (Fre), plus the angle marked on the drawing.",
+        "On the left there are sliders for the mass (3.0 kg at the start), the angle (20°) and the initial velocity. A material is also chosen from a drop-down menu, with values for the coefficients of static friction (μe) and kinetic friction (μc) for pairs such as steel/steel, wood/wood, rubber/wood, PTFE/PTFE or ice/steel, or they can be entered by hand with the “Personalizado” (custom) option. A label indicates whether the block is “en equilibrio” (in equilibrium) and which coefficient is used in the calculation.",
+        "Below are the calculations: g = 9.81 m/s², the weight p = m·g, its components parallel and perpendicular to the plane, the normal force, the maximum friction with each coefficient and the friction force actually acting. The “Play” button animates the motion, while a box gives the velocity and acceleration; “Reiniciar posición” (reset position) returns the block to its starting point, and a tick box allows the components of the weight to be shown on the drawing.",
+        "In class it lets students make predictions before pressing “Play”: at what angle a wooden block on wood will start to slide, what changes if the mass is doubled, or why on ice the block slides at a small angle. Teachers can project it to explain how weight is resolved into components, or let students explore it in pairs.",
+        "The entry declares a Creative Commons BY-SA (Attribution-ShareAlike) licence, and the resource joined the repository on 25 August 2025. Antonio González García has already appeared in the paper with another physics application, the [gravitational potential map](pieza:2026-10-31/mapa-potencial-gravitatorio)."
+      ],
+      "recursos": [
+        {
+          "id": "simulador-interactivo-plano-inclinado-co",
+          "titulo": "Simulador Interactivo: Plano inclinado con rozamiento",
+          "autoria": "Antonio González García",
+          "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "licencia": "Creative Commons BY-SA (Attribution-ShareAlike)",
+          "captura": "2099-01-10-simulador-interactivo-plano-inclinado-co.jpg",
+          "captura_alt": "A grey block on a blue 20° ramp with arrows for weight, the normal force and friction, and on the left controls for mass, angle, initial velocity and material.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Simulador Interactivo: Plano inclinado con rozamiento (in Spanish)", "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/"}
+      ],
+      "comprobado": "Se miró la captura (bloque sobre rampa de 20° con flechas p, N y Fre; controles de masa, ángulo, velocidad inicial, material, μe y μc; Play, Reiniciar posición y casilla de componentes del peso) y el texto visible con los valores calculados. WebFetch confirmó la descripción, en español, sin cuenta y sin selector de idioma. No se ejecutó la animación ni se abrieron «Info» e «IA». Se comprobó que la clave pieza:2026-10-31/mapa-potencial-gravitatorio está en publicado.txt y trata de otra aplicación de Física del mismo autor."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado de 118 a 88 caracteres (tope de 90).",
+    "Entradilla: quitado «el profesor» y «de Bachillerato», no confirmados como cargo en la ficha.",
+    "«Ya apareció en el diario» por «ya salió en este diario».",
+    "Comprobados recurso, captura, autoría, licencia, ficha y enlace a lo ya publicado."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "fecha": "2099-01-10",
+  "piezas": [
+    {
+      "id": "simulador-interactivo-plano-inclinado-co",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fondo del repositorio",
+      "titular": "Un simulador de plano inclinado muestra cómo cambian las fuerzas al variar masa y ángulo",
+      "entradilla": "Antonio González García ha creado una simulación de Física que dibuja las fuerzas sobre un bloque y calcula su movimiento. Se abre en el navegador, sin registro, y está en español.",
+      "cuerpo": [
+        "«Simulador Interactivo: Plano inclinado con rozamiento» es una aplicación web de Física para Bachillerato y universidad, creada por Antonio González García con ChatGPT, según la ficha del repositorio. Al abrirla aparece un bloque sobre una rampa, con las fuerzas dibujadas como flechas: el peso (p), la normal (N) y el rozamiento (Fre), además del ángulo marcado sobre el dibujo.",
+        "A la izquierda hay controles deslizantes para la masa (3,0 kg al empezar), el ángulo (20°) y la velocidad inicial. También se elige un material en un desplegable, con valores de los coeficientes de rozamiento estático (μe) y cinético (μc) para parejas como acero/acero, madera/madera, goma/madera, PTFE/PTFE o hielo/acero, o bien se ponen a mano con la opción «Personalizado». Un rótulo indica si el bloque está «en equilibrio» y con qué coeficiente se calcula.",
+        "Debajo se muestran los cálculos: g = 9,81 m/s², el peso p = m·g, sus componentes paralela y perpendicular al plano, la normal, el rozamiento máximo con cada coeficiente y la fuerza de rozamiento que actúa. Con el botón «Play» se anima el movimiento, mientras un recuadro da la velocidad y la aceleración; «Reiniciar posición» devuelve el bloque al inicio, y una casilla permite mostrar las componentes del peso sobre el dibujo.",
+        "En clase sirve para que el alumnado haga predicciones antes de pulsar «Play»: a qué ángulo empezará a deslizar un bloque de madera sobre madera, qué cambia si se duplica la masa o por qué sobre hielo el bloque desliza con un ángulo pequeño. El docente puede proyectarlo para explicar la descomposición del peso o dejar que lo exploren por parejas.",
+        "La ficha declara la licencia Creative Commons BY-SA (Reconocimiento-CompartirIgual) y el recurso entró en el repositorio el 25 de agosto de 2025. Antonio González García ya salió en este diario con otra aplicación de Física, el [mapa de potencial gravitatorio](pieza:2026-10-31/mapa-potencial-gravitatorio)."
+      ],
+      "recursos": [
+        {
+          "id": "simulador-interactivo-plano-inclinado-co",
+          "titulo": "Simulador Interactivo: Plano inclinado con rozamiento",
+          "autoria": "Antonio González García",
+          "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "licencia": "Creative Commons BY-SA (Reconocimiento-CompartirIgual)",
+          "captura": "2099-01-10-simulador-interactivo-plano-inclinado-co.jpg",
+          "captura_alt": "Un bloque gris sobre una rampa azul de 20° con flechas para el peso, la normal y el rozamiento, y a la izquierda controles de masa, ángulo, velocidad inicial y material.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Simulador Interactivo: Plano inclinado con rozamiento", "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/"}
+      ],
+      "comprobado": "Se miró la captura (bloque sobre rampa de 20° con flechas p, N y Fre; controles de masa, ángulo, velocidad inicial, material, μe y μc; Play, Reiniciar posición y casilla de componentes del peso) y el texto visible con los valores calculados. WebFetch confirmó la descripción, en español, sin cuenta y sin selector de idioma. No se ejecutó la animación ni se abrieron «Info» e «IA». Se comprobó que la clave pieza:2026-10-31/mapa-potencial-gravitatorio está en publicado.txt y trata de otra aplicación de Física del mismo autor."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado de 118 a 88 caracteres (tope de 90).",
+    "Entradilla: quitado «el profesor» y «de Bachillerato», no confirmados como cargo en la ficha.",
+    "«Ya apareció en el diario» por «ya salió en este diario».",
+    "Comprobados recurso, captura, autoría, licencia, ficha y enlace a lo ya publicado."
+  ]
+}

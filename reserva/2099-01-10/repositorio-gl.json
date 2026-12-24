@@ -1,0 +1,46 @@
+{
+  "fecha": "2099-01-10",
+  "piezas": [
+    {
+      "id": "simulador-interactivo-plano-inclinado-co",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "Un simulador de plano inclinado mostra como cambian as forzas ao variar masa e ángulo",
+      "entradilla": "Antonio González García creou unha simulación de Física que debuxa as forzas sobre un bloque e calcula o seu movemento. Ábrese no navegador, sen rexistro, e está en castelán.",
+      "cuerpo": [
+        "«Simulador Interactivo: Plano inclinado con rozamiento» é unha aplicación web de Física para bacharelato e universidade, creada por Antonio González García con ChatGPT, segundo a ficha do repositorio. Ao abrila aparece un bloque sobre unha rampla, coas forzas debuxadas como frechas: o peso (p), a normal (N) e o rozamento (Fre), ademais do ángulo marcado sobre o debuxo.",
+        "Á esquerda hai controis deslizantes para a masa (3,0 kg ao comezar), o ángulo (20°) e a velocidade inicial. Tamén se escolle un material nun despregable, con valores dos coeficientes de rozamento estático (μe) e cinético (μc) para parellas como aceiro/aceiro, madeira/madeira, goma/madeira, PTFE/PTFE ou xeo/aceiro, ou ben se poñen a man coa opción «Personalizado». Un rótulo indica se o bloque está «en equilibrio» e con que coeficiente se calcula.",
+        "Embaixo móstranse os cálculos: g = 9,81 m/s², o peso p = m·g, as súas compoñentes paralela e perpendicular ao plano, a normal, o rozamento máximo con cada coeficiente e a forza de rozamento que actúa. Co botón «Play» anímase o movemento, mentres un cadro dá a velocidade e a aceleración; «Reiniciar posición» devolve o bloque ao inicio, e unha caixa de verificación permite mostrar as compoñentes do peso sobre o debuxo.",
+        "Na aula serve para que o alumnado faga predicións antes de premer «Play»: a que ángulo comezará a esvarar un bloque de madeira sobre madeira, que cambia se se duplica a masa ou por que sobre xeo o bloque esvara cun ángulo pequeno. O profesorado pode proxectalo para explicar a descomposición do peso ou deixar que o exploren por parellas.",
+        "A ficha declara a licenza Creative Commons BY-SA (Recoñecemento-CompartirIgual) e o recurso entrou no repositorio o 25 de agosto de 2025. Antonio González García xa saíu neste diario con outra aplicación de Física, o [mapa de potencial gravitatorio](pieza:2026-10-31/mapa-potencial-gravitatorio)."
+      ],
+      "recursos": [
+        {
+          "id": "simulador-interactivo-plano-inclinado-co",
+          "titulo": "Simulador Interactivo: Plano inclinado con rozamiento",
+          "autoria": "Antonio González García",
+          "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "licencia": "Creative Commons BY-SA (Recoñecemento-CompartirIgual)",
+          "captura": "2099-01-10-simulador-interactivo-plano-inclinado-co.jpg",
+          "captura_alt": "Un bloque gris sobre unha rampla azul de 20° con frechas para o peso, a normal e o rozamento, e á esquerda controis de masa, ángulo, velocidade inicial e material.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Simulador Interactivo: Plano inclinado con rozamiento (en castelán)", "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/"}
+      ],
+      "comprobado": "Se miró la captura (bloque sobre rampa de 20° con flechas p, N y Fre; controles de masa, ángulo, velocidad inicial, material, μe y μc; Play, Reiniciar posición y casilla de componentes del peso) y el texto visible con los valores calculados. WebFetch confirmó la descripción, en español, sin cuenta y sin selector de idioma. No se ejecutó la animación ni se abrieron «Info» e «IA». Se comprobó que la clave pieza:2026-10-31/mapa-potencial-gravitatorio está en publicado.txt y trata de otra aplicación de Física del mismo autor."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado de 118 a 88 caracteres (tope de 90).",
+    "Entradilla: quitado «el profesor» y «de Bachillerato», no confirmados como cargo en la ficha.",
+    "«Ya apareció en el diario» por «ya salió en este diario».",
+    "Comprobados recurso, captura, autoría, licencia, ficha y enlace a lo ya publicado."
+  ]
+}

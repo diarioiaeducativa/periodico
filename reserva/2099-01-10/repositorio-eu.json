@@ -1,0 +1,46 @@
+{
+  "fecha": "2099-01-10",
+  "piezas": [
+    {
+      "id": "simulador-interactivo-plano-inclinado-co",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "Plano inklinatuaren simulagailu batek erakusten du indarrak nola aldatzen diren masa eta angelua aldatzean",
+      "entradilla": "Antonio González García-ek Fisikako simulazio bat sortu du, blokearen gaineko indarrak marrazten dituena eta bere mugimendua kalkulatzen duena. Nabigatzailean irekitzen da, izen-emate barik, eta gaztelaniaz dago.",
+      "cuerpo": [
+        "«Simulador Interactivo: Plano inclinado con rozamiento» Batxilergorako eta unibertsitaterako Fisikako web aplikazioa da, Antonio González García-ek ChatGPTrekin sortua, biltegiko fitxaren arabera. Irekitzean, bloke bat agertzen da arrapala baten gainean, indarrak gezi gisa marraztuta: pisua (p), normala (N) eta marruskadura (Fre), eta marrazkiaren gainean angelua markatuta.",
+        "Ezkerrean, masarako (hasieran 3,0 kg), angeluarako (20°) eta hasierako abiadurarako graduatzaile lerrakorrak daude. Material bat ere aukeratzen da goitibeherako batean, marruskadura estatikoaren (μe) eta zinetikoaren (μc) koefizienteen balioekin, altzairua/altzairua, egurra/egurra, goma/egurra, PTFE/PTFE edo izotza/altzairua bezalako bikoteetarako; bestela, eskuz ezartzen dira «Personalizado» aukerarekin. Etiketa batek adierazten du blokea «en equilibrio» dagoen eta zer koefizienterekin kalkulatzen den.",
+        "Azpian kalkuluak agertzen dira: g = 9,81 m/s², pisua p = m·g, haren osagai paraleloa eta planoarekiko perpendikularra, normala, koefiziente bakoitzarekiko gehieneko marruskadura eta eragiten ari den marruskadura-indarra. «Play» botoiarekin mugimendua animatzen da, eta laukizuzen batek abiadura eta azelerazioa ematen ditu; «Reiniciar posición» botoiak blokea hasierara itzultzen du, eta kontrol-laukiak pisuaren osagaiak marrazkiaren gainean erakusteko aukera ematen du.",
+        "Gelan, ikasleek iragarpenak egin ditzaten balio du «Play» sakatu aurretik: zer angeluan hasiko den irristatzen egurrezko bloke bat egurraren gainean, zer aldatzen den masa bikoiztuz gero, edo zergatik irristatzen den blokea izotzaren gainean angelu txikiarekin. Irakasleak proiektatu dezake pisuaren deskonposaketa azaltzeko, edo ikasleek binaka esploratzen utzi.",
+        "Fitxak Creative Commons BY-SA lizentzia (Aitortu-PartekatuBerdin) adierazten du, eta baliabidea 2025eko abuztuaren 25ean sartu zen biltegian. Antonio González García egunkari honetan agertu zen lehenago Fisikako beste aplikazio batekin, [potentzial grabitatorioaren mapa](pieza:2026-10-31/mapa-potencial-gravitatorio) delakoarekin."
+      ],
+      "recursos": [
+        {
+          "id": "simulador-interactivo-plano-inclinado-co",
+          "titulo": "Simulador Interactivo: Plano inclinado con rozamiento",
+          "autoria": "Antonio González García",
+          "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/",
+          "licencia": "Creative Commons BY-SA (Aitortu-PartekatuBerdin)",
+          "captura": "2099-01-10-simulador-interactivo-plano-inclinado-co.jpg",
+          "captura_alt": "Bloke gris bat 20°-ko arrapala urdin baten gainean, pisuaren, normalaren eta marruskaduraren geziekin, eta ezkerrean masaren, angeluaren, hasierako abiaduraren eta materialaren kontrolak.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Simulador Interactivo: Plano inclinado con rozamiento (gaztelaniaz)", "url": "https://onio72.github.io/iesmajuelo/bach/fq1/planoincroz/"}
+      ],
+      "comprobado": "Se miró la captura (bloque sobre rampa de 20° con flechas p, N y Fre; controles de masa, ángulo, velocidad inicial, material, μe y μc; Play, Reiniciar posición y casilla de componentes del peso) y el texto visible con los valores calculados. WebFetch confirmó la descripción, en español, sin cuenta y sin selector de idioma. No se ejecutó la animación ni se abrieron «Info» e «IA». Se comprobó que la clave pieza:2026-10-31/mapa-potencial-gravitatorio está en publicado.txt y trata de otra aplicación de Física del mismo autor."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Titular acortado de 118 a 88 caracteres (tope de 90).",
+    "Entradilla: quitado «el profesor» y «de Bachillerato», no confirmados como cargo en la ficha.",
+    "«Ya apareció en el diario» por «ya salió en este diario».",
+    "Comprobados recurso, captura, autoría, licencia, ficha y enlace a lo ya publicado."
+  ]
+}
