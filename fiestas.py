@@ -183,6 +183,27 @@ def espumillon():
     return f'<div class="espumillon" aria-hidden="true">{guirnalda}{bolas}</div>'
 
 
+# Los copos de cada capa, en una baldosa que se repite: la de atrás, más pequeña y lenta
+COPOS = [(180, 170, [(12, 20, 1.6), (58, 96, 2), (95, 34, 1.4), (131, 140, 1.8), (164, 72, 1.5), (30, 150, 1.4), (108, 112, 1.6)]),
+         (260, 230, [(24, 60, 3), (88, 170, 2.6), (142, 28, 3.4), (201, 118, 2.8), (240, 204, 3.2), (56, 215, 2.4)])]
+
+
+def nieve(sitio):
+    """La nieve del número del 25 de diciembre (ADR 0117): dos capas de copos que caen por detrás del texto de `sitio`
+    (la cabecera o la felicitación). En la cabecera llega hasta el filete, donde cuaja. La mueve diario.css, sin programa."""
+    capas = ""
+    for i, (ancho, alto, copos) in enumerate(COPOS, 1):
+        ident = f"copos-{sitio}-{i}"
+        puntos = "".join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y, r in copos)
+        capas += (f'<svg class="copos copos-{i}" aria-hidden="true" focusable="false"><pattern id="{ident}" width="{ancho}" height="{alto}" '
+                  f'patternUnits="userSpaceOnUse">{puntos}</pattern><rect width="100%" height="100%" fill="url(#{ident})"/></svg>')
+    caen = f'<div class="nieve" aria-hidden="true">{capas}</div>'
+    if sitio != "cabecera":
+        return caen
+    return (f'<div class="nevada" aria-hidden="true">{caen}<svg class="cuajada" viewBox="0 0 400 20" preserveAspectRatio="none" focusable="false">'
+            '<path d="M0 20 L0 10 Q22 3 48 8 T104 9 T150 6 T206 11 T262 7 T312 10 T360 5 T400 10 L400 20 Z"/></svg></div>')
+
+
 def escena(nombre, ano=None, rotulo="Diario de IA Educativa"):
     """El dibujo de una fiesta (`navidad`, `ano`, `reyes`), de las uvas del especial del 31 (`uvas`) o de la inocentada
     del 28 de diciembre (`pizarra`), en SVG."""
