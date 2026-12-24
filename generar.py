@@ -1481,7 +1481,7 @@ def cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True, activa=None, ant=""
   </div>
   <{etiqueta} class="mancheta">{nombre}</{etiqueta}>
   <p class="lema">{L["lema"]}</p>
-  {orejas(prof, navidad, fiestas.inocentes(sale))}{fiestas.nieve("cabecera") if fiestas.fiesta(sale) == "navidad" else ""}
+  {orejas(prof, navidad, fiestas.inocentes(sale))}{fiestas.nieve("cabecera") if fiestas.nieva(sale) else ""}
   {barra_secciones(prof, activa, ant, sig, dia if dia and dia.get("fecha") != ULTIMA else None)}
 </header>"""
 

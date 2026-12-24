@@ -1387,7 +1387,7 @@ html.con-lector body { padding-bottom: 4.5rem; }
 .espumillon .guirnalda { display: block; width: 100%; height: 2.4rem; overflow: visible; }
 .espumillon .bola-cabecera { position: absolute; overflow: visible; transform-origin: 50% 0; }
 @media (max-width: 40rem) { .cabecera.navidad { padding-top: 3.5rem; } }
-/* La nieve del número del 25 de diciembre (ADR 0117): cae por detrás del texto de la cabecera y de la felicitación, y cuaja
+/* La nieve de los números del 24 y el 25 de diciembre (ADR 0117): cae por detrás del texto de la cabecera y de la felicitación, y cuaja
    sobre el filete. Azulada en el tema claro, donde la blanca no se vería. Cada capa baja justo una baldosa de su dibujo */
 .cabecera.navidad, .fiesta-franja { position: relative; isolation: isolate; }
 :root { --copo: #9dbfe0; --cuajada: #cfe1f3; }

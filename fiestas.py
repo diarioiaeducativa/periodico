@@ -11,6 +11,7 @@ import vineta as V
 from vineta import SUELO, ESCALA
 
 FIESTAS = {"12-25": "navidad", "01-01": "ano", "01-06": "reyes"}
+NIEVA = ("12-24", "12-25")   # los números que salen con nieve
 TINTA = "stroke:var(--tinta);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"
 ORO, VERDE, UVA, CAVA = "#f2c230", "#2f8a3c", "#9cc34a", "#f6dc7a"
 
@@ -18,6 +19,11 @@ ORO, VERDE, UVA, CAVA = "#f2c230", "#2f8a3c", "#9cc34a", "#f6dc7a"
 def fiesta(publica):
     """La fiesta del número que sale ese día (AAAA-MM-DD), o None."""
     return FIESTAS.get(publica[5:10])
+
+
+def nieva(publica):
+    """¿Nieva en el número que sale ese día (AAAA-MM-DD)?"""
+    return publica[5:10] in NIEVA
 
 
 def _cabeza(quien, cx):
@@ -189,7 +195,7 @@ COPOS = [(180, 170, [(12, 20, 1.6), (58, 96, 2), (95, 34, 1.4), (131, 140, 1.8),
 
 
 def nieve(sitio):
-    """La nieve del número del 25 de diciembre (ADR 0117): dos capas de copos que caen por detrás del texto de `sitio`
+    """La nieve de los números del 24 y el 25 de diciembre (ADR 0117): dos capas de copos que caen por detrás del texto de `sitio`
     (la cabecera o la felicitación). En la cabecera llega hasta el filete, donde cuaja. La mueve diario.css, sin programa."""
     capas = ""
     for i, (ancho, alto, copos) in enumerate(COPOS, 1):

@@ -33,11 +33,11 @@ enseñados antes, y una franja de felicitación arriba de la portada esos tres d
   no, para que no se deformen; no se puede pulsar ni tapa nada. Lo pidió Juanjo el 03-12-2026 («en la cabecera de
   forma informal algunas bolas de navidad, espumillon, etc, durante todo el periodo navideño desde el primer dia
   antes de las vacaciones»).
-- **Nieve el 25** (`fiestas.nieve()`; Juanjo, 24-12-2026: «mañana añade nieve en el diario»): en el número que sale el 25 de
-  diciembre caen copos por la cabecera de sus páginas, y cuajan sobre el filete donde están de pie Tiza y Algoritmo, y también
+- **Nieve el 24 y el 25** (`fiestas.nieve()`; Juanjo, 24-12-2026: «mañana añade nieve en el diario» y, al saber que saldría al
+  día siguiente, «no puede ser ahora?»): en los números que salen el 24 y el 25 de diciembre caen copos por la cabecera de sus páginas, y cuajan sobre el filete donde están de pie Tiza y Algoritmo, y el 25 también
   dentro de la felicitación. Que cayera solo ahí, y no por las noticias, lo eligió el agente, para que no estorbe la lectura; también
   que se repita cada año. Va por detrás del texto, sin programa (solo CSS), azulada en el tema claro, donde la blanca no se vería; con
-  «reducir el movimiento», quieta, y en papel no sale. Como la felicitación, se queda en ese número y desaparece con el del 26.
+  «reducir el movimiento», quieta, y en papel no sale. Como la felicitación, se queda en esos números y desaparece con el del 26. El del 24-12-2026, ya publicado, se volvió a generar esa tarde.
 - **Cada año, solo**: las fechas están en `FIESTAS` de `fiestas.py` y el año nuevo sale de la fecha.
 - La viñeta de esos días sigue siendo la de las noticias; solo la del 31 es la del año (ADR 0116).
 
@@ -49,5 +49,5 @@ enseñados antes, y una franja de felicitación arriba de la portada esos tres d
 - El 03-12-2026, el espumillón en una copia con las fechas de Navidad adelantadas: en el ordenador (1.280 px) y el
   móvil (390 px), en tema claro y oscuro, sin errores ni desbordamiento, y sin tapar la fecha, el número ni los botones.
 - El 24-12-2026, la nieve, en una copia del sitio con un número de prueba del 25: portada y página del número, en Chromium, Firefox y
-  WebKit, en ordenador, tableta y móvil, en tema claro y oscuro, sin errores ni desbordamiento; el número del 24, sin nieve.
+  WebKit, en ordenador, tableta y móvil, en tema claro y oscuro, sin errores ni desbordamiento; los demás números, sin nieve.
 - Visto por Juanjo el 03-12-2026 («todo bien»). Pendiente: los números reales del 25-12-2026, el 01-01-2027 y el 06-01-2027.

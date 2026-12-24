@@ -165,7 +165,7 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   `noche.sh` prepara el material del año y las cifras fijas de su portada (`especiales/AÑO.json`, que sí va a git), el
   encargo del reportaje especial (ADR 0110) y la viñeta del año (`estado/FECHA.PASO.extra`); la portada propia, en
   `franja_especial_ano()` de `generar.py`. El 25 de diciembre, el 1 y el 6 de enero, la felicitación con su dibujo, arriba de
-  la portada (ADR 0117, `fiestas.py` y `franja_fiesta()`); el 25, además, nieve en la cabecera (`fiestas.nieve()`); en las vacaciones de Navidad, el espumillón por encima de la
+  la portada (ADR 0117, `fiestas.py` y `franja_fiesta()`); el 24 y el 25, nieve en la cabecera (`fiestas.nieve()`); en las vacaciones de Navidad, el espumillón por encima de la
   cabecera (`fiestas.espumillon()`).
   El 28 de diciembre, la inocentada (ADR 0118): una noticia falsa sobre el diario, aprobada por Juanjo, en
   `inocentadas/AÑO.json` (fuera de `ediciones/`), y la llufa a Tiza en la cabecera.
