@@ -1,0 +1,433 @@
+{
+ "fecha": "2026-12-23",
+ "candidatas": [
+  {
+   "pieza": "madrid-modo14-pau",
+   "idea": "Algoritmo aplaude al asistente que da pistas en vez de la respuesta, hasta que Tiza le contesta con una pista a él.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la fotocopiadora, con un asistente que da pistas.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Este asistente de repaso no da la respuesta: guía con pistas.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Como debe ser. Así se aprende.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Por cierto, ¿mi resumen del tema 4 estaba bien?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Te voy a dar una pista…",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y no puedes decírmelo ya?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "skills-falsas-jfrog",
+   "idea": "Algoritmo presume de leer mil páginas por segundo, pero la última skill la instaló sin leerla.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con un aviso de seguridad.",
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Hay skills falsas para asistentes como tú. El aviso pide leerlas antes de instalar.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Leer? Leo mil páginas por segundo.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y la última que instalaste qué decía?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Le di a «aceptar».",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "llibretapp-aula",
+   "idea": "La libreta solo anota las excepciones; Algoritmo se da por «bien» y Tiza no acaba nunca de marcar las suyas.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, con una libreta que solo anota lo raro.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Con esta libreta solo marco las excepciones. El resto queda como «bien».",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Entonces yo, todo «bien».",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Ni llego tarde ni vengo sin material.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Diez minutos después",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "objeto": "movil",
+      "lleva": "tiza",
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Todavía sigues marcando?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "gpt-6-2-cyber",
+   "idea": "El modelo que busca fallos de seguridad es solo para elegidos, como la grapadora buena bajo llave; Algoritmo le encuentra el fallo al archivador.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, ante un archivador con llave.",
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Hay un modelo nuevo que busca fallos de seguridad. Solo para clientes elegidos.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Como la grapadora buena: ahí, bajo llave.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Hay que solicitarla por escrito. Llevo dos cursos esperando.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Se abre con un clip.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": false,
+   "no_cabe": [
+    "viñeta 1: habla primero quien está a la derecha, pero uno encima del otro los globos no caben ni con el de arriba a todo el ancho (sobran 13 px)"
+   ]
+  },
+  {
+   "pieza": "breve-1",
+   "idea": "Los asistentes que se conectan entre sí para coordinar planes tardan lo mismo que el claustro en fijar la fecha de la cena.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En una reunión en línea, buscando fecha para la cena.",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Tres semanas y el claustro sigue sin fecha para la cena.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Hay asistentes que se conectan entre sí para coordinar planes.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y se pondrían de acuerdo ellos solos?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Eso lo arreglamos nosotros en un momento.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "cartela": "Tres semanas después",
+      "escenario": "videollamada",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "agotado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Falta que conteste uno.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

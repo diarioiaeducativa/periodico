@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-23",
+ "elegida": {
+  "n": 2,
+  "pieza": "skills-falsas-jfrog",
+  "idea": "Algoritmo presume de leer mil páginas por segundo, pero la última skill la instaló sin leerla: le dio a «aceptar».",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, con un aviso de seguridad.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hay skills falsas para asistentes como tú. El aviso pide leerlas antes de instalar.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¿Leer? Leo mil páginas por segundo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y la última que instalaste qué decía?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Le di a «aceptar».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 2 es la que mejor funciona sola: todo el mundo ha aceptado algo sin leerlo, el contraste entre «leo mil páginas por segundo» y «Le di a «aceptar»» es limpio y el remate tiene cuatro palabras. No inventa nada: la noticia dice que hay skills falsas para asistentes de programación y que el aviso recomienda leerlas antes de instalarlas. El chasco se lo lleva Algoritmo, sin nombrar a ninguna empresa ni reírse de nadie. La 4 (la grapadora bajo llave que se abre con un clip) tiene una gracia parecida, pero su primera viñeta no cabe y el símil pide un paso más para entenderse; entre dos de gracia parecida, gana la que cabe. La 5 es reconocible pero su remate es previsible desde la segunda viñeta; la 1 no llega a dar la pista y se queda a medias; la 3 no se entiende sin la noticia y su remate es flojo. Gracia de la elegida: 7,5; no necesita un afinado a fondo.",
+ "retoques": "Texto sin cambios: los cuatro bocadillos están por debajo de 90 caracteres (el más largo, 83) y el primero no se alarga. Rótulo de la primera viñeta correcto (45 caracteres, sitúa sin adelantar el chiste). Variedad: casa_noche es un escenario libre; remata Algoritmo, como tocaba tras dos remates de Tiza, y el chasco es suyo (avergonzado), no el molde del exceso de celo. En la viñeta 2, la cara de Tiza pasa de «neutral» (su cara más repetida en los tres números anteriores) a «pensativo», que además prepara mejor la pregunta con retranca. «Harto» para Tiza en el remate se conserva: no ha salido en los tres números anteriores. Algoritmo sigue «cargando» y «abajo» en la viñeta 2 porque el chiste lo pide (se queda parado buscando qué decía la skill); sus posturas «jarras» y «encoger» no habían salido. El móvil no repite objeto.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "madrid-modo14-pau",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena idea (devolverle la pista a la IA), pero la pista no llega a darse y el remate es una queja, no un giro. No nombra la plataforma ni la administración."
+  },
+  {
+   "n": 2,
+   "pieza": "skills-falsas-jfrog",
+   "gracia": 7.5,
+   "claridad": 8,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Se entiende sin la noticia, remate corto y reconocible, chasco para Algoritmo."
+  },
+  {
+   "n": 3,
+   "pieza": "llibretapp-aula",
+   "gracia": 4,
+   "claridad": 4,
+   "remate": 3,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "El remate no se entiende a la primera (¿qué marca Tiza durante diez minutos?) y la segunda viñeta solo repite la primera. Respeta las prohibiciones: no se ríe de la aplicación ni de su autor."
+  },
+  {
+   "n": 4,
+   "pieza": "gpt-6-2-cyber",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 8,
+   "respeta_prohibiciones": true,
+   "cabe": false,
+   "comentario": "Buen remate («Se abre con un clip») y no nombra a la empresa, pero el símil de la grapadora pide un paso más, la viñeta 1 no cabe y Algoritmo remata orgulloso, el molde más gastado."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Reconocible para cualquier claustro, pero el remate se ve venir con el rótulo «Tres semanas después» y la videollamada no sitúa una cena que no se acaba de convocar."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-23",
+ "elegida": {
+  "n": 2,
+  "pieza": "skills-falsas-jfrog",
+  "idea": "Algoritmo presume de ler mil páxinas por segundo, pero a última skill instalouna sen lela: deulle a «aceptar».",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, cun aviso de seguridade.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hai skills falsas para asistentes coma ti. O aviso pide lelas antes de instalar.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Ler? Leo mil páxinas por segundo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "E a última que instalaches, que dicía?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Deille a «aceptar».",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}

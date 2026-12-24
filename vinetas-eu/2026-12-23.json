@@ -1,0 +1,87 @@
+{
+ "fecha": "2026-12-23",
+ "elegida": {
+  "n": 2,
+  "pieza": "skills-falsas-jfrog",
+  "idea": "Algoritmok esaten du segundoko mila orrialde irakurtzen dituela, baina instalatu duen azken skill-a irakurri gabe instalatu zuen: «onartu» sakatu zuen.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gauez, etxean, segurtasun-abisu batekin.",
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Skill faltsuak daude zu bezalakoentzat. Abisuak dio instalatu aurretik irakurtzeko.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Irakurri? Segundoko mila orrialde irakurtzen ditut.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta azkenekoz instalatu zenuenak zer zioen?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "«Onartu» sakatu nuen.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

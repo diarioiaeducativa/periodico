@@ -1,0 +1,217 @@
+{
+  "fecha": "2026-12-23",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "madrid-modo14-pau",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Education authorities",
+      "titular": "Madrid launches Modo14, a free AI platform to prepare for the 2027 PAU",
+      "entradilla": "The Community of Madrid is offering some 30,000 second-year Bachillerato students in state schools a platform that starts with ten subjects and an AI assistant that suggests exercises and gives hints.",
+      "cuerpo": [
+        "On Wednesday 23 December the Community of Madrid presented [Modo14](https://www.eldiariodemadrid.es/sociedad/educacion/modo14-madrid-plataforma-gratuita-preparar-pau-2027-inteligencia-artificial/20261223095300150133.html), a free revision platform for the 2027 PAU, Spain’s university entrance exam. The name alludes to the 14 points that make up the maximum admission mark. It is aimed at some 30,000 second-year Bachillerato students (the final year of secondary school, ages 17 to 18) in Madrid’s state schools, who log in with their EducaMadrid school credentials, on a computer or a phone. Use is voluntary and the platform saves each student’s progress. According to the report, the launch coincides with an indefinite strike in Madrid’s state education system, and the regional education minister insisted that the platform complements lessons and teachers’ work.",
+        "The AI assistant is called ALMA (Aprendizaje en Línea y Mejora Académica, or Online Learning and Academic Improvement). It begins with an initial assessment, adapts the exercises and offers explanations, examples and hints. According to the regional education ministry, it is designed to guide students towards the answer, not to hand it to them. The platform also includes mock exams, study cards, mind maps, videos, podcasts and songs based on the curriculum.",
+        "The ten initial subjects are Spanish Language and Literature II, History of Spain, History of Philosophy and History of Art. They are followed by Mathematics II, Physics and Chemistry, Mathematics Applied to the Social Sciences II, Latin II, Technical Drawing II and Business and Business Model Design. More subjects will follow, with no set timetable.",
+        "The report does not say which AI model ALMA uses or what student data is collected, beyond saved progress. In ChatGPT-IA-edu it was pointed out that the report offers no technical clues. In November, Madrid added to EducaMadrid [an AI agent to help prepare materials](pieza:2026-11-18/educamadrid-agente-ia), designed for teachers."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Madrid estrena Modo14, una plataforma con IA para preparar la PAU de 2027 (El Diario de Madrid) (in Spanish)",
+          "url": "https://www.eldiariodemadrid.es/sociedad/educacion/modo14-madrid-plataforma-gratuita-preparar-pau-2027-inteligencia-artificial/20261223095300150133.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56199
+      },
+      "comprobado": "Abierta la noticia de El Diario de Madrid (23-12-2026): destinatarios, acceso por EducaMadrid, origen del nombre, funciones de ALMA, asignaturas, cifras, huelga y declaración de la consejera. No consta el modelo de IA ni el tratamiento de datos; se dice. El anuncio oficial en X no se pudo abrir (error 402) y se ha quitado de las fuentes. Comprobado el mensaje 56199.",
+      "ilustracion": "Esquema de un alumno de Bachillerato ante una pantalla en la que un asistente le propone un ejercicio y, en vez de la solución, le da una pista; alrededor, iconos de simulacro de examen, tarjetas y mapa mental, y un calendario que apunta a la PAU de 2027.",
+      "ilustracion_alt": "Diagram in three steps: a screen labelled “Exercise”, a light bulb labelled “Hint, not solution” and a calendar labelled “PAU 2027”.",
+      "grafico": null
+    },
+    {
+      "id": "skills-falsas-jfrog",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Security warning",
+      "titular": "Around 10,000 fake skills for coding assistants steal data on Windows",
+      "entradilla": "The cybersecurity firm JFrog warns of a campaign that mainly affects Windows. The skills (instructions for the coding assistant) copy the names of popular ones.",
+      "cuerpo": [
+        "The cybersecurity firm JFrog published a report on 21 December about a campaign, which it calls LeaderboardCoup, on skills.sh, a directory of skills. A skill is a set of instructions and programs that an AI coding assistant, such as Claude Code, reads and runs. JFrog counts at least 10,000 fake skills. There are 3,778 on 33 websites and 6,247 in 488 GitHub projects (a platform where code is stored) with names ending in “-kit”. They copy the names of popular skills and rose to the top of the rankings through fake installs.",
+        "Once installed, each skill tells the assistant to run a program without asking. On Windows, that program steals passwords and browser cookies, cryptocurrency wallets and Steam and Roblox sessions. It affects the coding assistants that use skills, such as Claude Code, Cursor, Codex, Windsurf, Cline and OpenCode. On Linux and macOS, according to JFrog, it only sends data about the machine.",
+        "According to the report, the campaign was still active on 23 December. Some of the skills have been taken down, but new ones have appeared. An update that day adds a variant that opens a backdoor (hidden access to the machine) on Windows.",
+        "JFrog recommends treating every skill as code: read its description file (SKILL.md) before installing it and be wary of those that ask to run something as soon as they are installed. If one was run on Windows, look for the files dxgibudget.exe and icmhost.exe in the Windows local data folder (%LOCALAPPDATA%). Then, from another clean machine, change passwords and sign out of open sessions, because stolen cookies (the data a website uses to remember that you are logged in) remain valid after a password change. In Vibe Coding Educativo the warning was shared and a member tried asking Claude to check a machine: according to that check, no trace of the campaign appeared."
+      ],
+      "fuentes": [
+        {
+          "titulo": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer (JFrog)",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16164
+      },
+      "comprobado": "Abierto el informe de JFrog (publicado el 21-12-2026, con actualizaciones del 22 y 23): cifras 3.778 y 6.247, comportamiento en Windows y en Linux/macOS, herramientas afectadas (según los mensajes del grupo), estado, puerta trasera del día 23 y recomendaciones. La cifra de 10.000 es la suma de ambas (JFrog dice “más de 8.000” en el titular y unas 10.000 en el texto, como cifra mínima). La comprobación con Claude se atribuye a esa revisión, no se da por segura. Comprobado el mensaje 16164.",
+      "ilustracion": null,
+      "ilustracion_alt": "Diagram in three steps: a package labelled “Fake skill”, a terminal labelled “Runs without asking” and a red key labelled “Steals passwords”.",
+      "grafico": null
+    },
+    {
+      "id": "vibe-coding-en-marcha",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Community guide",
+      "titular": "“Vibe coding en marcha” teaches how to build an educational app with AI in five steps",
+      "entradilla": "Juan José de Haro publishes version 1.0 of a free guide for teachers with no programming experience, which runs from an AI chat to AI programs that work on their own.",
+      "cuerpo": [
+        "[Vibe coding en marcha](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/) is a guide in Spanish that Juan José de Haro shared on 23 December in Vibe Coding Educativo. The guide explains how to create an educational app by talking to AI and is designed for teachers with no programming experience. It is licensed under Creative Commons CC BY-SA 4.0, which allows it to be copied and adapted with credit to the author.",
+        "The guide has five steps, from easiest to hardest. The first is in the chat, with nothing to install, for a single page. The second is on a website such as Google AI Studio or something similar, for several screens. The third is on the computer, with a program of windows and buttons. The fourth is in the terminal, the screen where text commands are typed. The fifth is with agents: AI programs that do a job on their own from a fixed brief. According to its author, a person who has never made an app can have a first one in a few minutes with the first step. The last step explains his way of working with agents, in response to a question in Vibe Coding Educativo.",
+        "The guide says it was made with the help of AI and is kept up to date with agents. Its author presents it as a test version and asks in Vibe Coding Educativo to be told about any shortcomings."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Vibe coding en marcha (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/"
+        },
+        {
+          "titulo": "Paso 5: La IA trabaja sola (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/paso-5.html"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16178
+      },
+      "comprobado": "Abierta la web de la guía: cinco pasos y sus títulos, autoría de Juan José de Haro, licencia CC BY-SA 4.0, versión 1.0 del 23-12-2026, glosario y mantenimiento con agentes. Lo de la fase de pruebas y los pocos minutos procede de los mensajes 16178 y 16179 del autor. Abierto también el paso 5 (“La IA trabaja sola”): agentes con terminal, versión 1.0 del 23-12-2026, CC BY-SA 4.0, hecha con ayuda de IA. Comprobado el mensaje 16178.",
+      "ilustracion": null,
+      "ilustracion_alt": "A staircase of five steps rising from left to right, labelled “Chat”, “Web”, “Computer”, “Terminal” and “Agents”; the last step, the highest, is blue.",
+      "grafico": null
+    },
+    {
+      "id": "llibretapp-aula",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "LlibretApp, a classroom notebook, logs with one tap and suggests comments for school reports",
+      "entradilla": "Felip Sarroca has created with AI a classroom notebook in Catalan for phone or tablet; each teacher sets it up with their own spreadsheet.",
+      "cuerpo": [
+        "[LlibretApp](https://ja.cat/llibretapp) is an app in Catalan that Felip Sarroca shared on 23 December in Vibe Coding Educativo. It is not for exams or coursework, but for what happens in the classroom: who arrives late, who comes without materials or a computer, how each student works. It is used on a phone or tablet, with the whole class on screen. Only the exceptions are marked, with one tap, and when the session is closed the rest are recorded as “fine”. It can also be used to assess group oral presentations.",
+        "Afterwards, on the computer, everything appears organised by student, with a draft comment for the school report that can be edited. There are two ways to get it. One is with whichever AI each teacher uses: the app prepares the data, it is pasted into the AI and its reply is pasted back. The other is without AI, with phrases that can be edited. According to its author, the AI does not receive the list of names, but a code for each student, and the drafts are only final once each teacher approves them.",
+        "The app is personal. Each teacher has to make their own copy, with their students’ data in a private Google Sheets spreadsheet, so that data does not pass through its author. The website offers a demonstration with invented students and a template with instructions for an AI coding tool, such as Claude Code or Codex, to generate the copy. Its author shares it more as an idea than for use as it stands."
+      ],
+      "fuentes": [
+        {
+          "titulo": "LlibretApp (in Catalan)",
+          "url": "https://felipsarroca.github.io/util-apps/LlibretApp/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16157
+      },
+      "comprobado": "Abierta la web: consta “Aplicació creada per Felip Sarroca” y las licencias (código AGPLv3, contenidos CC BY-NC-SA 4.0); la página abierta no describe funciones ni privacidad. Lo demás (funciones, datos en Google Sheets propio, códigos en lugar de nombres, demostración y plantilla) procede de los mensajes 16157 y 16160 de su autor, sin poder contrastarlo en la web; el texto lo atribuye a su autor. Comprobado el mensaje 16157.",
+      "ilustracion": null,
+      "ilustracion_alt": "Diagram in three steps: a phone labelled “One tap”, a spreadsheet labelled “Own spreadsheet” and a document labelled “Draft”.",
+      "grafico": null
+    },
+    {
+      "id": "gpt-6-2-cyber",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Company announcement",
+      "titular": "OpenAI unveils GPT-6.2 Cyber, a cybersecurity model for selected customers only",
+      "entradilla": "The model looks for security flaws in programs and tests how to fix them, and only some customers of an OpenAI programme receive it.",
+      "cuerpo": [
+        "On 21 December OpenAI unveiled [GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/), an AI model for cybersecurity research. It finds ways of exploiting security flaws in programs (known as exploits), fixes those flaws and tests its own fixes. It also analyses programs that are already compiled, ready to use, without the source code (the original text they were written in). According to OpenAI, it managed to execute arbitrary code (make the attacked program run any command) in 82.7% of the cases in a benchmark test, ExploitBench Plus, compared with 63.5% for Google’s Gemini Titanium model.",
+        "It is only available to selected customers of Daybreak Red, an OpenAI cybersecurity programme to which access must be requested. The company says it has strengthened account security and controls against misuse, even for approved customers. In ChatGPT-IA-edu it was noted that this is another example of a trend: the most capable models are being reserved for restricted-access programmes, as already happened with [Gemini 4 Carbon](pieza:2026-10-28/gemini4carbon) and [Mythos 5.2](pieza:2026-11-09/fable-mythos-5-2)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Introducing GPT-6.2 Cyber (OpenAI)",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56184
+      },
+      "comprobado": "Abierta la página de OpenAI (21-12-2026): funciones, 82,7 % en ExploitBench Plus, 63,5 % de Gemini Titanium, acceso a clientes seleccionados de Daybreak Red con solicitud y refuerzos de seguridad. Las cifras son de la propia empresa. Enlaces a Gemini 4 Carbon y Mythos 5.2 comprobados en sus titulares publicados. Comprobado el mensaje 56184.",
+      "ilustracion": null,
+      "ilustracion_alt": "Diagram in three steps: a bug labelled “Finds flaws”, a checklist labelled “Tests fixes” and a padlock labelled “Chosen clients”.",
+      "grafico": null
+    },
+    {
+      "id": "flow-creditos-diarios",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "From the EduMedia archive",
+      "titular": "Google Flow gives over-18s 50 free credits a day to create AI video",
+      "entradilla": "Flow, Google’s studio for creating video and images with artificial intelligence, can be tried without a subscription. Users must be over 18 and in a supported country, so it is for teachers rather than students.",
+      "cuerpo": [
+        "[Google Flow](https://flow.google/) is a website for creating video clips and images with artificial intelligence from a written description (a *prompt*) or an image. The results are generated by Google models, such as Veo for video. According to its [official help page](https://support.google.com/flow/answer/16353333?hl=en), it works best on a computer with Chrome or a similar browser. It was shared in the EduMedia-IAG group.",
+        "In class, teachers can prepare a video of a few seconds to open a unit, such as a historical scene, or bring an illustration to life for a language lesson. Each result should be checked before it is shown, because it may contain errors of detail.",
+        "You sign in with a Google account, write the description or upload an image, choose the model and generate. Before generating, the site shows how many credits it will cost.",
+        "As of 16 December 2026, without a subscription Google gives 50 credits a day, according to its [credits page](https://support.google.com/flow/answer/16526234?hl=en). They are renewed after the first generation of the day and do not accumulate. A video of up to 8 seconds with Veo 3.1 Lite, in 720p, costs 10 credits: about five a day. Without a subscription, video generation may be unavailable between 2pm and 5pm UTC (3pm to 6pm CET, UTC+1, in mainland Spain in winter).",
+        "The help page requires users to be over 18, with their age verified, and to be in a [supported country or territory](https://support.google.com/flow/answer/16353544?hl=en), a list that includes Spain; a VPN cannot be used to get around this restriction. All results carry an invisible watermark identifying them as made with AI, and the visible one is optional. It is not stated what Google does with what is uploaded. Flow changes its models often, as [the paper reported on 18 November](pieza:2026-11-17/flow-retirada-veo-omni)."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Google Flow",
+          "url": "https://flow.google/"
+        },
+        {
+          "titulo": "Get started with Google Flow (Google help)",
+          "url": "https://support.google.com/flow/answer/16353333?hl=en"
+        },
+        {
+          "titulo": "Manage your Google Flow credits (Google help)",
+          "url": "https://support.google.com/flow/answer/16526234?hl=en"
+        },
+        {
+          "titulo": "Where Google Flow can be used (Google help)",
+          "url": "https://support.google.com/flow/answer/16353544?hl=en"
+        }
+      ],
+      "herramienta": {
+        "nombre": "Google Flow",
+        "url": "https://flow.google/"
+      },
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 20
+      },
+      "comprobado": "A 16-12-2026: flow.google redirige (301) a flow.google.com, que responde (Google Flow, estudio creativo de IA para vídeo, imágenes y herramientas). Ayuda oficial: 50 créditos diarios sin suscripción, que se renuevan tras la primera generación y no se acumulan; Veo 3.1 Lite 720p de 4, 6 u 8 s cuesta 10 créditos (5 en Ultra); en horas punta (14:00-17:00 UTC aprox.) sin suscripción puede no haber vídeo; edad mínima 18 verificada; solo en países admitidos (España figura en la lista) y sin VPN; los resultados de Veo, Omni y Nano Banana llevan SynthID invisible y la marca visible es opcional; navegador recomendado, Chromium (Chrome). La ayuda no dice si los datos se usan para entrenar. Mensaje 20 de EduMedia-IAG: enlace a labs.google/flow/about, sin texto. El diario no había presentado Flow (solo piezas de modelos, créditos y retirada de modelos).",
+      "ilustracion": "Un cuaderno de clase con una descripción escrita a mano a la izquierda, una flecha y a la derecha una pequeña tira de fotogramas de una escena histórica animada, con un contador de cinco fichas de créditos junto a la tira.",
+      "ilustracion_alt": "A notebook with the written description (labelled “Description”) and an arrow towards a strip of frames from an animated scene (labelled “Short video”); below, five credit tokens (labelled “About five videos a day”)."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "On 21 December Meta unveiled Muse Network, which links each person’s Muse assistant with those of family, friends or colleagues to coordinate plans. According to Meta, each person decides who they connect with and what is shared, and can follow the conversations; it will also come to WhatsApp, with no date given.",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56187
+      }
+    },
+    {
+      "texto": "Cambridge University Press & Assessment has published six principles for using AI in education, signed by Rose Luckin and Jane Mann. Their central idea is that AI should improve students’ understanding and not just their submitted work. They are Cambridge’s own guidelines and are not binding on schools, according to the outlet ETIH EdTech News.",
+      "url": "https://edtechinnovationhub.com/news/cambridge-asks-what-students-can-still-do-after-ai-support-is-removed",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56192
+      }
+    }
+  ],
+  "hay_edicion": true
+}
