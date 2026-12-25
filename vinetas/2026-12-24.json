@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-24",
+ "elegida": {
+  "n": 1,
+  "pieza": "california-formacion-loteria",
+  "idea": "La formación en IA es «una lotería», y al centro de Tiza le ha tocado la pedrea: un PDF.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la fotocopiadora, hablando de cursos de IA.",
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Un informe de California dice que formarse en IA es «una lotería».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Unos centros, varios días de curso. Otros, nada.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¿Y al tuyo qué le ha tocado?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "fotocopiadora",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "folio",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "La pedrea: un PDF.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "Es la que tiene el remate más corto y más inesperado: cuatro palabras que cualquier docente reconoce (la formación que acaba siendo un PDF) y que caen justo en la semana del sorteo de Navidad. Se entiende sin leer la noticia, no inventa datos (el informe, la «lotería» y el reparto desigual están en la pieza; el PDF es ficción de Tiza) y no se ríe de nadie: la ironía va a la formación que no llega. La 4 (METR) le sigue de cerca, pero sus dos primeros bocadillos son largos y explicativos; la 2 y la 3 son correctas y de remate menos redondo; la 5 se queda en una sonrisa.",
+ "retoques": "Texto sin cambios: ya es breve y el remate no admite recorte. Rótulo correcto (46 caracteres, sitúa sin adelantar). Escenario fotocopiadora, libre. Caras y posturas cambiadas para no repetir las de los números anteriores: Tiza ya no empieza pensativa (neutral, señalando) ni acaba harta como ayer (harta en la segunda, que es donde se queja, y agotada al enseñar el PDF); se quita su «preocupado». Algoritmo escucha pensativo en la primera en vez de neutral y brazos abajo, y en el remate se lleva las manos a la cabeza, preocupado, en lugar del «sorprendido» y «abajo» más repetidos. Se mantienen «encoger» y «sostener» de Tiza porque el chiste las pide (el «otros, nada» y el folio). Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "california-formacion-loteria",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate seco y reconocible, oportuno por el sorteo de Navidad. «Centros» por «distritos» es una adaptación que no falsea."
+  },
+  {
+   "n": 2,
+   "pieza": "breve-4",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "La cuenta sale (45/41 ≈ 1,1) y Tiza se pasa de lista, que varía el molde; pero el remate pide hacer la división para reírse y la segunda viñeta es mejor que la tercera."
+  },
+  {
+   "n": 3,
+   "pieza": "replit-importar-claude-code",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Fiel a la noticia sin nombrar a la empresa. El remate funciona, aunque la contraseña que es un cumpleaños es un chiste ya muy visto."
+  },
+  {
+   "n": 4,
+   "pieza": "metr-evaluacion-anthropic",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Buen remate con el chasco para Algoritmo, y datos fieles. Le pesan dos bocadillos de casi 80 caracteres que explican el informe antes de llegar al chiste."
+  },
+  {
+   "n": 5,
+   "pieza": "ninth-wave-videojuego",
+   "gracia": 5,
+   "claridad": 8,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "No se ríe del autor, sino de Algoritmo presumiendo, pero el remate («Muchas, ¿eh?» / «Muchísimas») repite la viñeta anterior en vez de girarla, y acaba otra vez con Algoritmo avergonzado."
+  }
+ ]
+}
