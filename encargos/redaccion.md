@@ -75,7 +75,8 @@ Las normas de rigor del libro de estilo valen enteras. Lo propio de la redacció
 
 - Cada afirmación sobre un producto, un anuncio, una cifra o una norma se **comprueba
   en la fuente original** con WebSearch/WebFetch: el anuncio oficial, la página del
-  producto, el documento de la administración. Un enlace a X o a un vídeo del grupo no
+  producto, el documento de la administración. Un PDF, una web que solo da el título o un texto cortado, con
+  `mcp__diario__leer_web`. Un enlace a X o a un vídeo del grupo no
   basta: busca el original.
 - **Cada fuente que el texto nombra va enlazada en su primera mención**, además de en `fuentes`
   (`encargos/enlaces.md`).

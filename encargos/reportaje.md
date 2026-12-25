@@ -62,7 +62,8 @@ fondo y no haya tenido reportaje.
 ## Rigor (lo más importante)
 
 - Cada afirmación sobre un producto, una cifra, una norma o un documento se comprueba en la
-  fuente original con WebSearch/WebFetch. A la fuente original, no a un artículo que la recoge.
+  fuente original con WebSearch/WebFetch (un PDF, una web que solo da el título o una ley larga, con
+  `mcp__diario__leer_web`, que además busca dentro del texto). A la fuente original, no a un artículo que la recoge.
 - Lo que no puedas comprobar: o lo quitas, o lo dices como no confirmado.
 - Fechas y datos cambiantes, fechados («a 1 de noviembre de 2026…»).
 - En `comprobado`, qué comprobaste y dónde, por apartados.

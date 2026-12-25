@@ -206,7 +206,7 @@ def reunir(fecha):
 
 
 def abiertas(sesiones):
-    """Las direcciones que el revisor pidió con WebFetch en sus sesiones. None si no se encuentra ninguna."""
+    """Las direcciones que el revisor pidió con WebFetch o con leer_web (ADR 0127) en sus sesiones. None si no se encuentra ninguna."""
     base = pathlib.Path(os.environ.get("CLAUDE_CONFIG_DIR") or pathlib.Path.home() / ".claude") / "projects"
     urls, hallada = set(), False
     for s in sesiones:
@@ -219,7 +219,8 @@ def abiertas(sesiones):
                     continue
                 contenido = (d.get("message") or {}).get("content")
                 for c in contenido if isinstance(contenido, list) else []:
-                    if isinstance(c, dict) and c.get("type") == "tool_use" and c.get("name") == "WebFetch":
+                    if isinstance(c, dict) and c.get("type") == "tool_use" \
+                            and c.get("name") in ("WebFetch", "mcp__diario__leer_web"):
                         urls.add(str((c.get("input") or {}).get("url", "")))
     return urls if hallada else None
 
@@ -274,7 +275,7 @@ def comprobar(fecha, sesiones):
         for nombre, _, _, art in arts:
             sin = sorted({u for u in urls_de(art) if not norma_mensaje(u) and norma_url(u) not in hechas})
             if sin:
-                falta.append(f"En {nombre} no has abierto con WebFetch: " + ", ".join(sin) + ".")
+                falta.append(f"En {nombre} no has abierto con WebFetch ni con leer_web: " + ", ".join(sin) + ".")
             sinm = sorted({m for m in mensajes_de(art) if m not in msj})
             if sinm:
                 falta.append(f"En {nombre} no has comprobado el mensaje: " +

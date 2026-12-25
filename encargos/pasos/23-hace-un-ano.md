@@ -13,7 +13,7 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 
 ## Cómo está hoy
 
-Lo que digas de hoy hay que comprobarlo: abre con WebFetch las páginas oficiales (anuncios, documentación, notas de versión, la web del producto) o busca con WebSearch, y quédate con la fuente más directa. Lo que no puedas confirmar no se afirma. Las fechas, exactas: cuándo salió, cuándo cambió, cuándo se retiró. Si el diario ya ha contado cómo está hoy ese tema (`publicado.txt`), enlaza esa pieza como dice `encargos/enlaces.md`.
+Lo que digas de hoy hay que comprobarlo: abre con WebFetch las páginas oficiales (anuncios, documentación, notas de versión, la web del producto) o busca con WebSearch (un PDF o una web que solo da el título, con `mcp__diario__leer_web`), y quédate con la fuente más directa. Lo que no puedas confirmar no se afirma. Las fechas, exactas: cuándo salió, cuándo cambió, cuándo se retiró. Si el diario ya ha contado cómo está hoy ese tema (`publicado.txt`), enlaza esa pieza como dice `encargos/enlaces.md`.
 
 ## Cómo se escribe
 

@@ -200,6 +200,10 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   vilela`, `--parecidas "texto"`, `buscar_mensajes.py --contexto vce:14875`). Los agentes los usan como herramientas
   `mcp__diario__*` por `scripts/buscar-mcp.py`. Un agente nuevo que escriba o revise lleva `--mcp-config
   scripts/buscar-mcp.json` y el permiso `mcp__diario`; `Bash` sigue prohibido.
+- **Los PDF y las webs con JavaScript, con `leer_web`** (ADR 0127): la da `scripts/buscar-mcp.py`, pero abre las páginas el
+  contenedor `diario-ia-educativa-lector` (`nas/lector/lector.py`), aparte a propósito: ahí no se añaden claves, carpetas
+  ni redes. No se salta a quien no quiere lectura automática (robots.txt, 403 y la lista `NO_LEER`). Al cambiarlo:
+  `docker compose restart lector` y `docker exec -i diario-ia-educativa-lector python3 -B - < pruebas/test_lector.py`.
   Su modo `parecidas` usa también el buscador de significados (ADR 0104, `scripts/significado.py`): los vectores de
   los mensajes son los del índice del bot (`/bot-datos/<grupo>/indice/`), los de lo publicado se guardan en
   `cache/significado-publicado.npz`, y los de la consulta los da el servicio `bot-significado`. Sin él, solo palabras.

@@ -128,5 +128,6 @@
 | [0124](0124-la-ficha-del-documento-enlaza-a-la-sala-de-lectura.md) | La ficha del documento enlaza a la Sala de lectura, si tiene el documento, en lugar del mensaje de Telegram |
 | [0125](0125-el-redactor-lee-lo-que-tiene-que-mejorar-antes-de-escribir.md) | El redactor lee lo que tiene que mejorar (sus lecciones y sus últimas correcciones) antes de escribir, y repasa su borrador con las sospechas de un programa antes del revisor |
 | [0126](0126-los-recursos-enlazan-a-su-ficha-en-el-campus.md) | Los recursos del repositorio enlazan también a su ficha en el campus de VCE, si ya tienen pared |
+| [0127](0127-un-lector-de-webs-y-pdf-para-los-agentes.md) | Un lector de webs y PDF para los agentes (`leer_web`), en un contenedor aparte sin claves ni acceso a la red de casa; los traductores buscan versión oficial solo de administraciones y organismos |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

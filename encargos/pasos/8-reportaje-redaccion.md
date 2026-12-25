@@ -2,7 +2,7 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 
 Lee encargos/reportaje.md y cúmplelo. El jefe de reportajes ha elegido el tema y el enfoque en reportajes-borrador/{FECHA}-tema.json: síguelo. Los mensajes están en semanas/{FECHA}.md y las piezas diarias de la semana en ediciones/.
 
-Investiga de verdad: busca con WebSearch y abre con WebFetch los documentos de cada actor (empresas, administraciones, organismos, estudios), la normativa y las guías españolas que vengan al caso. Cita solo lo que hayas leído en la fuente. Recoge lo que se dijo en los grupos enlazando cada vez el mensaje exacto (https://t.me/<alias>/<id>), sin nombrar a quien opina.
+Investiga de verdad: busca con WebSearch y abre con WebFetch los documentos de cada actor (empresas, administraciones, organismos, estudios), la normativa y las guías españolas que vengan al caso (los PDF y los documentos largos, con `mcp__diario__leer_web`). Cita solo lo que hayas leído en la fuente. Recoge lo que se dijo en los grupos enlazando cada vez el mensaje exacto (https://t.me/<alias>/<id>), sin nombrar a quien opina.
 
 Escribe reportajes-borrador/{FECHA}.json con la forma de la salida del encargo. Después de ti, otro agente, el verificador, que no ha escrito nada, abrirá cada fuente y quitará lo que no pueda confirmar: no escribas en reportajes/, que es suyo.
 

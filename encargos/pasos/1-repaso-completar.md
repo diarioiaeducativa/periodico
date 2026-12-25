@@ -2,7 +2,7 @@ Trabajas en la carpeta actual, la de la redacción del «Diario de IA Educativa�
 
 Haz ahora lo que falta, con los mismos criterios de tu encargo, encargos/pasos/1-repaso.md (léelo antes):
 
-- Abre con WebFetch cada fuente y cada mensaje que diga la lista, y comprueba que dicen lo que afirma la pieza; si no, corrige o quita la afirmación.
+- Abre con WebFetch (o `mcp__diario__leer_web`, si no da el texto) cada fuente y cada mensaje que diga la lista, y comprueba que dicen lo que afirma la pieza; si no, corrige o quita la afirmación.
 - Los veredictos de «Lo ya contado» que falten, con lo que reunió el programa en ediciones-borrador/{FECHA}-antecedentes.md; lee entera la lista de lo publicado de su final. Lo repetido sale de la edición o queda en un breve que enlace lo anterior; lo que es continuación enlaza lo anterior y dice lo que ha cambiado.
 - Escribe los veredictos en ediciones-borrador/{FECHA}-veredictos.json, con la forma que pide el encargo, conservando los que ya había.
 

@@ -42,3 +42,7 @@ redacción: no escribe ni lee los mensajes de los grupos como material, trabaja 
 programa comprueba lo que hace antes de aplicarlo. El riesgo que esta decisión evita (que un texto
 ajeno dé órdenes a un agente con acceso al token y a las claves) vuelve a existir para él, acotado
 como explica el ADR 0087.
+
+## Nota del 25-12-2026
+
+Las webs que WebFetch no sabe leer las abre un contenedor aparte, sin el token ni las claves (ADR 0127).

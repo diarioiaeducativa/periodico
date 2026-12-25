@@ -61,6 +61,30 @@ services:
     volumes:
       - ./repo:/proyecto:ro
 
+  # El lector de webs y PDF de los agentes (ADR 0127): abre lo que WebFetch no sabe leer. Abre páginas que propone
+  # cualquiera en los grupos, así que va aparte: sin claves, sin entorno, sin las carpetas del diario y fuera de la red de
+  # los bots; el programa, además, no deja llegar a la red de casa. Cambiarlo exige `docker compose restart lector`.
+  lector:
+    image: diario-ia-educativa:local
+    container_name: diario-ia-educativa-lector
+    restart: unless-stopped
+    user: "1000:10"
+    entrypoint: ["python3", "-B", "/lector/lector.py"]
+    environment:
+      TZ: Europe/Madrid
+      HOME: /tmp
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 400
+    cpus: 1.5
+    mem_limit: 1200m
+    init: true
+    volumes:
+      - ./repo/nas/lector:/lector:ro
+
 networks:
   bots:
     name: bot-chatgpt-ia-edu_default

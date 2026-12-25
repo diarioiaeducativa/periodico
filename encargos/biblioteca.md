@@ -87,11 +87,12 @@ contó, di lo que hay de nuevo. No es seguro: compruébalo antes de enlazar y, a
   documento tal como está en la biblioteca: léelo entero y escribe con él. Busca además su fuente
   oficial con WebSearch y WebFetch (el DOI, la página del organismo o el PDF en su sitio) para
   enlazarla en `documento.url`. Si la ficha de la biblioteca trae un DOI o la dirección oficial,
-  va en `documento.url` aunque su web no deje leerla con WebFetch. Si no hay fuente oficial pero la
+  va en `documento.url` aunque su web no deje leerla con WebFetch. El texto de un PDF, con sus páginas, lo da
+  `mcp__diario__leer_web`. Si no hay fuente oficial pero la
   ficha da una descarga que funciona (un Google Drive, por ejemplo), va en `documento.descarga`. La
   ficha del artículo dice siempre dónde está el documento (ADR 0099): el original o la descarga, y
   el mensaje de la biblioteca, que pone el diario con `mensaje`.
-- Si la entrada solo trae la ficha o el comienzo del PDF, lee el documento en su fuente oficial.
+- Si la entrada solo trae la ficha o el comienzo del PDF, lee el documento en su fuente oficial con `mcp__diario__leer_web`.
   Si no la hay o no deja leer, apóyate solo en una fuente fiable que lo resuma (mejor de sus
   propios autores), dilo en el texto, y si eso no basta para un artículo digno, no lo hay.
 - El enlace del documento es siempre el oficial, nunca una copia de terceros.

@@ -35,7 +35,7 @@ La entrada (`repositorio-entrada/<FECHA>.md`) dice el **modo**:
 - **Lo que se ve, no lo que promete.** Escribe a partir de la captura (ábrela con Read), del
   texto que se ve en la página y de la propia página (WebFetch). La captura y el texto visible
   salen de un navegador de verdad, que ejecuta el programa; **WebFetch no ejecuta JavaScript**,
-  así que con una aplicación suele devolver poco, un error o solo el título. Eso no quiere decir
+  así que con una aplicación suele devolver poco, un error o solo el título (`mcp__diario__leer_web` sí lo ejecuta). Eso no quiere decir
   que no funcione: mandan la captura y el texto visible. La descripción de la ficha
   orienta, pero la ha escrito el autor o el bot: lo que diga y no se vea en el recurso, o no
   se dice, o se dice como suyo («según su autor…»).
