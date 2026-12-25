@@ -1,0 +1,19 @@
+{"fecha": "2026-12-31", "hay_pieza": true,
+ "piezas": [{"id": "gemini-scribe-subtitulos-transcribe-local", "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "chatgpt", "fecha_original": "2026-01-01",
+             "antetitulo": "Subtitles with AI",
+             "titular": "AI subtitles went through the cloud; Transcribe creates them inside the browser",
+             "entradilla": "On 1 January 2026, an app was presented that turned videos into subtitles with Google’s AI. Three months later, its author published another that does it without the file ever leaving the computer.",
+             "cuerpo": [
+               "On 1 January 2026, in ChatGPT-IA-edu, Juan José de Haro presented Gemini Scribe, an app built with Google AI Studio to subtitle videos. It asked for the video or audio file, not a YouTube link, and took about 15 minutes for every hour of recording. It returned the text, with the speakers identified by name if they said it, a subtitle file in SRT format and a summary.",
+               "That app worked online, with Google’s models. On 7 April 2026, the same author presented [Transcribe](https://jjdeharo.github.io/transcribe/), which [the paper covered on 26 November](pieza:2026-11-25/transcribe-herramienta-local-de-transcri). It turns audio or video into text with Whisper, OpenAI’s speech-recognition model, inside the browser: according to [its code page](https://github.com/jjdeharo/transcribe), the files and transcripts never leave it. It exports text and subtitles in SRT and VTT, which can be corrected while the recording plays.",
+               "The difference matters with classroom recordings or students’ voices, which should not have to be uploaded to an external service. The trade-off is that the model has to be downloaded the first time and the speed depends on the computer."
+             ],
+             "fuentes": [
+               {"titulo": "Transcribe", "url": "https://jjdeharo.github.io/transcribe/"},
+               {"titulo": "Transcribe, code page on GitHub", "url": "https://github.com/jjdeharo/transcribe"}
+             ],
+             "mensaje": {"grupo": "chatgpt", "id": 43990},
+             "comprobado": "Mensaje #43990 de ChatGPT-IA-edu (1-1-2026), contrastado en t.me/ChatGPTedu/43990: Gemini Scribe, archivo y no YouTube, unos 15 minutos por hora, interlocutores por su nombre, SRT y resumen (#7870 de VCE precisa «si los dicen»). Presentación de Transcribe el 7-4-2026 en vce #7674/10639 y ChatGPT-IA-edu #47801 (buscador de mensajes; edición y salto a la reproducción, modelo que se descarga la primera vez). README de github.com/jjdeharo/transcribe, abierto: Whisper en el navegador, audio, vídeo y transcripciones no salen de él, descarga de modelos la primera vez, exportación txt, srt y vtt. Pieza pieza:2026-11-25/transcribe-herramienta-local-de-transcri en publicado.txt (número del 26-11). El día justo es el de la pieza (sin otro_dia); tema no repetido en el último mes; 225 palabras con la entradilla. No se afirma que Gemini Scribe siga en línea.",
+             "repaso": ["sin cambios"],
+             "ilustracion_alt": "Diptych split by a vertical line. On the left, “Jan. 2026”: a video passes through a cloud, labelled “In the cloud”, and comes out as subtitles. On the right, “Today”: the video reaches a laptop with a padlock, labelled “In the browser”, and comes out as subtitles without leaving the computer."}]}
