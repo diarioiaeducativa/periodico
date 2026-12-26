@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-25",
+  "hay_edicion": true,
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "salon-actos-biologia",
+      "seccion": "multimedia",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Vídeos educatius amb IA",
+      "titular": "Juan José de Haro va obrir a la seva web una sala d'actes amb vídeos de biologia fets amb IA",
+      "entradilla": "La web Escuela Bilateria ofereix deu vídeos de biologia per veure sense sortir-ne. El seu autor va explicar al grup de Vibe Coding Educativo com els produeix amb diversos programes d'IA que es revisen entre ells.",
+      "cuerpo": [
+        "Juan José de Haro va obrir el 25 de desembre una «sala d'actes» a la seva web [Escuela Bilateria](https://jjdeharo.github.io/es/salon/), una web de recursos sobre educació, IA i programari lliure. La web ja va aparèixer en aquest diari: [una pàgina reuneix per temes més de 200 aplicacions gratuïtes seves](pieza:2026-12-08/indice-aplicaciones-bilateria). Els vídeos de biologia es veuen a la mateixa pàgina, triats per temes en una cartellera. Segons va explicar l'autor al grup, l'accés és al soterrani de l'escola il·lustrada que fa de portada: cal prémer el cartell o qualsevol punt d'aquesta part subterrània.",
+        "La pàgina llista deu vídeos. Tracten de la teoria endosimbiòtica, la fotosíntesi, la respiració cel·lular, la fermentació i els enzims. Altres expliquen el pas de l'ADN (el material genètic) a la proteïna i la immunitat (innata i adquirida, i vacunes i errors del sistema immunitari), i un, el mètode científic. El peu de la web indica la llicència Creative Commons CC BY-SA 4.0 per als continguts, que permet reutilitzar-los citant l'autor i compartint les obres derivades amb la mateixa llicència.",
+        "Al grup de Vibe Coding Educativo, l'autor va explicar com els fa, i no ho té escrit enlloc més. Segons diu, no fa servir cap generador de vídeo. Els dibuixos i l'animació els programa Fable 5.2, un model de Claude, i l'ordinador converteix aquesta animació en vídeo, de manera que qualsevol detall es pot corregir. Un altre model de Claude, Opus 5.6, coordina el treball, escriu el guió i compon la música, també programant-la. La veu és de Gemini, de Google. Les imatges les revisen Opus i GPT-6.3 Astra, un model d'OpenAI, l'empresa de ChatGPT, perquè un treball no l'ha de revisar el mateix programa que l'ha fet. Aquest diari l'escriuen agents de Claude, és a dir, programes d'IA d'Anthropic, cosa que convé tenir present en llegir aquesta notícia.",
+        "L'ordre també compta: primer s'escriu i es revisa el guió amb fonts, després es genera la veu i es dibuixa cada escena seguint la narració. El model rep captures dels seus propis dibuixos per corregir-los i al final altres programes tornen a comprovar-los: «sempre apareixen errors». Cada vídeo acaba amb la seva bibliografia.",
+        "L'autor explica que fa servir un portàtil normal, sense targeta gràfica dedicada, i una subscripció Claude Max 5x, que li dona per a un vídeo a la setmana. Com que els fa en català i en castellà i cal traduir el que apareix a les imatges, aquest vídeo setmanal són en realitat dos. Al grup es va comentar una prova feta només amb Opus 5.6, amb un resultat descrit com a «nefast». L'autor respon que Fable 5.2 no és comparable i que amb altres models de moment no ha aconseguit res de semblant."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Sala d'actes · Escuela Bilateria (en castellà)",
+          "url": "https://jjdeharo.github.io/es/salon/"
+        },
+        {
+          "titulo": "Escuela Bilateria (en castellà)",
+          "url": "https://jjdeharo.github.io/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16273
+      },
+      "comprobado": "Abiertas la página del salón de actos (diez vídeos por temas, © Juan José de Haro, contenidos CC BY-SA 4.0) y la portada de la web (autor Juan José de Haro, sección con 10 recursos). Ninguna indica herramientas ni el sótano: eso y el proceso (modelos, suscripción, equipo, bilingüe) es lo que el autor escribió en el grupo (#16273, #16283, #16284, #16286, #16288, #16298) y se atribuye a él. Contrastados esos mensajes con el día.",
+      "ilustracion": "Un salón de actos con butacas y una pantalla en la que se dibuja una célula; a un lado, una cadena de tres pasos (guion, dibujo, voz) y flechas de revisión que vuelven atrás.",
+      "ilustracion_alt": "Esquema de tres passos units per fletxes: un document amb el rètol «Guió», una ona de so amb «Veu» i una pissarra amb «Dibuix». Una fletxa blava torna de l'últim pas al primer amb el rètol «Altres models revisen».",
+      "grafico": null
+    },
+    {
+      "id": "voxtral-3-1",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Veu i transcripció",
+      "titular": "Mistral llança Voxtral 3.1, models per transcriure àudio i crear veus, en prova pública",
+      "entradilla": "L'empresa francesa ofereix quatre models d'àudio amb preus publicats. La transcripció reconeix 54 llengües i la veu sintètica, 39.",
+      "cuerpo": [
+        "Mistral, una empresa francesa d'IA, ha posat en «vista prèvia pública» (una fase de prova oberta) quatre models d'àudio anomenats Voxtral 3.1, segons les seves [notes de versió](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family). S'usen des de la plataforma de l'empresa; no són una aplicació per a l'aula llesta per obrir.",
+        "Tres serveixen per transcriure veu a text. Dos treballen amb gravacions ja fetes, reconeixen 54 llengües i distingeixen qui parla en cada moment; costen 0,0035 i 0,004 dòlars per minut. El tercer transcriu en temps real, amb 46 llengües i dialectes, a 0,008 dòlars el minut. El quart converteix text en veu amb 39 llengües i més de 50 dialectes, a 13 dòlars per milió de caràcters, i inclou 43 veus ja preparades. També permet clonar una veu fent servir com a referència un clip de fins a 30 segons.",
+        "Per al professorat, poden servir per transcriure gravacions de classe o entrevistes i per llegir materials en veu alta. Abans de triar-ne un convé comprovar si cobreix la llengua que cal, per exemple el català. També cal veure si les seves condicions permeten gravar l'alumnat: no se n'ha de pujar la veu sense saber com es tracta."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Voxtral 3.1 audio model family in Public Preview (notes de versió de Mistral) (en anglès)",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12946
+      },
+      "comprobado": "Abiertas las notas de versión de Mistral: cuatro modelos, idiomas (54, 46, 39), precios por minuto y por millón de caracteres, 43 voces, clonación con límite de 30 s de clip, estado de vista previa pública. La página no da fecha de lanzamiento; por eso no se fecha. Mensaje #12946 abierto: solo enlaza esa página.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un micròfon amb el rètol «Veu» i un document amb «Text», units per una fletxa doble; el text porta una altra fletxa cap a un altaveu amb «Veu sintètica». A dalt, en vermell, «Prova pública».",
+      "grafico": null
+    },
+    {
+      "id": "taller-oracion-compuesta",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicació de la comunitat",
+      "titular": "Un taller en línia guia l'alumnat de batxillerat en l'anàlisi de l'oració composta",
+      "entradilla": "Joaquín Mesa ha creat, amb ajuda d'IA, una aplicació que funciona al navegador i acompanya l'anàlisi sintàctica pas a pas. Porta 83 oracions ja analitzades.",
+      "cuerpo": [
+        "Joaquín Mesa, docent, comparteix el [Taller de la oración compuesta](https://github.com/jmesa65/taller-oracion-compuesta), pensat per a Llengua de batxillerat. És un únic arxiu que s'obre al navegador, sense instal·lar res, i també es pot publicar en una web o incrustar en una aula virtual Moodle.",
+        "L'aplicació guia l'anàlisi en sis passos. Primer es tria l'oració i es localitzen els verbs. Després es marquen i es classifiquen els nexes (les paraules que uneixen les oracions) i es delimiten les subordinades i les coordinades amb claudàtors. Finalment, es classifica cada connexió i es fa una revisió final amb un informe que es pot descarregar. L'aplicació ofereix models, avisos d'errors freqüents i llistes de comprovació.",
+        "El taller inclou 83 oracions ja analitzades, amb les quals l'aplicació corregeix i valida les respostes. Si l'alumnat escriu una oració pròpia, l'aplicació només orienta el procés, perquè no pot garantir que l'anàlisi sigui correcta. Segons la pàgina del projecte, el treball es desa al propi navegador i no es descriu cap enviament de dades a serveis externs.",
+        "L'autor indica que la va fer amb ajuda d'IA, i la publica amb la llicència lliure AGPL v3, que permet fer-la servir i modificar-la. L'aplicació ja figura al campus de Vibe Coding Educativo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Taller de la oración compuesta (Joaquín Mesa) (en castellà)",
+          "url": "https://github.com/jmesa65/taller-oracion-compuesta"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16306
+      },
+      "comprobado": "Abierta la página del proyecto: seis pasos, 83 oraciones anotadas, corrección solo en las del banco, trabajo guardado en el navegador (localStorage), autor Joaquín Mesa con ayuda de IA, licencia AGPL v3, incrustable en Moodle. Mensaje #16306 abierto: coincide, y dice que figura en el campus de VCE.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una oració dibuixada com una fila de paraules. Un claudàtor negre agrupa la primera part amb el rètol «Principal», un altre de blau agrupa el final amb «Subordinada», i una fletxa vermella assenyala la paraula que les uneix, amb el rètol «Nexe».",
+      "grafico": null
+    }
+  ],
+  "breves": [
+    {
+      "texto": "A Vibe Coding Educativo es va preguntar com passar a un altre ordinador els xats que l'aplicació de ChatGPT desa a l'equip. Es va proposar una eina gratuïta de la comunitat, no oficial i sense provar, o demanar a una IA que prepari una carpeta amb ells; sobre un assumpte semblant, [Replit importa xats de Claude Code i Codex](pieza:2026-12-24/replit-importar-claude-code).",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16264
+      }
+    },
+    {
+      "texto": "El pòdcast IA y Educación va publicar la seva tertúlia de desembre (episodi 191). Hi ha Raül Torres, que explica com es fa aquest diari, i comenta amb dos convidats més el vibe coding (programar amb ajuda d'IA), la formació del professorat i si cal aprendre a programar.",
+      "url": "https://www.ivoox.com/listen_mn_185505657_1.mp3",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56295
+      }
+    }
+  ]
+}

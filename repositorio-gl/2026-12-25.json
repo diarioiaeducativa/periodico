@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-25",
+  "piezas": [
+    {
+      "id": "factores-de-conversion",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "Unha aplicación para practicar a conversión de unidades arrastrando factores de conversión",
+      "entradilla": "«Factores de Conversión», de Montserrat Cubias, propón ao alumnado de Secundaria montar a conversión con factores e escribir o resultado. Está en catalán e en castelán.",
+      "cuerpo": [
+        "«Factores de Conversión» é unha aplicación web creada por Montserrat Cubias para que o alumnado de Secundaria practique o cambio de unidades co método dos factores de conversión. Na ficha do repositorio consta con licenza Creative Commons BY-SA (Recoñecemento-CompartirIgual) e, como plataforma de creación, Gemini.",
+        "O exercicio é sempre o mesmo e por iso resulta doado de seguir. A páxina formula unha conversión, por exemplo «Convierte 180 min → ? h», e deixa unha zona de traballo baleira xunto á cantidade de partida. O alumno arrastra ata ela os factores que necesita (por exemplo, 1 h = 60 min), ou engádeos con dobre clic, e despois escribe o resultado numérico e preme «Comprobar». Se se equivoca, pode quitar un factor con dobre clic, reiniciar o exercicio ou pasar ao seguinte.",
+        "A aplicación ten catro niveis: Básico, Intermedio, Cinemática e Avanzado. Os factores que ofrece cobren lonxitude, masa, tempo, superficie, volume cúbico e capacidade. Tres contadores (correctos, total e porcentaxe) amosan como vai a práctica, e un botón, «Generar Informe», permite sacar un informe.",
+        "Para un docente de Física e Química, de Matemáticas ou de Tecnoloxía, serve sobre todo como práctica de repaso ou de reforzo: obriga a razoar que factor fai falta e en que sentido, en lugar de aplicar unha regra memorizada. Tamén pode proxectarse na aula para resolver un exemplo entre todos antes de que cada alumno practique pola súa conta.",
+        "Ábrese no navegador, sen conta, e un selector («CAT» e «ESP») cambia a lingua da interface. A ficha indica que está en español e en catalán. A ficha do repositorio data de xullo de 2025."
+      ],
+      "recursos": [
+        {
+          "id": "factores-de-conversion",
+          "titulo": "Factores de Conversión",
+          "autoria": "Montserrat Cubias",
+          "url": "https://montcubi.github.io/apps/factorsdeconversio.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://montcubi.github.io/apps/factorsdeconversio.html",
+          "licencia": "Creative Commons BY-SA (Recoñecemento-CompartirIgual)",
+          "captura": "2026-12-25-factores-de-conversion.jpg",
+          "captura_alt": "Aplicación co título «Factores de Conversión», selectores CAT e ESP, catro niveis, contadores a cero, instrucións e o exercicio «Convierte 180 min → ? h» cunha zona para arrastrar os factores.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Factores de Conversión (en castelán e en catalán)", "url": "https://montcubi.github.io/apps/factorsdeconversio.html"}
+      ],
+      "comprobado": "Se miró la captura y se abrió la web con leer_web y con el texto visible de la entrada: título, selector CAT/ESP, cuatro niveles, ejercicio de conversión (180 min → h en la captura; la web da otros al azar), zona de arrastre, botones Comprobar/Reiniciar/Siguiente, contadores, botón Generar Informe y factores de longitud, masa, tiempo, superficie, volumen y capacidad. No se vio cuenta ni servicio ajeno. Autoría, licencia, plataforma (Gemini), nivel e idiomas, de la ficha. No hay mensaje de presentación en los grupos. Sin enlaces a lo ya publicado: nada de lo parecido trata lo mismo."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado que el informe «pide un nombre y el curso»: no se ve en la captura ni en el texto de la página.",
+    "Quitada la frase sobre el título «Còpia de revisió» (detalle sin utilidad para el docente) y la inferencia sobre el nivel de cinemática y la velocidad.",
+    "Actualizado `comprobado`."
+  ]
+}

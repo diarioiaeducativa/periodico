@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-12-25",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "salon-actos-biologia",
+      "seccion": "multimedia",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Educational videos made with AI",
+      "titular": "Juan José de Haro opens a “lecture hall” on his website with biology videos made with AI",
+      "entradilla": "The Escuela Bilateria website offers ten biology videos that can be watched without leaving it. Its author explained in the Vibe Coding Educativo group how he produces them with several AI programs that check one another’s work.",
+      "cuerpo": [
+        "On 25 December Juan José de Haro opened a “lecture hall” (salón de actos) on his website [Escuela Bilateria](https://jjdeharo.github.io/es/salon/), a site of resources on education, AI and free software. The site has already appeared in this paper: [a page groups by topic more than 200 of his free apps](pieza:2026-12-08/indice-aplicaciones-bilateria). The biology videos are watched on the page itself, chosen by topic from a billboard. According to the author’s explanation in the group, the way in is in the basement of the illustrated school that serves as the front page: you have to click the sign or any point of that underground part.",
+        "The page lists ten videos. They deal with endosymbiotic theory, photosynthesis, cellular respiration, fermentation and enzymes. Others explain the path from DNA (the genetic material) to protein and immunity (innate and acquired, and vaccines and failures of the immune system), and one covers the scientific method. The footer of the site states the Creative Commons CC BY-SA 4.0 licence for the contents, which allows them to be reused with credit to the author and derivative works to be shared under the same licence.",
+        "In the Vibe Coding Educativo group, the author explained how he makes them, and he has not written it down anywhere else. According to him, he does not use any video generator. The drawings and the animation are programmed by Fable 5.2, a Claude model, and the computer turns that animation into video, so any detail can be corrected. Another Claude model, Opus 5.6, coordinates the work, writes the script and composes the music, also by programming it. The voice is from Gemini, by Google. The images are checked by Opus and GPT-6.3 Astra, a model from OpenAI, the company behind ChatGPT, because a piece of work should not be checked by the same program that produced it. This paper is written by agents of Claude, that is, AI programs from Anthropic, which is worth bearing in mind when reading this news item.",
+        "The order matters too: first the script is written and checked against sources, then the voice is generated and each scene is drawn following the narration. The model receives screenshots of its own drawings to correct them and, at the end, other programs check them again: “errors always turn up”. Each video ends with its bibliography.",
+        "The author says he uses an ordinary laptop, without a dedicated graphics card, and a Claude Max 5x subscription, which gives him enough for one video a week. Because he makes them in Catalan and in Spanish and what appears in the images has to be translated, that weekly video is in fact two. In the group, a test done only with Opus 5.6 was mentioned, with a result described as “dreadful”. The author replies that Fable 5.2 is not comparable and that with other models he has not so far achieved anything similar."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Salón de actos · Escuela Bilateria (in Spanish)",
+          "url": "https://jjdeharo.github.io/es/salon/"
+        },
+        {
+          "titulo": "Escuela Bilateria (in Spanish)",
+          "url": "https://jjdeharo.github.io/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16273
+      },
+      "comprobado": "Abiertas la página del salón de actos (diez vídeos por temas, © Juan José de Haro, contenidos CC BY-SA 4.0) y la portada de la web (autor Juan José de Haro, sección con 10 recursos). Ninguna indica herramientas ni el sótano: eso y el proceso (modelos, suscripción, equipo, bilingüe) es lo que el autor escribió en el grupo (#16273, #16283, #16284, #16286, #16288, #16298) y se atribuye a él. Contrastados esos mensajes con el día.",
+      "ilustracion": "Un salón de actos con butacas y una pantalla en la que se dibuja una célula; a un lado, una cadena de tres pasos (guion, dibujo, voz) y flechas de revisión que vuelven atrás.",
+      "ilustracion_alt": "Diagram of three steps joined by arrows: a document labelled “Script”, a sound wave labelled “Voice” and a blackboard labelled “Drawing”. A blue arrow returns from the last step to the first, labelled “Other models check”."
+    },
+    {
+      "id": "voxtral-3-1",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Voice and transcription",
+      "titular": "Mistral launches Voxtral 3.1, models for transcribing audio and creating voices, in public preview",
+      "entradilla": "The French company offers four audio models with published prices. Transcription recognises 54 languages and synthetic speech, 39.",
+      "cuerpo": [
+        "Mistral, a French AI company, has released four audio models called Voxtral 3.1 in “public preview” (an open testing phase), according to its [release notes](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family). They are used through the company’s platform; they are not a classroom app ready to open and use.",
+        "Three are for transcribing speech to text. Two work with recordings that have already been made, recognise 54 languages and distinguish who is speaking at each moment; they cost $0.0035 and $0.004 per minute. The third transcribes in real time, with 46 languages and dialects, at $0.008 per minute. The fourth turns text into speech in 39 languages and more than 50 dialects, at $13 per million characters, and includes 43 ready-made voices. It also allows a voice to be cloned using a clip of up to 30 seconds as a reference.",
+        "For teachers, they could be useful for transcribing recordings of lessons or interviews and for reading materials aloud. Before choosing one, it is worth checking whether it covers the language needed, for example Catalan. It is also necessary to see whether its terms allow students to be recorded: their voices should not be uploaded without knowing how they are handled."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Voxtral 3.1 audio model family in Public Preview (Mistral release notes)",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12946
+      },
+      "comprobado": "Abiertas las notas de versión de Mistral: cuatro modelos, idiomas (54, 46, 39), precios por minuto y por millón de caracteres, 43 voces, clonación con límite de 30 s de clip, estado de vista previa pública. La página no da fecha de lanzamiento; por eso no se fecha. Mensaje #12946 abierto: solo enlaza esa página.",
+      "ilustracion": null,
+      "ilustracion_alt": "A microphone labelled “Voice” and a document labelled “Text”, joined by a double arrow; the text has another arrow towards a loudspeaker labelled “Synthetic voice”. At the top, in red, “Public preview”."
+    },
+    {
+      "id": "taller-oracion-compuesta",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Community app",
+      "titular": "An online workshop guides Bachillerato students through the analysis of the compound sentence",
+      "entradilla": "Joaquín Mesa has created, with the help of AI, an app that runs in the browser and accompanies syntactic analysis step by step. It comes with 83 sentences already analysed.",
+      "cuerpo": [
+        "Joaquín Mesa, a teacher, shares the [Taller de la oración compuesta](https://github.com/jmesa65/taller-oracion-compuesta) (Compound Sentence Workshop), designed for Spanish Language in Bachillerato (the final two years of secondary school, ages 16 to 18). It is a single file that opens in the browser, with nothing to install, and it can also be published on a website or embedded in a Moodle virtual classroom.",
+        "The app guides the analysis in six steps. First the sentence is chosen and the verbs are located. Then the connectors (the words that join clauses) are marked and classified, and the subordinate and coordinate clauses are delimited with brackets. Finally, each connection is classified and a final review is carried out with a report that can be downloaded. The app offers models, warnings about common mistakes and checklists.",
+        "The workshop includes 83 sentences already analysed, with which the app corrects and validates the answers. If students write a sentence of their own, the app only guides the process, because it cannot guarantee that the analysis is correct. According to the project page, the work is saved in the browser itself and no sending of data to external services is described.",
+        "The author says he made it with the help of AI, and publishes it under the free AGPL v3 licence, which allows it to be used and modified. The app is already listed on the Vibe Coding Educativo campus."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Taller de la oración compuesta (Joaquín Mesa) (in Spanish)",
+          "url": "https://github.com/jmesa65/taller-oracion-compuesta"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16306
+      },
+      "comprobado": "Abierta la página del proyecto: seis pasos, 83 oraciones anotadas, corrección solo en las del banco, trabajo guardado en el navegador (localStorage), autor Joaquín Mesa con ayuda de IA, licencia AGPL v3, incrustable en Moodle. Mensaje #16306 abierto: coincide, y dice que figura en el campus de VCE.",
+      "ilustracion": null,
+      "ilustracion_alt": "A sentence drawn as a row of words. A black bracket groups the first part with the label “Main clause”, a blue one groups the end with “Subordinate clause”, and a red arrow points to the word that joins them, labelled “Connector”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "In Vibe Coding Educativo someone asked how to move to another computer the chats that the ChatGPT app stores on the machine. Suggestions were a free community tool, unofficial and untested, or asking an AI to prepare a folder with them; on a similar matter, [Replit imports chats from Claude Code and Codex](pieza:2026-12-24/replit-importar-claude-code).",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16264
+      }
+    },
+    {
+      "texto": "The podcast IA y Educación has published its December discussion (episode 191). In it, Raül Torres explains how this paper is made and discusses with two other guests vibe coding (programming with the help of AI), teacher training and whether it is necessary to learn to programme.",
+      "url": "https://www.ivoox.com/listen_mn_185505657_1.mp3",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56295
+      }
+    }
+  ],
+  "hay_edicion": true
+}

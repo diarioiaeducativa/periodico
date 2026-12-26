@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-25",
+  "piezas": [
+    {
+      "id": "factores-de-conversion",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Del fondo del repositorio",
+      "titular": "Una aplicación para practicar la conversión de unidades arrastrando factores de conversión",
+      "entradilla": "«Factores de Conversión», de Montserrat Cubias, propone al alumnado de Secundaria montar la conversión con factores y escribir el resultado. Está en catalán y en castellano.",
+      "cuerpo": [
+        "«Factores de Conversión» es una aplicación web creada por Montserrat Cubias para que el alumnado de Secundaria practique el cambio de unidades con el método de los factores de conversión. En la ficha del repositorio consta con licencia Creative Commons BY-SA (Reconocimiento-CompartirIgual) y como plataforma de creación, Gemini.",
+        "El ejercicio es siempre el mismo y por eso resulta fácil de seguir. La página plantea una conversión, por ejemplo «Convierte 180 min → ? h», y deja una zona de trabajo vacía junto a la cantidad de partida. El alumno arrastra hasta ella los factores que necesita (por ejemplo, 1 h = 60 min), o los añade con doble clic, y después escribe el resultado numérico y pulsa «Comprobar». Si se equivoca, puede quitar un factor con doble clic, reiniciar el ejercicio o pasar al siguiente.",
+        "La aplicación tiene cuatro niveles: Básico, Intermedio, Cinemática y Avanzado. Los factores que ofrece cubren longitud, masa, tiempo, superficie, volumen cúbico y capacidad. Tres contadores (correctos, total y porcentaje) muestran cómo va la práctica, y un botón, «Generar Informe», permite sacar un informe.",
+        "Para un docente de Física y Química, de Matemáticas o de Tecnología, sirve sobre todo como práctica de repaso o de refuerzo: obliga a razonar qué factor hace falta y en qué sentido, en lugar de aplicar una regla memorizada. También puede proyectarse en el aula para resolver un ejemplo entre todos antes de que cada alumno practique por su cuenta.",
+        "Se abre en el navegador, sin cuenta, y un selector («CAT» y «ESP») cambia la lengua de la interfaz. La ficha indica que está en español y en catalán. La ficha del repositorio data de julio de 2025."
+      ],
+      "recursos": [
+        {
+          "id": "factores-de-conversion",
+          "titulo": "Factores de Conversión",
+          "autoria": "Montserrat Cubias",
+          "url": "https://montcubi.github.io/apps/factorsdeconversio.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://montcubi.github.io/apps/factorsdeconversio.html",
+          "licencia": "Creative Commons BY-SA (Reconocimiento-CompartirIgual)",
+          "captura": "2026-12-25-factores-de-conversion.jpg",
+          "captura_alt": "Aplicación con el título «Factores de Conversión», selectores CAT y ESP, cuatro niveles, contadores a cero, instrucciones y el ejercicio «Convierte 180 min → ? h» con una zona para arrastrar los factores.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Factores de Conversión", "url": "https://montcubi.github.io/apps/factorsdeconversio.html"}
+      ],
+      "comprobado": "Se miró la captura y se abrió la web con leer_web y con el texto visible de la entrada: título, selector CAT/ESP, cuatro niveles, ejercicio de conversión (180 min → h en la captura; la web da otros al azar), zona de arrastre, botones Comprobar/Reiniciar/Siguiente, contadores, botón Generar Informe y factores de longitud, masa, tiempo, superficie, volumen y capacidad. No se vio cuenta ni servicio ajeno. Autoría, licencia, plataforma (Gemini), nivel e idiomas, de la ficha. No hay mensaje de presentación en los grupos. Sin enlaces a lo ya publicado: nada de lo parecido trata lo mismo."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado que el informe «pide un nombre y el curso»: no se ve en la captura ni en el texto de la página.",
+    "Quitada la frase sobre el título «Còpia de revisió» (detalle sin utilidad para el docente) y la inferencia sobre el nivel de cinemática y la velocidad.",
+    "Actualizado `comprobado`."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-25",
+ "elegida": {
+  "n": 2,
+  "pieza": "salon-actos-biologia",
+  "idea": "Algorithm checks its own video and finds not a single error; the other program checking it hasn’t finished its list yet.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "In the staffroom, with a freshly made video.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "I’ve made a video about photosynthesis. And I checked it myself.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "And how was it?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Not one error. I’m brilliant at checking myself.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "After passing it to another program.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "And what does the other one say?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "It’s still typing.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automatic AI translation"
+}

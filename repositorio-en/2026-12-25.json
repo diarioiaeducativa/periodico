@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-25",
+  "piezas": [
+    {
+      "id": "factores-de-conversion",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "An app for practising unit conversion by dragging conversion factors",
+      "entradilla": "“Factores de Conversión”, by Montserrat Cubias, asks secondary school students to build the conversion with factors and type in the result. It is in Catalan and Spanish.",
+      "cuerpo": [
+        "“Factores de Conversión” is a web application created by Montserrat Cubias for secondary school students to practise changing units using the conversion-factor method. Its entry in the repository lists a Creative Commons BY-SA (Attribution-ShareAlike) licence and Gemini as the platform it was created with.",
+        "The exercise is always the same, which makes it easy to follow. The page sets a conversion, for example “Convierte 180 min → ? h” (“Convert 180 min → ? h”), and leaves an empty work area next to the starting quantity. The student drags the factors needed into it (for example, 1 h = 60 min), or adds them with a double click, then types the numerical result and presses “Comprobar” (“Check”). If they get it wrong, they can remove a factor with a double click, restart the exercise or move on to the next one.",
+        "The application has four levels: Básico, Intermedio, Cinemática and Avanzado (Basic, Intermediate, Kinematics and Advanced). The factors it offers cover length, mass, time, area, volume and capacity. Three counters (correct answers, total and percentage) show how the practice is going, and a button, “Generar Informe” (“Generate report”), produces a report.",
+        "For teachers of physics and chemistry, mathematics or technology, it works above all as revision or reinforcement practice: it forces students to think about which factor is needed and in which direction, rather than apply a memorised rule. It can also be projected in class to solve an example together before each student practises on their own.",
+        "It opens in the browser, with no account, and a selector (“CAT” and “ESP”) switches the interface language. The entry says it is in Spanish and Catalan. The repository entry dates from July 2025."
+      ],
+      "recursos": [
+        {
+          "id": "factores-de-conversion",
+          "titulo": "Factores de Conversión",
+          "autoria": "Montserrat Cubias",
+          "url": "https://montcubi.github.io/apps/factorsdeconversio.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://montcubi.github.io/apps/factorsdeconversio.html",
+          "licencia": "Creative Commons BY-SA (Attribution-ShareAlike)",
+          "captura": "2026-12-25-factores-de-conversion.jpg",
+          "captura_alt": "Application titled “Factores de Conversión”, with CAT and ESP selectors, four levels, counters at zero, instructions and the exercise “Convierte 180 min → ? h” with an area for dragging the factors.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Factores de Conversión (in Spanish and Catalan)", "url": "https://montcubi.github.io/apps/factorsdeconversio.html"}
+      ],
+      "comprobado": "Se miró la captura y se abrió la web con leer_web y con el texto visible de la entrada: título, selector CAT/ESP, cuatro niveles, ejercicio de conversión (180 min → h en la captura; la web da otros al azar), zona de arrastre, botones Comprobar/Reiniciar/Siguiente, contadores, botón Generar Informe y factores de longitud, masa, tiempo, superficie, volumen y capacidad. No se vio cuenta ni servicio ajeno. Autoría, licencia, plataforma (Gemini), nivel e idiomas, de la ficha. No hay mensaje de presentación en los grupos. Sin enlaces a lo ya publicado: nada de lo parecido trata lo mismo."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado que el informe “pide un nombre y el curso”: no se ve en la captura ni en el texto de la página.",
+    "Quitada la frase sobre el título “Còpia de revisió” (detalle sin utilidad para el docente) y la inferencia sobre el nivel de cinemática y la velocidad.",
+    "Actualizado `comprobado`."
+  ]
+}

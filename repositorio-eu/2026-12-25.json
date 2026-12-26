@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-25",
+  "piezas": [
+    {
+      "id": "factores-de-conversion",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "Unitateen bihurketa praktikatzeko aplikazio bat, bihurketa-faktoreak arrastatuz",
+      "entradilla": "Montserrat Cubiasen «Factores de Conversión» aplikazioak Bigarren Hezkuntzako ikasleei proposatzen die bihurketa faktoreekin osatzea eta emaitza idaztea. Katalanez eta gaztelaniaz dago.",
+      "cuerpo": [
+        "«Factores de Conversión» Montserrat Cubiasek sortutako web aplikazioa da, Bigarren Hezkuntzako ikasleek unitateen aldaketa bihurketa-faktoreen metodoarekin praktika dezaten. Biltegiko fitxan, Creative Commons BY-SA (Aitorpena-PartekatuBerdin) lizentziarekin agertzen da, eta sormen-plataforma gisa, Gemini.",
+        "Ariketa beti da berbera, eta horregatik da erraza jarraitzeko. Orriak bihurketa bat planteatzen du, adibidez «Convierte 180 min → ? h», eta lan-eremu huts bat uzten du hasierako kantitatearen ondoan. Ikasleak behar dituen faktoreak arrastatzen ditu bertara (adibidez, 1 h = 60 min), edo klik bikoitzarekin gehitzen ditu, eta gero emaitza numerikoa idazten du eta «Comprobar» sakatzen du. Akats egiten badu, faktore bat kendu dezake klik bikoitzarekin, ariketa berrabiarazi edo hurrengora pasa.",
+        "Aplikazioak lau maila ditu: Básico, Intermedio, Cinemática eta Avanzado. Eskaintzen dituen faktoreek luzera, masa, denbora, azalera, bolumen kubikoa eta edukiera estaltzen dituzte. Hiru kontagailuk (zuzenak, guztira eta ehunekoa) praktikak nola doan erakusten dute, eta botoi batek, «Generar Informe», txosten bat ateratzeko aukera ematen du.",
+        "Fisika eta Kimikako, Matematikako edo Teknologiako irakasle batentzat, batez ere errepasorako edo indartzeko praktika gisa balio du: zein faktore behar den eta zein zentzutan pentsatzera behartzen du, buruz ikasitako arau bat aplikatu beharrean. Gelan ere proiekta daiteke, adibide bat denen artean ebazteko, ikasle bakoitzak bere kabuz praktikatu aurretik.",
+        "Nabigatzailean irekitzen da, konturik gabe, eta hautatzaile batek («CAT» eta «ESP») interfazearen hizkuntza aldatzen du. Fitxak dioenez, gaztelaniaz eta katalanez dago. Biltegiko fitxa 2025eko uztailekoa da."
+      ],
+      "recursos": [
+        {
+          "id": "factores-de-conversion",
+          "titulo": "Factores de Conversión",
+          "autoria": "Montserrat Cubias",
+          "url": "https://montcubi.github.io/apps/factorsdeconversio.html",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://montcubi.github.io/apps/factorsdeconversio.html",
+          "licencia": "Creative Commons BY-SA (Aitorpena-PartekatuBerdin)",
+          "captura": "2026-12-25-factores-de-conversion.jpg",
+          "captura_alt": "«Factores de Conversión» izeneko aplikazioa, CAT eta ESP hautatzaileekin, lau mailarekin, zeroko kontagailuekin, argibideekin eta «Convierte 180 min → ? h» ariketarekin, faktoreak arrastatzeko eremu batekin.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "Factores de Conversión (gaztelaniaz eta katalanez)", "url": "https://montcubi.github.io/apps/factorsdeconversio.html"}
+      ],
+      "comprobado": "Se miró la captura y se abrió la web con leer_web y con el texto visible de la entrada: título, selector CAT/ESP, cuatro niveles, ejercicio de conversión (180 min → h en la captura; la web da otros al azar), zona de arrastre, botones Comprobar/Reiniciar/Siguiente, contadores, botón Generar Informe y factores de longitud, masa, tiempo, superficie, volumen y capacidad. No se vio cuenta ni servicio ajeno. Autoría, licencia, plataforma (Gemini), nivel e idiomas, de la ficha. No hay mensaje de presentación en los grupos. Sin enlaces a lo ya publicado: nada de lo parecido trata lo mismo."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Quitado que el informe «pide un nombre y el curso»: no se ve en la captura ni en el texto de la página.",
+    "Quitada la frase sobre el título «Còpia de revisió» (detalle sin utilidad para el docente) y la inferencia sobre el nivel de cinemática y la velocidad.",
+    "Actualizado `comprobado`."
+  ]
+}

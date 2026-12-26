@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-25",
+ "elegida": {
+  "n": 2,
+  "pieza": "salon-actos-biologia",
+  "idea": "Algoritmo revisa su propio vídeo y no ve ni un error; el otro programa que lo revisa aún no ha acabado la lista.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "A la sala de professors, amb un vídeo acabat de fer.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "He fet un vídeo de la fotosíntesi. I l'he revisat jo mateix.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "I què tal?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Ni un error. Revisant-me sóc boníssim.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Després de passar-lo a un altre programa.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "I l'altre què diu?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Encara està escrivint.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

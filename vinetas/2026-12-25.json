@@ -1,0 +1,147 @@
+{
+ "fecha": "2026-12-25",
+ "elegida": {
+  "n": 2,
+  "pieza": "salon-actos-biologia",
+  "idea": "Algoritmo revisa su propio vídeo y no ve ni un error; el otro programa que lo revisa aún no ha acabado la lista.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, con un vídeo recién hecho.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "He hecho un vídeo de la fotosíntesis. Y lo he revisado yo mismo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y qué tal?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Ni un error. Revisándome soy buenísimo.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Después de pasárselo a otro programa.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Y el otro qué dice?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Todavía está escribiendo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 2 es la de más gracia (8): sale del centro de la noticia (un trabajo no lo revisa el programa que lo ha hecho, y «siempre aparecen errores»), se entiende sin haberla leído y remata en tres palabras que dejan imaginar la lista. No inventa datos: el vídeo de la fotosíntesis y la revisión por otro programa están en la pieza. El chasco se lo lleva Algoritmo, molde distinto del de los dos números anteriores, y cabe. La 1 (7) tiene un buen remate, pero depende de un detalle de la web y es más una ocurrencia que una escena; la 4 (7) remata bien, pero con dos bocadillos largos de exposición seguidos; la 3 y la 5 se quedan en 6.",
+ "retoques": "Texto: en la viñeta 2, «soy muy bueno» pasa a «soy buenísimo», con más fanfarronería y la misma longitud; el primer bocadillo no se toca. Dibujo: añadido el portátil en el centro, para que se vea el vídeo del que hablan (el objeto del número anterior fue el folio); en la viñeta 3, Algoritmo pasa de «abajo» a «encoger», que acompaña mejor el chasco. Escenario: sala_profes está libre y se mantiene. Caras y posturas: Tiza acaba riendo y en jarras, que no habían salido en los tres números anteriores; Algoritmo no usa ni «pensar» ni «cabeza», sus posturas más repetidas. Rótulo de la primera viñeta: está, sitúa la escena sin adelantar el chiste y mide 48 caracteres; no se cambia. Ningún bocadillo pasa de 90 caracteres (el más largo, 63).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "salon-actos-biologia",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Remate corto y bueno («La fotosíntesis. En un sótano.»), y el sótano es dato de la noticia. Pero la viñeta 2 es explicación de cómo se entra, y el chiste es una ocurrencia sobre la maqueta de una web más que sobre lo que nos pasa con la IA."
+  },
+  {
+   "n": 2,
+   "pieza": "salon-actos-biologia",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "La mejor. La ironía va a la IA segura de sí misma, el remate deja lo gordo fuera de la viñeta y el rótulo de la tercera hace de bisagra. Se entiende sola."
+  },
+  {
+   "n": 3,
+   "pieza": "voxtral-3-1",
+   "gracia": 6,
+   "claridad": 6,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "«¿Esto entra en el examen?» es un tópico reconocible, pero ya gastado, y roza reírse del alumnado. El remate lo dice Tiza entre comillas y cuesta saber que es la frase transcrita. Presenta además como hecho grabar la clase, justo lo que la noticia pide mirar antes."
+  },
+  {
+   "n": 4,
+   "pieza": "taller-oracion-compuesta",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buen remate y bien dirigido (la IA que no sabe decir «no lo sé»), con los datos de la pieza. Pero dos bocadillos largos de Tiza seguidos, de 73 y 77 caracteres, son exposición: la tira se lee como un resumen hasta la última viñeta. Aula con portátil, correcto."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "comentario": "El bucle de preguntar a una IA y que te mande a una IA funciona, pero es un remate visto y Tiza acaba enfadada con Algoritmo avergonzado, cerca del molde gastado. «No oficial y sin probar» es de la breve; nada inventado."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-12-25",
+  "hay_edicion": true,
+  "motivo": "Día de Navidad, con poco material nuevo: buena parte de lo compartido ya salió el 25 de diciembre (METR, California, Replit, Suno, Ninth Wave, Mistral Discovery). Salen tres piezas, una de cada grupo, y dos breves. · 1 pieza(s) de reserva (2099-01-02; para completar)",
+  "piezas": [
+    {
+      "id": "salon-actos-biologia",
+      "seccion": "multimedia",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Vídeos educativos con IA",
+      "titular": "Juan José de Haro abrió en su web un salón de actos con vídeos de biología hechos con IA",
+      "entradilla": "La web Escuela Bilateria ofrece diez vídeos de biología para ver sin salir de ella. Su autor explicó en el grupo de Vibe Coding Educativo cómo los produce con varios programas de IA que se revisan entre sí.",
+      "cuerpo": [
+        "Juan José de Haro abrió el 25 de diciembre un «salón de actos» en su web [Escuela Bilateria](https://jjdeharo.github.io/es/salon/), una web de recursos sobre educación, IA y software libre. La web ya salió en este diario: [una página reúne por temas más de 200 aplicaciones gratuitas suyas](pieza:2026-12-08/indice-aplicaciones-bilateria). Los vídeos de biología se ven en la propia página, elegidos por temas en una cartelera. Según explicó el autor en el grupo, el acceso está en el sótano de la escuela ilustrada que hace de portada: hay que pulsar el cartel o cualquier punto de esa parte subterránea.",
+        "La página lista diez vídeos. Tratan de la teoría endosimbiótica, la fotosíntesis, la respiración celular, la fermentación y las enzimas. Otros explican el paso del ADN (el material genético) a la proteína y la inmunidad (innata y adquirida, y vacunas y fallos del sistema inmune), y uno, el método científico. El pie de la web indica la licencia Creative Commons CC BY-SA 4.0 para los contenidos, que permite reutilizarlos citando al autor y compartiendo las obras derivadas con la misma licencia.",
+        "En el grupo de Vibe Coding Educativo, el autor explicó cómo los hace, y no lo tiene escrito en ningún otro sitio. Según cuenta, no usa ningún generador de vídeo. Los dibujos y la animación los programa Fable 5.2, un modelo de Claude, y el ordenador convierte esa animación en vídeo, de modo que cualquier detalle se puede corregir. Otro modelo de Claude, Opus 5.6, coordina el trabajo, escribe el guion y compone la música, también programándola. La voz es de Gemini, de Google. Las imágenes las revisan Opus y GPT-6.3 Astra, un modelo de OpenAI, la empresa de ChatGPT, porque un trabajo no debe revisarlo el mismo programa que lo ha hecho. Este diario lo escriben agentes de Claude, es decir, programas de IA de Anthropic, lo que conviene tener presente al leer esta noticia.",
+        "El orden también cuenta: primero se escribe y se revisa el guion con fuentes, después se genera la voz y se dibuja cada escena siguiendo la narración. El modelo recibe capturas de sus propios dibujos para corregirlos y al final otros programas vuelven a comprobarlos: «siempre aparecen errores». Cada vídeo termina con su bibliografía.",
+        "El autor cuenta que usa un portátil normal, sin tarjeta gráfica dedicada, y una suscripción Claude Max 5x, que le da para un vídeo a la semana. Como los hace en catalán y en castellano y hay que traducir lo que aparece en las imágenes, ese vídeo semanal son en realidad dos. En el grupo se comentó una prueba hecha solo con Opus 5.6, con un resultado descrito como «nefasto». El autor responde que Fable 5.2 no es comparable y que con otros modelos de momento no ha logrado nada parecido."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Salón de actos · Escuela Bilateria",
+          "url": "https://jjdeharo.github.io/es/salon/"
+        },
+        {
+          "titulo": "Escuela Bilateria",
+          "url": "https://jjdeharo.github.io/"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16273
+      },
+      "comprobado": "Abiertas la página del salón de actos (diez vídeos por temas, © Juan José de Haro, contenidos CC BY-SA 4.0) y la portada de la web (autor Juan José de Haro, sección con 10 recursos). Ninguna indica herramientas ni el sótano: eso y el proceso (modelos, suscripción, equipo, bilingüe) es lo que el autor escribió en el grupo (#16273, #16283, #16284, #16286, #16288, #16298) y se atribuye a él. Contrastados esos mensajes con el día.",
+      "ilustracion": "Un salón de actos con butacas y una pantalla en la que se dibuja una célula; a un lado, una cadena de tres pasos (guion, dibujo, voz) y flechas de revisión que vuelven atrás.",
+      "ilustracion_alt": "Esquema de tres pasos unidos por flechas: un documento con el rótulo «Guion», una onda de sonido con «Voz» y una pizarra con «Dibujo». Una flecha azul vuelve del último paso al primero con el rótulo «Otros modelos revisan»."
+    },
+    {
+      "id": "voxtral-3-1",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Voz y transcripción",
+      "titular": "Mistral lanza Voxtral 3.1, modelos para transcribir audio y crear voces, en prueba pública",
+      "entradilla": "La empresa francesa ofrece cuatro modelos de audio con precios publicados. La transcripción reconoce 54 idiomas y la voz sintética, 39.",
+      "cuerpo": [
+        "Mistral, una empresa francesa de IA, ha puesto en «vista previa pública» (una fase de prueba abierta) cuatro modelos de audio llamados Voxtral 3.1, según sus [notas de versión](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family). Se usan desde la plataforma de la empresa; no son una aplicación para el aula lista para abrir.",
+        "Tres sirven para transcribir voz a texto. Dos trabajan con grabaciones ya hechas y reconocen 54 idiomas y distinguen quién habla en cada momento; cuestan 0,0035 y 0,004 dólares por minuto. El tercero transcribe en tiempo real, con 46 idiomas y dialectos, a 0,008 dólares el minuto. El cuarto convierte texto en voz con 39 idiomas y más de 50 dialectos, a 13 dólares por millón de caracteres, e incluye 43 voces ya preparadas. También permite clonar una voz usando como referencia un clip de hasta 30 segundos.",
+        "Para el profesorado, pueden servir para transcribir grabaciones de clase o entrevistas y para leer materiales en voz alta. Antes de elegir uno conviene comprobar si cubre la lengua que se necesita, por ejemplo el catalán. También hay que ver si sus condiciones permiten grabar al alumnado: no se debe subir su voz sin saber cómo se trata."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Voxtral 3.1 audio model family in Public Preview (notas de versión de Mistral)",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+        }
+      ],
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 12946
+      },
+      "comprobado": "Abiertas las notas de versión de Mistral: cuatro modelos, idiomas (54, 46, 39), precios por minuto y por millón de caracteres, 43 voces, clonación con límite de 30 s de clip, estado de vista previa pública. La página no da fecha de lanzamiento; por eso no se fecha. Mensaje #12946 abierto: solo enlaza esa página.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un micrófono con el rótulo «Voz» y un documento con «Texto», unidos por una flecha doble; el texto lleva otra flecha hacia un altavoz con «Voz sintética». Arriba, en rojo, «Prueba pública»."
+    },
+    {
+      "id": "taller-oracion-compuesta",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicación de la comunidad",
+      "titular": "Un taller en línea guía al alumnado de Bachillerato en el análisis de la oración compuesta",
+      "entradilla": "Joaquín Mesa ha creado, con ayuda de IA, una aplicación que funciona en el navegador y acompaña el análisis sintáctico paso a paso. Trae 83 oraciones ya analizadas.",
+      "cuerpo": [
+        "Joaquín Mesa, docente, comparte el [Taller de la oración compuesta](https://github.com/jmesa65/taller-oracion-compuesta), pensado para Lengua de Bachillerato. Es un único archivo que se abre en el navegador, sin instalar nada, y también puede publicarse en una web o incrustarse en un aula virtual Moodle.",
+        "La aplicación guía el análisis en seis pasos. Primero se elige la oración y se localizan los verbos. Después se marcan y clasifican los nexos (las palabras que unen las oraciones) y se delimitan las subordinadas y las coordinadas con corchetes. Por último, se clasifica cada conexión y se hace una revisión final con un informe que se puede descargar. La aplicación ofrece modelos, avisos de errores frecuentes y listas de comprobación.",
+        "El taller incluye 83 oraciones ya analizadas, con las que la aplicación corrige y valida las respuestas. Si el alumnado escribe una oración propia, la aplicación solo orienta el proceso, porque no puede garantizar que el análisis sea correcto. Según la página del proyecto, el trabajo se guarda en el propio navegador y no se describe ningún envío de datos a servicios externos.",
+        "El autor indica que la hizo con ayuda de IA, y la publica con la licencia libre AGPL v3, que permite usarla y modificarla. La aplicación ya figura en el campus de Vibe Coding Educativo."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Taller de la oración compuesta (Joaquín Mesa)",
+          "url": "https://github.com/jmesa65/taller-oracion-compuesta"
+        }
+      ],
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16306
+      },
+      "comprobado": "Abierta la página del proyecto: seis pasos, 83 oraciones anotadas, corrección solo en las del banco, trabajo guardado en el navegador (localStorage), autor Joaquín Mesa con ayuda de IA, licencia AGPL v3, incrustable en Moodle. Mensaje #16306 abierto: coincide, y dice que figura en el campus de VCE.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una oración dibujada como una fila de palabras. Un corchete negro agrupa la primera parte con el rótulo «Principal», otro azul agrupa el final con «Subordinada», y una flecha roja señala la palabra que las une, con el rótulo «Nexo»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "En Vibe Coding Educativo se preguntó cómo pasar a otro ordenador los chats que la aplicación de ChatGPT guarda en el equipo. Se propuso una herramienta gratuita de la comunidad, no oficial y sin probar, o pedir a una IA que prepare una carpeta con ellos; sobre un asunto parecido, [Replit importa chats de Claude Code y Codex](pieza:2026-12-24/replit-importar-claude-code).",
+      "url": null,
+      "grupo": "vce",
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16264
+      }
+    },
+    {
+      "texto": "El pódcast IA y Educación publicó su tertulia de diciembre (episodio 191). En ella, Raül Torres cuenta cómo se hace este diario y comenta con otros dos invitados el vibe coding (programar con ayuda de IA), la formación del profesorado y si hace falta aprender a programar.",
+      "url": "https://www.ivoox.com/listen_mn_185505657_1.mp3",
+      "grupo": "chatgpt",
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56295
+      }
+    }
+  ],
+  "descartado": [
+    "Nano Banana 3 (#56297): texto promocional sin fuente oficial comprobable; no se publica.",
+    "Modo14 (#56277, #56280, #56276): las cifras y empresas salen de una publicación en X y de un mensaje; sin fuente oficial que las confirme. Ya publicado el 23 de diciembre.",
+    "Formación en una sola plataforma / software libre (#56244 y siguientes): ya recogido en la pieza de California del 24 de diciembre.",
+    "METR, OpenAI casos de seguridad, OSS Scanner, Mistral Discovery, Replit, Suno, Ninth Wave, Simetries, EIM-1: ya publicados.",
+    "Mensajes de /misrecursos, imágenes sin texto y saludos: administración del bot o sin contenido."
+  ],
+  "repaso": [
+    "Salón de actos: titular y cuerpo en pasado («abrió», 25 de diciembre), porque el número sale el 26.",
+    "Salón de actos: el sótano y su acceso se atribuyen al autor, ya que la web no los menciona; la licencia CC BY-SA 4.0 se precisa como la de los contenidos; frase de los vídeos reordenada para que no atribuya el experimento de Meselson y Stahl, que la página no cita.",
+    "Pódcast: añadido el número del episodio (191), comprobado en el enlace.",
+    "Resto sin cambios: Voxtral, taller y primer breve confirmados contra su fuente y sus mensajes."
+  ],
+  "piezas_reserva": [
+    "2099-01-02"
+  ],
+  "titulares_reserva": [
+    "Una revisión de la LSE reúne la evidencia sobre cómo la IA afecta a los derechos de la infancia y señala dónde falla la protección"
+  ]
+}

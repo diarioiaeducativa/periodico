@@ -1,0 +1,94 @@
+{
+ "fecha": "2026-12-25",
+ "elegida": {
+  "n": 2,
+  "pieza": "salon-actos-biologia",
+  "idea": "Algoritmok bere bideoa berrikusten du eta ez du akatsik ikusten; berrikusten ari den beste programak ez du oraindik zerrenda amaitu.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Irakasleen gelan, oraintxe egindako bideo batekin.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Fotosintesiari buruzko bideo bat egin dut. Eta nik neuk berrikusi dut.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta zer moduz?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Akatsik ez. Neure burua berrikusita, bikaina naiz.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "cartela": "Beste programa bati pasatu ostean.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "portatil",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eta besteak zer dio?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Oraindik idazten ari da.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
