@@ -199,6 +199,8 @@ def informe(fecha):
                      f"{desc} descartado(s) por tocar datos, como está previsto.")
         else:
             t.append(f"• Corrector de estilo: {hechos} cambio(s) de redacción aplicados.")
+    # Lo ya publicado que se ha corregido esta noche (ADR 0128)
+    t += [f"• Corregido un artículo anterior: {l.split('CORREGIDO: ', 1)[1]}" for l in lineas if "CORREGIDO: " in l]
     if domingo(fecha):
         rep = leer(RAIZ / "reportajes" / f"{fecha}.json") or {}
         if rep.get("hay_reportaje"):

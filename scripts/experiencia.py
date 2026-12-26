@@ -64,7 +64,7 @@ AGENTE = {"redaccion": "redactor", "edumedia-fondo-articulo": "redactor", "segun
           "reportaje-tema": "jefe-reportajes", "reportaje-redaccion": "reportero", "reportaje-repaso": "verificador",
           "reportaje-eleccion": "juez-reportajes", "reel-guion": "guionista-video", "comentario-semana": "comentarista",
           "hace-un-ano": "cronista", "hace-un-ano-repaso": "verificador", "columna-verificacion": "verificador",
-          "columna-eleccion": "juez-columna", "columna": "columnista", "reparador": "reparador-diario"}
+          "errores": "verificador", "errores-repaso": "revisor", "columna-eleccion": "juez-columna", "columna": "columnista", "reparador": "reparador-diario"}
 # Quien repasa el trabajo de otro apunta lo que le corrige. El corrector de estilo ya lo deja en su archivo.
 CORRIGE_A = {"repaso": "redactor", "repaso-completar": "redactor", "autoria": "redactor", "estilo": "redactor",
              "edumedia-fondo-repaso": "redactor", "biblioteca-repaso": "documentalista", "repositorio-repaso": "documentalista",

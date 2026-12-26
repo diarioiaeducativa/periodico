@@ -130,5 +130,6 @@
 | [0126](0126-los-recursos-enlazan-a-su-ficha-en-el-campus.md) | Los recursos del repositorio enlazan también a su ficha en el campus de VCE, si ya tienen pared |
 | [0127](0127-vera-bot-es-un-miembro-mas.md) | Vera bot, la IA que participa en Vibe Coding Educativo, se trata como un miembro más |
 | [0127](0127-un-lector-de-webs-y-pdf-para-los-agentes.md) | Un lector de webs y PDF para los agentes (`leer_web`), en un contenedor aparte sin claves ni acceso a la red de casa; los traductores buscan versión oficial solo de administraciones y organismos |
+| [0128](0128-lo-que-queda-sin-confirmar-vuelve.md) | Los temas que no se pudieron confirmar se buscan tres noches más, y los avisos de que algo publicado está mal se comprueban y se corrigen solos |
 
 Plantilla: [0000-plantilla.md](0000-plantilla.md). Para crear uno: `nuevo-adr "Título"`.

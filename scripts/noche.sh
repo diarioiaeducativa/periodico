@@ -94,7 +94,7 @@ agente() {
              if [ -s "estado/$FECHA.$paso.extra" ]; then printf '\n%s\n' "$(cat "estado/$FECHA.$paso.extra")"; fi; python3 scripts/experiencia.py hoja "$paso" despues 2>>"$REG"; } \
     | timeout "$((minutos * 60))" claude -p --model "$modelo" "${ses[@]}" \
         --permission-mode acceptEdits --mcp-config scripts/buscar-mcp.json --allowedTools WebFetch WebSearch mcp__diario \
-        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Read(//proyecto/experiencia/apuntes/**)" \
+        --disallowedTools "Bash" "Read(//home/**)" "Read(//proc/**)" "Read(//sitio/**)" "Read(//etc/**)" "Edit(//proyecto/experiencia/**)" "Edit(//proyecto/pendientes/**)" "Read(//proyecto/experiencia/apuntes/**)" \
         --output-format text 2>>"$REG")
   local codigo=$?
   printf '%s\n' "$salida" >> "$REG"
@@ -233,7 +233,9 @@ python3 scripts/publicado.py --sin "$FECHA" >> "$REG" 2>&1
 
 # 1. Redacción y repaso, por dos agentes distintos: el revisor no ha escrito nada (ADR 0001).
 # Es lo único imprescindible: cada paso se reintenta una vez, y sin repaso no hay número.
-rm -f "ediciones-borrador/$FECHA.json" "ediciones/$FECHA.json"
+rm -f "ediciones-borrador/$FECHA.json" "ediciones/$FECHA.json" "ediciones-borrador/$FECHA-pendientes.json"
+# Los temas que otras noches no se pudieron confirmar, para que el redactor los vuelva a buscar (ADR 0128)
+python3 scripts/pendientes.py abrir "$FECHA" >> "$REG" 2>&1 || log "AVISO: no se pudieron leer los temas pendientes"
 for intento in 1 2; do
   agente "$SONNET" 1-redaccion 40
   json_ok "ediciones-borrador/$FECHA.json" && break
@@ -268,6 +270,27 @@ if python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if d.
 else
   cp "ediciones-borrador/$FECHA.json" "ediciones/$FECHA.json"   # sin número: no hay nada que repasar
 fi
+
+# 1 ter. Lo que ha quedado sin confirmar, para las noches siguientes, y los avisos de que algo ya publicado está mal
+# (ADR 0128): el verificador lo comprueba en su fuente y propone la corrección en los cinco idiomas; el revisor, en
+# otra sesión, abre la fuente y la aprueba o no, y un programa la aplica. Sin avisos abiertos no se lanza a nadie.
+# Nunca impide el número.
+corregir_publicado() {
+  python3 scripts/pendientes.py recoger "$FECHA" >> "$REG" 2>&1 || { log "AVISO: no se pudo guardar lo que queda pendiente"; return 0; }
+  python3 scripts/pendientes.py errores "$FECHA" >> "$REG" 2>&1 || return 0
+  agente "$SONNET" 41-errores 20
+  SESIONES=""
+  json_ok "ediciones-borrador/$FECHA-errores.json" && agente "$OPUS" 42-errores-repaso 20
+  local salida
+  # shellcheck disable=SC2086
+  salida=$(python3 scripts/pendientes.py corregir "$FECHA" $SESIONES 2>>"$REG") || log "AVISO: no se pudieron aplicar las correcciones de lo publicado"
+  [ -n "$salida" ] && while IFS= read -r l; do
+    log "$l"
+    case $l in "JUANJO: "*) avisar-juanjo --de "Diario de IA Educativa" --tipo revisar "Alguien avisó de que algo publicado en el diario está mal y en tres noches no se ha podido resolver. ${l#JUANJO: }" >/dev/null 2>&1 || true ;; esac
+  done <<< "$salida"
+  return 0
+}
+corregir_publicado
 if ! python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if d.get("hay_edicion") and d.get("piezas") else 1)' "ediciones/$FECHA.json"; then
   log "la redacción decide que hoy no hay número: $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("motivo",""))' "ediciones/$FECHA.json")"
   solo_anexos
