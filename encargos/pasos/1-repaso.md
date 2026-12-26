@@ -19,6 +19,7 @@ El redactor ha dejado su borrador en ediciones-borrador/{FECHA}.json, escrito co
 - Si una pieza da por cierto lo que dice una página oficial, mira que no lo contradiga algo ya publicado en el diario (publicado.txt): una página puede estar desactualizada.
 - Que cada grupo con algo publicable tenga al menos una pieza (encargos/redaccion.md). Si un grupo se queda sin pieza y en `descartado` o en los breves hay algo suyo que se puede comprobar, conviértelo en una pieza corta; si de verdad no hay nada, que `motivo` lo diga.
 - Si el borrador descarta algo porque es de un autor del diario o trata de su propio trabajo, no vale (encargos/redaccion.md, «Personas», ADR 0114): valóralo como lo de cualquier miembro y, si es noticia y se puede comprobar, sácalo.
+- Si el borrador descarta algo porque lo dijo Vera bot, no vale (encargos/redaccion.md, «Personas», ADR 0127): valóralo como lo de cualquier miembro. Si una pieza la nombra, que diga que es una IA.
 - Si el borrador descarta algo por falta de fuente sin haberla buscado, búscala tú; si la encuentras y es noticia, puede salir como breve.
 - Comprueba con WebFetch https://t.me/<alias>/<id>?embed=1&mode=tme que cada `mensaje` corresponde al tema (alias: ChatGPTedu, vceduca, EduMediaIAG).
 - Si una pieza lleva `grafico`, comprueba cada valor, la unidad y las etiquetas contra la fuente, que todos salgan de la misma, y que cumpla el apartado «Gráficos» del libro de estilo; si un valor no se confirma, quita el gráfico entero.

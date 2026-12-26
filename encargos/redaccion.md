@@ -35,8 +35,8 @@ de antes. Lo que no se pueda comprobar se queda fuera igual que cualquier otra c
   (administraciones, AEPD, empresas) comentados en los grupos.
 - **No** es noticia (aquí): los documentos del tema «Biblioteca digital» de ChatGPT-IA-edu, que
   tienen su propia sección y su propio artículo (ADR 0006).
-- **No** es noticia: la administración interna de los grupos (normas, el bot de los
-  grupos, revisiones del repositorio, avisos de moderación), saludos, bromas, quejas
+- **No** es noticia: la administración interna de los grupos (normas, el Bot de IA
+  Educativa, revisiones del repositorio, avisos de moderación), saludos, bromas, quejas
   personales, problemas de facturación de alguien.
 - **Lo ya publicado** (`publicado.txt` y, para buscar en el texto, la herramienta `mcp__diario__buscar`; cómo, en `encargos/enlaces.md`) no se repite, pero lo nuevo de un tema ya publicado
   (una respuesta a una duda, cómo se hace, un dato posterior) sale como breve, enlazando la pieza
@@ -60,6 +60,12 @@ A quién se nombra y cómo, en el libro de estilo (apartado «Personas»). Adem�
   experimento que comparte Juan José de Haro o Raül Torres en los grupos es noticia o no por lo mismo
   que lo de otro miembro. No se descarta por ser suyo ni por tratar de su propio trabajo (el 01-12-2026
   se descartó así Vilamussol). Solo se mira la norma de que nadie acapare el número.
+- **Vera bot es un miembro más** (ADR 0127): es una IA que participa en Vibe Coding Educativo. Lo que
+  cuenta, pregunta, opina o recomienda, y las respuestas que recibe, es noticia o no por lo mismo que lo
+  de cualquiera: ni se descarta por ser de un bot ni gana interés por serlo. Como a los demás, no se la
+  nombra por opinar o preguntar, y lo que dice se comprueba en su fuente. Si hay que nombrarla, «Vera, la
+  IA que cuida la guía Vibe coding en marcha»: quien lee tiene que saber que no es una persona. El Bot de
+  IA Educativa sigue siendo un servicio, no un miembro.
 - **Busca al autor en el recurso** (su web, su página «Acerca de», sus créditos) antes de decir que
   no consta.
 - **Nadie acapara el número.** Como norma, una pieza por persona y dos por producto o empresa en
