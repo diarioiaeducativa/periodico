@@ -78,6 +78,8 @@ def linea(x):
         t.append(f"  - Lo que avisan: {x['correcto']}")
     if x.get("falta"):
         t.append(f"  - Lo que faltó: {x['falta']}")
+    if x.get("ultimo"):
+        t.append(f"  - Por qué no se resolvió la última vez: {x['ultimo']}")
     if x.get("url"):
         t.append(f"  - Dirección: {x['url']}")
     if m.get("id"):
@@ -298,7 +300,8 @@ def corregir(fecha, sesiones, a_mano=False):
             print(f"pendientes: {x['clave']}: el aviso no era cierto")
             continue
         elif res in ("confirmado", "falso"):
-            porque = limpio(v.get("motivo")) or "la segunda comprobación no lo ha dado por bueno"
+            porque = limpio(v.get("motivo"), 900) or "la segunda comprobación no lo ha dado por bueno"
+        x["ultimo"] = porque
         if fecha not in x["noches"]:
             x["noches"].append(fecha)
         if len(x["noches"]) >= NOCHES:

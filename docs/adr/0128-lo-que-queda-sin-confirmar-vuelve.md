@@ -46,4 +46,7 @@ La idea sale de la guía «Vibe coding en marcha», donde las dudas sin resolver
 ## Validación
 
 - `pruebas/test_pendientes.py`.
+- En una copia, el 26-12-2026, con los agentes de la noche: el redactor, con los mensajes del 15-12, apuntó el aviso y halló la
+  frase de la fuente; el verificador confirmó ese error y descartó otro inventado, y el revisor no aprobó la corrección porque
+  la frase en euskera estaba mal construida. Desde entonces ese motivo le llega al verificador la noche siguiente.
 - La pieza del 14-12-2026 se corrigió con el mismo programa, con la fuente abierta a mano.

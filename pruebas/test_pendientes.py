@@ -110,6 +110,8 @@ class Pendientes(unittest.TestCase):
         for p in (cifra, enlace, falta, self.propuesta(i, antes="No está en {} ninguna vez"), self.propuesta(i, nota={"es": "x"})):
             self.assertNotIn("CORREGIDO", self.corrige(p))
         self.assertNotIn("CORREGIDO", self.corrige(self.propuesta(i), aprobado=False))
+        self.corre("errores", "2026-12-16")   # el motivo del revisor le llega al verificador la noche siguiente
+        self.assertIn("Por qué no se resolvió la última vez", (self.r / "ediciones-borrador/2026-12-16-errores.md").read_text())
         for l in self.P.LENGUAS:
             self.assertNotIn("correccion", self.pieza(l))
 
