@@ -24,6 +24,10 @@ falsa sobre el propio diario y la llufa en la cabecera. Juanjo quitó el aviso d
   sitio; su página lleva `noindex` y no entra en el buscador del diario.
 - **Desde el día siguiente**, en la hemeroteca, lleva un rótulo discreto («Inocentada del 28 de diciembre»), para que
   quien la encuentre meses después sepa qué es. El 28 no lo lleva.
+- **Una fuente que descubre la broma**: al pie de la noticia, en «Comprobado en», el enlace «Acta de la reunión de la
+  redacción» lleva a lo que cuenta la Wikipedia de las inocentadas, en la lengua de cada edición y, si lo tiene, en su
+  apartado de las bromas. No se dice adónde lleva: quien va a comprobar la noticia lo descubre. Lo propuso Juanjo el
+  26-12-2026 («sin decir lo que hay»); el rótulo es del agente, aprobado por él.
 - **La llufa**: ese día, Tiza lleva colgado en la cabecera el muñequito de papel de la broma tradicional
   (`fiestas.LLUFA`). Sale aunque no haya noticia.
 - **La escribe el agente y la aprueba Juanjo antes**; no la escribe un agente de noche, porque una broma que nadie
