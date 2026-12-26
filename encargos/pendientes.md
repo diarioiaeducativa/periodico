@@ -1,4 +1,4 @@
-# Lo que queda pendiente (ADR 0128)
+# Lo que queda pendiente
 
 Para el redactor y el revisor.
 
