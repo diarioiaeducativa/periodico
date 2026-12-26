@@ -36,4 +36,6 @@ falsa sobre el propio diario y la llufa en la cabecera. Juanjo quitó el aviso d
   la noticia en la portada y su página en las cinco ediciones, en el ordenador (1.280 px, tema claro y oscuro) y en el
   móvil (390 px, en euskera), sin errores; el rótulo de la hemeroteca en el número del día anterior; la página sin
   `data-pagefind-body` y con `noindex`, y fuera de `sitemap.xml`, `sitemap-news.xml` e `indice/diario.json`.
-- Pendiente: repasarla con Juanjo el 27-12-2026 («lo repasaremos el dia de antes») y el número real del 28-12-2026.
+- El 26-12-2026, repasada con Juanjo en una copia montada sobre el número de ese día: «Tras un año de agentes» pasó a
+  «Tras dos meses de agentes» en las cinco lenguas, porque el diario empezó a finales de octubre.
+- Pendiente: el número real del 28-12-2026.
