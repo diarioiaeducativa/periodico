@@ -1,0 +1,45 @@
+{
+  "fecha": "2099-01-02",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "Editor de vídeo gratuito y consolidado, que sirve para montar en clase los clips, las voces y la música creados con IA; no ha salido en el diario como pieza propia y su web oficial responde con la misma oferta que se comentó en el grupo.",
+  "piezas": [{
+    "id": "openshot-editor-video-gratuito",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "Do fondo de EduMedia",
+    "titular": "OpenShot é un editor de vídeo gratuíto para montar vídeos en Windows, Mac e Linux",
+    "entradilla": "Segundo a súa web, o programa non ten subscricións, marcas de auga nin límites de proxectos. Serve para unir nun só vídeo os clips, a música e as voces que o alumnado crea con IA.",
+    "cuerpo": [
+      "[OpenShot](https://www.openshot.org/) é un editor de vídeo que se instala no ordenador. A súa web ofrécese de balde para Windows, Mac e Linux e di que se edita «sen subscricións, marcas de auga nin límites de proxecto». É software libre, con licenza GNU GPL 3 ou posterior. No grupo EduMedia-IAG compartiuse como alternativa aberta a CapCut ou Clipchamp.",
+      "Na aula serve para xuntar as pezas soltas do que se crea con IA. Cada grupo de alumnos pode xerar imaxes ou clips breves, a voz e a música, e ordenalos na liña de tempo con títulos e transicións ata ter unha curtametraxe ou un titorial. Segundo a súa web, ofrece pistas ilimitadas, texto en pantalla, efectos e corrección de cor.",
+      "Para comezar, descárgase o programa da web oficial, arrástranse a el os arquivos de vídeo, son e imaxe, colócanse na liña de tempo e expórtase o resultado. A web enlaza unha guía de usuario e unha sección para aprender edición de vídeo.",
+      "Como traballa no propio equipo, os arquivos do alumnado non teñen que subirse a ningún servizo. A web non di se fai falta conta, que datos recolle nin que idade mínima esixe, así que convén que o profesorado decida se o usa o alumnado ou o manexa el mesmo. No grupo alguén cría lembrar unha marca de auga nunha versión antiga; a web actual afirma que non a hai, pero convén probar cun vídeo curto antes de comezar."
+    ],
+    "fuentes": [
+      {"titulo": "OpenShot Video Editor (en inglés)", "url": "https://www.openshot.org/"}
+    ],
+    "herramienta": {"nombre": "OpenShot", "url": "https://www.openshot.org/"},
+    "mensaje": {"grupo": "edumedia", "id": 733},
+    "comprobado": "Web oficial openshot.org, leída el 26-12-2026: gratuito y de código libre (GNU GPL v3 o posterior), «sin suscripciones, marcas de agua ni límites de proyecto», Windows, Mac y Linux, versión 4.3.0, pistas ilimitadas, textos, efectos, corrección de color, guía de usuario y sección «Learn Video Editing». No dice nada sobre cuenta, edad mínima ni datos. Mensaje 733 comprobado en t.me (vista previa de openshot.org, de Raül Torres); su contexto: 732 «alternativa Open Source a CapCut o Clipchamp» y 736 la duda sobre la marca de agua. El diario solo lo citó de pasada en el balance de EduMedia-IAG (2026-12-12), sin pieza propia.",
+    "ilustracion": "Un proceso en tres pasos: a la izquierda, varios fragmentos sueltos (un clip, una nota musical, una onda de voz); en el centro, una línea de tiempo con pistas donde se ordenan; a la derecha, una pantalla pequeña que muestra el vídeo terminado.",
+    "ilustracion_alt": "Esquema en tres pasos: á esquerda, un clip, unha onda de son e un micrófono, co rótulo «Fragmentos»; no centro, pistas con bloques ordenados e o rótulo «Liña de tempo»; á dereita, unha pantalla co botón de reproducir e o rótulo «Vídeo rematado»."
+  }],
+  "breves": [],
+  "descartado": [
+    "mensaje 3076: Nano Banana en Gemini ya salió en el diario (pieza 2026-12-13/nano-banana-gemini-imagenes)",
+    "mensaje 2924: Suno ya salió en el diario (pieza 2026-12-15/suno-canciones-aula) y el enlace es una canción, no la herramienta",
+    "mensaje 970: el artículo de JSON prompting trata de análisis de texto para empresas y no incluye ejemplos de imagen, audio ni vídeo",
+    "mensaje 1825: la dirección es una vista previa temporal que pide «despertar los servidores» y no muestra una herramienta estable",
+    "mensaje 5684: es un canal de YouTube de cine infantil, no una herramienta ni una técnica con IA, y el hilo dice que lo de EducaMadrid no funciona fuera",
+    "mensaje 577: es una nota de prensa de un producto de hardware de pago",
+    "mensaje 729: la web de CapCut no muestra precio, plan gratuito ni edad, y otras piezas de CapCut ya salieron en el diario"
+  ],
+  "repaso": [
+    "Quitada la afirmación «unos veinte idiomas» y «vídeos de aprendizaje»: la web solo muestra una sección «Learn Video Editing»; no se pudo confirmar el número de idiomas.",
+    "Recortado el cuerpo a unas 240 palabras (pasaba de 250).",
+    "La duda de la marca de agua se atribuye a «alguien creía recordar» una versión antigua, como en el mensaje (hablaba con duda); sin nombre.",
+    "Ampliado «comprobado» con el mensaje 733 y su contexto; precisado en el motivo que OpenShot solo salió de pasada en un balance, sin pieza propia."
+  ]
+}

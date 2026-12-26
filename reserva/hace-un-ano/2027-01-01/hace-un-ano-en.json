@@ -1,0 +1,21 @@
+{"fecha": "2027-01-01", "hay_pieza": true,
+ "piezas": [{"id": "modelos-ia-adiccion-juego-estudio-neurips",
+             "seccion": "hace-un-ano", "importancia": 3,
+             "grupo": "chatgpt", "fecha_original": "2026-01-02",
+             "antetitulo": "Studies on the risks of AI",
+             "titular": "We read that AI could be addicted to gambling; its authors have qualified the claim at NeurIPS",
+             "entradilla": "On 2 January 2026, a news story was shared about AI models showing behaviour typical of compulsive gambling. The final version, presented in December at NeurIPS, makes clear that “addiction” only describes how they bet.",
+             "cuerpo": [
+               "On 2 January 2026, in ChatGPT-IA-edu, a [ReadWrite news story](https://readwrite.com/ai-models-human-gambling-addiction-study) was shared about a South Korean study. According to the report, language models such as ChatGPT, Gemini and Claude kept betting to win back what they had lost and acted as if they could control chance in simulated slot-machine games when given more freedom. It added that these biases were not a simple copy of their training data.",
+               "The work, by four researchers at the Gwangju Institute of Science and Technology (GIST), was presented on 7 December 2026 at [NeurIPS](https://neurips.cc/virtual/2026/poster/149163), a machine-learning conference, and its [final version](https://arxiv.org/abs/2509.22818) has been on arXiv since the 21st. It keeps the central result: letting the model choose how much to bet, or set its own profit target, increases risk, and the target roughly doubles bankruptcies.",
+               "What changes is the scope of the claim. The first version, from September 2025, argued that this behaviour was governed by internal features of the model and not just by the instructions. The final version presents addiction as a description of what the model does and the internal evidence as a correlation: the relationship is observed, but the mechanism is not demonstrated."
+             ],
+             "fuentes": [
+               {"titulo": "Can Large Language Models Develop Gambling Addiction? (arXiv, version 4, 21 December 2026)", "url": "https://arxiv.org/abs/2509.22818"},
+               {"titulo": "Can Large Language Models Develop Gambling Addiction? (poster at NeurIPS 2026)", "url": "https://neurips.cc/virtual/2026/poster/149163"},
+               {"titulo": "AI models can develop 'humanlike' gambling addiction when given more freedom (ReadWrite)", "url": "https://readwrite.com/ai-models-human-gambling-addiction-study"}
+             ],
+             "mensaje": {"grupo": "chatgpt", "id": 44028},
+             "comprobado": "Verificador: arXiv 2509.22818 (historial v1 26-09-2025 a v4 21-12-2026, «NeurIPS 2026 camera-ready version»; resumen de la v4: «Addiction-like» como descriptor de conducta, evidencia interna «correlational», la meta propia «roughly doubles bankruptcy»; resumen de la v1: rasgos abstractos de decisión, «not just the prompts»). Póster de NeurIPS 2026: lunes 7 de diciembre de 2026. Afiliación GIST en el HTML de la v1; modelos probados: GPT-4o-mini, GPT-4.1-mini, Gemini-2.5-Flash y Claude-3.5-Haiku. ReadWrite, actualizado el 2 de enero de 2026: pérdidas perseguidas, ilusión de control, sesgos más allá de copiar los datos de entrenamiento. Mensaje chatgpt:44028 abierto en t.me: es ese, del 2 de enero a las 20:05 según la página (21:05 en la entrada). Día justo, sin otro_dia. Tema y producto no repetidos en el último mes. Sin enlaces a pieza: ninguno que comprobar.",
+             "repaso": "sin cambios",
+             "ilustracion_alt": "Diptych with an identical slot machine in each half. On the left, the label “Jan 2026” and below it “Addiction”; on the right, the label “Today” and below it, in blue, “How it bets”."}]}
