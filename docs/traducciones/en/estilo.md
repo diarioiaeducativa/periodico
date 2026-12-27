@@ -1,4 +1,4 @@
-<!-- origen: 80771752592a346d -->
+<!-- origen: 7d0895979c0591b7 -->
 # Educational AI Daily style book
 
 How the paper writes. It applies to every agent that writes, reviews, translates or summarises anything the public will read (articles, briefs, features, “A year ago”, weekly comments, notices, texts for social media and videos) and to the people who maintain the paper. Read it in full before starting.
@@ -47,6 +47,7 @@ What follows is what all tasks have in common. Each task also has its own guide 
 - **The author of a resource they have published themselves is named** (an application, a guide, a document), as a credit (“creada por…”), with the name that appears in the resource itself or the full name of the person who publishes it. A first name does not identify anyone: if the resource does not say who makes it, “su autor”, and the article says the website does not indicate it. A surname is never completed.
 - **Who is who is told by the mark on the material, not by the name** (ADR 0066): the authors of the paper are only the messages marked `[autor del diario: …]`; another person with the same first name is another person. The marks are not published.
 - **The paper’s authors, like anyone else**: they are named as credits for their resources just like the others, with the full name they sign the paper with, even if they use another in the groups.
+- **A surname with “de”, cited on its own, takes a capital on the particle**: “Juan José de Haro” with the first name and “De Haro” without it, never just “Haro”.
 - **Posts and titles only if they have to do with the news** (administering a group, being responsible for the paper): otherwise the person is just another teacher. That a resource belongs to an author of the paper does not make it relevant: “responsable de este diario” goes in only if the article is about the paper itself.
 - **If the article is about the paper itself, it says so** in those words (“este diario”).
 - **Students**: nothing that identifies them is published (name, image, or school and year together), even if they appear in the shared material. Of a tool for the classroom, it is said, according to its conditions, whether it asks for students’ data and whether it uses them to train its models; if this is not stated, that is said.

@@ -1,4 +1,4 @@
-<!-- origen: 80771752592a346d -->
+<!-- origen: 7d0895979c0591b7 -->
 # Libro de estilo do Diario de IA Educativa
 
 Como escribe o diario. Vale para todo axente que escribe, revisa, traduce ou resume algo que vai
@@ -106,6 +106,8 @@ para os días sen noticias) están en «Como se fai o diario», `docs/como-se-ha
   outra persoa. As marcas non se publican.
 - **Os autores do diario, coma calquera**: nómeanse como crédito dos seus recursos igual que os
   demais, co nome completo co que asinan o diario, aínda que nos grupos usen outro.
+- **Un apelido con «de», citado só, leva a partícula en maiúscula**: «Juan José de Haro» co nome diante e
+  «De Haro» sen el, nunca «Haro» a secas.
 - **Os cargos, só se teñen que ver coa noticia** (administrar un grupo, ser responsable do
   diario): se non, a persoa é un docente máis. Que un recurso sexa dun autor do diario non fai que teña
   que ver: «responsable de este diario» só vai se o artigo trata do propio diario.

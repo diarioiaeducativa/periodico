@@ -1,4 +1,4 @@
-<!-- origen: 80771752592a346d -->
+<!-- origen: 7d0895979c0591b7 -->
 # Hezkuntzako AA Egunkariaren estilo-liburua
 
 Egunkariak nola idazten duen. Publikoak irakurriko duen edozer idazten, berrikusten, itzultzen edo laburtzen duen
@@ -103,6 +103,8 @@ formatua, abisuen tonua, bineta…); hemengo arau bat zeregin batean ez bada apl
   Markak ez dira argitaratzen.
 - **Egunkariaren egileak, edonor bezala**: beren baliabideen kreditu gisa aipatzen dira, beste guztiak bezala,
   egunkarian sinatzen duten izen osoarekin, taldeetan beste bat erabiltzen badute ere.
+- **«de» duen abizena bakarrik aipatzen denean, partikula maiuskulaz idazten da**: «Juan José de Haro» izena aurretik
+  duela, eta «De Haro» izenik gabe; inoiz ez «Haro» soilik.
 - **Kargu-izenak, albisteari lotuta badaude bakarrik** (talde bat administratzea, egunkariaren arduraduna izatea):
   bestela, pertsona irakasle bat gehiago da. Baliabide bat egunkariaren egile batena izateak ez du lotura sortzen:
   «responsable de este diario» artikuluak egunkariaz berari hitz egiten badu bakarrik jartzen da.

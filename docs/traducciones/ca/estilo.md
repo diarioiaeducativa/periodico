@@ -1,4 +1,4 @@
-<!-- origen: 80771752592a346d -->
+<!-- origen: 7d0895979c0591b7 -->
 # Llibre d'estil del Diari d'IA Educativa
 
 Com escriu el diari. Val per a tot agent que escriu, revisa, tradueix o resumeix alguna cosa que llegirà el
@@ -104,6 +104,8 @@ notícies) són a «Com es fa el diari», `docs/como-se-hace.md`.
   persona. Les marques no es publiquen.
 - **Els autors del diari, com qualsevol**: es nomenen com a crèdit dels seus recursos igual que els altres,
   amb el nom complet amb què signen el diari, encara que als grups en facin servir un altre.
+- **Un cognom amb «de», citat sol, porta la partícula en majúscula**: «Juan José de Haro» amb el nom al davant i
+  «De Haro» sense, mai «Haro» tot sol.
 - **Els càrrecs, només si tenen a veure amb la notícia** (administrar un grup, ser responsable del diari):
   si no, la persona és un docent més. Que un recurs sigui d'un autor del diari no ho fa tenir a veure:
   «responsable de este diario» només hi va si l'article tracta del mateix diari.
