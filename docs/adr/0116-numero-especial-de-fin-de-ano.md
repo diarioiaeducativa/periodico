@@ -58,8 +58,15 @@ antes de que salga.
 - El 03-12-2026, el especial entero con sus agentes en una copia (datos hasta el 2-12 y el balance de EduMedia-IAG de
   la prueba): material, viñeta del año («pieza»: «ano»), reportaje con sus doce meses, traducciones y portada. La
   comprobación de los meses, pasada después sobre ese resultado, encuentra el fallo de marzo.
-- Visto por Juanjo el 03-12-2026 («todo bien»). Pendiente: la prueba con los tres balances (27-12-2026) y la primera
-  noche real, la del 30-12-2026.
+- Visto por Juanjo el 03-12-2026 («todo bien»).
+- El 27-12-2026, la prueba con los tres balances ya publicados, en una copia y con la fecha de verdad (30-12-2026), con
+  los pasos de `noche.sh` que le tocan: material, viñeta del año, reportaje, traducciones, avisos, estilo, web y
+  maqueta. Salió entera en 25 minutos. Los doce meses enlazan mensajes de su mes y su grupo, y los 40 enlaces a
+  mensajes existen. Sacó tres fallos, arreglados ese día: las tarjetas de los balances, en tres columnas a 840 px,
+  dejaban un hueco (hasta 56rem van una debajo de otra); los tres balances que el encargo pide en `relacionadas` no
+  salían, porque esa lista solo miraba las piezas diarias y no los reportajes; y su rótulo decía «En el diario esta
+  semana» sobre piezas de noviembre (si alguna es de otra semana, dice «Más en el diario»).
+- Pendiente: la primera noche real, la del 30-12-2026.
 
 ## Consecuencias
 

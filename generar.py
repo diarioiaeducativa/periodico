@@ -2970,13 +2970,16 @@ def articulo_reportaje(prof, ruta, d, r, eds):
     fuentes = "".join(f'<li>{enlace(f["url"], e(f["titulo"]))}</li>' for f in r.get("fuentes", []))
     comprobado = (f'<section class="comprobado" data-pagefind-ignore aria-labelledby="comp-{e(r["id"])}"><h2 id="comp-{e(r["id"])}">'
                   f'{L["comprobado"]}</h2><ul>{fuentes}</ul></section>') if fuentes else ""
-    piezas = {(x["fecha"], x["id"]): x for x in (p for dd in eds for p in dd["piezas"])}
+    piezas = {(x["fecha"], x["id"]): x for dd in eds for x in dd["piezas"] + ([dd["reportaje"]] if dd.get("reportaje") else [])}
     rel = [piezas[(x.get("fecha"), x.get("id"))] for x in r.get("relacionadas", []) if (x.get("fecha"), x.get("id")) in piezas]
     relacionadas = ""
     if rel:
         items = "".join(f'<li><span class="fecha-pieza">{fecha_corta(publicacion(x["fecha"]))}</span>'
                         f'<a href="{href(prof, x)}">{e(x["titular"])}</a></li>' for x in rel)
-        relacionadas = f'<aside class="mas sec-reportaje" aria-labelledby="t-rel"><h2 id="t-rel">{L["en_el_diario"]}</h2><ul>{items}</ul></aside>'
+        # Un balance del año o un especial enlaza piezas de otras semanas: entonces no se dice «esta semana» (ADR 0116)
+        semana = (datetime.date.fromisoformat(r["fecha"]) - datetime.timedelta(days=6)).isoformat()
+        rotulo = L["en_el_diario"] if all(x["fecha"] >= semana for x in rel) else L["mas_diario"]
+        relacionadas = f'<aside class="mas sec-reportaje" aria-labelledby="t-rel"><h2 id="t-rel">{rotulo}</h2><ul>{items}</ul></aside>'
     compartir, plantilla = acciones(d["fecha"], r, ruta, d, eds, reportaje=True)
     cab = cabeza_pieza(f"""<p class="antetitulo">{e(r.get("antetitulo"))}</p>
     <h1 class="titular">{sin_viuda(e(r["titular"]))}</h1>
