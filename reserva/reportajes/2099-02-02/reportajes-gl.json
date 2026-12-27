@@ -1,0 +1,113 @@
+{
+  "fecha": "2099-02-02",
+  "hay_reportaje": true,
+  "motivo": "Véase el original en castellano.",
+  "id": "coste-ambiental-ia-cifras",
+  "antetitulo": "Impacto ambiental da IA",
+  "titular": "O gasto de auga e de electricidade da IA é real, pero cada cifra mide unha cousa distinta",
+  "entradilla": "A guía do Ministerio de Educación repite que unha consulta á IA gasta dez veces máis electricidade ca unha busca e que entre dez e cincuenta preguntas consomen medio litro de auga. Esta reportaxe rastrexa de onde saen esas cifras e as que publican as empresas, que obriga xa a declarar a normativa europea e como levar a cuestión á aula con datos e sen custo.",
+  "apartados": [
+    {
+      "ladillo": "As dúas cifras da guía do Ministerio veñen de 2023",
+      "parrafos": [
+        "«Gasta moita auga» foi un dos argumentos que se oíron nun claustro para non usar a IA, segundo [se contou en ChatGPT-IA-edu en outubro de 2025](https://t.me/ChatGPTedu/41255). A [Guía sobre el uso de la inteligencia artificial en el ámbito educativo (PDF)](https://run.gob.es/dra7841a) do INTEF, na súa versión 2.0 de setembro de 2026, dá dúas cifras no seu apartado sobre a dimensión ambiental: que «una sola consulta a una IA generativa consume diez veces más electricidad que una búsqueda tradicional» e que «una interacción de entre diez y cincuenta preguntas equivale al consumo de medio litro de agua potable». Como [recolleu o diario ao reseñar a guía](pieza:2026-11-16/intef-guia-ia-v2), son datos doutras fontes que a guía non verifica pola súa conta.",
+        "A primeira procede do informe [Electricity 2024 (PDF)](https://iea.blob.core.windows.net/assets/6b2fd954-2017-408e-bf08-952fdd62118a/Electricity2024-Analysisandforecastto2026.pdf) da Axencia Internacional da Enerxía (AIE), que compara os 0,3 watts hora (Wh) dunha busca típica en Google cos 2,9 Wh dunha petición a ChatGPT. Un watt hora é a enerxía que gasta nunha hora un aparello dun watt. Segundo a análise «[How much energy does ChatGPT use?](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use)», da organización de investigación Epoch AI (febreiro de 2025), esa cifra, duns 3 Wh, sae dun cálculo de Alex de Vries de 2023, e os 0,3 Wh da busca, dunha estimación de Google de 2009. Con respostas máis curtas, chips máis modernos e un modelo máis pequeno, Epoch AI estima uns 0,3 Wh para unha consulta típica a GPT-4o, e entre 0,1 e 4 Wh con outros supostos.",
+        "A cifra da auga vén do estudo «[Making AI Less “Thirsty”](https://arxiv.org/abs/2304.03271)», de Pengfei Li, Jianyi Yang, Mohammad A. Islam e Shaolei Ren, das universidades de California en Riverside e de Texas en Arlington, publicado en abril de 2023 e revisado en marzo de 2025. Calcula que o modelo GPT-3 consome a auga dunha botella de 500 mililitros por cada 10 a 50 respostas de lonxitude media, segundo cando e onde funcione, e suma a auga que se evapora ao refrixerar os servidores de Microsoft nos Estados Unidos e a das centrais que producen a súa electricidade. Ningunha destas cifras é inventada, pero cada unha describe un modelo e uns supostos concretos."
+      ]
+    },
+    {
+      "ladillo": "Google, OpenAI e Mistral contan cousas distintas",
+      "parrafos": [
+        "Desde 2025, algunhas empresas publican o seu propio cálculo. Google presentou o 21 de agosto de 2025, no seu blog «[How much energy does Google’s AI use? We did the math](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference)» e nun [informe técnico](https://arxiv.org/abs/2508.15734), a pegada da consulta de texto mediana nas aplicacións de Gemini, con datos de maio de 2025: 0,24 Wh, 0,03 gramos de CO₂ equivalente e 0,26 mililitros de auga, unhas cinco pingas segundo a empresa. Inclúe as máquinas en reserva e a refrixeración, pero a auga é só a que consome o centro de datos, e non conta o adestramento, as imaxes nin o vídeo. A empresa advirte de que ningún terceiro independente verificou os datos.",
+        "OpenAI non publicou un método. O seu director executivo, Sam Altman, escribiu na entrada «[The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity)» do seu blog que a consulta media a ChatGPT usa uns 0,34 Wh e uns 0,000085 galóns de auga, arredor de 0,3 mililitros, sen explicar que inclúe. A empresa francesa Mistral AI publicou o 22 de xullo de 2025 «[Our contribution to a global environmental standard for AI](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai)», unha análise de ciclo de vida feita coa consultora Carbone 4 e a axencia francesa de transición ecolóxica (ADEME). Segundo esa análise, que a empresa presenta como unha primeira aproximación, unha resposta de 400 tokens (os fragmentos de palabra cos que traballan estes modelos) do seu asistente Le Chat supón 1,14 gramos de CO₂ equivalente e 45 mililitros de auga, porque conta tamén a fabricación dos servidores.",
+        "Que Google dea 0,26 mililitros e Mistral 45 non é unha contradición: a primeira mide a auga de refrixeración do centro de datos; a segunda, o ciclo de vida, incluída a fabricación; o estudo de Li e os seus colegas, a refrixeración e a electricidade dun modelo anterior, GPT-3. **Antes de comparar dúas cifras hai que saber que conta cada unha**: unha consulta ou o total, só o uso ou tamén o adestramento e a fabricación, a auga do centro de datos ou tamén a das centrais eléctricas, e de que ano son o modelo e os chips. Salvo as de Epoch AI e as de Li e os seus colegas, son cifras das propias empresas."
+      ],
+      "tabla": {
+        "titulo": "Que mide cada cifra sobre unha consulta a un asistente de IA",
+        "columnas": ["Fonte", "Cifra", "Que conta"],
+        "filas": [
+          ["AIE, Electricity 2024 (con datos de 2023)", "2,9 Wh por petición a ChatGPT; 0,3 Wh por busca en Google", "Estimación externa; a da busca é de 2009"],
+          ["Epoch AI (2025)", "Uns 0,3 Wh por consulta típica a GPT-4o", "Estimación externa con respostas duns 500 tokens; de 0,1 a 4 Wh segundo os supostos"],
+          ["OpenAI, Sam Altman (2025)", "0,34 Wh e uns 0,3 ml de auga", "Consulta media; sen método publicado"],
+          ["Google (2025)", "0,24 Wh, 0,03 g de CO₂ eq. e 0,26 ml de auga", "Consulta de texto mediana en Gemini, maio de 2025; auga de refrixeración do centro de datos"],
+          ["Mistral AI (2025)", "1,14 g de CO₂ eq. e 45 ml de auga", "Resposta de 400 tokens en Le Chat; ciclo de vida, incluída a fabricación"],
+          ["Li, Yang, Islam e Ren (2023-2025)", "500 ml por cada 10 a 50 respostas", "GPT-3; refrixeración e auga das centrais eléctricas"]
+        ],
+        "nota": "As cifras de Google, OpenAI e Mistral AI son das propias empresas; Google indica que as súas non as verificou un terceiro independente. Os 0,3 ml de OpenAI son a conversión de 0,000085 galóns."
+      }
+    },
+    {
+      "ladillo": "A AIE prevé que os centros de datos dobren o seu consumo",
+      "parrafos": [
+        "Que cada consulta gaste pouco non significa que o conxunto gaste pouco. Segundo o informe [Energy and AI](https://www.iea.org/reports/energy-and-ai/executive-summary) da AIE, de 2025, os centros de datos consumiron en 2024 uns 415 teravatios hora (TWh), arredor do 1,5 % da electricidade mundial; un teravatio hora son mil millóns de quilowatts hora. No seu escenario base, a cifra multiplicarase por máis de dous, ata uns 945 TWh en 2030, e a IA é o principal motor dese aumento. Europa supuxo en 2024 o 15 % dese consumo.",
+        "Os informes anuais das empresas mostran a mesma tendencia. Segundo o [Environmental Report 2026 (PDF)](https://sustainability.google/files/google-2026-environmental-report.pdf) de Google, publicado o 30 de xuño de 2026, os seus centros de datos consumiron 42,4 TWh de electricidade en 2025, fronte a 30,6 en 2024 e 17,4 en 2021. O seu consumo total de auga pasou de 8 135 a 10 869 millóns de galóns entre 2024 e 2025, uns 41 000 millóns de litros. No seu [resumo en castelán](https://blog.google/intl/es-419/noticias-de-la-empresa/2026-environmental-report/), a empresa afirma que igualou todo o seu consumo eléctrico con compras de enerxía renovable e que repuxo o equivalente ao 78 % da auga doce que consumiu.",
+        "En ChatGPT-IA-edu este debate vén de lonxe. En outubro de 2024, a raíz da [noticia de que Google recorría á enerxía nuclear](https://t.me/ChatGPTedu/16121), sostívose que [non pesa só desenvolver os modelos, senón o uso de todos](https://t.me/ChatGPTedu/16193) e que [tamén gastan as redes sociais e os móbiles](https://t.me/ChatGPTedu/16205). Outra voz [rexeitou que as empresas se estean tomando isto en serio](https://t.me/ChatGPTedu/16139), e outra expuxo que [a «IA verde», con modelos máis pequenos e eficientes, está aínda nunha fase inicial](https://t.me/ChatGPTedu/17804)."
+      ],
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Electricidade consumida polos centros de datos de Google",
+        "unidad": "TWh",
+        "etiquetas": ["2021", "2022", "2023", "2024", "2025"],
+        "series": [{"nombre": "Centros de datos de Google", "valores": [17.4, 20.6, 24.0, 30.6, 42.4]}],
+        "fuente": {"titulo": "Environmental Report 2026 (Google)", "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"},
+        "nota": "Datos da propia empresa (táboa «Electricity consumption», fila «Data centers»), dados en MWh e arredondados aquí a unha décima de TWh."
+      }
+    },
+    {
+      "ladillo": "Europa obriga a declarar a auga dos centros de datos",
+      "parrafos": [
+        "A normativa europea pide datos aos centros de datos, non a cada consulta. A [Directiva (UE) 2023/1791 de eficiencia enerxética (PDF)](https://www.boe.es/doue/2023/231/L00001-00111.pdf) obriga desde o 15 de maio de 2024, e despois cada ano, os centros de datos con polo menos 500 quilowatts de potencia para os seus equipos informáticos a facer pública a información do seu anexo VII, salvo os segredos comerciais. O [Regulamento Delegado (UE) 2024/1364 (PDF)](https://www.boe.es/doue/2024/1364/L00001-00017.pdf) concreta que se comunica, entre outras cousas a enerxía consumida e a auga que entra no centro. Segundo o [Ministerio para a Transición Ecolóxica](https://www.miteco.gob.es/en/energia/eficiencia/centros-de-datos/preguntas-frecuentes.html), os datos de cada centro son confidenciais e só se publican agregados. A [Comisión Europea](https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en) publícaos nun panel e o 21 de setembro de 2026 propuxo un sistema común de cualificación do uso de enerxía e auga destes centros.",
+        "Para os modelos, o [Regulamento (UE) 2024/1689 de intelixencia artificial (PDF)](https://www.boe.es/doue/2024/1689/L00001-00144.pdf) esixe aos provedores de modelos de uso xeral, como os que hai detrás de ChatGPT ou Gemini, documentar «el consumo de energía conocido o estimado del modelo» (anexo XI). Esa documentación é para a Oficina de IA e as autoridades nacionais, que poden pedila (artigo 53), non para o público. Aplicado á aula, ningunha destas obrigas recae nun docente nin nun centro educativo, e ningunha norma obriga unha empresa a publicar o que gasta cada consulta: as cifras por consulta que circulan son voluntarias ou de investigadores externos. Mistral AI e Li e os seus colegas piden, precisamente, que se publiquen con criterios comúns."
+      ]
+    },
+    {
+      "ladillo": "Na aula pódese rastrexar unha cifra e medir a súa escala",
+      "parrafos": [
+        "O tema ten sitio no currículo. O [Real Decreto 217/2022](https://www.boe.es/eli/es/rd/2022/03/29/217/con) inclúe en Tecnoloxía e Dixitalización da ESO o bloque «Tecnología sostenible», co «impacto social y ambiental» do desenvolvemento tecnolóxico. O [marco AILit da OCDE e a Comisión Europea (PDF)](https://ailiteracyframework.org/pdfs/framework_pdf/AILF_es.pdf), que [o diario reseñou en novembro](pieza:2026-11-25/ailit-ocde-ue-marco), ten unha competencia para «comparar cómo los sistemas de IA consumen energía y recursos naturales». En EduMedia-IAG compartiuse a gradación das [prioridades de aprendizaxe sobre IA da CSTA](https://csteachers.org/ai-priorities/), a asociación estadounidense de profesorado de informática: [investigar nos primeiros cursos da ESO os impactos ambientais da IA](https://t.me/EduMediaIAG/1151) e [deseñar en 4.º e bacharelato maneiras de reducir os negativos](https://t.me/EduMediaIAG/1152).",
+        "Tres actividades gratuítas encaixan en calquera materia. A primeira, rastrexar unha cifra: seguir as dúas da guía do INTEF ata a AIE, De Vries ou Li e compararas coas de Google ou Epoch AI, preguntando que miden, de que ano son e quen as calcula. A segunda, medir a escala: se, segundo Google, unha consulta mediana equivale a uns nove segundos de televisión, o grupo pode estimar canto suma o seu uso dunha semana e compararo cos 42,4 TWh dos centros de datos de Google en 2025. Serve tamén a calculadora gratuíta [What Uses More?](https://what-uses-more.com/), de Jon Ippolito, que [se compartiu en ChatGPT-IA-edu](https://t.me/ChatGPTedu/38137) e avisa de que deixa fóra a fabricación dos equipos. A terceira, debater que custos e beneficios ten un uso concreto da IA na aula.",
+        "As decisións ao alcance dun docente tamén teñen datos. Segundo o informe «[Smarter, Smaller, Stronger](https://unesco.org.uk/site/assets/files/22732/394521eng.pdf)» (2025), da UNESCO coa University College London, acurtar as instrucións e as respostas reduce a enerxía máis dun 50 %, e usar un modelo pequeno e especializado en tarefas como traducir ou resumir, ata un 90 %. No estudo «[Power Hungry Processing](https://arxiv.org/abs/2311.16863)» de Alexandra Sasha Luccioni, Yacine Jernite e Emma Strubell, xerar unha imaxe gastaba de media máis de 60 veces o que xerar texto. O uso dunha clase é unha fracción mínima do total, e o total é a suma de moitos usos así; a guía do Ministerio pide algo que non depende da escala: **decidir en cada caso se usar a IA achega algo á aprendizaxe**. O [manual arxentino que o diario reseñou en novembro](pieza:2026-11-21/manual-ia-aula-abya-yala) xa levaba á aula o «dez veces» con datos de segunda man; coas fontes diante, esa mesma cifra serve para ensinar a preguntar que se mide."
+      ]
+    }
+  ],
+  "claves": [
+    "Google e OpenAI sitúan unha consulta de texto entre 0,24 e 0,34 Wh; os 2,9 Wh e o medio litro por 10 a 50 respostas son estimacións con modelos e supostos de 2023.",
+    "As cifras de auga por consulta van de 0,26 a 45 mililitros porque contan cousas distintas: só a refrixeración do centro de datos ou todo o ciclo de vida.",
+    "O conxunto medra: a AIE prevé que os centros de datos pasen duns 415 TWh en 2024 a uns 945 TWh en 2030, coa IA como principal motor.",
+    "A UE obriga os centros de datos grandes a declarar enerxía e auga, pero ningunha norma obriga a publicar o que gasta cada consulta.",
+    "Rastrexar unha cifra ata a súa fonte e medir a súa escala son actividades gratuítas que encaixan en Tecnoloxía e Dixitalización e no marco AILit."
+  ],
+  "relacionadas": [
+    {"fecha": "2026-11-20", "id": "consejo-ue-competencias-ia"}
+  ],
+  "fuentes": [
+    {"titulo": "Guía sobre el uso de la inteligencia artificial en el ámbito educativo, versión 2.0, septiembre de 2026 (INTEF, PDF) (en castelán)", "url": "https://run.gob.es/dra7841a"},
+    {"titulo": "Electricity 2024: Analysis and forecast to 2026 (Axencia Internacional da Enerxía, PDF) (en inglés)", "url": "https://iea.blob.core.windows.net/assets/6b2fd954-2017-408e-bf08-952fdd62118a/Electricity2024-Analysisandforecastto2026.pdf"},
+    {"titulo": "How much energy does ChatGPT use? (Josh You, Epoch AI, febreiro de 2025) (en inglés)", "url": "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use"},
+    {"titulo": "Making AI Less “Thirsty”: Uncovering and Addressing the Secret Water Footprint of AI Models (Li, Yang, Islam e Ren, arXiv) (en inglés)", "url": "https://arxiv.org/abs/2304.03271"},
+    {"titulo": "Power Hungry Processing: Watts Driving the Cost of AI Deployment? (Luccioni, Jernite e Strubell, arXiv) (en inglés)", "url": "https://arxiv.org/abs/2311.16863"},
+    {"titulo": "How much energy does Google’s AI use? We did the math (Google Cloud, 21 de agosto de 2025) (en inglés)", "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"},
+    {"titulo": "Measuring the environmental impact of delivering AI at Google Scale (Google, arXiv) (en inglés)", "url": "https://arxiv.org/abs/2508.15734"},
+    {"titulo": "The Gentle Singularity (Sam Altman) (en inglés)", "url": "https://blog.samaltman.com/the-gentle-singularity"},
+    {"titulo": "Our contribution to a global environmental standard for AI (Mistral AI, 22 de xullo de 2025) (en inglés)", "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai"},
+    {"titulo": "Energy and AI, resumen ejecutivo (Agencia Internacional de la Energía, 2025) (en castelán)", "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"},
+    {"titulo": "Environmental Report 2026 (Google, PDF) (en inglés)", "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"},
+    {"titulo": "Lee nuestro 11.º informe anual de impacto ambiental (Google, 30 de junio de 2026) (en castelán)", "url": "https://blog.google/intl/es-419/noticias-de-la-empresa/2026-environmental-report/"},
+    {"titulo": "Directiva (UE) 2023/1791 relativa a la eficiencia energética (DOUE, PDF en el BOE) (en castelán)", "url": "https://www.boe.es/doue/2023/231/L00001-00111.pdf"},
+    {"titulo": "Reglamento Delegado (UE) 2024/1364 sobre el régimen de evaluación de centros de datos (DOUE, PDF en el BOE) (en castelán)", "url": "https://www.boe.es/doue/2024/1364/L00001-00017.pdf"},
+    {"titulo": "Centros de datos: preguntas frecuentes (Ministerio para la Transición Ecológica y el Reto Demográfico) (en castelán)", "url": "https://www.miteco.gob.es/en/energia/eficiencia/centros-de-datos/preguntas-frecuentes.html"},
+    {"titulo": "Energy performance of data centres (Comisión Europea) (en inglés)", "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en"},
+    {"titulo": "Reglamento (UE) 2024/1689 de inteligencia artificial (DOUE, PDF en el BOE) (en castelán)", "url": "https://www.boe.es/doue/2024/1689/L00001-00144.pdf"},
+    {"titulo": "Real Decreto 217/2022, enseñanzas mínimas de la ESO (BOE, texto consolidado) (en castelán)", "url": "https://www.boe.es/eli/es/rd/2022/03/29/217/con"},
+    {"titulo": "Cómo preparar a los alumnos para la era de la IA: marco de competencias sobre IA para la educación primaria y secundaria (OCDE y Comisión Europea, PDF) (en castelán)", "url": "https://ailiteracyframework.org/pdfs/framework_pdf/AILF_es.pdf"},
+    {"titulo": "AI Learning Priorities for All K-12 Students (CSTA y AI4K12, 2025) (en inglés)", "url": "https://csteachers.org/ai-priorities/"},
+    {"titulo": "What Uses More? (Jon Ippolito, Learn with AI) (en inglés)", "url": "https://what-uses-more.com/"},
+    {"titulo": "Smarter, Smaller, Stronger: Resource-Efficient Generative AI & the Future of Digital Transformation (UNESCO, 2025, PDF) (en inglés)", "url": "https://unesco.org.uk/site/assets/files/22732/394521eng.pdf"}
+  ],
+  "mensaje": {"grupo": "chatgpt", "id": 16121},
+  "comprobado": "Véase o orixinal en castelán.",
+  "repaso": [
+    "Véase o orixinal en castelán."
+  ],
+  "ilustracion_alt": "Unha burbulla de chat co rótulo «1 consulta» reparte catro tiras que se alongan: un chip; chip e ventilador de refrixeración; chip, ventilador e raio da electricidade; e eses tres máis unha fábrica de servidores. Cada tira remata nun vaso de auga rotulado «Google: 0,26 ml», «OpenAI: uns 0,3 ml», «Li e outros: 10-50 ml» e «Mistral: 45 ml». Debaixo, unha lupa xunto á pregunta «Que conta esta cifra?».",
+  "ilustracion": "Infografía «Una consulta, cuatro cuentas»: véase o orixinal en castelán."
+}

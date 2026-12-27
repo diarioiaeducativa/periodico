@@ -1,0 +1,31 @@
+{
+ "fecha": "2027-01-02",
+ "hay_pieza": true,
+ "piezas": [
+  {
+   "id": "memoria-chatgpt-gemini-importar",
+   "seccion": "hace-un-ano",
+   "importancia": 3,
+   "ilustracion_alt": "Diptych. On the left, “Jan. 2026”: one chat passes to another chat by copying the profile by hand through a clipboard, “Copy by hand”. On the right, “Today”: one chat passes to another with “Import”, and a globe crossed out in red, “Not in Europe”.",
+   "grupo": "chatgpt",
+   "fecha_original": "2026-01-03",
+   "antetitulo": "Switching assistants",
+   "titular": "ChatGPT profiles used to be copied by hand; Gemini now imports them, but not in Europe",
+   "entradilla": "In January 2026, moving from ChatGPT to Gemini meant losing what the former remembered about each person. Since March 2026, Google has offered to bring over those memories and the conversations, though not in Spain.",
+   "cuerpo": [
+    "On 3 January 2026, in ChatGPT-IA-edu, someone with a ChatGPT subscription wondered whether to move to Google’s paid plan. Memory was holding them back: ChatGPT already stored how they worked and what they preferred. The group replied that Gemini did not build that kind of profile and only accepted a fixed set of instructions. As a workaround, it was suggested asking ChatGPT for a summary of the profile and pasting it into those instructions.",
+    "On 26 March 2026, Google [began offering a tool](https://blog.google/innovation-and-ai/products/gemini-app/switch-to-gemini-app/) that does almost the same: Gemini provides a text to paste into the other assistant, and its reply is added to Gemini’s memory. It also imports the conversation history from ChatGPT or Claude, in a compressed file of up to 5GB. The company also announced that the feature that consults earlier chats was being renamed “memory”.",
+    "According to its [help page](https://support.google.com/gemini/answer/16868299?hl=es), at the end of December 2026 the import works only with personal accounts of people over 18, not with those of schools or colleges, and is not available in the European Economic Area, the United Kingdom or Switzerland. Imported conversations may be used to train its models."
+   ],
+   "fuentes": [
+    {"titulo": "Make the switch: Bring your AI memories and chat history to Gemini (Google, 26 March 2026)", "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-to-gemini-app/"},
+    {"titulo": "Import data from other AI platforms into Gemini Apps (Google Help, in Spanish)", "url": "https://support.google.com/gemini/answer/16868299?hl=es"}
+   ],
+   "mensaje": {"grupo": "chatgpt", "id": 44032},
+   "comprobado": "Mensajes 44032, 44033 y 44037 del 03-01-2026 (ChatGPT-IA-edu) contrastados con la entrada; 44032 confirmado en t.me. Blog de Google del 26-03-2026, abierto por el verificador: importación de recuerdos (texto que se pega y se devuelve a Gemini) y de historial en ZIP; 'past chats' pasa a llamarse 'memory'; no para cuentas Business, Enterprise ni menores de 18, ni aún en EEE, Reino Unido y Suiza. Página de ayuda, abierta el 27-12-2026: solo cuentas personales (no trabajo, centro educativo ni supervisadas), 18 años, no disponible en EEE, Reino Unido ni Suiza, ZIP de hasta 5 GB, conversaciones guardadas en la actividad que Google usa para entrenar modelos. Nada parecido en publicado.txt ni en lo ya contado el último mes. Día justo, sin otro_dia. Unas 225 palabras.",
+   "repaso": [
+    "Quitado «un docente»: el mensaje no dice que lo sea."
+   ]
+  }
+ ]
+}

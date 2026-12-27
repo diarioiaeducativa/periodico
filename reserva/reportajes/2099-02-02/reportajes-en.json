@@ -1,0 +1,113 @@
+{
+  "fecha": "2099-02-02",
+  "hay_reportaje": true,
+  "motivo": "Reportaje de reserva (la semana no trae mensajes) sobre un tema de fondo que no caduca y que ningún reportaje ha tratado: el coste ambiental de la IA. Lleva años saliendo en ChatGPT-IA-edu (de 2023 a 2026, con debate entre posturas opuestas y con «gasta mucha agua» usado en un claustro como argumento para no usar IA) y en EduMedia-IAG como contenido curricular. La guía 2.0 del INTEF repite dos cifras («diez veces una búsqueda» y «medio litro por diez a cincuenta preguntas») cuyo origen y supuestos el profesorado no suele conocer: el reportaje las rastrea hasta su fuente, las compara con lo que publican las empresas y la AIE, explica qué obliga a informar la normativa europea y propone actividades gratuitas de aula. Idea única: el impacto es real, pero cada cifra mide una cosa distinta, y saber qué mide permite hablar de ello con datos.",
+  "id": "coste-ambiental-ia-cifras",
+  "antetitulo": "The environmental impact of AI",
+  "titular": "AI’s water and electricity use is real, but every figure measures something different",
+  "entradilla": "The Spanish education ministry’s guide repeats that a query to AI uses ten times more electricity than a web search and that between ten and fifty questions consume half a litre of water. This report traces where those figures come from, and those published by the companies, what European law already requires to be disclosed, and how to bring the issue into the classroom with data and at no cost.",
+  "apartados": [
+    {
+      "ladillo": "The guide’s two figures date from 2023",
+      "parrafos": [
+        "“It uses a lot of water” was one of the arguments heard in a staff meeting for not using AI, as [reported in ChatGPT-IA-edu in October 2025](https://t.me/ChatGPTedu/41255). The [Guide on the use of artificial intelligence in education (PDF)](https://run.gob.es/dra7841a) from INTEF, in its version 2.0 of September 2026, gives two figures in its section on the environmental dimension: that “a single query to a generative AI consumes ten times more electricity than a traditional search” and that “an interaction of between ten and fifty questions is equivalent to the consumption of half a litre of drinking water”. As [the paper noted when it reviewed the guide](pieza:2026-11-16/intef-guia-ia-v2), these are data from other sources that the guide does not verify itself.",
+        "The first comes from the report [Electricity 2024 (PDF)](https://iea.blob.core.windows.net/assets/6b2fd954-2017-408e-bf08-952fdd62118a/Electricity2024-Analysisandforecastto2026.pdf) by the International Energy Agency (IEA), which compares the 0.3 watt-hours (Wh) of a typical Google search with the 2.9 Wh of a request to ChatGPT. A watt-hour is the energy a one-watt device uses in an hour. According to the analysis “[How much energy does ChatGPT use?](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use)” by the research organisation Epoch AI (February 2025), that figure, of about 3 Wh, comes from a 2023 calculation by Alex de Vries, and the 0.3 Wh for a search from a 2009 Google estimate. With shorter answers, more modern chips and a smaller model, Epoch AI estimates about 0.3 Wh for a typical GPT-4o query, and between 0.1 and 4 Wh under other assumptions.",
+        "The water figure comes from the study “[Making AI Less ‘Thirsty’](https://arxiv.org/abs/2304.03271)”, by Pengfei Li, Jianyi Yang, Mohammad A. Islam and Shaolei Ren, of the University of California, Riverside, and the University of Texas at Arlington, published in April 2023 and revised in March 2025. It calculates that the GPT-3 model consumes the water in a 500-millilitre bottle for every 10 to 50 medium-length responses, depending on when and where it runs, and adds up the water that evaporates in cooling Microsoft’s servers in the United States and that of the power stations that produce their electricity. None of these figures is made up, but each describes a specific model and specific assumptions."
+      ]
+    },
+    {
+      "ladillo": "Google, OpenAI and Mistral count different things",
+      "parrafos": [
+        "Since 2025, some companies have published their own calculations. On 21 August 2025, in its blog post “[How much energy does Google’s AI use? We did the math](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference)” and in a [technical paper](https://arxiv.org/abs/2508.15734), Google presented the footprint of the median text query in the Gemini apps, with data from May 2025: 0.24 Wh, 0.03 grams of CO₂ equivalent and 0.26 millilitres of water, about five drops according to the company. It includes idle machines and cooling, but the water is only what the data centre consumes, and it does not count training, images or video. The company warns that no independent third party has verified the data.",
+        "OpenAI has not published a method. Its chief executive, Sam Altman, wrote in the post “[The Gentle Singularity](https://blog.samaltman.com/the-gentle-singularity)” on his blog that the average ChatGPT query uses about 0.34 Wh and about 0.000085 gallons of water, around 0.3 millilitres, without explaining what that includes. The French company Mistral AI published on 22 July 2025 “[Our contribution to a global environmental standard for AI](https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai)”, a life-cycle analysis carried out with the consultancy Carbone 4 and the French ecological transition agency (ADEME). According to that analysis, which the company presents as a first approximation, a 400-token response (the word fragments these models work with) from its assistant Le Chat amounts to 1.14 grams of CO₂ equivalent and 45 millilitres of water, because it also counts the manufacture of the servers.",
+        "That Google gives 0.26 millilitres and Mistral 45 is not a contradiction: the first measures the data centre’s cooling water; the second, the life cycle, including manufacture; the study by Li and colleagues, the cooling and the electricity of an earlier model, GPT-3. **Before comparing two figures, you need to know what each one counts**: one query or the total, only use or also training and manufacture, the data centre’s water or also that of the power stations, and what year the model and the chips are from. Apart from those of Epoch AI and of Li and colleagues, they are the companies’ own figures."
+      ],
+      "tabla": {
+        "titulo": "What each figure about a query to an AI assistant measures",
+        "columnas": ["Source", "Figure", "What it counts"],
+        "filas": [
+          ["IEA, Electricity 2024 (with 2023 data)", "2.9 Wh per ChatGPT request; 0.3 Wh per Google search", "External estimate; the one for the search dates from 2009"],
+          ["Epoch AI (2025)", "About 0.3 Wh per typical GPT-4o query", "External estimate with responses of about 500 tokens; 0.1 to 4 Wh depending on assumptions"],
+          ["OpenAI, Sam Altman (2025)", "0.34 Wh and about 0.3 ml of water", "Average query; no published method"],
+          ["Google (2025)", "0.24 Wh, 0.03 g of CO₂ eq. and 0.26 ml of water", "Median text query in Gemini, May 2025; data centre cooling water"],
+          ["Mistral AI (2025)", "1.14 g of CO₂ eq. and 45 ml of water", "400-token response in Le Chat; life cycle, including manufacture"],
+          ["Li, Yang, Islam and Ren (2023-2025)", "500 ml per 10 to 50 responses", "GPT-3; cooling and water used by power stations"]
+        ],
+        "nota": "The figures from Google, OpenAI and Mistral AI are the companies’ own; Google states that its figures have not been verified by an independent third party. OpenAI’s 0.3 ml is the conversion of 0.000085 gallons."
+      }
+    },
+    {
+      "ladillo": "The IEA expects data centres to double their consumption",
+      "parrafos": [
+        "That each query uses little does not mean the total uses little. According to the IEA’s 2025 report [Energy and AI](https://www.iea.org/reports/energy-and-ai/executive-summary), data centres consumed about 415 terawatt-hours (TWh) in 2024, around 1.5% of the world’s electricity; a terawatt-hour is a billion kilowatt-hours. In its base case, the figure will more than double, to about 945 TWh in 2030, and AI is the main driver of that increase. Europe accounted for 15% of that consumption in 2024.",
+        "The companies’ annual reports show the same trend. According to Google’s [Environmental Report 2026 (PDF)](https://sustainability.google/files/google-2026-environmental-report.pdf), published on 30 June 2026, its data centres consumed 42.4 TWh of electricity in 2025, against 30.6 in 2024 and 17.4 in 2021. Its total water consumption went from 8,135 to 10,869 million gallons between 2024 and 2025, about 41 billion litres. In its [summary in Spanish](https://blog.google/intl/es-419/noticias-de-la-empresa/2026-environmental-report/), the company states that it matched all its electricity consumption with purchases of renewable energy and replenished the equivalent of 78% of the freshwater it consumed.",
+        "In ChatGPT-IA-edu this debate goes back a long way. In October 2024, following [the news that Google was turning to nuclear power](https://t.me/ChatGPTedu/16121), it was argued that [it is not only developing the models that weighs, but everyone’s use of them](https://t.me/ChatGPTedu/16193) and that [social media and mobile phones also use energy](https://t.me/ChatGPTedu/16205). Another voice [rejected the idea that companies are taking it seriously](https://t.me/ChatGPTedu/16139), and another said that [“green AI”, with smaller, more efficient models, is still at an early stage](https://t.me/ChatGPTedu/17804)."
+      ],
+      "grafico": {
+        "tipo": "lineas",
+        "titulo": "Electricity consumed by Google’s data centres",
+        "unidad": "TWh",
+        "etiquetas": ["2021", "2022", "2023", "2024", "2025"],
+        "series": [{"nombre": "Google data centres", "valores": [17.4, 20.6, 24.0, 30.6, 42.4]}],
+        "fuente": {"titulo": "Environmental Report 2026 (Google)", "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"},
+        "nota": "The company’s own data (“Electricity consumption” table, “Data centers” row), given in MWh and rounded here to a tenth of a TWh."
+      }
+    },
+    {
+      "ladillo": "Europe requires data centres to declare their water use",
+      "parrafos": [
+        "European legislation asks for data from data centres, not from each query. The [Energy Efficiency Directive (EU) 2023/1791](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L1791) requires data centres with an IT power demand of at least 500 kilowatts to make public the information in its Annex VII, from 15 May 2024 and every year after that, except for trade secrets. [Delegated Regulation (EU) 2024/1364](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1364) specifies what is reported, including the energy consumed and the water entering the centre. According to the [Ministry for the Ecological Transition](https://www.miteco.gob.es/en/energia/eficiencia/centros-de-datos/preguntas-frecuentes.html), each centre’s data are confidential and are published only in aggregate. The [European Commission](https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en) publishes them in a dashboard and on 21 September 2026 proposed a common rating scheme for these centres’ use of energy and water.",
+        "For models, [Regulation (EU) 2024/1689 on artificial intelligence](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) requires providers of general-purpose models, such as those behind ChatGPT or Gemini, to document “known or estimated energy consumption of the model” (Annex XI). That documentation is for the AI Office and the national authorities, which can request it (Article 53), not for the public. Applied to the classroom, none of these obligations falls on a teacher or a school, and no rule requires a company to publish what each query uses: the per-query figures in circulation are voluntary or come from external researchers. Mistral AI and Li and colleagues call, precisely, for them to be published with common criteria."
+      ]
+    },
+    {
+      "ladillo": "In class, you can trace a figure and measure its scale",
+      "parrafos": [
+        "The subject has a place in the curriculum. [Royal Decree 217/2022](https://www.boe.es/eli/es/rd/2022/03/29/217/con) includes in Technology and Digitalisation in compulsory secondary education (ESO) the block “Sustainable technology”, with the “social and environmental impact” of technological development. The [AILit framework from the OECD and the European Commission (PDF)](https://ailiteracyframework.org/pdfs/framework_pdf/AILF_es.pdf), which [the paper reviewed in November](pieza:2026-11-25/ailit-ocde-ue-marco), has a competence for “comparing how AI systems consume energy and natural resources”. In EduMedia-IAG, the progression in the [AI learning priorities from CSTA](https://csteachers.org/ai-priorities/), the American computer science teachers’ association, was shared: [investigating the environmental impacts of AI in the first years of ESO](https://t.me/EduMediaIAG/1151) and [designing ways to reduce the negative ones in the fourth year of ESO (students aged 15 to 16) and Bachillerato (the final two years of secondary school, ages 16 to 18)](https://t.me/EduMediaIAG/1152).",
+        "Three free activities fit any subject. The first is to trace a figure: follow the INTEF guide’s two figures back to the IEA, De Vries or Li and compare them with those from Google or Epoch AI, asking what they measure, what year they are from and who calculated them. The second is to measure the scale: if, according to Google, a median query is equivalent to about nine seconds of television, the group can estimate how much its own use over a week adds up to and compare it with the 42.4 TWh of Google’s data centres in 2025. The free calculator [What Uses More?](https://what-uses-more.com/), by Jon Ippolito, which was [shared in ChatGPT-IA-edu](https://t.me/ChatGPTedu/38137) and warns that it leaves out the manufacture of the equipment, also works. The third is to debate what costs and benefits a specific use of AI in class has.",
+        "The decisions within a teacher’s reach also have data behind them. According to the report “[Smarter, Smaller, Stronger](https://unesco.org.uk/site/assets/files/22732/394521eng.pdf)” (2025), from UNESCO with University College London, shortening prompts and responses cuts energy use by more than 50%, and using a small, specialised model for tasks such as translating or summarising by up to 90%. In the study “[Power Hungry Processing](https://arxiv.org/abs/2311.16863)” by Alexandra Sasha Luccioni, Yacine Jernite and Emma Strubell, generating an image used on average more than 60 times as much as generating text. A class’s use is a tiny fraction of the total, and the total is the sum of many uses like it; the ministry’s guide asks for something that does not depend on scale: **deciding in each case whether using AI adds anything to learning**. The [Argentine manual that the paper reviewed in November](pieza:2026-11-21/manual-ia-aula-abya-yala) already brought the “ten times” figure into the classroom using second-hand data; with the sources in front of you, that same figure can be used to teach people to ask what is being measured."
+      ]
+    }
+  ],
+  "claves": [
+    "Google and OpenAI put a text query at between 0.24 and 0.34 Wh; the 2.9 Wh and the half litre per 10 to 50 responses are estimates with 2023 models and assumptions.",
+    "Per-query water figures range from 0.26 to 45 millilitres because they count different things: only the data centre’s cooling or the whole life cycle.",
+    "The total is growing: the IEA expects data centres to go from about 415 TWh in 2024 to about 945 TWh in 2030, with AI as the main driver.",
+    "The EU requires large data centres to declare energy and water, but no rule requires publishing what each query uses.",
+    "Tracing a figure back to its source and measuring its scale are free activities that fit in Technology and Digitalisation and in the AILit framework."
+  ],
+  "relacionadas": [
+    {"fecha": "2026-11-20", "id": "consejo-ue-competencias-ia"}
+  ],
+  "fuentes": [
+    {"titulo": "Guía sobre el uso de la inteligencia artificial en el ámbito educativo, versión 2.0, septiembre de 2026 (INTEF, PDF) (in Spanish)", "url": "https://run.gob.es/dra7841a"},
+    {"titulo": "Electricity 2024: Analysis and forecast to 2026 (International Energy Agency, PDF)", "url": "https://iea.blob.core.windows.net/assets/6b2fd954-2017-408e-bf08-952fdd62118a/Electricity2024-Analysisandforecastto2026.pdf"},
+    {"titulo": "How much energy does ChatGPT use? (Josh You, Epoch AI, February 2025)", "url": "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use"},
+    {"titulo": "Making AI Less “Thirsty”: Uncovering and Addressing the Secret Water Footprint of AI Models (Li, Yang, Islam and Ren, arXiv)", "url": "https://arxiv.org/abs/2304.03271"},
+    {"titulo": "Power Hungry Processing: Watts Driving the Cost of AI Deployment? (Luccioni, Jernite and Strubell, arXiv)", "url": "https://arxiv.org/abs/2311.16863"},
+    {"titulo": "How much energy does Google’s AI use? We did the math (Google Cloud, 21 August 2025)", "url": "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"},
+    {"titulo": "Measuring the environmental impact of delivering AI at Google Scale (Google, arXiv)", "url": "https://arxiv.org/abs/2508.15734"},
+    {"titulo": "The Gentle Singularity (Sam Altman)", "url": "https://blog.samaltman.com/the-gentle-singularity"},
+    {"titulo": "Our contribution to a global environmental standard for AI (Mistral AI, 22 July 2025)", "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai"},
+    {"titulo": "Energy and AI, executive summary (International Energy Agency, 2025)", "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"},
+    {"titulo": "Environmental Report 2026 (Google, PDF)", "url": "https://sustainability.google/files/google-2026-environmental-report.pdf"},
+    {"titulo": "Lee nuestro 11.º informe anual de impacto ambiental (Google, 30 June 2026) (in Spanish)", "url": "https://blog.google/intl/es-419/noticias-de-la-empresa/2026-environmental-report/"},
+    {"titulo": "Directive (EU) 2023/1791 on energy efficiency (EUR-Lex)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L1791"},
+    {"titulo": "Delegated Regulation (EU) 2024/1364 on the first phase of the establishment of a common Union rating scheme for data centres (EUR-Lex)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1364"},
+    {"titulo": "Data centres: frequently asked questions (Ministry for the Ecological Transition and the Demographic Challenge)", "url": "https://www.miteco.gob.es/en/energia/eficiencia/centros-de-datos/preguntas-frecuentes.html"},
+    {"titulo": "Energy performance of data centres (European Commission)", "url": "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en"},
+    {"titulo": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act) (EUR-Lex)", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"},
+    {"titulo": "Real Decreto 217/2022, enseñanzas mínimas de la ESO (BOE, texto consolidado) (in Spanish)", "url": "https://www.boe.es/eli/es/rd/2022/03/29/217/con"},
+    {"titulo": "Cómo preparar a los alumnos para la era de la IA: marco de competencias sobre IA para la educación primaria y secundaria (OCDE y Comisión Europea, PDF) (in Spanish)", "url": "https://ailiteracyframework.org/pdfs/framework_pdf/AILF_es.pdf"},
+    {"titulo": "AI Learning Priorities for All K-12 Students (CSTA and AI4K12, 2025)", "url": "https://csteachers.org/ai-priorities/"},
+    {"titulo": "What Uses More? (Jon Ippolito, Learn with AI)", "url": "https://what-uses-more.com/"},
+    {"titulo": "Smarter, Smaller, Stronger: Resource-Efficient Generative AI & the Future of Digital Transformation (UNESCO, 2025, PDF)", "url": "https://unesco.org.uk/site/assets/files/22732/394521eng.pdf"}
+  ],
+  "mensaje": {"grupo": "chatgpt", "id": 16121},
+  "repaso": [
+    "Traducción al inglés; el repaso del original está en reportajes/2099-02-02.json."
+  ],
+  "comprobado": "Traducción al inglés; la comprobación del original está en reportajes/2099-02-02.json. Para la Directiva 2023/1791 y los Reglamentos 2024/1364 y 2024/1689 se enlaza su versión oficial en inglés (EUR-Lex, por su número CELEX, sin abrirla); el resto de fuentes en inglés ya las enlazaba el original y las de administraciones españolas no tienen versión inglesa comprobada.",
+  "ilustracion_alt": "A chat bubble labelled “1 query” sends out four strips that grow longer: a chip; chip and cooling fan; chip, fan and an electricity bolt; and those three plus a server factory. Each strip ends in a glass of water labelled “Google: 0.26 ml”, “OpenAI: about 0.3 ml”, “Li et al.: 10-50 ml” and “Mistral: 45 ml”. Below, a magnifying glass next to the question “What does this figure count?”.",
+  "ilustracion": "Infografía «Una consulta, cuatro cuentas»: en el centro, una burbuja de chat con la rotulación «1 consulta». De ella salen cuatro tiras horizontales que se van alargando, cada una con los elementos que cuenta como iconos que se suman (chip; chip y ventilador de refrigeración; chip, refrigeración y central eléctrica; chip, refrigeración, central eléctrica y fábrica de servidores), y al final de cada tira un vaso con su cantidad de agua: «Google: 0,26 ml», «OpenAI: unos 0,3 ml», «Li y otros: 10-50 ml», «Mistral: 45 ml». Debajo, una lupa sobre la pregunta «¿Qué cuenta esta cifra?»."
+}
