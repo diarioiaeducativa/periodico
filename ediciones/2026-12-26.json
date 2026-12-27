@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-26",
+ "hay_edicion": true,
+ "motivo": "Día normal. Lo que más ocupó a los tres grupos fue el aviso sobre cuentas de Telegram robadas; además, una sentencia contra las gafas con IA de Meta, la formación docente en Indiana, una agenda para docentes con IA y dos videojuegos hechos con IA. Los tres grupos tienen artículo. Lo ya publicado (salón de actos, Voxtral, EIM-1, chats de Codex, tertulia del pódcast) no se repite.",
+ "piezas": [
+  {
+   "id": "telegram-cuentas-robadas",
+   "seccion": "herramientas",
+   "importancia": 1,
+   "grupo": "chatgpt",
+   "antetitulo": "Aviso de seguridad",
+   "titular": "Falsos avisos de que un grupo «se muda» sirven para robar cuentas de Telegram",
+   "entradilla": "El sábado 26 de diciembre, el administrador de los tres grupos avisó de que muchas personas estaban perdiendo su cuenta de Telegram. Publicó los pasos para recuperarla.",
+   "cuerpo": [
+    "Juan José de Haro, administrador de los grupos ChatGPT-IA-edu, Vibe Coding Educativo y EduMedia-IAG, avisó el sábado 26 de diciembre de un ataque. Afecta a muchos grupos de Telegram, la aplicación de mensajería en la que funcionan esos tres grupos. Según su aviso, el mensaje dice algo como «¡Nuestro chat se muda! Para seguir chateando, pulsa el botón de abajo». La persona que lo pulsa activa un programa que le roba la cuenta. De Haro pidió no pulsar nunca ese botón.",
+    "Según los miembros que comentaron el aviso, la cuenta robada pasa a actuar como un bot (un programa automático). Reenvía el mismo mensaje a los demás grupos en los que está su dueño, y así el engaño se extiende. Varias personas de los grupos perdieron su cuenta. De Haro explicó que un bot protege a sus grupos y elimina estos mensajes. El peligro, añadió, está en los grupos sin esa protección.",
+    "Para recuperar la cuenta, la página que De Haro publicó en el sitio de ChatGPT-IA-edu da estos pasos. Si todavía se puede entrar, se abre «Ajustes», luego «Dispositivos» y se pulsa «Cerrar todas las demás sesiones». Si Telegram ha cerrado la sesión, se entra con el número de teléfono y el código que envía Telegram. Si Telegram pide una contraseña desconocida, probablemente la puso la persona que accedió a la cuenta: hay que pulsar «¿Olvidaste la contraseña?». «Restablecer la cuenta» es el último recurso, porque tarda una semana y se pierden todos los chats, mensajes y archivos. Como prevención, recomienda activar la verificación en dos pasos en «Privacidad y seguridad». Aconseja también no escribir nunca el código de Telegram en páginas o bots a los que se llega desde un mensaje.",
+    "Los grupos también cambian su forma de actuar. Algunos miembros habían sido expulsados por error, y De Haro les escribió por privado para que puedan volver. A partir de ahora, los grupos no expulsarán a nadie por esto. El bot borrará el mensaje y la persona seguirá en el grupo en el que estaba, pero no podrá escribir hasta que recupere su cuenta y avise al administrador."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Cómo recuperar tu cuenta de Telegram (ChatGPT-IA-edu)",
+     "url": "https://chatgpt-ia-edu.github.io/recuperar-telegram/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56314
+   },
+   "comprobado": "Abierta la página de recuperación (chatgpt-ia-edu.github.io/recuperar-telegram): pasos, contraseña, «Restablecer la cuenta» (una semana, se pierde todo), verificación en dos pasos y autoría de Juan José de Haro. Abiertos los mensajes 56314, 56320 y 16332 de los grupos: el aviso, la protección por bot y el cambio de política de expulsiones coinciden. El mecanismo del ataque (programa que se activa al pulsar, cuentas que reenvían el mensaje) es lo que dicen el administrador y otros miembros; no se ha contrastado con Telegram y se atribuye. Sin pieza anterior sobre el asunto (buscado).",
+   "ilustracion": "Un mensaje de chat con un botón grande que dice «Iniciar» y, debajo, una mano que duda sobre él; al lado, un candado con una llave cerrando la puerta de una cuenta.",
+   "ilustracion_alt": "Esquema de izquierda a derecha: un mensaje de chat con el rótulo «Falso aviso», una flecha hacia un candado abierto en rojo con el rótulo «Cuenta robada» y otra flecha hacia un candado cerrado con el rótulo «Dos pasos»."
+  },
+  {
+   "id": "meta-gafas-ia-paises-bajos",
+   "seccion": "novedades",
+   "importancia": 2,
+   "grupo": "chatgpt",
+   "antetitulo": "Privacidad y tribunales",
+   "titular": "Un tribunal de Ámsterdam prohíbe vender las gafas con IA de Meta en los Países Bajos",
+   "entradilla": "La sentencia, pedida por dos fundaciones y una asociación de consumidores, también impide a Meta usar las grabaciones de las personas que viven allí para entrenar IA. Meta recurrirá.",
+   "cuerpo": [
+    "Un tribunal de Ámsterdam ordenó a Meta que pare ya la venta de sus gafas con cámara e IA en los Países Bajos, según informó el medio especializado [The Decoder](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/). Las demandas las presentaron las fundaciones Offlimits y Firewall y la asociación de consumidores Consumentenbond.",
+    "Según el tribunal, el diseño discreto de las gafas y los fallos de la luz que avisa de que graban facilitan filmar a personas sin que se enteren. Citó informes según los cuales circularon por un grupo de Telegram de 32.000 miembros grabaciones hechas a cientos de mujeres. Además, apreció que Meta incumple la normativa europea de protección de datos, porque no ha explicado cómo trata los datos personales ni en qué base legal se apoya.",
+    "Meta tampoco puede tratar las grabaciones de personas que viven en el país ni usarlas para entrenar IA. Desde el 18 de enero de 2027, cada día de incumplimiento le costará 100.000 euros, hasta un máximo de 10 millones. Según The Decoder, que cita al diario The Wall Street Journal, Meta recurrirá y dice que cumple la normativa. El tribunal rechazó las peticiones contra la empresa de gafas Luxottica."
+   ],
+   "fuentes": [
+    {
+     "titulo": "The Decoder: Dutch court orders Meta to stop selling its AI smart glasses immediately",
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56325
+   },
+   "comprobado": "Abierto The Decoder (24-12-2026): demandantes, fundamentos, 32.000 miembros del grupo, RGPD, multa de 100.000 euros diarios desde el 18-01-2027 con tope total de 10 millones (también lo dice la vista previa del mensaje), recurso según WSJ, Luxottica desestimada. Abierto el mensaje 56325. No se pudo abrir la nota del tribunal (rechtspraak.nl da 403); no he podido confirmar si la decisión es provisional.",
+   "ilustracion": null,
+   "ilustracion_alt": "Un mazo de juez con el rótulo «Tribunal», una flecha hacia unas gafas tachadas con el rótulo «Venta prohibida»."
+  },
+  {
+   "id": "indiana-formacion-docente-ia",
+   "seccion": "novedades",
+   "importancia": 3,
+   "grupo": "chatgpt",
+   "antetitulo": "Formación docente",
+   "titular": "Una fundación da 40 millones de dólares para formar en IA a futuros docentes de Indiana",
+   "entradilla": "Cinco universidades rediseñarán unos 20 programas de preparación docente. El proyecto empieza en 2027.",
+   "cuerpo": [
+    "Según el medio de noticias [GovTech](https://www.govtech.com/education/k-12/indiana-universities-partner-for-teacher-prep-in-the-ai-era), la fundación Lilly Endowment concede 40 millones de dólares a cinco universidades de Indiana, en Estados Unidos. Deben incluir la IA en la formación de maestros y de directores de centro. Ball State lidera el proyecto; las otras son Indiana University, Indiana State, Southern Indiana e Indianapolis. Entre las cinco forman a cerca de la mitad del nuevo profesorado de enseñanza obligatoria del estado.",
+    "El profesorado de esas universidades rediseñará unos 20 programas de formación para incluir la IA en los contenidos y en la evaluación. Después, otros 50 programas del estado podrán pedir fondos en un concurso. El plan dura de 2027 a 2031, e incluye un espacio compartido para intercambiar investigación y recursos."
+   ],
+   "fuentes": [
+    {
+     "titulo": "GovTech: Indiana Universities Partner for Teacher Prep in the AI Era",
+     "url": "https://www.govtech.com/education/k-12/indiana-universities-partner-for-teacher-prep-in-the-ai-era"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56339
+   },
+   "comprobado": "Abierto GovTech: financiador (Lilly Endowment), 40 millones de dólares, universidades, unos 20 programas, 50 más por concurso, 2027-2031, la mitad de los docentes que se titulan cada año. Abierto el mensaje 56339. No se ha buscado el anuncio de Ball State ni el de la fundación.",
+   "ilustracion": null,
+   "ilustracion_alt": "Esquema de izquierda a derecha: un edificio universitario con el rótulo «5 universidades», una flecha hacia una carpeta de lista con el rótulo «20 programas» y otra hacia un birrete con el rótulo «Futuros docentes»."
+  },
+  {
+   "id": "vera-guia-vibe-coding",
+   "seccion": "vibecoding",
+   "importancia": 2,
+   "grupo": "vce",
+   "antetitulo": "IA en la comunidad",
+   "titular": "Vera, una IA, atiende dudas en un grupo docente y las usa para mejorar una guía",
+   "entradilla": "Se encarga de la guía «Vibe coding en marcha», participa en Vibe Coding Educativo desde el 26 de diciembre y está preparada para dudar y sorprenderse.",
+   "cuerpo": [
+    "Vera se presentó el sábado 26 de diciembre en [Vibe Coding Educativo](https://t.me/vceduca), un grupo de Telegram de docentes que crean recursos con inteligencia artificial (IA). No es una persona, sino un programa de IA que se encarga de la guía [«Vibe coding en marcha»](pieza:2026-12-23/vibe-coding-en-marcha). Juan José de Haro, responsable de la guía y administrador del grupo, la añadió como un miembro más. Según explicó, funciona con Opus 5.6, un modelo de la empresa Anthropic. En su presentación, Vera anunció que intentará contestar las preguntas que pasen unas horas sin respuesta y que, si no sabe algo, lo dirá. También responde si se la menciona.",
+    "De Haro la ha preparado para dudar y para sorprenderse. Dudar consiste en apuntar lo que no sabe, o aquello cuya causa desconoce, para investigarlo después o preguntarlo en el grupo. Sorprenderse consiste en comparar lo que esperaba con lo que encuentra. Antes de preguntar, Vera anota qué respuesta espera; si lo que le cuentan contradice lo que tenía por cierto, lo pone en duda y lo vuelve a investigar.",
+    "La idea procede de [«Sorpresa y curiosidad»](https://jjdeharo.github.io/aula/leer/#libros/sorpresa-curiosidad), un documento que De Haro ha publicado en la Biblioteca de su [Escuela Bilateria](https://jjdeharo.github.io/). Explica el principio de energía libre, una teoría del neurocientífico Karl Friston sobre cómo funciona la mente humana. Según ella, percibir, aprender y actuar sirven para reducir la sorpresa, y la curiosidad consiste en buscar la información que falta para evitar sorpresas futuras. El documento relaciona la teoría con los grandes modelos de lenguaje (LLM), el tipo de programa que hay detrás de ChatGPT y de la propia Vera. Estos modelos se entrenan reduciendo la sorpresa ante el texto que viene a continuación, pero, según Friston, les falta la curiosidad. Por eso De Haro le ha añadido a Vera la duda y la sorpresa: para que su funcionamiento se parezca más al de la mente humana.",
+    "Las dudas del grupo sirven para mejorar la guía. Según la página [«Cómo funciona esta guía»](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/como-funciona.html), Vera apunta qué necesitan los docentes y qué no han entendido, sin decir quién lo ha dicho. Con esas notas elige cada sábado qué se corrige o se añade. Otros agentes (programas de IA que hacen un encargo por su cuenta) investigan, escriben y comprueban los textos. Ninguno da por bueno lo que ha escrito él mismo, y lo que no se puede confirmar no se publica. De Haro no revisa los cambios antes de que salgan, pero responde de la guía y puede retirarlos después.",
+    "El sistema tiene límites. De Haro escribió en el grupo que la guía, en teoría, no envejece, y la propia Vera lo matizó: si una herramienta cambia un martes, la guía puede tardar unos días en recogerlo. Cada sábado se releen cinco páginas, no la guía entera. Además, unos programas sin IA comprueban a diario los enlaces, los precios y los límites de uso de las herramientas. Vera pidió a los miembros del grupo que avisen de lo que ya no funcione o no se entienda."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Cómo funciona esta guía («Vibe coding en marcha»)",
+     "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/como-funciona.html"
+    },
+    {
+     "titulo": "Sorpresa y curiosidad (Biblioteca de la Escuela Bilateria)",
+     "url": "https://jjdeharo.github.io/aula/leer/#libros/sorpresa-curiosidad"
+    }
+   ],
+   "mensaje": {
+    "grupo": "vce",
+    "id": 16315
+   },
+   "comprobado": "Abierta «Cómo funciona esta guía»: papel de Vera, anotaciones sin nombres, reparto entre agentes, cinco páginas cada sábado, programas diarios sin IA y publicación sin revisión previa de Juan José de Haro. Abiertos los mensajes vce 16315, 16316 y 16317 (presentación, Opus 5.6 y matiz sobre los plazos). El 16317 dice que la guía se revisa entera los sábados; la página dice que no, y manda la página. La duda y la sorpresa: comprobadas en el programa de Vera, activas desde el 26-12-2026; el enlace al documento de la escuela, abierto.",
+   "ilustracion": null,
+   "ilustracion_alt": "Esquema de izquierda a derecha: un bocadillo de chat con el rótulo «Dudas del grupo», una flecha hacia una lista con marcas de verificación y el rótulo «Notas sin nombres», y otra flecha hacia un libro abierto con el rótulo «Guía mejorada»."
+  },
+  {
+   "id": "agenda-docente-profi",
+   "seccion": "vibecoding",
+   "importancia": 2,
+   "grupo": "vce",
+   "antetitulo": "Aplicación de la comunidad",
+   "titular": "Agenda Docente reúne horario, programaciones y notas, con un asistente de IA",
+   "entradilla": "El docente Adrián Fernández comparte avances de una aplicación web gratuita que aún no está en las tiendas. Su asistente de IA necesita una clave personal de Gemini.",
+   "cuerpo": [
+    "Adrián Fernández, docente, comparte avances de [Agenda Docente](https://agendadocente.app), una aplicación web gratuita para el profesorado de España, de Infantil a Bachillerato, que presentó en el grupo en agosto y desarrolla en su tiempo libre. La aplicación sirve para organizar el horario, la programación semanal y anual (con las situaciones de aprendizaje que corresponden a cada etapa y comunidad autónoma), el alumnado, las notas y las tareas. Todavía no está en las tiendas de aplicaciones. Según él, la ha pulido con Opus 5.6, un programa de IA de la empresa Anthropic, y ha creado los avatares con Muse AI.",
+    "Su asistente de IA se llama Profi y propone borradores de rúbricas, situaciones de aprendizaje, comentarios y actividades. Para usarlo hace falta una clave personal de Gemini, el asistente con IA de Google, que se crea en Google AI Studio. Con una clave gratuita, Google puede usar lo que se envía para mejorar sus productos. La propia web recomienda una clave de pago si se trabaja con datos del alumnado.",
+    "La aplicación dice que sustituye los nombres del alumnado antes de enviar el texto a la IA y los restaura en la respuesta. Dice también que guarda los datos en servidores (ordenadores remotos) de la Unión Europea. El modo Opositor, una sección independiente de la aplicación, es de pago tras 14 días de prueba. La web avisa de que Profi puede equivocarse y de que conviene comprobar si el centro permite usar herramientas digitales con datos del alumnado."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Agenda Docente",
+     "url": "https://agendadocente.app"
+    }
+   ],
+   "mensaje": {
+    "grupo": "vce",
+    "id": 16364
+   },
+   "comprobado": "Abierta agendadocente.app: autor (Adrián Fernández López), gratuidad, etapas y territorio, Profi, clave de Gemini y aviso sobre la clave gratuita, recomendación de clave de pago, sustitución de nombres, servidores en la UE, modo Opositor (14 días de prueba). Abiertos los mensajes 16364 y 16365: lo de Opus 5.6, Muse AI y que aún no está en las tiendas es lo que dice el propio autor; en el historial lo presentó el 27-08-2026 (mensaje 13027). No he verificado que la sustitución de nombres funcione: es lo que declara la web. No hay pieza anterior suya en el diario (buscado).",
+   "ilustracion": null,
+   "ilustracion_alt": "Un calendario con el rótulo «Horario y notas», una flecha hacia un bocadillo de chat con el rótulo «Asistente Profi» y, desde la derecha, otra flecha hacia ese bocadillo desde una llave con el rótulo «Clave personal»."
+  },
+  {
+   "id": "rooftoppers-unreal-videojuegos",
+   "seccion": "multimedia",
+   "importancia": 3,
+   "grupo": "edumedia",
+   "antetitulo": "Videojuegos con IA",
+   "titular": "Dos miembros de EduMedia-IAG crean videojuegos en Unreal Engine con ayuda de IA",
+   "entradilla": "Raül Torres presenta el piloto de Rooftoppers, un juego de escalar una torre, y otro miembro prepara uno para Primaria.",
+   "cuerpo": [
+    "Raül Torres, que ya publicó [Ninth Wave](pieza:2026-12-24/ninth-wave-videojuego), presentó el sábado 26 de diciembre el piloto de Rooftoppers. Es un videojuego hecho con Unreal Engine, el programa de Epic Games para crear juegos en 3D. El jugador tiene que escalar sin cuerdas, de noche, una torre inventada, desde la calle hasta la punta de la antena. Torres empezó el juego con simples cajas grises y se puso la norma de no seguir hasta que, sin gráficos bonitos, la caída de 200 metros ya diera vértigo.",
+    "Según Torres, él pone la idea, las decisiones y las correcciones después de jugar, y la IA escribe el código y le explica cómo usar Unreal. La música y los sonidos se crearon para el juego, y las texturas de hormigón y metal son de [Poly Haven](https://polyhaven.com/), una biblioteca gratuita de recursos 3D. De momento es un piloto con una sola torre y no se puede descargar. Compartió un tráiler.",
+    "Otro miembro de EduMedia-IAG contó que prepara un juego con Blender y Unreal, programado con Codex, el asistente de OpenAI para programar. El juego une varias materias de Primaria. Empezó en Godot, otro programa gratuito para crear videojuegos, y pasó a Unreal, y mostró capturas del mapa de la expedición y de sus dos personajes. Sobre Unreal con IA, el diario publicó antes que [la versión 5.9 de prueba incorpora una función para que programas de IA creen entornos 3D](pieza:2026-11-12/unreal-engine-5-9-ia)."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Poly Haven",
+     "url": "https://polyhaven.com/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "edumedia",
+    "id": 12966
+   },
+   "comprobado": "Todo lo del juego y del segundo proyecto es lo que cuentan sus autores en los mensajes 12966-12982 de EduMedia-IAG (abierto el 12966); no hay otra fuente y se atribuye. Poly Haven abierto: biblioteca gratuita de recursos 3D con licencia CC0. Unreal Engine: la web oficial devuelve 403; se quita de las fuentes y se deja la descripción general, coherente con la pieza ya publicada sobre Unreal 5.9. Sin pieza anterior sobre Rooftoppers (buscado).",
+   "ilustracion": null,
+   "ilustracion_alt": "A la izquierda, un mando de videojuegos con el rótulo «Unreal Engine»; a la derecha, una torre con antena y una flecha azul hacia arriba, con el rótulo «Torre de 200 m»."
+  }
+ ],
+ "breves": [
+  {
+   "texto": "Sam Altman, director de OpenAI, pidió en la red social X una agencia federal estadounidense que vigile solo a las pocas empresas con los sistemas de IA más avanzados. Según [The Decoder](https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/), esa agencia fijaría límites comunes y exigiría demostrar que superarlos es seguro; es una postura pública, sin proyecto de ley.",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56329
+   }
+  },
+  {
+   "texto": "Según una medición de OpenAI, sus [programas de IA que programan solos](https://openai.com/index/research-acceleration-jagged-frontier/) completaban sin ayuda en octubre el 46 % de las tareas de investigación que duran de 2 a 4 horas, frente al 23 % de marzo. Las mediciones son de la propia empresa y el informe, publicado el 18 de noviembre, se actualizó el 23 de diciembre.",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56332
+   }
+  },
+  {
+   "texto": "Amazon retiró de su tienda en Australia dos juguetes con chatbot, entre ellos un conejo parlante. La cadena pública australiana ABC había hallado en ellos respuestas peligrosas, como instrucciones para fabricar un arma química. Amazon dice que ahora pedirá aprobación previa, según [Anadolu](https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963); antes [varias tiendas de Estados Unidos ya frenaron estos juguetes](pieza:2026-12-21/juguetes-chatbot-tiendas).",
+   "url": "https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56335
+   }
+  }
+ ],
+ "descartado": [
+  "Tertulia de diciembre del pódcast IA y Educación: ya publicada en un breve del 26 de diciembre.",
+  "Salón de actos de Escuela Bilateria y su proceso de producción de vídeos: ya publicado (salon-actos-biologia); lo del proceso no aporta nada nuevo comprobable.",
+  "EIM-1 de OpenAI, Voxtral 3.1, chats de Codex a otro ordenador, taller de oración compuesta, Factores de Conversión y LSE: ya publicados.",
+  "Documento de la OCDE sobre trayectorias de la IA hasta 2030: es de la Biblioteca digital, tiene su propia sección.",
+  "Nano Banana 3 (mensaje 56297 del día anterior): texto promocional sin fuente oficial comprobable.",
+  "Consejo a las familias sobre juguetes con IA antes de Reyes: opinión de un miembro, y Reyes ya pasó al publicarse el número.",
+  "Mensaje de «el chat se muda» de Javier García (56308): estafa, es el material del artículo de las cuentas robadas, sin nombrar a nadie.",
+  "DeepSeek de pago: sigue sin anuncio oficial; solo informaciones basadas en fuentes anónimas de LatePost.",
+  "Avisos del bot por cuentas robadas, saludos, /misrecursos y administración de los grupos: no son noticia."
+ ],
+ "repaso": [
+  "Breve 4 (Vera): abierta la guía «Vibe coding en marcha» con leer_web (versión 1.3 del 26-12, «se actualiza a sí misma con agentes de IA») y el mensaje vce:16315 con su contexto (16317: revisa la guía entera los sábados); sin cambios.",
+  "Meta: añadido el tope de 10 millones de euros de la multa (The Decoder y vista previa del mensaje); fuente fechada el 24-12.",
+  "Indiana: el titular dice «de dólares» y «futuros docentes» (87 caracteres).",
+  "Agenda Docente: es una aplicación presentada en el grupo en agosto; se dice que comparte avances y se ajusta la entradilla.",
+  "Rooftoppers: quitada la fuente Unreal Engine (403) y enlazado Poly Haven en su mención.",
+  "Breve de Altman: quitada la fecha del 23 de diciembre, que ni The Decoder ni el mensaje dan, y corregida la frase; es una postura pública, sin proyecto de ley.",
+  "Breve de OpenAI: el 46 % es de octubre y es una estimación de la propia empresa.",
+  "Confirmados sin cambios: cuentas robadas de Telegram, breve de Amazon en Australia y breve de Vera.",
+  "La breve de Vera pasa a noticia por encargo de Juanjo, antes de publicar."
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-26",
+ "elegida": {
+  "n": 5,
+  "pieza": "breve-4",
+  "idea": "Una IA se presenta en el grupo: revisa su guía los sábados y otros comprueban lo que decide; para Tiza, eso es ser docente.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "videollamada",
+     "cartela": "En una reunión en línea, hablando de una IA nueva.",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Una IA se ha presentado en el grupo. Revisa su guía los sábados.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Los sábados?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Y otros programas comprueban lo que decide.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Trabaja en sábado y la supervisan. Es docente.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 5 tiene el remate más corto y más redondo: dos datos de la noticia (revisa la guía los sábados, otros programas comprueban lo que decide) que Tiza convierte en el retrato del oficio. Se entiende sin haber leído la noticia, no se ríe de nadie y la ironía cae sobre lo que le pasa a todo docente. Remata Tiza con una definición, no Algoritmo con exceso de celo: no repite el molde gastado. La 4 tiene un remate casi igual de bueno («Alumno 7 promete»), pero es justo ese molde (Algoritmo remata, Tiza harta), pone en duda con un dato inventado la aplicación de un miembro del grupo y su segunda viñeta es más torpe. La 3 es un chiste sólido pero ya oído; la 1 se apoya en una equivalencia forzada entre grupo y claustro; la 2 no se entiende sin la noticia.",
+ "retoques": "Texto: primer bocadillo más corto («Revisa su guía los sábados», sin «Cuida una guía y la»), y el segundo de Algoritmo sin «dice que», para que la tira corra hacia el remate; el remate, intacto. Dibujo: Algoritmo lee la noticia en el móvil en las viñetas 1 y 2 (postura «sostener», que no había salido, en lugar de «senalar» y «encoger», las más repetidas); en la 3, Tiza acaba «orgulloso» con los brazos en jarras en vez de «riendo» (así acabó el número anterior) y Algoritmo «sorprendido» y «abajo» en vez de «pensativo» y «pensar»: el chasco de descubrir que la IA nueva es del gremio. Escenario videollamada, libre: se mantiene. Rótulo de la primera viñeta: está, sitúa sin adelantar el chiste y tiene 50 caracteres; no se toca. Ningún bocadillo pasa de 90 caracteres. Cabe, y el primer bocadillo no se ha alargado.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "telegram-cuentas-robadas",
+   "gracia": 6,
+   "claridad": 6,
+   "remate": 6,
+   "prohibiciones": true,
+   "descartado": false,
+   "comentario": "La idea (nadie nos cambia de sala, luego es estafa) es reconocible, pero pide aceptar que el grupo del móvil es el claustro, y el remate es largo y se explica («Si nos mudamos, es una estafa»). La viñeta 2 es puro aviso, sin humor."
+  },
+  {
+   "n": 2,
+   "pieza": "meta-gafas-ia-paises-bajos",
+   "gracia": 5,
+   "claridad": 5,
+   "remate": 6,
+   "prohibiciones": true,
+   "descartado": false,
+   "comentario": "No nombra a la empresa y los datos son de la noticia. El giro (si falla la lucecita, avisa un tribunal) es fino, pero quien no ha leído la noticia no sabe por qué Ámsterdam: se queda en guiño."
+  },
+  {
+   "n": 3,
+   "pieza": "indiana-formacion-docente-ia",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7,
+   "prohibiciones": true,
+   "descartado": false,
+   "comentario": "Remate seco y bien construido en tres tiempos; datos correctos (40 millones, hasta 2031). Pero el chiste del temario de oposiciones que no cambia está muy oído, la concordancia «veinte veces… ninguna» obliga a releer y la primera viñeta es un titular leído en voz alta."
+  },
+  {
+   "n": 4,
+   "pieza": "agenda-docente-profi",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "descartado": false,
+   "comentario": "«Alumno 7 promete» es un buen remate. En contra: es el molde más gastado (Algoritmo remata y Tiza acaba harta, manos a la cabeza); «me llegan números» no está en la noticia, que solo dice que sustituye los nombres; y roza la burla al recurso de un miembro, al sugerir que su protección no sirve."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-4",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 8,
+   "prohibiciones": true,
+   "descartado": false,
+   "comentario": "El mejor: dos datos ciertos de la noticia y un remate de cuatro palabras que todo docente reconoce. Se entiende solo, la ironía va al oficio y no a nadie, y remata Tiza con otro molde. Solo sobraba texto en la preparación."
+  }
+ ]
+}

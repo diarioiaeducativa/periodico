@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-26",
+ "elegida": {
+  "n": 5,
+  "pieza": "breve-4",
+  "idea": "AA bat taldean aurkezten da: larunbatetan berrikusten du bere gida eta beste batzuek egiaztatzen dute erabakitzen duena; Tizarentzat, hori irakaslea izatea da.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "videollamada",
+     "cartela": "Lineako bilera batean, AA berri bati buruz.",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "AA bat aurkeztu da taldean. Bere gida larunbatetan berrikusten du.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Larunbatetan?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Eta beste programa batzuek erabakitakoa egiaztatzen dute.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Larunbatean lan egiten du eta gainbegiratzen dute. Irakaslea da.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

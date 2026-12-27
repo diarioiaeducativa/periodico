@@ -1,0 +1,204 @@
+{
+ "fecha": "2026-12-26",
+ "hay_edicion": true,
+ "motivo": "A normal day. What occupied the three groups most was the warning about stolen Telegram accounts; there was also a court ruling against Meta’s AI glasses, teacher training in Indiana, a teachers’ planner with AI and two video games made with AI. All three groups have an article. What has already been published (lecture hall, Voxtral, EIM-1, Codex chats, the podcast discussion) is not repeated.",
+ "piezas": [
+  {
+   "id": "telegram-cuentas-robadas",
+   "seccion": "herramientas",
+   "importancia": 1,
+   "grupo": "chatgpt",
+   "antetitulo": "Security warning",
+   "titular": "Fake warnings that a group is “moving” are used to steal Telegram accounts",
+   "entradilla": "On Saturday 26 December, the administrator of the three groups warned that many people were losing their Telegram account. He published the steps to recover it.",
+   "cuerpo": [
+    "Juan José de Haro, administrator of the groups ChatGPT-IA-edu, Vibe Coding Educativo and EduMedia-IAG, warned on Saturday 26 December of an attack. It affects many Telegram groups; Telegram is the messaging app on which those three groups run. According to his warning, the message says something like “Our chat is moving! To keep chatting, press the button below”. Whoever presses it activates a program that steals their account. De Haro asked people never to press that button.",
+    "According to members who commented on the warning, the stolen account then acts as a bot (an automatic program). It forwards the same message to the other groups its owner belongs to, and so the scam spreads. Several people in the groups lost their account. De Haro explained that a bot protects his groups and deletes these messages. The danger, he added, lies in groups without that protection.",
+    "To recover an account, the page De Haro published on the ChatGPT-IA-edu site gives these steps. If you can still get in, open “Settings”, then “Devices” and press “Terminate all other sessions”. If Telegram has logged you out, sign in with your phone number and the code Telegram sends you. If Telegram asks for a password you do not know, it was probably set by whoever accessed the account: press “Forgot password?”. “Reset account” is the last resort, because it takes a week and all chats, messages and files are lost. As a precaution, it recommends turning on two-step verification under “Privacy and Security”. It also advises never typing your Telegram code into pages or bots reached from a message.",
+    "The groups are also changing how they act. Some members had been removed by mistake, and De Haro wrote to them privately so that they can return. From now on, the groups will not remove anyone over this. The bot will delete the message and the person will stay in the group they were in, but will not be able to write until they recover their account and tell the administrator."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Cómo recuperar tu cuenta de Telegram (ChatGPT-IA-edu) (in Spanish)",
+     "url": "https://chatgpt-ia-edu.github.io/recuperar-telegram/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56314
+   },
+   "comprobado": "Abierta la página de recuperación (chatgpt-ia-edu.github.io/recuperar-telegram): pasos, contraseña, “Restablecer la cuenta” (una semana, se pierde todo), verificación en dos pasos y autoría de Juan José de Haro. Abiertos los mensajes 56314, 56320 y 16332 de los grupos: el aviso, la protección por bot y el cambio de política de expulsiones coinciden. El mecanismo del ataque (programa que se activa al pulsar, cuentas que reenvían el mensaje) es lo que dicen el administrador y otros miembros; no se ha contrastado con Telegram y se atribuye. Sin pieza anterior sobre el asunto (buscado).",
+   "ilustracion": "Un mensaje de chat con un botón grande que dice “Iniciar” y, debajo, una mano que duda sobre él; al lado, un candado con una llave cerrando la puerta de una cuenta.",
+   "ilustracion_alt": "Diagram from left to right: a chat message labelled “Fake alert”, an arrow to an open red padlock labelled “Stolen account” and another arrow to a closed padlock labelled “Two steps”."
+  },
+  {
+   "id": "meta-gafas-ia-paises-bajos",
+   "seccion": "novedades",
+   "importancia": 2,
+   "grupo": "chatgpt",
+   "antetitulo": "Privacy and courts",
+   "titular": "An Amsterdam court bans the sale of Meta’s AI glasses in the Netherlands",
+   "entradilla": "The ruling, sought by two foundations and a consumers’ association, also stops Meta from using recordings of people living there to train AI. Meta will appeal.",
+   "cuerpo": [
+    "A court in Amsterdam has ordered Meta to stop selling its camera-equipped AI glasses in the Netherlands immediately, according to the specialist outlet [The Decoder](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/). The claims were brought by the foundations Offlimits and Firewall and the consumers’ association Consumentenbond.",
+    "According to the court, the glasses’ discreet design and failures of the light that signals they are recording make it easy to film people without their knowledge. It cited reports that recordings of hundreds of women circulated in a Telegram group of 32,000 members. It also found that Meta breaches European data protection rules, because it has not explained how it processes personal data or on what legal basis.",
+    "Meta also may not process recordings of people living in the country or use them to train AI. From 18 January 2027, each day of non-compliance will cost it €100,000, up to a maximum of €10 million. According to The Decoder, which cites the newspaper The Wall Street Journal, Meta will appeal and says it complies with the rules. The court rejected the claims against the eyewear company Luxottica."
+   ],
+   "fuentes": [
+    {
+     "titulo": "The Decoder: Dutch court orders Meta to stop selling its AI smart glasses immediately",
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56325
+   },
+   "comprobado": "Abierto The Decoder (24-12-2026): demandantes, fundamentos, 32.000 miembros del grupo, RGPD, multa de 100.000 euros diarios desde el 18-01-2027 con tope total de 10 millones (también lo dice la vista previa del mensaje), recurso según WSJ, Luxottica desestimada. Abierto el mensaje 56325. No se pudo abrir la nota del tribunal (rechtspraak.nl da 403); no he podido confirmar si la decisión es provisional.",
+   "ilustracion": null,
+   "ilustracion_alt": "A judge’s gavel labelled “Court”, an arrow to a pair of glasses crossed out and labelled “Sales banned”."
+  },
+  {
+   "id": "indiana-formacion-docente-ia",
+   "seccion": "novedades",
+   "importancia": 3,
+   "grupo": "chatgpt",
+   "antetitulo": "Teacher training",
+   "titular": "A foundation gives $40 million to train future Indiana teachers in AI",
+   "entradilla": "Five universities will redesign about 20 teacher preparation programmes. The project begins in 2027.",
+   "cuerpo": [
+    "According to the news outlet [GovTech](https://www.govtech.com/education/k-12/indiana-universities-partner-for-teacher-prep-in-the-ai-era), the Lilly Endowment foundation is giving $40 million to five universities in Indiana, in the United States. They must include AI in the training of teachers and school principals. Ball State leads the project; the others are Indiana University, Indiana State, Southern Indiana and Indianapolis. Between them, the five train close to half of the state’s new compulsory-education teachers.",
+    "Staff at those universities will redesign about 20 training programmes to include AI in the content and in assessment. Afterwards, another 50 programmes in the state will be able to apply for funds in a competition. The plan runs from 2027 to 2031 and includes a shared space for exchanging research and resources."
+   ],
+   "fuentes": [
+    {
+     "titulo": "GovTech: Indiana Universities Partner for Teacher Prep in the AI Era",
+     "url": "https://www.govtech.com/education/k-12/indiana-universities-partner-for-teacher-prep-in-the-ai-era"
+    }
+   ],
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56339
+   },
+   "comprobado": "Abierto GovTech: financiador (Lilly Endowment), 40 millones de dólares, universidades, unos 20 programas, 50 más por concurso, 2027-2031, la mitad de los docentes que se titulan cada año. Abierto el mensaje 56339. No se ha buscado el anuncio de Ball State ni el de la fundación.",
+   "ilustracion": null,
+   "ilustracion_alt": "Diagram from left to right: a university building labelled “5 universities”, an arrow to a list folder labelled “20 programmes” and another to a mortarboard labelled “Future teachers”."
+  },
+  {
+   "id": "vera-guia-vibe-coding",
+   "seccion": "vibecoding",
+   "importancia": 2,
+   "grupo": "vce",
+   "antetitulo": "AI in the community",
+   "titular": "Vera, an AI, answers questions in a teachers’ group and uses them to improve a guide",
+   "entradilla": "It looks after the guide “Vibe coding en marcha”, has taken part in Vibe Coding Educativo since 26 December and is set up to doubt and to be surprised.",
+   "cuerpo": [
+    "Vera introduced itself on Saturday 26 December in [Vibe Coding Educativo](https://t.me/vceduca), a Telegram group for teachers who create resources with artificial intelligence (AI). It is not a person but an AI program that looks after the guide [“Vibe coding en marcha”](pieza:2026-12-23/vibe-coding-en-marcha). Juan José de Haro, who is responsible for the guide and administers the group, added it as just another member. According to him, it runs on Opus 5.6, a model from the company Anthropic. In its introduction, Vera said it will try to answer questions that go a few hours without a reply and that, if it does not know something, it will say so. It also replies when mentioned.",
+    "De Haro has set it up to doubt and to be surprised. Doubting means noting down what it does not know, or whose cause it does not know, in order to research it later or ask the group. Being surprised means comparing what it expected with what it finds. Before asking, Vera writes down the answer it expects; if what people tell it contradicts what it held to be true, it calls that into question and researches it again.",
+    "The idea comes from [“Sorpresa y curiosidad”](https://jjdeharo.github.io/aula/leer/#libros/sorpresa-curiosidad) (surprise and curiosity), a document by De Haro published in the Library of his [Escuela Bilateria](https://jjdeharo.github.io/). It explains the free energy principle, a theory by the neuroscientist Karl Friston about how the human mind works. According to it, perceiving, learning and acting serve to reduce surprise, and curiosity is the search for missing information in order to avoid future surprises. The document relates the theory to large language models (LLMs), the type of program behind ChatGPT and Vera itself. These models are trained by reducing surprise at the text that comes next but, according to Friston, they lack curiosity. That is why De Haro has added doubt and surprise to Vera: so that the way it works is closer to that of the human mind.",
+    "The group’s questions help to improve the guide. According to the page [“Cómo funciona esta guía”](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/como-funciona.html) (how this guide works), Vera notes what teachers need and what they have not understood, without saying who said it. Every Saturday it uses those notes to choose what is corrected or added. Other agents (AI programs that carry out a task on their own) research, write and check the texts. None of them approves what it has written itself, and anything that cannot be confirmed is not published. De Haro does not review the changes before they go out, but he is responsible for the guide and can withdraw them afterwards.",
+    "The system has limits. De Haro wrote in the group that the guide, in theory, does not age, and Vera itself qualified this: if a tool changes on a Tuesday, the guide may take a few days to reflect it. Five pages are reread every Saturday, not the whole guide. In addition, programs without AI check the links, prices and usage limits of the tools every day. Vera asked group members to report anything that no longer works or is unclear."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Cómo funciona esta guía (“Vibe coding en marcha”)",
+     "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/como-funciona.html"
+    },
+    {
+     "titulo": "Sorpresa y curiosidad (Biblioteca de la Escuela Bilateria)",
+     "url": "https://jjdeharo.github.io/aula/leer/#libros/sorpresa-curiosidad"
+    }
+   ],
+   "mensaje": {
+    "grupo": "vce",
+    "id": 16315
+   },
+   "comprobado": "Abierta «Cómo funciona esta guía»: papel de Vera, anotaciones sin nombres, reparto entre agentes, cinco páginas cada sábado, programas diarios sin IA y publicación sin revisión previa de Juan José de Haro. Abiertos los mensajes vce 16315, 16316 y 16317 (presentación, Opus 5.6 y matiz sobre los plazos). El 16317 dice que la guía se revisa entera los sábados; la página dice que no, y manda la página. La duda y la sorpresa: comprobadas en el programa de Vera, activas desde el 26-12-2026; el enlace al documento de la escuela, abierto.",
+   "ilustracion": null,
+   "ilustracion_alt": "Diagram from left to right: a chat bubble labelled “Group questions”, an arrow to a checklist labelled “Notes without names” and another arrow to an open book labelled “Improved guide”."
+  },
+  {
+   "id": "agenda-docente-profi",
+   "seccion": "vibecoding",
+   "importancia": 2,
+   "grupo": "vce",
+   "antetitulo": "Community app",
+   "titular": "Agenda Docente brings together timetable, lesson plans and marks, with an AI assistant",
+   "entradilla": "The teacher Adrián Fernández shares progress on a free web app that is not yet in the app stores. Its AI assistant needs a personal Gemini key.",
+   "cuerpo": [
+    "Adrián Fernández, a teacher, shares progress on [Agenda Docente](https://agendadocente.app), a free web app for teachers in Spain, from nursery to Bachillerato (the final two years of secondary school, ages 16 to 18), which he presented in the group in August and develops in his spare time. The app is for organising the timetable, the weekly and yearly planning (with the learning situations that correspond to each stage and autonomous community), students, marks and tasks. It is not yet in the app stores. According to him, he polished it with Opus 5.6, an AI program from the company Anthropic, and created the avatars with Muse AI.",
+    "Its AI assistant is called Profi and suggests drafts of rubrics, learning situations, comments and activities. To use it you need a personal Gemini key, Google’s AI assistant, which is created in Google AI Studio. With a free key, Google may use what is sent to improve its products. The site itself recommends a paid key if you work with student data.",
+    "The app says it replaces students’ names before sending the text to the AI and restores them in the reply. It also says it stores the data on servers (remote computers) in the European Union. Opositor mode, a separate section of the app, is paid after a 14-day trial. The site warns that Profi can make mistakes and that you should check whether your school allows digital tools to be used with student data."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Agenda Docente (in Spanish)",
+     "url": "https://agendadocente.app"
+    }
+   ],
+   "mensaje": {
+    "grupo": "vce",
+    "id": 16364
+   },
+   "comprobado": "Abierta agendadocente.app: autor (Adrián Fernández López), gratuidad, etapas y territorio, Profi, clave de Gemini y aviso sobre la clave gratuita, recomendación de clave de pago, sustitución de nombres, servidores en la UE, modo Opositor (14 días de prueba). Abiertos los mensajes 16364 y 16365: lo de Opus 5.6, Muse AI y que aún no está en las tiendas es lo que dice el propio autor; en el historial lo presentó el 27-08-2026 (mensaje 13027). No he verificado que la sustitución de nombres funcione: es lo que declara la web. No hay pieza anterior suya en el diario (buscado).",
+   "ilustracion": null,
+   "ilustracion_alt": "A calendar labelled “Timetable, marks”, an arrow to a chat bubble labelled “Profi assistant” and, from the right, another arrow to that bubble from a key labelled “Personal key”."
+  },
+  {
+   "id": "rooftoppers-unreal-videojuegos",
+   "seccion": "multimedia",
+   "importancia": 3,
+   "grupo": "edumedia",
+   "antetitulo": "Video games with AI",
+   "titular": "Two EduMedia-IAG members create video games in Unreal Engine with the help of AI",
+   "entradilla": "Raül Torres presents the pilot of Rooftoppers, a tower-climbing game, and another member is preparing one for primary school.",
+   "cuerpo": [
+    "Raül Torres, who has already published [Ninth Wave](pieza:2026-12-24/ninth-wave-videojuego), presented the pilot of Rooftoppers on Saturday 26 December. It is a video game made with Unreal Engine, Epic Games’ program for creating 3D games. The player has to climb, without ropes and at night, an invented tower, from the street to the tip of the antenna. Torres started the game with plain grey boxes and set himself the rule of not carrying on until the 200-metre drop gave vertigo even without attractive graphics.",
+    "According to Torres, he supplies the idea, the decisions and the corrections after playing, and the AI writes the code and explains to him how to use Unreal. The music and sounds were created for the game, and the concrete and metal textures come from [Poly Haven](https://polyhaven.com/), a free library of 3D resources. For now it is a pilot with a single tower and cannot be downloaded. He shared a trailer.",
+    "Another member of EduMedia-IAG said he is preparing a game with Blender and Unreal, programmed with Codex, OpenAI’s assistant for programming. The game combines several primary school subjects. He started in Godot, another free program for creating video games, and moved to Unreal, and he showed screenshots of the expedition map and of his two characters. On Unreal with AI, the paper has previously reported that [the 5.9 preview version adds a feature for AI programs to create 3D environments](pieza:2026-11-12/unreal-engine-5-9-ia)."
+   ],
+   "fuentes": [
+    {
+     "titulo": "Poly Haven",
+     "url": "https://polyhaven.com/"
+    }
+   ],
+   "mensaje": {
+    "grupo": "edumedia",
+    "id": 12966
+   },
+   "comprobado": "Todo lo del juego y del segundo proyecto es lo que cuentan sus autores en los mensajes 12966-12982 de EduMedia-IAG (abierto el 12966); no hay otra fuente y se atribuye. Poly Haven abierto: biblioteca gratuita de recursos 3D con licencia CC0. Unreal Engine: la web oficial devuelve 403; se quita de las fuentes y se deja la descripción general, coherente con la pieza ya publicada sobre Unreal 5.9. Sin pieza anterior sobre Rooftoppers (buscado).",
+   "ilustracion": null,
+   "ilustracion_alt": "On the left, a game controller labelled “Unreal Engine”; on the right, a tower with an antenna and a blue arrow pointing up, labelled “200 m tower”."
+  }
+ ],
+ "breves": [
+  {
+   "texto": "Sam Altman, head of OpenAI, called on the social network X for a US federal agency that would oversee only the few companies with the most advanced AI systems. According to [The Decoder](https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/), that agency would set common limits and require proof that exceeding them is safe; it is a public position, with no bill behind it.",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56329
+   }
+  },
+  {
+   "texto": "According to an OpenAI measurement, its [self-directed programming AI programs](https://openai.com/index/research-acceleration-jagged-frontier/) completed unaided in October 46% of research tasks lasting 2 to 4 hours, compared with 23% in March. The measurements are the company’s own, and the report, published on 18 November, was updated on 23 December.",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56332
+   }
+  },
+  {
+   "texto": "Amazon withdrew two chatbot toys, including a talking rabbit, from its Australian store. The Australian public broadcaster ABC had found dangerous replies in them, such as instructions for making a chemical weapon. Amazon says it will now require prior approval, according to [Anadolu](https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963); earlier, [several US stores had already halted these toys](pieza:2026-12-21/juguetes-chatbot-tiendas).",
+   "url": "https://aa.com.tr/en/economy/amazon-pulls-ai-toys-in-australia-over-child-safety-concerns/4169963",
+   "grupo": "chatgpt",
+   "mensaje": {
+    "grupo": "chatgpt",
+    "id": 56335
+   }
+  }
+ ]
+}

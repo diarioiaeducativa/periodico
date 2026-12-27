@@ -1,0 +1,89 @@
+{
+ "fecha": "2026-12-26",
+ "elegida": {
+  "n": 5,
+  "pieza": "breve-4",
+  "idea": "Unha IA preséntase no grupo: revisa a súa guía os sábados e outros comproban o que decide; para Tiza, iso é ser docente.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "videollamada",
+     "cartela": "Nunha reunión en liña, falando dunha IA nova.",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Unha IA presentouse no grupo. Revisa a súa guía os sábados.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "arriba",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "sostener",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "movil",
+     "lleva": "algoritmo",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Os sábados?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "E outros programas comproban o que decide.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Traballa en sábado e supérvisano. É docente.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automática con IA"
+}
