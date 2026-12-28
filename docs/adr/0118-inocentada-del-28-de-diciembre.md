@@ -35,7 +35,7 @@ El 28-12-2026, antes de que saliera el número, Juanjo vio la noticia demasiado 
   apartado de las bromas. No se dice adónde lleva: quien va a comprobar la noticia lo descubre. Lo propuso Juanjo el
   26-12-2026 («sin decir lo que hay»); el rótulo es del agente, aprobado por él.
 - **La llufa**: ese día, Algoritmo (Tiza hasta el 28-12-2026: siendo blanca, casi no se veía) lleva colgado en la cabecera el muñequito de papel de la broma tradicional
-  (`fiestas.LLUFA`). Sale aunque no haya noticia.
+  (`fiestas.LLUFA`). Le asoma por detrás, porque se cuelga en la espalda. Sale aunque no haya noticia.
 - **La escribe el agente y la aprueba Juanjo antes**; no la escribe un agente de noche, porque una broma que nadie
   revisa es la que puede salir mal. Cada año hace falta un `inocentadas/AÑO.json` nuevo; si no lo hay, solo sale la
   llufa.

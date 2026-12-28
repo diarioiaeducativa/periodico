@@ -1452,8 +1452,8 @@ def orejas(prof, con_gorro=False, llufa=False):
     if con_gorro:   # el SVG deja ver lo que sale por arriba (overflow: visible), así que la caja no cambia
         tiza += vineta.gorro(1, 190, 52, -8, "var(--k)")
         algo += vineta.gorro(0, 223, 64, -8, "var(--k)")
-    if llufa:   # el 28 de diciembre, Algoritmo lleva la llufa colgada (ADR 0118)
-        algo += fiestas.LLUFA
+    if llufa:   # el 28 de diciembre, Algoritmo lleva la llufa colgada en la espalda (ADR 0118)
+        algo = fiestas.LLUFA + algo
     return (f'<div class="orejas">{una("izq", L["nombre_tiza"], (-36, 162, 72, 172), tiza)}'
             f'{una("der", L["nombre_algoritmo"], (-50, 162, 100, 172), algo)}</div>')
 

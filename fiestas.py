@@ -141,11 +141,11 @@ def inocentes(publica):
 
 
 # La llufa, el muñequito de papel que se cuelga a escondidas en la espalda: a Algoritmo, en la cabecera, ese día. En las
-# coordenadas de su dibujo de la cabecera (generar.ALGORITMO_OREJA), pegada bajo la cara con un trozo de celo: sobre el azul se ve; sobre Tiza, blanca, no.
-LLUFA = ('<g transform="translate(13 292) rotate(-9) scale(1.25)" style="stroke:var(--tinta);stroke-width:calc(1.2px * var(--k));stroke-linejoin:round">'
-         '<path fill="#ffffff" d="M0 -14 C-4 -14 -5 -10 -4 -8 C-6 -7 -11 -6 -11 -3 C-11 -1 -8 0 -5 -1 L-5 4 L-8 13 C-8 15 -5 16 -4 14 '
-         'L0 7 L4 14 C5 16 8 15 8 13 L5 4 L5 -1 C8 0 11 -1 11 -3 C11 -6 6 -7 4 -8 C5 -10 4 -14 0 -14 Z"/>'
-         '<rect x="-4" y="-18" width="8" height="5" fill="#e9dfa8" opacity=".9" style="stroke:none"/></g>')
+# coordenadas de su dibujo de la cabecera (generar.ALGORITMO_OREJA); va dibujada antes que él, para que asome por detrás.
+# La silueta y la posición las eligió Juanjo entre varias (28-12-2026).
+LLUFA = ('<g transform="translate(30 278) rotate(28) scale(1.4)" style="stroke:var(--tinta);stroke-width:calc(1.2px * var(--k));stroke-linejoin:round">'
+         '<path fill="#ffffff" d="M-2.6 -5.4 A6.2 6.2 0 1 1 2.6 -5.4 L13 -1.4 L10 4.6 L3.6 1 L10.4 15 L3.4 15 L0 9.2 L-3.4 15 L-10.4 15 '
+         'L-3.6 1 L-10 4.6 L-13 -1.4 Z"/></g>')
 
 
 # ---------- El espumillón de la cabecera ----------
