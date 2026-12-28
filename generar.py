@@ -1452,8 +1452,8 @@ def orejas(prof, con_gorro=False, llufa=False):
     if con_gorro:   # el SVG deja ver lo que sale por arriba (overflow: visible), así que la caja no cambia
         tiza += vineta.gorro(1, 190, 52, -8, "var(--k)")
         algo += vineta.gorro(0, 223, 64, -8, "var(--k)")
-    if llufa:   # el 28 de diciembre, Tiza lleva la llufa colgada (ADR 0118)
-        tiza += fiestas.LLUFA
+    if llufa:   # el 28 de diciembre, Algoritmo lleva la llufa colgada (ADR 0118)
+        algo += fiestas.LLUFA
     return (f'<div class="orejas">{una("izq", L["nombre_tiza"], (-36, 162, 72, 172), tiza)}'
             f'{una("der", L["nombre_algoritmo"], (-50, 162, 100, 172), algo)}</div>')
 
@@ -2413,6 +2413,25 @@ def franja_inocentada(prof, d):
 </section>"""
 
 
+def franja_aclaracion(prof, d):
+    """La nota de la portada del 29 de diciembre: la noticia de ayer era una inocentada (ADR 0118)."""
+    if not d or not d.get("fecha") or publicacion(d["fecha"])[5:10] != "12-29":
+        return ""
+    f = RAIZ / "inocentadas" / f'{publicacion(d["fecha"])[:4]}.json'
+    datos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    a = (datos.get(L["codigo"]) or datos.get("es") or {}).get("aclaracion")
+    if not a:
+        return ""
+    # El número del 28 lleva la fecha de sus conversaciones, las del 27
+    enlace_noticia = f'{prof}{publicacion(d["fecha"])[:4]}-12-27/{e(datos["id"])}.html'
+    return f"""<section class="editorial aclaracion" aria-labelledby="aclaracion">
+  <div class="texto">
+    <h2 id="aclaracion" class="titular"><a href="{enlace_noticia}">{e(a["titular"])}</a></h2>
+    <p class="entradilla">{e(a["texto"])}</p>
+  </div>
+</section>"""
+
+
 def pagina_inocentada(prof, d, eds):
     """La página de la inocentada: la de una noticia, con su dibujo, fuera del buscador y de los índices (ADR 0118)."""
     x = inocentada(d)
@@ -2563,6 +2582,7 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 {franja_reserva(dia)}
 {franja_editorial(prof, dia)}
 {franja_inocentada(prof, dia)}
+{franja_aclaracion(prof, dia)}
 {franja_especial_ano(prof, eds, dia, esp) if esp else franja_reportaje(prof, rep) if arriba else ""}
 {cuerpo_portada(prof, piezas, breves, es_portada, ("" if esp else bloque_vineta(prof, eds, fecha)) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
 </main>

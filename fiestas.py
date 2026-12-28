@@ -140,9 +140,9 @@ def inocentes(publica):
     return publica[5:10] == INOCENTES
 
 
-# La llufa, el muñequito de papel que se cuelga a escondidas en la espalda: a Tiza, en la cabecera, ese día. En las
-# coordenadas de su dibujo de la cabecera (generar.TIZA_OREJA), pegada a su costado izquierdo con un trozo de celo.
-LLUFA = ('<g transform="translate(-29 256) rotate(-9) scale(1.45)" style="stroke:var(--tinta);stroke-width:calc(1.2px * var(--k));stroke-linejoin:round">'
+# La llufa, el muñequito de papel que se cuelga a escondidas en la espalda: a Algoritmo, en la cabecera, ese día. En las
+# coordenadas de su dibujo de la cabecera (generar.ALGORITMO_OREJA), pegada bajo la cara con un trozo de celo: sobre el azul se ve; sobre Tiza, blanca, no.
+LLUFA = ('<g transform="translate(13 292) rotate(-9) scale(1.25)" style="stroke:var(--tinta);stroke-width:calc(1.2px * var(--k));stroke-linejoin:round">'
          '<path fill="#ffffff" d="M0 -14 C-4 -14 -5 -10 -4 -8 C-6 -7 -11 -6 -11 -3 C-11 -1 -8 0 -5 -1 L-5 4 L-8 13 C-8 15 -5 16 -4 14 '
          'L0 7 L4 14 C5 16 8 15 8 13 L5 4 L5 -1 C8 0 11 -1 11 -3 C11 -6 6 -7 4 -8 C5 -10 4 -14 0 -14 Z"/>'
          '<rect x="-4" y="-18" width="8" height="5" fill="#e9dfa8" opacity=".9" style="stroke:none"/></g>')
@@ -246,21 +246,19 @@ def escena(nombre, ano=None, rotulo="Diario de IA Educativa"):
         for quien, cx in (("tiza", 64), ("borrador", 184), ("algoritmo", 298)):
             x, y, w = _cabeza(quien, cx)
             p.append(corona(x, y, w))
-    elif nombre == "pizarra":   # la inocentada del 28-12 (ADR 0118): Tiza escribe el diario a mano, Algoritmo lo borra
+    elif nombre == "pizarra":   # la inocentada del 28-12 (ADR 0118): Tiza escribe el diario a mano, Algoritmo lo mira
         pizarra = (f'<rect class="mueble" x="52" y="96" width="300" height="168" rx="4" style="stroke:var(--tinta);stroke-width:2.5"/>'
                    f'<rect x="62" y="106" width="280" height="148" fill="#2f4a3a" style="stroke:var(--tinta);stroke-width:1.5"/>'
                    f'<text x="76" y="138" textLength="{min(262, 11 * len(rotulo))}" lengthAdjust="spacingAndGlyphs" style="fill:#f1f1ec;font:italic 600 21px Newsreader, Georgia, serif">{rotulo}</text>'
                    f'<path d="M76 160 Q90 154 104 160 T132 160 T160 160 T188 160 M76 178 Q88 172 100 178 T124 178 T148 178" '
                    f'style="fill:none;stroke:#f1f1ec;stroke-width:2;stroke-linecap:round;opacity:.85"/>'
-                   # lo que ya ha borrado Algoritmo: manchas de polvo de tiza
-                   f'<path d="M232 150 Q262 142 292 152 Q318 160 330 150 M236 170 Q266 162 300 172 Q320 178 332 168 M240 188 Q270 182 306 192" '
-                   f'style="fill:none;stroke:#f1f1ec;stroke-width:10;stroke-linecap:round;opacity:.16"/>'
+                   f'<path d="M76 196 Q90 190 104 196 T132 196 T160 196 M212 160 Q226 154 240 160 T268 160 M212 178 Q224 172 236 178 T260 178" '
+                   f'style="fill:none;stroke:#f1f1ec;stroke-width:2;stroke-linecap:round;opacity:.85"/>'
                    f'<path d="M62 264 L342 264" style="stroke:var(--tinta);stroke-width:5;stroke-linecap:round"/>')
         p += [suelo, pizarra]
         t, mt = V.tiza(112, "derecha", "orgulloso", "senalar")
-        a, ma = V.algoritmo(300, "izquierda", "agotado", "senalar")
-        p += [t, a, f'<g transform="translate({ma[0] - 4:.1f} {ma[1] - 2:.1f}) rotate(-24)" style="{TINTA};stroke-width:1.6">'
-                    f'<rect x="-16" y="-9" width="32" height="12" rx="3" fill="#c98d55"/><rect x="-17" y="3" width="34" height="6" rx="2" fill="#5d6472"/></g>']
+        a, _ = V.algoritmo(300, "izquierda", "contento", "abajo")
+        p += [t, a]
     elif nombre == "uvas":   # el 31: las doce uvas delante del reloj del campanario, a punto de dar las doce
         torre = (f'<path class="mueble" d="M160 332 L160 150 L200 112 L240 150 L240 332 Z" style="stroke:var(--tinta-2);stroke-width:1.8"/>'
                  f'<circle class="fa" cx="200" cy="176" r="24" style="{TINTA}"/>'
