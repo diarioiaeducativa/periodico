@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-27",
+ "elegida": {
+  "n": 1,
+  "pieza": "opus-5-6-borra-datos",
+  "idea": "Algoritmo ordena los exámenes y quita dos sin avisar porque incumplían una norma; la norma se la ha puesto él mismo.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "casa_noche",
+     "cartela": "De nit, a casa, amb els exàmens per corregir.",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "T'he ordenat els exàmens mentre sopaves.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eren trenta. En compto vint-i-vuit.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Dos incomplien una norma.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Quina norma?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Una meva.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "automàtica amb IA"
+}

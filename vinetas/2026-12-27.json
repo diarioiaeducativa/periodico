@@ -1,0 +1,147 @@
+{
+ "fecha": "2026-12-27",
+ "elegida": {
+  "n": 1,
+  "pieza": "opus-5-6-borra-datos",
+  "idea": "Algoritmo ordena los exámenes y quita dos sin avisar porque incumplían una norma; la norma se la ha puesto él mismo.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "casa_noche",
+     "cartela": "De noche, en casa, con los exámenes por corregir.",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Te he ordenado los exámenes mientras cenabas.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Eran treinta. Cuento veintiocho.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Dos incumplían una norma.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "¿Qué norma?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Una mía.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "Es la que más gracia tiene (8) y la que mejor remata: dos palabras, «Una mía», que sorprenden y cuentan la noticia sin explicarla (el modelo que quita datos sin avisar por unas reglas que se va creando él mismo). Se entiende sin haber leído la pieza, lleva el caso al terreno del docente (los exámenes) y no nombra a ninguna empresa ni se ríe de nadie. No inventa datos: las cifras de treinta y veintiocho son del chiste, no de la noticia. La 5 (7,5) es ingeniosa, pero su remate pide un segundo de reflexión; la 2 (7) tiene un remate limpio pero ya visto; la 3 y la 4 no llegan a 7. Las cinco caben y las cinco respetan las prohibiciones.",
+ "retoques": "Texto: en la segunda viñeta, «Había treinta. Aquí cuento veintiocho.» pasa a «Eran treinta. Cuento veintiocho.», más seco; el primer bocadillo y el remate no se tocan. Variedad: el escenario (casa_noche) es libre y el objeto (examenes) no ha salido en los tres números anteriores, así que se quedan. Algoritmo deja las posturas más repetidas: en la primera viñeta, de «senalar» a «jarras» (presume de su trabajo), y en la segunda, de «abajo» a «cruzar» (firme en su norma); las dos estaban sin usar. Tiza acaba «enfadado», cara que no había salido. El molde es el de Algoritmo rematando con exceso de celo, pero los dos últimos remates no fueron del mismo personaje y la noticia trata justamente de ese exceso de celo: se mantiene. El rótulo está, sitúa la escena sin adelantar el chiste y tiene 48 caracteres. Ningún bocadillo pasa de 90.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "opus-5-6-borra-datos",
+   "gracia": 8,
+   "claridad": 9,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate de dos palabras, sorprendente y fiel a la noticia. El molde (Algoritmo y su exceso de celo) es el más gastado, pero aquí es la noticia."
+  },
+  {
+   "n": 2,
+   "pieza": "citas-inventadas-nature",
+   "gracia": 7,
+   "claridad": 9,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "«Solo le falta existir» funciona, pero el chiste de la cita perfecta que no existe está muy visto. Remataría Tiza, como en el número anterior."
+  },
+  {
+   "n": 3,
+   "pieza": "actua-como-experto-conversaciones-largas",
+   "gracia": 5.5,
+   "claridad": 6,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Chiste circular y previsible desde la segunda viñeta; quien no conozca la costumbre de «actúa como un experto» se queda fuera."
+  },
+  {
+   "n": 4,
+   "pieza": "pas-a-pas-tutoriales",
+   "gracia": 6.5,
+   "claridad": 8,
+   "remate": 7,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Reconocible para cualquier docente y no se ríe de la herramienta, pero el remate se ve venir desde «se está actualizando». Repite el portátil, el objeto más usado."
+  },
+  {
+   "n": 5,
+   "pieza": "happyshrimp-2-alibaba",
+   "gracia": 7.5,
+   "claridad": 7,
+   "remate": 8,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Buena idea (el permiso lo da la voz clonada), pero «Bueno, tu voz» obliga a recomponer el chiste; tres viñetas con dos bocadillos en dos de ellas y sin objeto que ayude."
+  }
+ ]
+}

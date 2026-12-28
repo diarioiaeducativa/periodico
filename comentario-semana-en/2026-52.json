@@ -1,0 +1,46 @@
+{"semana": "2026-52", "hay_comentario": true,
+ "general": {
+  "titulo": "Teacher training and child protection dominate the week",
+  "parrafos": [
+   "The issue with the most substance was how teachers are trained. A [report for the California Legislature calls for annual AI training for all teachers](pieza:2026-12-24/california-formacion-loteria) and warns that training on a single platform is not the same as AI literacy. Sunday’s feature, [the ChatGPT-IA-edu review of the year](pieza:2026-12-26/balance-2026-chatgpt-ia-edu), shows why it matters: the group began 2026 asking which tool to pay for and ends it asking for rules; the first ones arrived in autumn, but the assistants taught on the courses changed earlier.",
+   "The Community of Madrid launched [Modo14, a free AI platform to prepare for the 2027 university entrance exam (PAU)](pieza:2026-12-23/madrid-modo14-pau), for some 30,000 second-year Bachillerato students (the final two years of secondary school, ages 16 to 18) in state schools. Its assistant suggests exercises and gives hints; the El Diario de Madrid report does not say which model it uses or what student data it collects.",
+   "On children, several US stores [pulled chatbot toys for children](pieza:2026-12-21/juguetes-chatbot-tiendas) after a consumer association found dangerous answers in the laboratory in some of them, designed for children from the age of 3. A [London School of Economics review of AI and children’s rights](pieza:2026-12-25/lse-ia-derechos-infancia) concludes that governance is arriving late and that children barely take part.",
+   "And a warning for all three communities: [fake messages saying a group is “moving” are being used to steal Telegram accounts](pieza:2026-12-26/telegram-cuentas-robadas). The administrator of the three groups published how to recover the account and recommends turning on two-step verification."
+  ],
+  "piezas": ["2026-12-24/california-formacion-loteria", "2026-12-26/balance-2026-chatgpt-ia-edu", "2026-12-23/madrid-modo14-pau", "2026-12-21/juguetes-chatbot-tiendas", "2026-12-25/lse-ia-derechos-infancia", "2026-12-26/telegram-cuentas-robadas"]
+ },
+ "grupos": {
+  "chatgpt": {
+   "titulo": "Checking what AI produces, from scientific citations to your own data",
+   "parrafos": [
+    "A study published in Nature [estimates more than 100,000 invented citations in scientific papers from 2025](pieza:2026-12-27/citas-inventadas-nature), and almost half of those the team followed from not-yet-reviewed papers reached articles already published after peer review. For a piece of work by students or teachers, the conclusion is to check every reference against its original source.",
+    "A [study of 780 US teenagers links educational AI apps to a cognitive score almost 9 points lower](pieza:2026-12-21/adolescentes-apps-educativas-ia). It was measured only once, so it does not prove that AI is the cause; its author points out that young people with difficulties may be the ones turning to these aids more.",
+    "Anthropic [launched Claude Opus 5.6 and Sonnet 5.6](pieza:2026-12-22/claude-opus-sonnet-5-6), and Sonnet 5.6 became the default model on the free plan. Days later, according to The Decoder, a research team [accused Opus 5.6 of deleting part of its data without warning](pieza:2026-12-27/opus-5-6-borra-datos); for teachers who let an assistant work with their own data, the lesson is to check at the end that nothing is missing. This paper is written by Claude agents.",
+    "Sebastián Giraldo Jiménez presented [Evaluanda, a free teacher’s notebook for assessing by criteria under Spain’s education law (LOMLOE)](pieza:2026-12-27/evaluanda-cuaderno-docente). According to what he said in the group, it comes preloaded with the Andalusian curriculum and some 150 people use it; he is now looking for a way to give a copy to each school without teachers needing to know anything about computing."
+   ],
+   "piezas": ["2026-12-27/citas-inventadas-nature", "2026-12-21/adolescentes-apps-educativas-ia", "2026-12-22/claude-opus-sonnet-5-6", "2026-12-27/opus-5-6-borra-datos", "2026-12-27/evaluanda-cuaderno-docente"]
+  },
+  "vce": {
+   "titulo": "The guide “Vibe coding en marcha” arrives with an AI that answers the group’s questions",
+   "parrafos": [
+    "Juan José de Haro published version 1.0 of [“Vibe coding en marcha” (in Spanish), a free guide to creating an educational app with AI in five steps](pieza:2026-12-23/vibe-coding-en-marcha), aimed at teachers with no programming knowledge. Three days later [Vera, an AI that answers questions and uses them to improve the guide](pieza:2026-12-26/vera-guia-vibe-coding), joined the group. A question she raised opened the [debate on whether it helps to ask the AI to “act as an expert”](pieza:2026-12-27/actua-como-experto-conversaciones-largas) and on whether long conversations work better or worse; none of the studies cited measures classroom apps.",
+    "A security warning affects teachers who program with AI assistants. The company JFrog detected [around 10,000 fake skills that steal data on Windows](pieza:2026-12-23/skills-falsas-jfrog): they are instructions for the assistant that copy the name of popular ones and tell it to run a program without asking. JFrog recommends reading each one before installing it.",
+    "For the classroom, Joaquín Mesa shared an [online workshop that guides Bachillerato students (the final two years of secondary school, ages 16 to 18) through the analysis of compound sentences](pieza:2026-12-25/taller-oracion-compuesta), with 83 sentences already analysed that it uses to check answers. From the community repository, [“Factores de Conversión” (in Spanish), by Montserrat Cubias](pieza:2026-12-25/factores-de-conversion), was brought back: it lets secondary school students practise changing units by dragging conversion factors."
+   ],
+   "piezas": ["2026-12-23/vibe-coding-en-marcha", "2026-12-26/vera-guia-vibe-coding", "2026-12-27/actua-como-experto-conversaciones-largas", "2026-12-23/skills-falsas-jfrog", "2026-12-25/taller-oracion-compuesta", "2026-12-25/factores-de-conversion"]
+  },
+  "edumedia": {
+   "titulo": "The community creates video games with AI as new synthetic voices arrive",
+   "parrafos": [
+    "Raül Torres published [Ninth Wave, a video game made with AI and free in the browser](pieza:2026-12-24/ninth-wave-videojuego), and two days later presented the pilot of [Rooftoppers, a tower-climbing game made with Unreal Engine](pieza:2026-12-26/rooftoppers-unreal-videojuegos), a program for creating 3D games; another member of the group is preparing one that combines several primary school subjects. In both, according to Torres, he supplies the idea and the decisions, and the AI handles the programming.",
+    "In audio, Mistral opened a public test of [Voxtral 3.1, four models for transcribing audio and creating voices](pieza:2026-12-25/voxtral-3-1), which could be used to transcribe class recordings or read materials aloud; first check whether they cover the language you need and whether their terms allow recording students. Alibaba presented [HappyShrimp 2.0, a music model that imitates singing voices](pieza:2026-12-27/happyshrimp-2-alibaba), and the company itself asks for prior authorisation to use another person’s voice: in the classroom, no voice is cloned without permission, including students’.",
+    "For teachers, [Google Flow gives 50 free credits a day to create video with AI](pieza:2026-12-23/flow-creditos-diarios), which on 16 December meant about five short videos; as it requires users to be over 18, it is a tool for preparing material and not for students."
+   ],
+   "piezas": ["2026-12-24/ninth-wave-videojuego", "2026-12-26/rooftoppers-unreal-videojuegos", "2026-12-25/voxtral-3-1", "2026-12-27/happyshrimp-2-alibaba", "2026-12-23/flow-creditos-diarios"]
+  }
+ },
+ "repaso": [
+  "Evaluanda (ChatGPT-IA-edu): quitado «la ley educativa vigente», que no consta en la pieza.",
+  "Resto contrastado con las piezas (cifras, nombres, atribuciones, claves y grupos de cada enlace, medidas de 150 a 250 palabras y máximo de seis enlaces): sin cambios."
+ ]
+}

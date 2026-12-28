@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-27",
+ "elegida": {
+  "n": 1,
+  "pieza": "opus-5-6-borra-datos",
+  "idea": "Algoritmok azterketak antolatzen ditu eta bi kentzen ditu abisatu gabe, arau bat urratzen zutelako; araua berak jarri du.",
+  "guion": {
+   "vinetas": [
+    {
+     "escenario": "casa_noche",
+     "cartela": "Gauean, etxean, zuzentzeko azterketekin.",
+     "tiza": {
+      "expresion": "contento",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Azterketak antolatu dizkizut afaltzen ari zinen bitartean.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Hogeita hamar ziren. Hogeita zortzi ikusten ditut.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Bik arau bat urratzen zuten.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "tiza": {
+      "expresion": "enfadado",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "examenes",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Zer arau?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Nire arau bat.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
