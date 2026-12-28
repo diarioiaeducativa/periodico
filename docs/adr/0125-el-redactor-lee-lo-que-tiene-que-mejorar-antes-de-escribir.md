@@ -69,3 +69,12 @@ después (el titular de 92 caracteres del 12-12, el «quien» de la entradilla, 
 
 El 21-12-2026, con siete noches, `experiencia.py informe`: correcciones del corrector al redactor por texto. Con 1,5 o
 menos, funciona; si no, se mira por tipos cuál no baja. También a los catorce días (28-12-2026).
+
+**Resultado a las catorce noches (15 a 28 de diciembre)**: 146 correcciones en 107 textos, 1,36 por texto (1,38 la primera
+semana y 1,35 la segunda; antes, 2,15 y 2,10). También baja por cada mil palabras (de 11,6 y 9,9 a 7,1), así que no es
+porque los textos sean más cortos; los modelos del redactor y del corrector no han cambiado. Funciona, según el límite de 1,5.
+
+- La jerga sin explicar baja de 0,72 a 0,31 por texto.
+- Las frases comprimidas no bajan: 0,41 por texto, igual que del 17 de noviembre al 14 de diciembre. Leídas las 44, en
+  cerca de la mitad el problema es que no se sabe a qué se refiere una palabra o la frase se puede entender de dos maneras
+  («su algoritmo», «el propio», «cinco al día»), y la lección busca otra cosa: «de» encadenados, frases largas y metáforas.
