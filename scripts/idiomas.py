@@ -8,6 +8,7 @@ traductor y la comprobación de lo traducido, sin IA.
     scripts/idiomas.py comprobar TIPO FECHA IDIOMA [--conservar] [--mirar]   comprueba lo traducido; quita lo que no vale
                                                       (con --mirar, solo lo dice)
     scripts/idiomas.py falta TIPO FECHA IDIOMA        dice lo que tenía que estar traducido y no está
+    scripts/idiomas.py salen [FECHA]                  compara el sitio generado: si a alguna lengua le falta un número o una página
 
 TIPO: edicion (edición, viñeta y dibujos), dibujos, vineta (la de reserva, sola), biblioteca, repositorio, reportaje, hace-un-ano, columna, comentario-semana
 o multimedia (estos dos, con la semana AAAA-WW en lugar de la fecha). Lo que se
@@ -143,6 +144,12 @@ def comprobar_json(carpeta, fecha, c, lista="piezas", conservar=False):
             or not all(isinstance(p, dict) for p in trad.get(lista) or []):
         quitar(f)
         return [f"{nombre} quitado: " + ("no es un JSON válido" if trad is None else "no tiene la forma del original")]
+    # Las marcas «hay_…» no se traducen: son las del original (ADR 0129)
+    marcas = {k: v for k, v in o.items() if k.startswith("hay_") and trad.get(k) != v}
+    if marcas:
+        trad.update(marcas)
+        if not MIRAR:
+            f.write_text(json.dumps(trad, ensure_ascii=False, indent=1) + "\n")
     por = problemas_por_pieza(o, trad, lista)
     if por is None:
         quitar(f)
@@ -182,6 +189,27 @@ def falta(tipo, fecha, c):
         o = leer(RAIZ / carpeta / f"{fecha}.json")
         if isinstance(o, dict) and any(o.get(k) for k in claves) and not (RAIZ / f"{carpeta}-{c}" / f"{fecha}.json").exists():
             salida.append(f"{carpeta}-{c}/{fecha}.json no está")
+    return salida
+
+
+def salen(fecha=None):
+    """Lo que está en el sitio generado en castellano y falta en otra lengua (ADR 0129): el número, alguna de sus páginas
+    o el número en la portada. Con fecha, solo ese número; sin ella, todos."""
+    sitio, salida = RAIZ / "sitio", []
+    dias = [fecha] if fecha else sorted(d.name for d in sitio.glob("20??-??-??") if d.is_dir())
+    if fecha and not (sitio / fecha / "index.html").exists():
+        return [f"es: el número de {fecha} no está en el sitio"]
+    for c in IDIOMAS:
+        for dia in dias:
+            if not (sitio / c / dia / "index.html").exists():
+                salida.append(f"{c}: falta el número entero de {dia}")
+                continue
+            faltan = sorted({p.name for p in (sitio / dia).glob("*.html")} - {p.name for p in (sitio / c / dia).glob("*.html")})
+            if faltan:
+                salida.append(f"{c}: al número de {dia} le faltan {', '.join(faltan)}")
+        portada = sitio / c / "index.html"
+        if dias and (not portada.exists() or f'href="{dias[-1]}/' not in portada.read_text()):
+            salida.append(f"{c}: la portada no lleva el número de {dias[-1]}")
     return salida
 
 
@@ -281,6 +309,11 @@ if __name__ == "__main__":
         faltan = falta(sys.argv[2], sys.argv[3], sys.argv[4])
         for linea in faltan:
             print(f"traducción: {linea}")
+        sys.exit(1 if faltan else 0)
+    elif orden == "salen":
+        faltan = salen(sys.argv[2] if len(sys.argv) > 2 else None)
+        for linea in faltan:
+            print(linea)
         sys.exit(1 if faltan else 0)
     else:
         print(__doc__)

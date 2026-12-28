@@ -66,6 +66,11 @@ if python3 scripts/portadas.py >> "$REG" 2>&1; then
 else
   log "AVISO: no se pudo hacer la portada del número para la hemeroteca"
 fi
+# El número, en las cinco lenguas (ADR 0129): si falta algo se publica igual lo que hay, y el reparador lo arregla
+if ! m=$(python3 scripts/idiomas.py salen "$FECHA" 2>&1); then
+  log "ERROR: el número no sale entero en todas las lenguas: $(printf '%s' "$m" | tr '\n' ';')"
+  python3 scripts/reparador.py incidencia --fecha "$FECHA" "El número del $PUBLICA se está publicando sin alguna de sus lenguas entera: $(printf '%s' "$m" | tr '\n' ';' | cut -c1-600). Arréglalo y vuelve a publicar la web (scripts/publicar-web.sh). Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 || true
+fi
 # El índice del buscador (ADR 0007). Si falla, el sitio sale igual con el índice anterior.
 python3 -m pagefind --site sitio >> "$REG" 2>&1 || log "AVISO: no se pudo rehacer el índice del buscador; queda el anterior"
 

@@ -599,6 +599,27 @@ def con_traduccion(carpeta, nombre):
     return f if f.exists() else RAIZ / carpeta / nombre
 
 
+def leer_traducido(carpeta, nombre):
+    """La pieza en la lengua de la edición. Una edición nunca se queda sin un número (ADR 0129): si la traducción no se
+    puede leer o no trae las mismas piezas, sale el original en castellano. Las marcas `hay_…`, que dicen si se publica,
+    son siempre las del original: el traductor gallego se dejó `hay_edicion` y faltaron los números del 02 y 27-12-2026."""
+    original = json.loads((RAIZ / carpeta / nombre).read_text())
+    f = con_traduccion(carpeta, nombre)
+    if f == RAIZ / carpeta / nombre:
+        return original
+    try:
+        d = json.loads(f.read_text())
+        iguales = all([x["id"] for x in d.get("piezas") or []] == [x["id"] for x in original.get("piezas") or []]
+                      and len(d.get(k) or []) == len(original.get(k) or []) for k in ("breves", "apartados"))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        iguales = False
+    if not iguales:
+        print(f"AVISO: {f.relative_to(RAIZ)} no vale: sale en castellano")
+        return original
+    d.update({k: v for k, v in original.items() if k.startswith("hay_")})
+    return d
+
+
 CAPTURA_ANCHO, CAPTURA_ALTO = 1280, 800   # las capturas de los recursos del repositorio (scripts/repositorio.py)
 
 
@@ -640,16 +661,16 @@ def cargar():
                       if SITIO_RESERVA or not f.name.startswith(CLAVE_PROVISIONAL)})
     for nombre in nombres:
         f = RAIZ / "ediciones" / nombre
-        d = json.loads(con_traduccion("ediciones", nombre).read_text()) if f.exists() else {}
+        d = leer_traducido("ediciones", nombre) if f.exists() else {}
         if not (d.get("hay_edicion") and d.get("piezas")):
             d = {"fecha": nombre[:-5], "hay_edicion": True, "piezas": [], "breves": [], "reserva": d.get("reserva")}
         if (RAIZ / "biblioteca" / nombre).exists():   # los artículos de la Biblioteca digital (ADR 0006)
-            bib = json.loads(con_traduccion("biblioteca", nombre).read_text()).get("piezas", [])
+            bib = leer_traducido("biblioteca", nombre).get("piezas", [])
             for x in bib:   # todos llevan dibujo: salen como destacados, marque lo que marque el agente
                 x["importancia"] = 2
             d["piezas"] = d["piezas"] + bib
         if (RAIZ / "repositorio" / nombre).exists():   # los recursos del Repositorio de VCE (ADR 0008)
-            rep_ = json.loads(con_traduccion("repositorio", nombre).read_text()).get("piezas", [])
+            rep_ = leer_traducido("repositorio", nombre).get("piezas", [])
             # La lista de lo ya contado en la semana la pone el programa en el original, no se traduce
             ya = {x["id"]: x["ya_contados"] for x in json.loads((RAIZ / "repositorio" / nombre).read_text()).get("piezas", [])
                   if x.get("ya_contados")}
@@ -660,13 +681,13 @@ def cargar():
                 x["importancia"] = 2 if any(r.get("captura") for r in x.get("recursos", [])) else 3
             d["piezas"] = d["piezas"] + rep_
         if d.get("piezas") and (RAIZ / "hace-un-ano" / nombre).exists():   # «Hace un año» (ADR 0040), siempre al final
-            hu = json.loads(con_traduccion("hace-un-ano", nombre).read_text())
+            hu = leer_traducido("hace-un-ano", nombre)
             if hu.get("hay_pieza"):
                 for x in hu.get("piezas", []):
                     x["importancia"] = 9
                 d["piezas"] = d["piezas"] + hu.get("piezas", [])
         if d.get("piezas") and (RAIZ / "columnas" / nombre).exists():   # la columna de opinión de los miércoles (ADR 0092)
-            col = json.loads(con_traduccion("columnas", nombre).read_text())
+            col = leer_traducido("columnas", nombre)
             if col.get("hay_pieza"):
                 for x in col.get("piezas", []):
                     x["importancia"], x["seccion"] = 8, "opinion"
@@ -681,7 +702,7 @@ def cargar():
                 b["fecha"], b["n"] = d["fecha"], i   # cada breve tiene su página: AAAA-MM-DD/breve-N.html
             r = RAIZ / "reportajes" / f.name   # el reportaje del domingo, con el número que sale ese día (ADR 0004)
             if r.exists():
-                rep = json.loads(con_traduccion("reportajes", f.name).read_text())
+                rep = leer_traducido("reportajes", f.name)
                 if rep.get("hay_reportaje") and rep.get("apartados"):
                     d["reportaje"] = dict(rep, fecha=d["fecha"], seccion=None, reportaje=True)
             eds.append(d)

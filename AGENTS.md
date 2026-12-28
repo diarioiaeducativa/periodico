@@ -365,6 +365,8 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   entra en `PRINCIPAL` de `idiomas.py`, o no se sabrá que falta.
 - **Rehacer una traducción quitada antes de publicar**: arreglar el original y, en el contenedor,
   `scripts/traducir-dia.sh FECHA` (traduce solo lo que falta), `generar.py` y `scripts/revisar-idiomas.py --dia FECHA`.
+- **Ninguna lengua se queda sin número** (ADR 0129): si la traducción falla, sale en castellano, y
+  `scripts/idiomas.py salen FECHA` compara las cinco ediciones del sitio generado, de noche y antes de publicar.
 - **Cinco idiomas** (ADR 0026): `/ca/`, `/gl/`, `/eu/` y `/en/`;
   traducción nocturna (`scripts/traducir.sh`) y de un día ya publicado
   (`scripts/traducir-dia.sh FECHA [idiomas]`, en una copia fuera de `/home`).

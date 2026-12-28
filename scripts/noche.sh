@@ -541,6 +541,11 @@ if ! python3 generar.py >> "$REG" 2>&1; then
   log "ERROR: el generador falla con la edición nueva"
   exit 1
 fi
+# Que el número salga entero en las cinco lenguas (ADR 0129). Se mira en el sitio recién generado, con horas para arreglarlo.
+if ! m=$(python3 scripts/idiomas.py salen "$FECHA" 2>&1); then
+  log "ERROR: el número no sale entero en todas las lenguas: $(printf '%s' "$m" | tr '\n' ';')"
+  incidencia "El número de hoy no sale entero en todas las lenguas, y tiene que salir en las cinco: $(printf '%s' "$m" | tr '\n' ';' | cut -c1-600). Compruébalo con «python3 generar.py && python3 scripts/idiomas.py salen $FECHA». Registro: /volume1/docker/diario-ia-educativa/repo/registro/$FECHA.log"
+fi
 # Castellano que se haya colado en las ediciones traducidas, fuera de lo que traduce el traductor (ADR 0056).
 # Lo mira un programa, sin IA, en el sitio recién generado; no impide que el número salga.
 if ! python3 scripts/revisar-idiomas.py --dia "$FECHA" > "registro/$FECHA-idiomas.txt" 2>>"$REG"; then
