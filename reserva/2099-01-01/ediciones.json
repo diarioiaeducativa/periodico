@@ -1,0 +1,38 @@
+{
+  "fecha": "2099-01-01",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "123apps es una herramienta consolidada, con versión gratuita, útil para retocar en clase los vídeos y audios que el alumnado crea con IA, y el diario no la ha contado.",
+  "piezas": [{
+    "id": "123apps-cortar-video-audio",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "Del fondo de EduMedia",
+    "titular": "123apps tiene herramientas gratuitas en el navegador para cortar vídeo y audio",
+    "entradilla": "La web 123apps reúne utilidades para editar vídeo y audio sin instalar nada. Según su página de precios, 51 se pueden usar gratis, con anuncios y con límites.",
+    "cuerpo": [
+      "[123apps](https://123apps.com/es/) es una web con utilidades para editar archivos desde el navegador, sin instalar ningún programa. En vídeo permite cortar, unir, girar o acelerar clips, añadirles audio o grabar la pantalla; en audio, recortar, cambiar el volumen o el tono y fusionar pistas. Según su [página de precios](https://123apps.com/es/pricing), 51 herramientas se pueden usar gratis.",
+      "En clase sirve para retocar lo que el alumnado crea con generadores de vídeo o de música con IA: quitar los segundos sobrantes de un clip, unir varios clips en uno y ponerles encima una voz grabada. En el grupo EduMedia-IAG se compartió sobre todo por una función, «Quitar logotipo del vídeo», para eliminar las marcas de agua que dejan algunas herramientas. En el grupo se recomendó, además, nombrar al final del vídeo, como créditos, las herramientas de IA utilizadas.",
+      "Para empezar se elige la utilidad, se sube el archivo, se ajusta el resultado y se descarga. Su cortador de vídeo dice que los archivos se borran de los servidores unas horas después de terminar.",
+      "La versión gratuita incluye anuncios y, según la página de precios, tiene límites en el tamaño de los archivos y en las operaciones diarias. El plan Premium cuesta 6 euros al mes, quita los anuncios y es más rápido. La web no indica una edad mínima. Como el archivo se sube a un servicio externo, conviene que lo haga el profesorado y que el vídeo no muestre caras del alumnado."
+    ],
+    "fuentes": [
+      {"titulo": "123apps", "url": "https://123apps.com/es/"},
+      {"titulo": "Precios de 123apps", "url": "https://123apps.com/es/pricing"}
+    ],
+    "herramienta": {"nombre": "123apps", "url": "https://123apps.com/es/"},
+    "mensaje": {"grupo": "edumedia", "id": 3692},
+    "comprobado": "El 2099-01-01 (fecha de la clave) se abrió https://123apps.com/es/ (lista de herramientas de vídeo y audio, incluida «Quitar logotipo del video»; sin edad mínima), la página de precios (51 herramientas gratis, anuncios, límites de tamaño y de operaciones diarias según su texto, Premium 6 € al mes, más rápido y sin anuncios, sin edad mínima indicada) y online-video-cutter.com/es (archivos borrados de los servidores en unas horas). El mensaje 3692 de Telegram es el enlace a 123apps y su contexto (3691, 3697) habla de quitar la marca de agua y de dar créditos. En el diario no hay nada publicado sobre 123apps.",
+    "ilustracion": "Una tira de vídeo con tijeras que cortan un trozo, y al lado una onda de sonido que se une al clip resultante.",
+    "ilustracion_alt": "Una tira de vídeo con unas tijeras sobre una línea de corte que separa el último trozo, rotulado «Cortar»; debajo, «Vídeo». Una flecha lleva a otra tira más corta, «Clip con voz», a la que se une una onda de sonido rotulada «Audio»."
+  }],
+  "breves": [],
+  "descartado": [],
+  "repaso": [
+    "Frase sobre el borrado de archivos: pasa de «La web dice» a «Su cortador de vídeo dice», porque solo lo afirma esa página del mismo servicio.",
+    "Límites: ahora atribuidos a la página de precios, que además da el mismo tope de 10 GB en gratis y Premium; añadido que Premium es más rápido.",
+    "«La página no indica una edad mínima» pasa a «La web»; comprobado en portada y precios.",
+    "`comprobado` ampliado con la verificación del mensaje 3692 y su contexto."
+  ]
+}

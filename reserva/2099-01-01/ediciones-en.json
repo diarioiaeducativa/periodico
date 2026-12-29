@@ -1,0 +1,38 @@
+{
+  "fecha": "2099-01-01",
+  "hay_edicion": true,
+  "fondo": "edumedia",
+  "motivo": "123apps es una herramienta consolidada, con versión gratuita, útil para retocar en clase los vídeos y audios que el alumnado crea con IA, y el diario no la ha contado.",
+  "piezas": [{
+    "id": "123apps-cortar-video-audio",
+    "seccion": "multimedia",
+    "importancia": 3,
+    "grupo": "edumedia",
+    "antetitulo": "From the EduMedia archive",
+    "titular": "123apps offers free browser tools for cutting video and audio",
+    "entradilla": "The 123apps website brings together tools for editing video and audio without installing anything. According to its pricing page, 51 can be used for free, with ads and limits.",
+    "cuerpo": [
+      "[123apps](https://123apps.com/es/) is a website with tools for editing files in the browser, without installing any program. For video, it lets you cut, join, rotate or speed up clips, add audio to them or record the screen; for audio, trim tracks, change the volume or pitch, and merge tracks. According to its [pricing page](https://123apps.com/es/pricing), 51 tools can be used for free.",
+      "In class it is useful for touching up what students create with AI video or music generators: removing surplus seconds from a clip, joining several clips into one and laying a recorded voice over them. In the EduMedia-IAG group it was shared mainly for one feature, “Remove logo from video”, for removing the watermarks that some tools leave. The group also recommended naming the AI tools used at the end of the video, as credits.",
+      "To get started, you choose the tool, upload the file, adjust the result and download it. Its video cutter says that files are deleted from its servers a few hours after the process finishes.",
+      "The free version includes ads and, according to the pricing page, has limits on file size and daily operations. The Premium plan costs 6 euros a month, removes the ads and is faster. The website does not state a minimum age. Because the file is uploaded to an external service, it is best for teachers to do it and for the video not to show students’ faces."
+    ],
+    "fuentes": [
+      {"titulo": "123apps (in Spanish)", "url": "https://123apps.com/es/"},
+      {"titulo": "123apps pricing (in Spanish)", "url": "https://123apps.com/es/pricing"}
+    ],
+    "herramienta": {"nombre": "123apps", "url": "https://123apps.com/es/"},
+    "mensaje": {"grupo": "edumedia", "id": 3692},
+    "comprobado": "El 2099-01-01 (fecha de la clave) se abrió https://123apps.com/es/ (lista de herramientas de vídeo y audio, incluida «Quitar logotipo del video»; sin edad mínima), la página de precios (51 herramientas gratis, anuncios, límites de tamaño y de operaciones diarias según su texto, Premium 6 € al mes, más rápido y sin anuncios, sin edad mínima indicada) y online-video-cutter.com/es (archivos borrados de los servidores en unas horas). El mensaje 3692 de Telegram es el enlace a 123apps y su contexto (3691, 3697) habla de quitar la marca de agua y de dar créditos. En el diario no hay nada publicado sobre 123apps.",
+    "ilustracion": "Una tira de vídeo con tijeras que cortan un trozo, y al lado una onda de sonido que se une al clip resultante.",
+    "ilustracion_alt": "A video strip with scissors over a cutting line that separates the last piece, labelled “Cut”; below, “Video”. An arrow leads to another, shorter strip, “Clip with voice”, which a sound wave labelled “Audio” joins."
+  }],
+  "breves": [],
+  "descartado": [],
+  "repaso": [
+    "Frase sobre el borrado de archivos: pasa de «La web dice» a «Su cortador de vídeo dice», porque solo lo afirma esa página del mismo servicio.",
+    "Límites: ahora atribuidos a la página de precios, que además da el mismo tope de 10 GB en gratis y Premium; añadido que Premium es más rápido.",
+    "«La página no indica una edad mínima» pasa a «La web»; comprobado en portada y precios.",
+    "`comprobado` ampliado con la verificación del mensaje 3692 y su contexto."
+  ]
+}
