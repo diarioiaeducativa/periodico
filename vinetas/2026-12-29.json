@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-29",
+ "elegida": {
+  "n": 2,
+  "pieza": "china-borrador-ley-ia",
+  "idea": "Algoritmo se ofrece a resumir los 81 artículos del borrador chino; que el texto no se haya publicado no le parece un obstáculo.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En la sala de profes, con el café y una ley de IA.",
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "pensativo",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "taza",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "China revisa un borrador de ley de IA. Tiene 81 artículos.",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "¿Te los resumo?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "sostener",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "objeto": "taza",
+     "lleva": "tiza",
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "No puedes: el texto no se ha publicado.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "sala_profes",
+     "tiza": {
+      "expresion": "preocupado",
+      "postura": "cabeza",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Eso nunca me ha frenado.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "Es el remate más corto y más inesperado de los cinco: Algoritmo confiesa con orgullo que resume lo que no ha leído, y se entiende sin conocer la noticia. Los datos son los de la pieza (borrador en revisión, 81 artículos, texto completo sin publicar). La ironía va a la IA que se inventa las cosas, no a China ni a nadie. Gracia 8: no necesita afinado a fondo. La 3 (aviso escrito para quien no lee) tiene gracia parecida, pero su última frase explica el chiste y repite el molde más gastado, Algoritmo con exceso de celo y Tiza harta. La 1 se apaga en la respuesta de Tiza. La 4 es un chiste ya muy oído y la 5 hace cansarse a Algoritmo, que no es su carácter.",
+ "retoques": "Rótulo de la primera viñeta reescrito: «con una ley de IA sin publicar» adelantaba el giro de la segunda; ahora «En la sala de profes, con el café y una ley de IA.» (50 caracteres). Segundo bocadillo de Tiza, más corto: «el texto no se ha publicado» en vez de «el texto completo no se ha publicado»; el primero no se toca. Caras de Tiza: pensativo en la primera (neutral es de las más repetidas) y harto en la segunda, que no había salido en los tres números anteriores; así pasa de pensativa a harta y a preocupada. Algoritmo sigue contento en la primera porque el chiste pide su entusiasmo; su jarras del final, repetida, se queda porque es la que dice el orgullo. Escenario sala_profes, libre; la taza no repite objeto. Remata Algoritmo y los dos últimos remates no fueron del mismo personaje. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "pisa-uso-ia-lectura",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "La gracia está en «¿Te resumo el estudio?», justo lo que el estudio asocia con peor nota, pero la última frase de Tiza la apaga, y el primer bocadillo carga con 83 caracteres de exposición."
+  },
+  {
+   "n": 2,
+   "pieza": "china-borrador-ley-ia",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 9,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Remate breve y sorprendente, con la pausa de «cargando» en medio. Elegida."
+  },
+  {
+   "n": 3,
+   "pieza": "voz-instrucciones-app-infantil",
+   "gracia": 7,
+   "claridad": 9,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Idea buena y muy clara, pero el rótulo ya dice que no leen, el giro se ve venir y «No saben leer» lo explica. Molde gastado: Algoritmo con exceso de celo y Tiza harta."
+  },
+  {
+   "n": 4,
+   "pieza": "breve-2",
+   "gracia": 6,
+   "claridad": 8,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Variación de un chiste muy oído («esta reunión podía haber sido un correo»). Nombra un producto, aunque no se ríe de él."
+  },
+  {
+   "n": 5,
+   "pieza": "breve-1",
+   "gracia": 5,
+   "claridad": 7,
+   "remate": 5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Algoritmo agotado a las tres redacciones no es su carácter (rapidísimo y entusiasta); «Veintisiete» es una resta, no una sorpresa."
+  }
+ ]
+}

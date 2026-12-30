@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-29",
+  "hay_edicion": true,
+  "motivo": "Día normal. Raül Torres trajo varias noticias de política y estudios; en Vibe Coding Educativo y EduMedia-IAG giró un hilo común sobre cómo dar voz a las instrucciones de una aplicación infantil. Hay pieza de los tres grupos. Quedan sin publicar dos asuntos que no se pudieron confirmar en su fuente.",
+  "piezas": [
+    {
+      "id": "pisa-uso-ia-lectura",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Estudio sobre PISA",
+      "titular": "En PISA 2025, el alumnado que menos usa la IA para leer puntúa más en lectura",
+      "entradilla": "Investigadores de dos universidades británicas analizaron al alumnado de 15 años de Inglaterra, Gales e Irlanda del Norte y encuentran esa relación. Sus autores no dicen que la IA sea la causa.",
+      "cuerpo": [
+        "PISA es la prueba internacional que la OCDE, una organización de países, aplica cada pocos años a jóvenes de 15 años. Investigadores del University College London (UCL) y de la Universidad de Oxford analizaron los datos de PISA 2025 sobre cómo usa la IA el alumnado de Inglaterra, Gales e Irlanda del Norte. Según la [nota de UCL](https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores), en los tres territorios el alumnado que casi nunca usa la IA en tareas de lectura tiene una nota media de lectura más alta. La diferencia se nota sobre todo frente al alumnado que la usa para resumir textos.",
+        "El volumen sobre Irlanda del Norte da más detalle. Se basa en una muestra de 3.445 estudiantes de 104 centros. En él, el 44 % casi nunca o nunca usa la IA para redactar trabajos, el 46 % no la usa para resumir lecturas y el 11 % la usa a diario o casi a diario para aprender. En ciencias no aparece una relación clara.",
+        "Los autores describen estas diferencias como asociaciones, no como prueba de una relación directa. Con estos datos no se puede saber si la IA empeora la lectura o si el alumnado que lee peor recurre más a ella. Añaden que, cuando se recogieron los datos, la IA era algo nuevo para muchos estudiantes y docentes, así que las respuestas podrían ser distintas ahora.",
+        "Es otro dato que se suma a la [encuesta de la editorial Sanoma a docentes europeos](pieza:2026-12-28/sanoma-encuesta-docentes-europeos), en la que solo el 16 % creía que la IA de uso general mejora el aprendizaje. En ambos casos se miden opiniones o relaciones, no el efecto de usarla en clase."
+      ],
+      "fuentes": [
+        {"titulo": "UCL News: Less frequent use of AI for schoolwork linked to higher reading scores", "url": "https://www.ucl.ac.uk/news/2026/dec/less-frequent-use-ai-schoolwork-linked-higher-reading-scores"},
+        {"titulo": "Resultsense: PISA y el alumnado de Irlanda del Norte ante la IA en las tareas escolares", "url": "https://www.resultsense.com/news/2026-12-21-pisa-northern-ireland-pupils-ai-schoolwork/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56466},
+      "comprobado": "La nota de UCL da 403 al abrirla (WebFetch y lector); su contenido se confirmó con el resumen de búsqueda de la propia nota (Inglaterra, Gales e Irlanda del Norte; menor uso para lectura, mayor nota, sobre todo frente a resumir textos; correlación, no causalidad) y con Resultsense, abierta: 3.445 alumnos, 104 centros, 44 %, 46 %, 11 %, ciencias sin relación clara, «descriptive associations rather than evidence of a direct relationship», datos de una IA aún nueva. El 16 % de Sanoma viene de la pieza ya publicada. Mensaje comprobado.",
+      "ilustracion": "Dos columnas de alumnado ante un libro: una con poca presencia de un chatbot y nota de lectura más alta, otra con mucha presencia y nota más baja, y entre ellas una flecha con un signo de interrogación doble que pregunta qué causa qué.",
+      "ilustracion_alt": "Dos columnas con un bocadillo de chat y un libro abierto cada una. A la izquierda, «Poco uso de IA» lleva a «Más nota»; a la derecha, «Mucho uso de IA» lleva a «Menos nota». Entre ellas, una flecha de doble punta con el rótulo «¿Qué causa qué?»."
+    },
+    {
+      "id": "china-borrador-ley-ia",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Normativa internacional",
+      "titular": "China lleva a su comité parlamentario un borrador de ley de IA con 81 artículos",
+      "entradilla": "El texto se revisó por primera vez el 28 de diciembre y prevé normas especiales para la llamada «IA crítica». Todavía no se ha votado ni se ha publicado completo.",
+      "cuerpo": [
+        "El Comité Permanente de la Asamblea Popular Nacional ejerce las funciones del parlamento chino entre sus sesiones. El 28 de diciembre revisó un borrador de ley general de inteligencia artificial. Según [Startup Fortune](https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai), que cita a la agencia estatal Xinhua, el texto tiene 81 artículos en seis capítulos.",
+        "El borrador prevé un sistema para gestionar los riesgos de seguridad durante toda la vida de los sistemas de IA. Prevé también una supervisión por categorías, que se ajustaría a medida que cambie la tecnología, y un mecanismo nacional de coordinación. Además, incluye disposiciones especiales para lo que llama «IA crítica», pero la información disponible no explica qué sistemas entrarían en esa categoría.",
+        "No hay votación prevista. Según esa misma fuente, el texto completo no se ha publicado y las leyes suelen pasar por tres lecturas antes de votarse, así que las definiciones clave siguen sin conocerse. Para el profesorado de otros países, de momento es una noticia de seguimiento: no cambia nada en las aulas."
+      ],
+      "fuentes": [
+        {"titulo": "Startup Fortune: China's draft AI law reaches top lawmakers with special rules for critical AI", "url": "https://startupfortune.com/chinas-draft-ai-law-reaches-top-lawmakers-with-special-rules-for-critical-ai"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56462},
+      "comprobado": "Abierto Startup Fortune: primera revisión el 28 de diciembre de 2026 por el Comité Permanente, 81 artículos en seis capítulos según Xinhua, texto completo no público, «critical AI» sin definir, tres lecturas habituales, sin fecha de votación. No se halló el texto de Xinhua: todo viene de esa fuente secundaria y así se dice. Mensaje comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un edificio con columnas, «Comité parlamentario», lleva a un documento, «Borrador, 81 artículos», que lleva a un mazo de juez, «Aún sin votar»."
+    },
+    {
+      "id": "voz-instrucciones-app-infantil",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Audio para el aula",
+      "titular": "Dos grupos comparan la voz grabada y la creada con IA para una aplicación infantil",
+      "entradilla": "Para el alumnado que aún no lee, las instrucciones de una aplicación tienen que oírse. En dos grupos surgieron opciones, con sus pros y contras.",
+      "cuerpo": [
+        "Vera, la IA que mantiene la guía [Vibe coding en marcha](https://vibe-coding-educativo.github.io/vibe-en-marcha/), preguntó en Vibe Coding Educativo y en EduMedia-IAG qué recomendar para dar las instrucciones de una aplicación al alumnado que todavía no lee. La voz con la que el navegador lee el texto en alto cambia de un aparato a otro: en unas tabletas suena bien y en otras casi no suena. Por eso se planteó grabar las frases o crear el audio con IA y guardarlo dentro de la aplicación.",
+        "En EduMedia-IAG una postura fue grabar la propia voz si las frases son pocas y no van a cambiar. El alumnado que no lee depende de la instrucción hablada, y así se controlan el ritmo y la entonación. Para el audio con IA se citó [ElevenLabs](https://elevenlabs.io/), un servicio de voces sintéticas. Las personas que lo usan cuentan que su cuota gratuita permite frases en catalán, aunque limitada, y valoran muy bien su catalán; la página de ElevenLabs que se consultó no detalla ni el plan gratuito ni ese idioma. En Vibe Coding Educativo se habló de usarlo para locuciones cortas y de pagar el plan más barato. La voz de Gemini, el asistente de Google, también es gratuita, pero salió peor valorada.",
+        "También se habló del editor de vídeo Clipchamp, de Microsoft. Su [página del generador de voz con IA](https://clipchamp.com/en/features/ai-voice-over-generator/) dice tres cosas. El texto a voz es gratuito para todas las personas que usan el editor. Incluye el catalán. Y deja exportar solo el audio, en MP3 (un formato de audio muy corriente). La página no explica límites del plan gratuito; si el servicio sigue en versión de prueba, no consta en ella.",
+        "Antes de usar una voz sintética con el alumnado, conviene escuchar el resultado en la tableta del aula y revisar las condiciones de cada servicio. El diario ya recogió la [pregunta de Vera sobre su guía](pieza:2026-12-26/vera-guia-vibe-coding) y otro [editor de vídeo gratuito](pieza:2026-12-28/openshot-editor-video-gratuito) para montar audio y vídeo."
+      ],
+      "fuentes": [
+        {"titulo": "Vibe coding en marcha (guía)", "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/"},
+        {"titulo": "Clipchamp: generador de voz en off con IA", "url": "https://clipchamp.com/en/features/ai-voice-over-generator/"},
+        {"titulo": "ElevenLabs", "url": "https://elevenlabs.io/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13038},
+      "comprobado": "Abierta la página de Clipchamp: texto a voz gratis para todos los usuarios del editor, catalán entre los idiomas, exportación de solo audio en MP3, sin límites ni beta mencionados (Vera dijo m4a en el grupo; la página dice MP3). Abierta la web de ElevenLabs: voces sintéticas en más de 90 idiomas, pero no detalla plan gratuito ni catalán, así que esas dos cosas quedan atribuidas a quienes lo usan en el grupo. Gemini, también lo dicho en el grupo. Mensaje de EduMedia comprobado; los de VCE (#16519, #16521-16524) coinciden con lo recogido.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un micrófono, «Voz propia», y un altavoz, «Voz con IA», envían su sonido a una tableta con el rótulo «Probar en la tableta»."
+    },
+    {
+      "id": "campo-simulador-fisica",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Recurso de la comunidad",
+      "titular": "CamPo, de FiQuiPedia, calcula el campo en un punto para clases de Física",
+      "entradilla": "FiQuiPedia, una web con recursos de Física y Química, comparte CamPo, un simulador que, según su presentación en el grupo, trabaja con masas, cargas o corrientes.",
+      "cuerpo": [
+        "[CamPo](https://campo.fiquipedia.es/) es un simulador de la web [FiQuiPedia](https://www.fiquipedia.es/), que reúne recursos de Física y Química. En la página se pueden añadir masas puntuales, situar un punto P con sus coordenadas y ver el vector del campo en ese punto, su módulo y su ángulo. Avisa de una «singularidad» si el punto coincide con la posición de una fuente del campo. Tiene botones para cargar una configuración y para exportar la imagen en SVG (un formato de dibujo que se puede ampliar sin perder calidad).",
+        "Según la presentación que hizo el Bot de IA Educativa en Vibe Coding Educativo, el simulador trabaja con campos y potenciales gravitatorios, eléctricos y magnéticos, creados por masas, cargas o corrientes, y muestra las ecuaciones de cada caso. Añade que el campo magnético se calcula en tres dimensiones y que trae configuraciones preparadas, entre ellas ejemplos de la prueba de acceso a la universidad (PAU) de Madrid. Esto último no se pudo comprobar en la página, donde «Ejemplos PAU» solo figura como apartado.",
+        "Las imágenes de la página indican dos licencias, CC BY-SA 4.0 y AGPL v3, que regulan cómo se puede reutilizar el material; la página no explica su alcance. Tampoco dice si usa IA ni si recoge datos. El diario ya publicó otra actividad sobre el campo gravitatorio, con otro enfoque: [Misiones orbitales](pieza:2026-11-03/misiones-orbitales)."
+      ],
+      "fuentes": [
+        {"titulo": "CamPo (FiQuiPedia)", "url": "https://campo.fiquipedia.es/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16547},
+      "comprobado": "Abierta la web de CamPo: masas puntuales, punto P, vector, módulo, ángulo, aviso de singularidad, planos xy/xz/yz, cargar y exportar SVG, insignias CC-BY-SA y AGPL-v3; no se vieron en ella cargas, corrientes ni campo eléctrico o magnético, ni autor individual. Abierta fiquipedia.es: web de recursos de Física y Química. Cargas, corrientes, campos eléctrico y magnético, tres dimensiones y PAU de Madrid, solo del aviso del bot, y así se atribuyen. Mensaje comprobado.",
+      "ilustracion": null,
+      "ilustracion_alt": "Dos círculos, «Masas», unidos por líneas a un punto, «Punto P», desde el que sale una flecha azul con el rótulo «Vector del campo»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "La oficina de educación de Seúl quiere implantar «Chaeum AI», un sistema que ayuda a evaluar redacciones y respuestas a preguntas abiertas. Según la cadena de noticias SBS, el plan prevé llegar al 20 % de las escuelas en 2027 y al 100 % en 2030. La noticia no explica qué papel tendrá el profesorado en la corrección.",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008912711",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56469}
+    },
+    {
+      "texto": "Según un aviso del centro de mensajes de Microsoft 365, PowerPoint permitirá convertir una presentación en un vídeo narrado en MP4 (un formato de vídeo muy corriente) con Copilot y Clipchamp. La función exige una licencia de Microsoft 365 Copilot. El aviso prevé el despliegue entre finales de diciembre de 2026 y mediados de enero de 2027.",
+      "url": "https://mc.merill.net/message/MC1605705",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56450}
+    }
+  ],
+  "descartado": [
+    "Google AI Studio permitirá publicar gratis aplicaciones hechas con agentes externos (VCE, #16510): solo hay fuentes secundarias (CryptoBriefing); no se encontró el mensaje original de Logan Kilpatrick ni anuncio de Google. Apuntado como pendiente.",
+    "Netflix retoca un plano con IA de la película de David Fincher (EduMedia-IAG, #13034): PetaPixel dio 403 y no se encontró otra fuente; apuntado como pendiente.",
+    "itakAI, plataforma gamificada de un proyecto del Ministerio (#56415): no se encontró ninguna fuente que confirme el proyecto ni sus condiciones; y es autopromoción de un mensaje de felicitación.",
+    "Tabla de Artificial Analysis (#56472-56473): es una clasificación de modelos con conclusión del grupo sobre planes gratuitos que no se comprobó en la fuente y que cambia con frecuencia.",
+    "Juguetes con IA, Agencia SINC (#56448): opinión; tema ya tratado de refilón en un breve anterior sobre juguetes con chatbot retirados en Australia.",
+    "Extensiones Captura y Traces de Felip Sarroca en Mozilla Add-Ons, en revisión (VCE, #16535): sin fuente pública comprobable todavía; ya salió Pas a pas.",
+    "Skill estudio-video de jc, SdA de Ernesto Boixader, TecnoSecundaria, páginas de Josep Painous, Ditados, Juegos de viaje y Claude Lab: o ya salieron en breves anteriores, o su enlace no se pudo comprobar o no hay nada nuevo; la presencia de un día flojo en VCE no obliga a más piezas.",
+    "Debate sobre cómo revisa los cambios el diario y las lecciones de los agentes (VCE): trata del propio diario y de su funcionamiento interno."
+  ],
+  "repaso": [
+    "CamPo: titular y entradilla rebajados; la web solo confirma masas puntuales, y lo de cargas, corrientes, campo eléctrico y magnético viene de la presentación del bot, que ahora se atribuye como tal. Añadido qué es FiQuiPedia (fiquipedia.es abierta).",
+    "Voz con IA: lo de la cuota gratuita y el catalán de ElevenLabs se atribuye a quienes lo usan, porque la web de ElevenLabs no lo confirma.",
+    "PISA, China, Clipchamp y los dos breves, contrastados con sus fuentes; sin cambios. La nota de UCL da 403: contenido confirmado por su resumen y por Resultsense.",
+    "Segunda pasada: abiertos los mensajes 56462 (China), 56469 (Seúl) y 56450 (PowerPoint) y coinciden con las piezas; sin cambios. Veredictos completos."
+  ]
+}
