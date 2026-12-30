@@ -7,16 +7,17 @@ cierra. Este programa abre, una vez por semana, los enlaces externos de todas la
 del texto, en la edición en castellano, que son los mismos en las demás) y apunta los que ya no existen.
 
     scripts/revisar-enlaces.py              comprueba y escribe el resultado
-    scripts/revisar-enlaces.py --avisar     además, avisa de los que llevan dos pasadas seguidas caídos
+    scripts/revisar-enlaces.py --encargar   además, le encarga al reparador la nota de los que llevan dos pasadas caídos
     scripts/revisar-enlaces.py --max 30     solo los primeros 30 (para probar)
 
 Qué cuenta como caído: la página responde 404 o 410, o el dominio ya no existe. Un 403, un 429, un error
 del servidor o una espera agotada no cuentan: muchas webs oficiales rechazan la lectura automática, y eso
-no se salta ni se da por caída. Para avisar hacen falta dos pasadas seguidas, por si era un fallo de un día.
+no se salta ni se da por caída. Para encargarlo hacen falta dos pasadas seguidas, por si era un fallo de un día.
 De cada enlace caído se mira si hay copia en la Wayback Machine, para ponerla en la nota de la pieza.
 
-No toca las piezas: la nota («Actualización del…», ADR 0055) va en los cinco idiomas y la escribe quien
-corrige. Va despacio a propósito (una petición cada 3 segundos al mismo servidor) para no molestar a nadie.
+No toca las piezas: la nota («Actualización del…», ADR 0055) la escribe en los cinco idiomas el reparador
+(ADR 0130), y a Juanjo le llega ya hecho. Un enlace cuenta como resuelto cuando la pieza lo dice, no cuando se
+encarga: si el arreglo falla, se vuelve a encargar a la semana siguiente. Va despacio a propósito (una petición cada 3 segundos al mismo servidor) para no molestar a nadie.
 """
 import argparse
 import datetime
@@ -54,7 +55,17 @@ def textos(x):
                 yield from textos(y)
 
 
-ANOTADAS = set()   # las piezas que ya llevan una nota con la copia archivada: de esas no se vuelve a avisar
+ANOTADOS = set()   # (pieza, enlace) que ya están resueltos en la pieza: de esos no se vuelve a encargar nada
+MAX_ENCARGO = 5    # enlaces por encargo; los demás, la semana siguiente
+
+
+def pelado(u):
+    return u.split("://", 1)[-1].rstrip("/.,;")
+
+
+def anotado(p, u):
+    """La pieza ya lo dice: el enlace está en `enlaces_anotados` o su copia archivada, en la nota."""
+    return pelado(u) in {pelado(x) for x in p.get("enlaces_anotados") or []} or pelado(u) in (p.get("correccion") or "")
 
 
 def enlaces():
@@ -73,14 +84,15 @@ def enlaces():
                 if not p.get("id"):
                     continue
                 clave = f"{f.stem}/{p['id']}"
-                if "web.archive.org" in (p.get("correccion") or ""):
-                    ANOTADAS.add(clave)
                 urls = {x.get("url") for x in p.get("fuentes", []) if isinstance(x, dict)} | {p.get("url")}
                 urls |= {u for t in textos(p) for u in ENLACE_MD.findall(t)}
                 urls |= {(p.get("documento") or {}).get(k) for k in ("url", "descarga")}
                 for u in urls:
                     if u and u.startswith("http") and urllib.parse.urlsplit(u).hostname not in FUERA:
-                        out.setdefault(u.rstrip(".,;"), []).append(clave)
+                        u = u.rstrip(".,;")
+                        out.setdefault(u, []).append(clave)
+                        if anotado(p, u):
+                            ANOTADOS.add((clave, u))
     return out
 
 
@@ -114,7 +126,7 @@ def copia_archivada(url):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--avisar", action="store_true", help="avisa de los que llevan dos pasadas caídos")
+    ap.add_argument("--encargar", action="store_true", help="encarga al reparador los que llevan dos pasadas caídos")
     ap.add_argument("--max", type=int, help="solo los primeros N enlaces (para probar)")
     a = ap.parse_args()
     todos = enlaces()
@@ -137,26 +149,27 @@ def main():
         elif estado == "caido":
             previo = caidos_antes.get(u, {})
             caidos[u] = {"detalle": detalle, "piezas": sorted(set(todos[u])), "veces": previo.get("veces", 0) + 1,
-                         "avisado": previo.get("avisado", False) or set(todos[u]) <= ANOTADAS, "copia": previo.get("copia") or copia_archivada(u)}
+                         "anotado": all((k, u) in ANOTADOS for k in todos[u]), "encargos": previo.get("encargos", 0), "copia": previo.get("copia") or copia_archivada(u)}
     hoy = datetime.date.today().isoformat()
     print(f"{hoy}: {len(urls)} enlaces; {len(caidos)} caídos; {dudosos} que no dejan comprobarse")
-    nuevos = [u for u, c in caidos.items() if c["veces"] >= 2 and not c["avisado"]]
+    nuevos = [u for u, c in caidos.items() if c["veces"] >= 2 and not c["anotado"]][:MAX_ENCARGO]
     for u, c in sorted(caidos.items()):
-        print(f"  caído ({c['detalle']}, {c['veces']} pasadas{', ya anotado o avisado' if c['avisado'] else ''}): {u}  en {', '.join(c['piezas'])}"
+        print(f"  caído ({c['detalle']}, {c['veces']} pasadas{', ya anotado' if c['anotado'] else ''}): {u}  en {', '.join(c['piezas'])}"
               + (f"  copia: {c['copia']}" if c["copia"] else "  sin copia archivada"))
-    if a.avisar and nuevos:
-        lineas = [f"{', '.join(caidos[u]['piezas'])}: {u}" + (f" (copia: {caidos[u]['copia']})" if caidos[u]["copia"] else " (sin copia archivada)")
-                  for u in nuevos[:6]]
+    if a.encargar and nuevos:
+        lineas = [f"{', '.join(k for k in caidos[u]['piezas'] if (k, u) not in ANOTADOS)}: {u}"
+                  + (f" (copia: {caidos[u]['copia']})" if caidos[u]["copia"] else " (sin copia archivada)") for u in nuevos]
         texto = (f"Enlaces caídos en piezas ya publicadas del diario ({len(nuevos)}): " + " · ".join(lineas)
-                 + (" · y más, en el registro" if len(nuevos) > 6 else "")
-                 + ". A cada pieza le falta una nota de actualización en los cinco idiomas. Registro: registro/enlaces.log")
+                 + ". A cada pieza le falta su nota en los cinco idiomas (en el encargo, «Enlaces caídos»). Registro: registro/enlaces.log")
+        # A Juanjo solo le llega sin arreglar lo que ya se ha encargado dos semanas y sigue igual
+        mudo = [] if any(caidos[u]["encargos"] >= 2 for u in nuevos) else ["--sin-aviso"]
         try:
-            subprocess.run(["avisar-juanjo", "--de", "Diario de IA Educativa", "--tipo", "revisar", texto], check=True, timeout=60,
-                           stdout=subprocess.DEVNULL)
+            subprocess.run([sys.executable, str(RAIZ / "scripts" / "reparador.py"), "incidencia", *mudo, "--notas", "--tipo", "revisar",
+                            texto], check=True, timeout=60, stdout=subprocess.DEVNULL)
             for u in nuevos:
-                caidos[u]["avisado"] = True
+                caidos[u]["encargos"] += 1
         except Exception as e:   # noqa: BLE001
-            print(f"  no se pudo avisar: {e}")
+            print(f"  no se pudo encargar: {e}")
     if not a.max:
         ESTADO.parent.mkdir(exist_ok=True)
         ESTADO.write_text(json.dumps({"fecha": hoy, "caidos": caidos}, ensure_ascii=False, indent=1) + "\n")

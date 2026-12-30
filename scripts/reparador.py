@@ -3,7 +3,7 @@
 """El reparador del diario (ADR 0087): cuando algo falla, un agente con terminal lo diagnostica y lo arregla
 en una copia, y este programa, sin IA, comprueba el resultado antes de ponerlo en el número.
 
-    scripts/reparador.py incidencia [--sin-aviso] [--bloqueo] [--tipo revisar] [--fecha AAAA-MM-DD] "qué ha fallado"
+    scripts/reparador.py incidencia [--sin-aviso] [--bloqueo] [--notas] [--tipo revisar] [--fecha AAAA-MM-DD] "qué ha fallado"
     scripts/reparador.py incidencia --sin-aviso --registro registro/F.log --desde LÍNEA   (los AVISO y ERROR del registro)
     scripts/reparador.py atender        atiende la cola (lo lanza solo `incidencia`, aparte)
     scripts/reparador.py estado         la cola y las últimas reparaciones
@@ -13,7 +13,8 @@ Es la única puerta de los fallos: lo que antes se le avisaba a Juanjo pasa prim
 arregla y la comprobación lo da por bueno, a Juanjo le llega un solo mensaje con lo que falló y lo que se hizo.
 Si no, le llega el aviso de siempre, con el diagnóstico. `--sin-aviso` es para lo que antes solo quedaba en el
 registro: si no hay nada que arreglar, no se le dice nada. `--bloqueo`, para cuando el número no ha llegado a
-prepararse: el segundo intento de la noche espera a que el reparador acabe.
+prepararse: el segundo intento de la noche espera a que el reparador acabe. `--notas`, para anotar enlaces caídos en
+piezas ya publicadas (ADR 0130): de los números anteriores solo se le deja cambiar la nota, y en todos los idiomas.
 
 Lo que hace `atender`, una incidencia (o las que haya juntas) cada vez:
  1. Copia la redacción a una carpeta aparte y mide cómo está el número (`medir`).
@@ -105,13 +106,15 @@ def apuntar(**datos):
 # --- la cola -------------------------------------------------------------------------------------------------
 
 def incidencia(args):
-    aviso, bloqueo, fecha, registro, desde, tipo, resto = True, False, None, None, 0, "fallo", []
+    aviso, bloqueo, fecha, registro, desde, tipo, notas, resto = True, False, None, None, 0, "fallo", False, []
     it = iter(args)
     for a in it:
         if a == "--sin-aviso":
             aviso = False
         elif a == "--bloqueo":
             bloqueo = True
+        elif a == "--notas":
+            notas = True
         elif a == "--fecha":
             fecha = next(it)
         elif a == "--tipo":   # el del aviso que le llegue si no se arregla; por omisión, fallo
@@ -141,7 +144,7 @@ def incidencia(args):
     COLA.mkdir(parents=True, exist_ok=True)
     nombre = f"{ahora():%Y%m%d-%H%M%S}-{os.getpid()}.json"
     (COLA / nombre).write_text(json.dumps({"hora": ahora().isoformat(timespec="seconds"), "mensaje": mensaje,
-                                           "aviso": aviso, "tipo": tipo, "bloqueo": bloqueo, "fecha": fecha or dia_del_numero()},
+                                           "aviso": aviso, "tipo": tipo, "notas": notas, "bloqueo": bloqueo, "fecha": fecha or dia_del_numero()},
                                           ensure_ascii=False))
     if bloqueo:
         (ESTADO / "bloqueo").write_text(nombre)
@@ -301,7 +304,65 @@ def protegido(ruta):
     return any(ruta == p or (p.endswith("/") and ruta.startswith(p)) for p in PROTEGIDO)
 
 
-def comprobar(copia, fecha, antes_archivos, antes_textos, antes_medidas, informe):
+NOTA = ("correccion", "corregido", "enlaces_anotados")   # lo que se añade a una pieza publicada al anotar un enlace caído
+
+
+def por_pieza(d):
+    """Las piezas y los breves de un JSON publicado, por su identificador; un reportaje es una sola."""
+    if "piezas" not in d:
+        return {"": d}
+    piezas = {p.get("id"): p for p in d["piezas"]}
+    piezas.update({f"breve-{n}": b for n, b in enumerate(d.get("breves") or [], 1)})
+    return piezas
+
+
+def sin_nota(d):
+    """El JSON sin las notas y, en los breves, sin el enlace cuando es el de una copia archivada."""
+    d = json.loads(json.dumps(d))
+    for clave, p in por_pieza(d).items():
+        for k in NOTA:
+            p.pop(k, None)
+        if str(clave).startswith("breve-") and str(p.get("url") or "").startswith("https://web.archive.org/web/"):
+            p["url"] = re.sub(r"^https://web\.archive\.org/web/\d+/", "", p["url"])
+    return d
+
+
+def comprobar_notas(copia, original, cambiados, fecha, idiomas):
+    """Al anotar enlaces caídos en números anteriores (ADR 0130): solo la nota, y la misma pieza en todos los idiomas."""
+    problemas, tocadas = [], {}
+    for r in cambiados:
+        partes = pathlib.PurePosixPath(r).parts
+        base, _, idioma = partes[0].rpartition("-") if partes[0].rpartition("-")[2] in idiomas else (partes[0], "", "")
+        if len(partes) != 2 or base not in CARPETAS_DIA or not re.fullmatch(r"\d{4}-\d\d-\d\d\.json", partes[1]):
+            problemas.append(f"para anotar un enlace no hacía falta tocar {r}")
+            continue
+        if partes[1] == f"{fecha}.json":
+            continue   # el número de hoy lo guardan las demás comprobaciones
+        antes, ahora_ = leer(original / r), leer(copia / r)
+        if antes is None or ahora_ is None or sin_nota(antes) != sin_nota(ahora_):
+            problemas.append(f"en {r} ha cambiado algo más que la nota")
+            continue
+        viejas = por_pieza(antes)
+        for clave, p in por_pieza(ahora_).items():
+            if p == viejas[clave]:
+                continue
+            tocadas.setdefault((base, partes[1], clave), set()).add(idioma)
+            if str(clave).startswith("breve-"):
+                continue   # un breve no tiene sitio para la nota: basta con el enlace a la copia
+            nota, previa = p.get("correccion") or "", viejas[clave].get("correccion") or ""
+            if nota == previa or not nota.startswith(previa) or not re.fullmatch(r"\d{4}-\d\d-\d\d", p.get("corregido") or ""):
+                problemas.append(f"a {r} ({clave}) le falta la nota nueva o su fecha, o ha perdido la que tenía")
+            for u in re.findall(r"\]\((\S+?)\)", nota[len(previa):]):
+                if not u.startswith("https://"):
+                    problemas.append(f"la nota de {r} ({clave}) lleva un enlace que no vale: {u[:80]}")
+    for (base, dia, clave), en in tocadas.items():
+        esperados = {""} | {c for c in idiomas if (original / f"{base}-{c}" / dia).exists()}
+        if en != esperados:
+            problemas.append(f"{base}/{dia} ({clave}) no está anotada en todos los idiomas: faltan {', '.join(sorted(c or 'es' for c in esperados - en))}")
+    return problemas
+
+
+def comprobar(copia, fecha, antes_archivos, antes_textos, antes_medidas, informe, notas=False):
     """Devuelve (cambiados, borrar, medidas, problemas): si hay problemas, no se aplica nada."""
     problemas = []
     despues = archivos(copia)
@@ -328,6 +389,8 @@ def comprobar(copia, fecha, antes_archivos, antes_textos, antes_medidas, informe
         ahora_ = leer(copia / clave)
         if ahora_ is None or sorted(firma_textos(ahora_)) != antes_textos[clave]:
             problemas.append(f"ha cambiado el texto de {clave}, y no puede reescribir lo que escribió la redacción")
+    if notas:
+        problemas += comprobar_notas(copia, RAIZ, cambiados, fecha, correr([sys.executable, "scripts/idiomas.py", "lista"], RAIZ)[1].split())
     for r in cambiados:   # el código cambiado, que al menos se pueda leer
         f = copia / r
         if r.endswith(".py"):
@@ -558,7 +621,8 @@ def una_reparacion(incs):
                      + " ".join(str(informe.get("pendiente") or informe.get("que_he_hecho") or "").split())[:800], siempre=True)
             return
         traducido = traducir_lo_pedido(copia, fecha, informe)
-        cambiados, borrar, medidas, problemas = comprobar(copia, fecha, antes_archivos, antes_textos, antes_medidas, informe)
+        cambiados, borrar, medidas, problemas = comprobar(copia, fecha, antes_archivos, antes_textos, antes_medidas, informe,
+                                                          notas=all(i.get("notas") for i in incs))
         resultado.update(despues=medidas, cambiados=cambiados, borrados=borrar, traducido=traducido)
         if not problemas and not cambiados and not borrar and not (informe.get("reintentar") or []) and not traducido:
             problemas.append("dice que lo ha arreglado pero no ha cambiado nada")

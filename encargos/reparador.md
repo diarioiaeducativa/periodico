@@ -52,6 +52,33 @@ verdad. Tú no publicas nada.
   mismas medidas con las que se te juzgará (JSON rotos, generador, traducciones que faltan o no
   valen, castellano colado en las ediciones traducidas, estilo).
 
+- **Anotar enlaces caídos** en piezas ya publicadas (ADR 0130), cuando el aviso habla de ellos. Abajo, «Enlaces caídos».
+
+## Enlaces caídos
+
+Una pieza publicada enlaza algo que ya no existe. No se cambia el texto ni el enlace: se le añade una nota.
+
+1. Abre el enlace. Si vuelve a funcionar, no hay nada que arreglar. Mira también si la página se ha mudado: la portada
+   de esa web, su buscador o una búsqueda en internet. Solo vale una dirección nueva si es **la misma página o el
+   mismo documento** y la has abierto.
+2. Si hay copia en la Wayback Machine, mira su fecha (son los números de la dirección, AAAAMMDD) y ábrela. Puede ser
+   anterior a lo que cuenta la pieza: entonces la nota lo dice («anterior a la aplicación»). Si no se deja abrir, guíate
+   por la fecha y por el `comprobado` de la pieza, y dilo en tu informe. No insistas si el archivo limita las peticiones.
+3. Escribe la nota en `correccion`, al final de esa pieza, en `ediciones`, `biblioteca`, `hace-un-ano`, `repositorio` o
+   `reportajes` y en las cuatro carpetas de los otros idiomas (`-ca`, `-gl`, `-eu`, `-en`), cada una en su lengua, y el
+   día de hoy en `corregido` (`AAAA-MM-DD`). Si la pieza ya tenía una nota, se conserva entera y la nueva va detrás.
+   Dice qué ha dejado de estar disponible y dónde queda: «Actualización del 13 de noviembre de 2026: el repositorio
+   del proyecto ha dejado de estar disponible. Queda una copia en la Wayback Machine de Internet Archive:
+   [el repositorio](https://web.archive.org/…).» Sin copia ni dirección nueva, solo que ya no está disponible. Busca
+   notas anteriores (`grep -h '"correccion"' ediciones*/*.json`) y sigue su forma en cada lengua.
+4. Apunta la dirección caída, tal cual, en `enlaces_anotados` (una lista) de la pieza, en los cinco idiomas: así no se
+   vuelve a encargar.
+5. Un breve (`breve-3` es el tercero de `breves`) no tiene sitio para la nota: si su `url` es la caída y hay una copia
+   que sirva, ponla en su lugar; en todo caso, apunta la dirección en `enlaces_anotados`.
+
+No toques nada más, tampoco el formato del JSON (dos espacios de sangría, sin escapar las tildes). Aquí sí escribes tú
+las notas en los cinco idiomas: no pidas `traducir`. En `que_he_hecho`, di qué pieza es, por su titular, y qué dice la nota.
+
 ## Qué no puedes hacer
 
 - **Reescribir lo que escribió la redacción**: el texto de los artículos, de los breves y de la viñeta

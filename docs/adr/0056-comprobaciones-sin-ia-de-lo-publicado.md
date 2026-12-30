@@ -31,12 +31,12 @@ Dos programas corrientes, sin IA, que no impiden nunca que el número salga:
   alarmas; la ficha lo marca con `class="titulo-original"` y, si se sabe, con el `lang` de su idioma), el
   texto de los enlaces en la regla de una sola palabra, ni una lista de nombres propios. Lo que encuentra va a `registro/FECHA-idiomas.txt` y a un aviso a quien
   revisa el número, antes de que salga.
-- **`scripts/revisar-enlaces.py --avisar`**, la noche del miércoles, en segundo plano y con el número ya
+- **`scripts/revisar-enlaces.py --encargar`**, la noche del miércoles, en segundo plano y con el número ya
   listo: abre los enlaces externos de todo lo publicado (155 direcciones de 102 servidores el 13-11) y da
-  por caído el que responde 404 o 410 o cuyo dominio ya no existe. Avisa cuando un enlace lleva dos pasadas
-  seguidas caído, con la copia de la Wayback Machine si la hay. No toca las piezas: la nota de actualización
-  (ADR 0055) va en los cinco idiomas. Guarda su estado en `estado/enlaces.json`. De una pieza que ya lleva
-  la nota con la copia archivada no vuelve a avisar.
+  por caído el que responde 404 o 410 o cuyo dominio ya no existe. Cuando un enlace lleva dos pasadas
+  seguidas caído, con la copia de la Wayback Machine si la hay, se lo encarga al reparador, que escribe la nota de
+  actualización (ADR 0055) en los cinco idiomas (ADR 0130; hasta el 30-12-2026 se avisaba a Juanjo). Guarda su
+  estado en `estado/enlaces.json`. De un enlace que la pieza ya da por caído no vuelve a encargar nada.
 - **Los resúmenes de los vídeos de la semana se marcan como castellano** en las ediciones traducidas
   (`lang="es"` y una línea que lo dice), en vez de pasar por traducidos: los escribe el boletín en
   castellano, como el vídeo y el pódcast. Desde el ADR 0057 se traducen, y la marca queda solo para

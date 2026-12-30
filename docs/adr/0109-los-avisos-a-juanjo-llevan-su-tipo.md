@@ -22,7 +22,7 @@ Cada aviso del diario dice su tipo, elegido por lo que cuenta:
   copiarse.
 - **revisar**: la vista previa de las 5:00, la posible atribución a un autor del diario
   (`incidencia --tipo revisar`, que el reparador guarda en la cola y usa si al final hay que avisar), los huecos de
-  la maqueta, los enlaces caídos y la reserva que el vigilante de GitHub ha publicado porque el NAS no lo hizo.
+  la maqueta, los enlaces caídos que el reparador no ha podido anotar en dos semanas (ADR 0130) y la reserva que el vigilante de GitHub ha publicado porque el NAS no lo hizo.
 - **hecho**: el informe del día cuando no puede dejarlo al bot de IA Educativa (ADR 0069).
 - **recordatorio**: el token del lanzador del vigilante que caduca pronto.
 - **info**: la redacción que sigue trabajando a la hora de la vista previa, el reportaje de reserva que Juanjo pidió

@@ -558,7 +558,7 @@ log "listo: número del $PUBLICA preparado"
 python3 scripts/reparador.py incidencia --sin-aviso --fecha "$FECHA" --registro "$REG" --desde "$INICIO_REG" >/dev/null 2>&1 || true
 
 # Una vez por semana, los enlaces caídos de lo ya publicado (ADR 0056): un programa, sin IA, que va despacio
-# y en segundo plano, con el número ya listo; avisa de los que llevan dos semanas seguidas caídos.
+# y en segundo plano, con el número ya listo; los que llevan dos semanas seguidas caídos los anota el reparador (ADR 0130).
 if [ "$(date +%u)" = 3 ]; then
-  nohup python3 scripts/revisar-enlaces.py --avisar >> registro/enlaces.log 2>&1 &
+  nohup python3 scripts/revisar-enlaces.py --encargar >> registro/enlaces.log 2>&1 &
 fi

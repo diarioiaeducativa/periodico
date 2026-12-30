@@ -308,8 +308,9 @@ pieza está en `docs/adr/`; aquí, lo que hay que saber para trabajar en él.
   o la meta `imagen` de Pagefind, comprobar que la tarjeta sigue saliendo entera.
 - **Comprobaciones sin IA** (ADR 0056): cada noche, `scripts/revisar-idiomas.py --dia FECHA` busca castellano
   colado en las ediciones traducidas (`registro/FECHA-idiomas.txt`); un aviso falso se arregla en sus listas
-  (`PROPIOS`, `SOLO_ES`, `FUERTES`). Los miércoles, `scripts/revisar-enlaces.py --avisar` busca enlaces caídos
-  (`registro/enlaces.log`, estado en `estado/enlaces.json`).
+  (`PROPIOS`, `SOLO_ES`, `FUERTES`). Los miércoles, `scripts/revisar-enlaces.py --encargar` busca enlaces caídos
+  (`registro/enlaces.log`, estado en `estado/enlaces.json`) y le encarga al reparador la nota de cada pieza en los cinco
+  idiomas (ADR 0130); a Juanjo le llega ya hecha. Lo resuelto queda en `enlaces_anotados` de la pieza.
 - **Erratas de regla fija y titulares largos** (ADR 0059): cada noche, antes de generar, `scripts/corregir-erratas.py
   --dia FECHA` corrige sin IA «y» ante «i», «o» ante «o» y, en inglés, las comillas españolas, y avisa en el
   registro de los titulares de más de 90 caracteres (el tope está en los encargos). Una regla nueva se añade
