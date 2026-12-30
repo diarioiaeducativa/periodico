@@ -41,3 +41,7 @@ Además, un enlace dejaba de avisarse en cuanto se avisaba una vez, se arreglara
 
 - `comprobar_notas`, con casos hechos a propósito: acepta la nota en los cinco idiomas y el breve que pasa a la copia, y
   rechaza un idioma sin nota, un titular cambiado, un breve que lleva a otra web y un archivo de código.
+- El 30-12-2026, en el NAS y con el número ya publicado, el reparador anotó el enlace caído del reportaje del 30-11-2026 en
+  los cinco idiomas y volvió a publicar la web: 150 segundos de agente y unos siete minutos en total. La copia archivada no la
+  pudo abrir (el archivo limitaba las peticiones) y la juzgó por la fecha, como dice el encargo. Falta ver una pasada
+  completa de un miércoles, desde la búsqueda del enlace.
