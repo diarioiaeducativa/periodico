@@ -16,8 +16,8 @@ RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 SEMANA="$1"
 FECHA="$SEMANA"   # los encargos y traducir() llaman FECHA a la clave del archivo: aquí, la semana
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
-OPUS="${MODELO_OPUS:-claude-opus-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
+OPUS="${MODELO_OPUS:-claude-opus-5-6}"
 mkdir -p registro comentario-semana comentario-semana-borrador
 REG="registro/semana-$SEMANA.log"
 

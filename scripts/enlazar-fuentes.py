@@ -11,7 +11,7 @@ son de las fuentes de la pieza. Si no, la pieza queda como estaba y se anota.
 import json, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 
-MODELO = "claude-sonnet-5-5"
+MODELO = "claude-sonnet-5-6"
 LINK = re.compile(r"\[([^\[\]]+)\]\((https?://[^)\s]+)\)")
 
 ENCARGO = """Te paso los párrafos de una pieza de un diario y sus fuentes. Enlaza en el texto, con

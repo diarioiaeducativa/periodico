@@ -13,7 +13,7 @@ SITIO="${SITIO_REPO:-/sitio}"
 REG="registro/multimedia.log"
 # Lo hace un programa, sin IA, salvo la traducción del resumen de cada vídeo: la nota lo dice para que nadie
 # busque otro modelo
-NOTA="scripts/publicar-web.sh, con el pódcast y el vídeo que deja el boletín semanal. Sin IA, salvo la traducción del resumen de cada vídeo: Claude Sonnet 5.5 (claude-sonnet-5-5) · Claude Code, en el NAS"
+NOTA="scripts/publicar-web.sh, con el pódcast y el vídeo que deja el boletín semanal. Sin IA, salvo la traducción del resumen de cada vídeo: Claude Sonnet 5.6 (claude-sonnet-5-6) · Claude Code, en el NAS"
 mkdir -p registro
 
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }

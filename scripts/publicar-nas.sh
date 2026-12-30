@@ -15,7 +15,7 @@ PUBLICA=$(date -d "$FECHA + 1 day" +%F)
 SITIO="${SITIO_REPO:-/sitio}"
 AVISOS_BOT="${AVISOS_BOT:-/avisos-bot}"
 REG="registro/$FECHA.log"
-NOTA="Modelo: Claude Sonnet 5.5 (claude-sonnet-5-5), Claude Opus 5.5 (claude-opus-5-5) y, en la viñeta, Claude Fable 5.2 (claude-fable-5-2) · Claude Code, redacción nocturna en el NAS"
+NOTA="Modelo: Claude Sonnet 5.6 (claude-sonnet-5-6), Claude Opus 5.6 (claude-opus-5-6) y, en la viñeta, Claude Fable 5.2 (claude-fable-5-2) · Claude Code, redacción nocturna en el NAS"
 
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
 
@@ -28,7 +28,7 @@ if git fetch -q origin 2>>"$REG" && git cat-file -e "@{u}:ediciones/$FECHA.json"
   # shellcheck disable=SC2046
   git stash push -q --include-untracked -m "número del $PUBLICA preparado en el NAS y no publicado (lo publicó el vigilante)" -- \
     $(ls -d ediciones* repositorio* biblioteca* vinetas* hace-un-ano* reportajes* ilustraciones* avisos reserva publicado.txt 2>/dev/null) >> "$REG" 2>&1
-  git pull -q --rebase >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo que publicó el vigilante"
+  git pull -q --rebase --autostash >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo que publicó el vigilante"
   touch "estado/$FECHA.publicado"
   avisar-juanjo --de "Diario de IA Educativa" --tipo info "El NAS ha vuelto, pero el vigilante de GitHub ya había publicado el número de hoy con la reserva: no lo piso. Las conversaciones de ayer salen mañana. Lo que preparó la redacción queda guardado (git stash). Registro: /volume1/docker/diario-ia-educativa/repo/$REG" >/dev/null 2>&1 || true
   exit 0

@@ -12,7 +12,7 @@ RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 FECHA=$(python3 scripts/reserva_vineta.py clave) || exit 1
 PUBLICA="$FECHA"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 FABLE="${MODELO_FABLE:-claude-fable-5-2}"   # la viñeta (ADR 0086)
 mkdir -p registro vinetas
 REG="registro/$FECHA.log"

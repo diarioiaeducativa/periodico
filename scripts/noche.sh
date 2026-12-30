@@ -37,8 +37,8 @@ cd "$RAIZ"
 FECHA="${1:-$(date -d yesterday +%F)}"
 PUBLICA=$(date -d "$FECHA + 1 day" +%F)
 DATOS="${DATOS_BOT:-/bot-datos}"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
-OPUS="${MODELO_OPUS:-claude-opus-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
+OPUS="${MODELO_OPUS:-claude-opus-5-6}"
 FABLE="${MODELO_FABLE:-claude-fable-5-2}"   # la viñeta: guionista y juez (ADR 0086)
 mkdir -p registro estado ediciones-borrador vinetas/candidatas avisos
 REG="registro/$FECHA.log"

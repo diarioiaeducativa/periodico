@@ -21,7 +21,7 @@ RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 FECHA="$1"; shift
 DATOS="${DATOS_BOT:-/bot-datos}"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 mkdir -p registro biblioteca biblioteca-borrador biblioteca-entrada
 REG="registro/$FECHA.log"
 

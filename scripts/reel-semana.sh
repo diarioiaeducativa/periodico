@@ -14,7 +14,7 @@ RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 FECHA="$1"
 DESDE=$(date -d "$FECHA - 6 days" +%F)
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 mkdir -p registro reels videos
 REG="registro/$FECHA.log"
 

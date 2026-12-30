@@ -23,8 +23,8 @@ cd "$RAIZ"
 FECHA="$1"
 PUBLICA=$(date -d "$FECHA + 1 day" +%F)
 DATOS="${DATOS_BOT:-/bot-datos}"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
-OPUS="${MODELO_OPUS:-claude-opus-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
+OPUS="${MODELO_OPUS:-claude-opus-5-6}"
 mkdir -p registro hace-un-ano hace-un-ano-borrador
 REG="registro/$FECHA.log"
 

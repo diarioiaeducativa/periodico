@@ -31,8 +31,8 @@ dibujos retirados. Además:
 Lo que solo informa (la vista previa lista, «ya está publicado», el informe del día) sigue yendo directo.
 
 **El agente.** `reparador.py atender` (lo lanza la propia incidencia, aparte, y uno solo a la vez) espera a
-que la noche acabe, junta las incidencias pendientes y lanza Claude Code con **Opus 5.5**
-(`claude-opus-5-5`, por su nombre exacto; `MODELO_REPARADOR`), con terminal, en **una copia** de la
+que la noche acabe, junta las incidencias pendientes y lanza Claude Code con **Opus 5.6**
+(`claude-opus-5-6` desde el 30-12-2026, antes 5.5; por su nombre exacto; `MODELO_REPARADOR`), con terminal, en **una copia** de la
 redacción (`/tmp/reparador/copia-…`, sin el sitio, el historial de git ni las imágenes de Instagram), con
 `encargos/reparador.md`, las incidencias y las medidas del número. Su tope es de 45 minutos y, antes de
 publicar, el tiempo que quede hasta las 6:40 (hasta las 6:25 si el número no está preparado, porque el

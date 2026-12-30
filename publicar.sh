@@ -14,6 +14,6 @@ cd "$SITIO_REPO"
 git add -A
 if git diff --cached --quiet; then echo "Sin cambios que publicar."; exit 0; fi
 git commit -qm "${1:-Actualización del diario}"
-git notes --ref=ia add -f -m "Modelo: Claude Opus 5.5 (claude-opus-5-5) · Claude Code" HEAD
+git notes --ref=ia add -f -m "Modelo: Claude Opus 5.6 (claude-opus-5-6) · Claude Code" HEAD
 git push -q && git push -q origin refs/notes/ia
 echo "Publicado: $(git log --oneline -1)"

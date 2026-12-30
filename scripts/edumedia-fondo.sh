@@ -19,7 +19,7 @@ cd "$RAIZ"
 FECHA="$1"
 case $FECHA in 2099-*) ;; *) echo "edumedia-fondo.sh: solo con una clave de reserva (2099-01-NN)" >&2; exit 1 ;; esac
 DATOS="${DATOS_BOT:-/bot-datos}"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 mkdir -p registro ediciones ediciones-borrador edumedia-fondo-entrada
 REG="registro/$FECHA.log"
 

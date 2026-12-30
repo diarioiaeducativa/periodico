@@ -9,7 +9,7 @@
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 mkdir -p registro
 REG="registro/normas-traduccion.log"
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }

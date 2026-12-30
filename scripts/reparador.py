@@ -45,7 +45,7 @@ RAIZ = pathlib.Path(os.environ.get("REPARADOR_RAIZ") or pathlib.Path(__file__).r
 ESTADO = RAIZ / "estado" / "reparador"
 COLA = ESTADO / "cola"
 REGISTRO = RAIZ / "registro" / "reparador.jsonl"
-MODELO = os.environ.get("MODELO_REPARADOR", "claude-opus-5-5")   # por su nombre exacto
+MODELO = os.environ.get("MODELO_REPARADOR", "claude-opus-5-6")   # por su nombre exacto
 MINUTOS = int(os.environ.get("REPARADOR_MIN", "45"))             # tope de cada reparación
 ESPERA = int(os.environ.get("REPARADOR_ESPERA", "120"))          # para atender juntos los avisos de un mismo fallo
 TRABAJO = pathlib.Path(os.environ.get("REPARADOR_TRABAJO", "/tmp/reparador"))
@@ -438,7 +438,7 @@ def guardar_codigo(cambiados, informe):
     if c != 0:
         return []
     correr(["git", "notes", "--ref=ia", "add", "-f", "-m",
-            f"Modelo: Claude Opus 5.5 ({MODELO}) · Claude Code, reparador del diario en el NAS (ADR 0087)", "HEAD"], RAIZ)
+            f"Modelo: Claude Opus 5.6 ({MODELO}) · Claude Code, reparador del diario en el NAS (ADR 0087)", "HEAD"], RAIZ)
     if os.environ.get("REPARADOR_SIN_PUSH") != "1":   # si no sube ahora, sube con el número
         if correr(["git", "push", "-q"], RAIZ, tope=120)[0] == 0:
             correr(["git", "push", "-q", "origin", "refs/notes/ia"], RAIZ, tope=120)

@@ -22,7 +22,7 @@ mkdir -p registro
 REG="registro/reserva-$(date +%F).log"
 log() { printf '%s  %s\n' "$(date '+%F %T')" "$*" | tee -a "$REG"; }
 
-git pull -q --rebase >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo último de GitHub; sigo con lo que hay"
+git pull -q --rebase --autostash >> "$REG" 2>&1 || log "AVISO: no se pudo traer lo último de GitHub; sigo con lo que hay"
 python3 scripts/reserva.py caducar >> "$REG" 2>&1
 python3 scripts/reserva_reportaje.py caducar >> "$REG" 2>&1
 codigo=0
@@ -94,8 +94,8 @@ done
 
 git add -A reserva
 if ! git diff --cached --quiet; then
-  git commit -qm "Reserva: $(date +%F)" && git pull -q --rebase &&
-  git notes --ref=ia add -f -m "Modelo: Claude Sonnet 5.5 (claude-sonnet-5-5) y Claude Opus 5.5 (claude-opus-5-5) · Claude Code, reserva en el NAS; la columna de reserva, GPT-6.3-Astra (gpt-6.3-astra) · Codex" HEAD &&
+  git commit -qm "Reserva: $(date +%F)" && git pull -q --rebase --autostash &&
+  git notes --ref=ia add -f -m "Modelo: Claude Sonnet 5.6 (claude-sonnet-5-6) y Claude Opus 5.6 (claude-opus-5-6) · Claude Code, reserva en el NAS; la columna de reserva, GPT-6.3-Astra (gpt-6.3-astra) · Codex" HEAD &&
   git push -q && git push -q origin refs/notes/ia || log "AVISO: no se pudo subir la reserva a GitHub"
 fi
 log "reserva: $(python3 scripts/reserva.py cuantas) piezas, $(python3 scripts/reserva_reportaje.py cuantos) reportaje(s), $(python3 scripts/reserva_vineta.py cuantas) viñeta(s) y $(ls -d reserva/hace-un-ano/20* 2>/dev/null | wc -l) «Hace un año» listos"

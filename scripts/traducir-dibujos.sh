@@ -11,7 +11,7 @@ set -uo pipefail
 RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 FECHA="$1"
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 TRADUCCIONES="${TRADUCCIONES:-$(python3 scripts/idiomas.py lista)}"
 mkdir -p registro
 REG="registro/$FECHA-traducir.log"

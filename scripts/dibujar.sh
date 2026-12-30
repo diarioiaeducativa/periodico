@@ -11,7 +11,7 @@ set -uo pipefail
 RAIZ="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 cd "$RAIZ"
 FECHA="$1"; shift
-SONNET="${MODELO_SONNET:-claude-sonnet-5-5}"
+SONNET="${MODELO_SONNET:-claude-sonnet-5-6}"
 mkdir -p registro
 REG="registro/$FECHA-dibujos.log"
 
