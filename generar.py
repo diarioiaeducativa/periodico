@@ -2486,9 +2486,9 @@ def enlace_mes(prof, u):
 
 def franja_especial_ano(prof, eds, d, c):
     """La portada propia del número especial del 31 de diciembre (ADR 0116), arriba de todo: «AÑO en los grupos» con
-    el reportaje del año y la viñeta del año; la franja de cifras de los tres grupos; los doce meses en una cuadrícula
+    el reportaje del año; la franja de cifras de los tres grupos; los doce meses en una cuadrícula
     (lo que marcó cada mes, del reportaje, y los mensajes de ese mes, del programa); y los tres balances en tarjetas.
-    Debajo siguen las noticias del día, como cualquier número. Las cifras son las de esa noche, fijas."""
+    Debajo siguen las noticias del día y, en su sitio de siempre, la viñeta, que ese día es la del año. Las cifras son las de esa noche, fijas."""
     r = d["reportaje"]
     cj = c["conjunto"]
     mb = cj.get("miembros") or {}
@@ -2535,7 +2535,6 @@ def franja_especial_ano(prof, eds, d, c):
     {dibujo_fiesta("uvas")}
   </header>
   {franja_reportaje(prof, r)}
-  {bloque_vineta(prof, eds, d["fecha"])}
   <div class="esp-cifras"><ul>{franja}</ul><p class="esp-nota">{e(nota)}</p></div>
   <section class="esp-meses" aria-labelledby="esp-meses-{c["ano"]}"><h3 id="esp-meses-{c["ano"]}">{L["esp_meses"]}</h3><ol>{"".join(celdas)}</ol></section>
   {f'<section class="esp-balances" aria-labelledby="esp-bal-{c["ano"]}"><h3 id="esp-bal-{c["ano"]}">{L["esp_balances"]}</h3><ul>{"".join(tarjetas)}</ul></section>' if tarjetas else ""}
@@ -2590,8 +2589,8 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
     op = op if op and op["fecha"] != fecha else None
     # La portada se describe con el lema del diario; la página de cada día, con lo que trae ese número
     descripcion = L["lema"] if es_portada else descripcion_dia(dia, piezas)
-    # El número especial de fin de año (ADR 0116): su portada propia arriba, con el reportaje y la viñeta del año;
-    # debajo, las noticias del día sin la viñeta, que ya va arriba
+    # El número especial de fin de año (ADR 0116): su portada propia arriba, con el reportaje del año;
+    # debajo, las noticias del día y la viñeta, que es la del año, en su sitio de siempre
     esp = especial_ano(dia) if arriba else None
     return cabeza(titulo, prof, descripcion, ruta, portada=es_portada) + f"""<body class="pag-portada">
 {cabecera(prof, ruta, fecha, cuenta, es_portada, h1=True if es_portada else "dia", activa="portada" if es_portada else "dia", ant=ant, sig=sig, dia=None if es_portada else dia,
@@ -2605,7 +2604,7 @@ def pagina_portada(prof, ruta, eds, piezas, breves, fecha, cuenta, es_portada, a
 {franja_inocentada(prof, dia)}
 {franja_aclaracion(prof, dia)}
 {franja_especial_ano(prof, eds, dia, esp) if esp else franja_reportaje(prof, rep) if arriba else ""}
-{cuerpo_portada(prof, piezas, breves, es_portada, ("" if esp else bloque_vineta(prof, eds, fecha)) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
+{cuerpo_portada(prof, piezas, breves, es_portada, bloque_vineta(prof, eds, fecha) + bloque_semana_video(prof, eds, fecha) + tras_la_vineta(prof, None if arriba else rep, op), eds)}
 </main>
 {pie(prof, eds, None if es_portada else fecha)}
 {SCRIPT_TEMA}

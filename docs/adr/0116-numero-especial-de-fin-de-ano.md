@@ -31,10 +31,10 @@ antes de que salga.
   material, y la elegida lleva `"pieza": "ano"`. Debajo de la tira dice «A partir del año en los grupos».
 - **La portada propia** (`franja_especial_ano()` en `generar.py`) sale arriba de la portada del 31 y de la página de
   ese número cuando hay `especiales/AÑO.json` para ese número y su reportaje ha salido. Lleva el rótulo «Número
-  especial de fin de año», el título «2026 en los grupos» con el dibujo de las doce uvas (ADR 0117), el reportaje especial, la viñeta del año, la franja de
+  especial de fin de año», el título «2026 en los grupos» con el dibujo de las doce uvas (ADR 0117), el reportaje especial, la franja de
   cifras (mensajes, personas que han escrito, personas que escriben en más de un grupo y miembros, con hasta qué día
   llegan), la cuadrícula de los meses (cuatro columnas en el ordenador, dos en el móvil) y los tres balances en
-  tarjetas. Debajo, las noticias del día, como cualquier número, sin la viñeta, que ya va arriba. Los días
+  tarjetas. Debajo, las noticias del día, como cualquier número, y después la viñeta del año, en su sitio de siempre. Los días
   siguientes, el reportaje del año queda como un reportaje más (`reportaje_reciente()`).
 - **Si algo falla, el número sale como uno normal**: sin material no hay encargo ni viñeta del año (y llega una
   incidencia al reparador); sin reportaje especial no hay portada propia.
@@ -66,7 +66,9 @@ antes de que salga.
   dejaban un hueco (hasta 56rem van una debajo de otra); los tres balances que el encargo pide en `relacionadas` no
   salían, porque esa lista solo miraba las piezas diarias y no los reportajes; y su rótulo decía «En el diario esta
   semana» sobre piezas de noviembre (si alguna es de otra semana, dice «Más en el diario»).
-- Pendiente: la primera noche real, la del 30-12-2026.
+- La primera noche real, la del 30-12-2026, salió entera. La viñeta del año iba arriba, tras el reportaje especial, y
+  Juanjo la echó en falta en su sitio al leer el número; esa mañana mandó bajarla («si, pon la viñeta abajo») y el
+  número se volvió a generar.
 
 ## Consecuencias
 
