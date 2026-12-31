@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-12-30",
+  "motivo": "Día variado nos tres grupos: leis e seguridade en ChatGPT-IA-edu, moitos recursos e unha conversa sobre como revisar cambios en Vibe Coding Educativo, e vídeos feitos con IA en EduMedia-IAG.",
+  "piezas": [
+    {
+      "id": "california-leyes-ia-escuela",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Leis en California",
+      "titular": "California esixe que o persoal da escola pública sexa humano, non unha IA",
+      "entradilla": "Outras dúas leis protexen a infancia: desde o curso 2027-28, a escola non poderá obrigar os máis pequenos a levar para a casa os seus dispositivos, e os chatbots de compaña terán que cumprir controis de seguridade.",
+      "cuerpo": [
+        "California estrea en 2027 varias leis sobre tecnoloxía e menores, segundo [a cadea pública KPBS](https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use). A primeira, a lei AB 2148, establece que o profesorado, o resto do persoal e os contratistas da escola pública teñen que ser persoas. Unha experta da Universidade de Stanford citada por KPBS opina que, polo de agora, esta lei cambia pouco o funcionamento dos centros, pero senta unha base para o futuro.",
+        "A segunda, a lei SB 1128, impide esixir ao alumnado de educación infantil que leve para a casa os ordenadores ou outros dispositivos do centro. Aplícase desde o curso 2027-28 e admite excepcións, como as emerxencias ou os plans educativos individualizados.",
+        "A terceira, coñecida como [lei de Adam](https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law) (a lei SB 1119), afecta os chatbots de compaña, programas pensados para conversar como o faría un amigo. As súas empresas terán que avaliar os riscos para menores antes de lanzar un novo ou moi modificado, e ofrecer axuda nas crises. Tamén terán que avisar as familias se hai unha ameaza crible de que un menor se autolesione de forma inminente ou se saben que o fixo. Segundo KPBS, as obrigas de avaliar e avisar comezan o 1 de xullo de 2027. A norma leva o nome de Adam Raine, un adolescente que se suicidou en 2025 tras falar diso cun chatbot.",
+        "Son leis de California e non se aplican en España."
+      ],
+      "fuentes": [
+        {"titulo": "New state laws establish guardrails on K-12 student AI and technology use (KPBS, 29 de decembro de 2026) (en inglés)", "url": "https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use"},
+        {"titulo": "Governor Newsom Signs Adam's Law (nota do senador Steve Padilla, 10 de setembro de 2026) (en inglés)", "url": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56524},
+      "comprobado": "KPBS leído entero: AB 2148, SB 1128 (curso 2027-28, excepciones) y SB 1119 (obligaciones desde el 1 de julio). Nota oficial del senador Padilla (coautor) leída: evaluación de riesgos antes del lanzamiento, ayuda en crisis y condiciones del aviso a las familias. El texto de las leyes no se abrió.",
+      "ilustracion": "Un aula con una docente humana de pie junto a la pizarra; a un lado, una tableta que se queda en el centro (no sale por la puerta hacia casa) y, al otro, un bocadillo de chat con un escudo y un aviso que va a una familia.",
+      "ilustracion_alt": "Baixo o rótulo «Leis de California», tres escenas: unha persoa ante un encerado, «Persoal humano»; unha tableta unida a unha casa por unha frecha descontinua, «Infantil: non obrigatorio», e unha burbulla de chat cun escudo, «Chatbots con controis»."
+    },
+    {
+      "id": "google-codigo-gemini-copiado",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Seguridade en Google",
+      "titular": "Google informa de que un atacante copiou código de dous modelos de Gemini 4",
+      "entradilla": "A intrusión, do 24 e o 25 de decembro, afectou un contorno de probas illado. A empresa non ve indicios de acceso a datos de usuarios nin de clientes.",
+      "cuerpo": [
+        "Google explicou no [seu blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/), o 29 de decembro, que alguén entrou nun contorno de probas na nube onde había modelos de Gemini, a IA da empresa. O atacante aproveitou un fallo de seguridade relacionado coas credenciais dun empregado, é dicir, os datos cos que accedía. Así copiou código de versións de [Gemini 4 Hydrogen](pieza:2026-11-15/gemini4-hydrogen-orchestrator) e de [Gemini 4 Carbon, que en outubro só usaban especialistas](pieza:2026-10-28/gemini4carbon). Google describe agora os dous modelos como amplamente dispoñibles.",
+        "A empresa di que xa bloqueou o acceso. Non ve indicios de que os modelos se manipulasen nin de que participase alguén de dentro. Tampouco ve indicios de que se accedese a datos de clientes, de usuarios ou de adestramento. E non viu sinais de que se chegase a outros modelos, incluídos os que aínda non publicou. Os seus produtos seguen funcionando con normalidade.",
+        "Google traballa coas forzas de seguridade para identificar o responsable. O comunicado non precisa que parte dos modelos está no código copiado."
+      ],
+      "fuentes": [
+        {"titulo": "Unauthorized exfiltration from a testing environment (blog de Google, 29 de decembro de 2026) (en inglés)", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56519},
+      "comprobado": "Texto completo del blog de Google: fechas, credencial de un empleado, modelos, alcance y policía. Pieza del diario sobre Gemini 4 Carbon revisada con el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha chave, «Credencial», dá paso a un recadro, «Contorno de probas», con dous arquivos de código, «Modelos Gemini 4»; del sae unha frecha cara a dúas follas superpostas, «Código copiado»."
+    },
+    {
+      "id": "revisar-cambios-ia-sin-contexto",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Aplicacións feitas con IA",
+      "titular": "Revisar coa IA nun chat novo destapou un fallo que as probas non detectaban",
+      "entradilla": "No grupo Vibe Coding Educativo explicouse como se descubriu que un cambio pedido á IA estragara algo que xa funcionaba.",
+      "cuerpo": [
+        "Ao programar con IA pode pasar que un cambio rompa outra parte da aplicación. No grupo Vibe Coding Educativo compartíronse dúas experiencias distintas. Nunha, cos modelos dos últimos meses non se viu que ocorra. Na outra, ocorreu hai pouco nunha aplicación de notas: ao gardar unha fonte nova, a aplicación daba por boa unha regra que xa se cambiara. As probas automáticas, que comproban soas se o programa fai o que debe, saían ben.",
+        "O fallo atopouno o mesmo modelo de IA nunha conversa nova, sen ver o que se falara antes. Recibiu o cambio e a lista do que tiña que cumprirse, e comprobouno pola súa conta. Deuse esta explicación: a mesma IA fixera o cambio e escribira as probas, e por iso as probas daban por bo o mesmo ca ela.",
+        "No grupo propúxose pedir dúas cousas máis á IA que revisa. A primeira é que mire se o cambio toca algo que non se pedira. A segunda é que dea por fallado todo punto que non poida comprobar. Aínda así, a lista só recolle os riscos xa coñecidos, e ao final hai que usar a aplicación. O diario publicou o 29 de decembro que [o equipo de Microsoft Fotos somete cada cambio a revisores automáticos](pieza:2026-12-28/microsoft-fotos-agentes)."
+      ],
+      "fuentes": [
+        {"titulo": "Conversa en Vibe Coding Educativo (30 de decembro de 2026) (en castelán)", "url": "https://t.me/vceduca/16579"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16579},
+      "comprobado": "Hilo completo leído con contexto (vce 16579-16589). Son experiencias de miembros del grupo, contadas como tales y sin nombres.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un arquivo de código, «Cambio», revísase por dous camiños: no «Mesmo chat» chégase a unha lista marcada, «Probas superadas»; nun «Chat novo» aparece un insecto, o símbolo de erro informático, «Fallo atopado»."
+    },
+    {
+      "id": "video-pcr-crispr-dos-modelos",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Vídeos educativos con IA",
+      "titular": "Dous modelos de Claude non xeraron parte dun vídeo de bioloxía, segundo o seu autor",
+      "entradilla": "Juan José de Haro explica no vídeo dúas técnicas para copiar e cambiar o ADN. Os debuxos repartíronse entre Claude e un modelo de OpenAI, e unha páxina detalla como se fixo.",
+      "cuerpo": [
+        "Juan José de Haro ten unha web de vídeos, o [salón de actos](https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr), que [o diario presentou o 26 de decembro](pieza:2026-12-25/salon-actos-biologia). Engadiu un vídeo sobre a PCR (unha técnica para copiar fragmentos de ADN) e CRISPR (para cortalo e modificalo). Segundo explicou no grupo EduMedia-IAG, nin Opus 5.6 nin Fable 5.2, dous modelos de Claude (a IA de Anthropic), xeraron unha parte, por motivos de seguridade. Dela encargouse GPT-6.3 Astra, un modelo de OpenAI, a empresa de ChatGPT. O diario escríbeno axentes de Claude.",
+        "A [páxina de como se fixo](https://jjdeharo.github.io/videos/pcr-crispr/) detalla a repartición. Fable debuxou as nove escenas da PCR e Astra as sete de CRISPR. Opus escribiu o guion, e a voz é de Gemini, a IA de Google. A versión en catalán é unha tradución automática sen revisión profesional. No grupo comentouse que non se notaba diferenza entre as dúas partes.",
+        "O autor conta que a investigación e os debuxos levan horas. Co plan de pagamento Claude Pro, di, faría falta moita paciencia. El usa un superior, Max, e adoita sacar un ou dous vídeos por semana. A bibliografía da páxina indica ademais, en cada artigo, se a IA consultou o texto completo, só o resumo ou só a referencia."
+      ],
+      "fuentes": [
+        {"titulo": "Salón de actos: PCR e CRISPR (Escuela Bilateria) (en castelán)", "url": "https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr"},
+        {"titulo": "PCR e CRISPR: como se fixo (en castelán)", "url": "https://jjdeharo.github.io/videos/pcr-crispr/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13052},
+      "comprobado": "Página de cómo se hizo (modelos por tarea, voz, traducción, etiquetas de la bibliografía) y salón de actos abiertos. El rechazo por seguridad, la suscripción y el ritmo son lo que el autor escribió en el grupo (#13052, #13070, #13077) y se le atribuyen; la página no menciona el rechazo.",
+      "ilustracion": null,
+      "ilustracion_alt": "Unha dobre hélice de ADN separa dúas metades: á esquerda, o símbolo de copiar, «PCR: Fable», e «9 escenas» representadas por nove recadros; á dereita, unhas tesoiras, «CRISPR: Astra», e «7 escenas» con sete recadros."
+    },
+    {
+      "id": "taller-analisis-morfologico",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Lingua en Bacharelato",
+      "titular": "Un obradoiro en liña guía a análise da formación de palabras en Bacharelato",
+      "entradilla": "A aplicación de Joaquín Mesa dá pistas en tres pasos e corrixe as respostas cun banco de 75 palabras xa analizadas.",
+      "cuerpo": [
+        "Joaquín Mesa creou, con axuda de IA, un [Taller de análisis morfológico](https://jmesa65.github.io/taller-analisis-morfologico/) que funciona no navegador. O alumnado identifica primeiro as bases da palabra, despois os demais segmentos (como prefixos e sufixos) e, por último, o modo en que se formou. A aplicación ofrece pistas, axuda teórica e listas para autoavaliarse.",
+        "A aplicación só corrixe as 75 palabras do seu banco. Se se escribe outra palabra, guía a análise, pero non asegura que sexa correcta. Hai que contrastala co profesorado ou cun asistente de IA, e a aplicación axuda a preparar a pregunta para ese asistente. O traballo gárdase no navegador. O programa é libre: a súa licenza (AGPLv3) permite reutilizalo e modificalo.",
+        "O diario xa publicara outros traballos do autor, como [un obradoiro sobre a oración composta](pieza:2026-12-25/taller-oracion-compuesta) e [unha web que pasa as notas de Moodle a unha folla de cálculo](pieza:2026-12-05/moodle-libro-calificaciones)."
+      ],
+      "fuentes": [
+        {"titulo": "Taller de análisis morfológico (páxina do proxecto en GitHub) (en castelán)", "url": "https://github.com/jmesa65/taller-analisis-morfologico"},
+        {"titulo": "Taller de análisis morfológico (aplicación) (en castelán)", "url": "https://jmesa65.github.io/taller-analisis-morfologico/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16568},
+      "comprobado": "README del proyecto y página de la aplicación: autor, pasos, 75 palabras, límite con palabras propias, tutor de IA externo, guardado en el navegador y licencia AGPLv3.",
+      "ilustracion": null,
+      "ilustracion_alt": "Baixo o rótulo «Unha palabra, por partes», unha palabra esquemática dividida en tres bloques: o central, destacado, é «1. Bases»; os dos lados, «2. Prefixos» e «2. Sufixos», e unha chave reúneos en «3. Como se formou»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Na versión de Netflix de «The Further Mis-Adventures of Cliff Booth», a película de David Fincher que continúa «Érase una vez en... Hollywood», xa non están os dous homes que aparecían sentados do revés nun carro. Parte do público atribuíra ese plano á IA. Segundo [a web What's on Netflix](https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/), nin Netflix nin Fincher confirmaron como se fixo nin por que se cambiou.",
+      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13034}
+    },
+    {
+      "texto": "Luis Vilela Acuña conta que en dúas semanas obtivo con Claude, unha IA, 73 vídeos que ensinan a usar nove das súas aplicacións. Ao gravalos apareceron fallos que non coñecía. O diario [recolleu os primeiros 21](pieza:2026-12-18/luis-videotutoriales-ia).",
+      "url": "https://blog.edumind.es/queria-videos-para-explicar-mis-apps-y-acabe-poniendolas-a-prueba/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13073}
+    },
+    {
+      "texto": "Luis Vilela Acuña publicou [E-ink EDUmind](https://github.com/edumind-es/eink-edumind), uns estilos de deseño libres para que as webs educativas se lean ben en papel e en pantallas de tinta electrónica, como as que usan os libros electrónicos. Tamén comparte un [megamapa de Europa](https://edumind.es/es/recursos/megamapa-europa-con-nomes-91-follas-imprimible) para imprimir en 91 follas.",
+      "url": "https://github.com/edumind-es/eink-edumind",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16562}
+    },
+    {
+      "texto": "Instructure, a empresa que fai Canvas, unha plataforma de cursos en liña, [resume dez estudos e análises de 2026](https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html): en EE. UU., o 45 % do profesorado de primaria e secundaria di non ter recibido formación formal en IA. A empresa advirte de que os datos de distintos países non son comparables entre si.",
+      "url": "https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56527}
+    }
+  ],
+  "hay_edicion": true
+}

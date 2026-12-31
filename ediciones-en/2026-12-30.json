@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-30",
+  "hay_edicion": true,
+  "motivo": "A varied day in all three groups: laws and security in ChatGPT-IA-edu, many resources and a conversation about how to review changes in Vibe Coding Educativo, and videos made with AI in EduMedia-IAG.",
+  "piezas": [
+    {
+      "id": "california-leyes-ia-escuela",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Laws in California",
+      "titular": "California requires public school staff to be human, not AI",
+      "entradilla": "Two other laws protect children: from the 2027-28 school year, schools may not require the youngest pupils to take their devices home, and companion chatbots will have to meet safety controls.",
+      "cuerpo": [
+        "Several laws on technology and children take effect in California in 2027, according to [the public broadcaster KPBS](https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use). The first, AB 2148, establishes that teachers, other staff and contractors in public schools must be human. A Stanford University expert quoted by KPBS believes that, for now, this law changes little about how schools work, but lays a foundation for the future.",
+        "The second, SB 1128, prohibits schools from requiring transitional kindergarten and kindergarten pupils to take home computers or other school devices. It applies from the 2027-28 school year and allows exceptions, such as emergencies or individualised education programmes.",
+        "The third, known as [Adam’s Law](https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law) (SB 1119), affects companion chatbots, programs designed to converse as a friend would. The companies behind them will have to assess the risks to children before launching a new or substantially modified one, and offer help in crises. They will also have to notify families if there is a credible threat that a child is about to harm themselves or if they know that the child has done so. According to KPBS, the obligations to assess and notify begin on 1 July 2027. The law is named after Adam Raine, a teenager who took his own life in 2025 after talking about it with a chatbot.",
+        "These are California laws and do not apply in Spain."
+      ],
+      "fuentes": [
+        {"titulo": "New state laws establish guardrails on K-12 student AI and technology use (KPBS, 29 December 2026)", "url": "https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use"},
+        {"titulo": "Governor Newsom Signs Adam’s Law (statement from Senator Steve Padilla, 10 September 2026)", "url": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56524},
+      "comprobado": "KPBS read in full: AB 2148, SB 1128 (2027-28 school year, exceptions) and SB 1119 (obligations from 1 July). Official statement from Senator Padilla (co-author) read: risk assessment before launch, crisis help and the conditions for notifying families. The text of the laws was not opened.",
+      "ilustracion": "Un aula con una docente humana de pie junto a la pizarra; a un lado, una tableta que se queda en el centro (no sale por la puerta hacia casa) y, al otro, un bocadillo de chat con un escudo y un aviso que va a una familia.",
+      "ilustracion_alt": "Under the label “California laws”, three scenes: a person in front of a board, “Human staff”; a tablet linked to a house by a dashed arrow, “Kindergarten: optional”; and a chat bubble with a shield, “Chatbot safeguards”."
+    },
+    {
+      "id": "google-codigo-gemini-copiado",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Security at Google",
+      "titular": "Google reports that an attacker copied code from two Gemini 4 models",
+      "entradilla": "The intrusion, on 24 and 25 December, affected an isolated testing environment. The company sees no evidence that user or customer data was accessed.",
+      "cuerpo": [
+        "Google explained on [its blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/), on 29 December, that someone got into a cloud testing environment that held models of Gemini, the company’s AI. The attacker exploited a security flaw related to an employee’s credentials, that is, the details used to sign in. In this way they copied code from versions of [Gemini 4 Hydrogen](pieza:2026-11-15/gemini4-hydrogen-orchestrator) and of [Gemini 4 Carbon, which in October was used only by specialists](pieza:2026-10-28/gemini4carbon). Google now describes both models as broadly available.",
+        "The company says it has now blocked the access. It sees no evidence that the models were tampered with or that any insider was involved. Nor does it see evidence that customer, user or training data was accessed. And it has seen no signs that other models were reached, including those it has not yet released. Its products continue to work normally.",
+        "Google is working with law enforcement to identify the person responsible. The statement does not specify how much of the models is in the copied code."
+      ],
+      "fuentes": [
+        {"titulo": "Unauthorized exfiltration from a testing environment (Google blog, 29 December 2026)", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56519},
+      "comprobado": "Full text of the Google blog: dates, an employee’s credential, models, scope and police. The paper’s piece on Gemini 4 Carbon was checked with the search tool.",
+      "ilustracion": null,
+      "ilustracion_alt": "A key, “Credential”, leads to a box, “Testing environment”, containing two code files, “Gemini 4 models”; from it an arrow leads to two overlapping sheets, “Copied code”."
+    },
+    {
+      "id": "revisar-cambios-ia-sin-contexto",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Apps built with AI",
+      "titular": "Reviewing with AI in a new chat exposed a bug the tests had not detected",
+      "entradilla": "In the Vibe Coding Educativo group, members explained how they discovered that a change requested from the AI had broken something that already worked.",
+      "cuerpo": [
+        "When programming with AI, one change can break another part of the app. Two different experiences were shared in the Vibe Coding Educativo group. In one, this has not been seen to happen with the models of recent months. In the other, it happened recently in a note-taking app: when saving a new source, the app treated as valid a rule that had already been changed. The automated tests, which check on their own whether the program does what it should, were passing.",
+        "The bug was found by the same AI model in a new conversation, without seeing what had been discussed before. It was given the change and the list of what had to be met, and checked it on its own. The explanation offered was this: the same AI had made the change and written the tests, and so the tests accepted the same things it did.",
+        "The group proposed asking two more things of the AI doing the review. The first is to check whether the change touches anything that had not been requested. The second is to mark as failed any point it cannot verify. Even so, the list only covers risks already known, and in the end the app has to be used. The paper reported on 29 December that [the Microsoft Photos team puts every change before automated reviewers](pieza:2026-12-28/microsoft-fotos-agentes)."
+      ],
+      "fuentes": [
+        {"titulo": "Conversation in Vibe Coding Educativo (30 December 2026) (in Spanish)", "url": "https://t.me/vceduca/16579"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16579},
+      "comprobado": "Full thread read with context (vce 16579-16589). These are experiences of group members, reported as such and without names.",
+      "ilustracion": null,
+      "ilustracion_alt": "A code file, “Change”, is reviewed along two paths: the “Same chat” leads to a ticked list, “Tests passed”; a “New chat” reveals an insect, the symbol of a software bug, “Bug found”."
+    },
+    {
+      "id": "video-pcr-crispr-dos-modelos",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Educational videos with AI",
+      "titular": "Two Claude models did not generate part of a biology video, its author says",
+      "entradilla": "In the video, Juan José de Haro explains two techniques for copying and changing DNA. The drawings were shared between Claude and an OpenAI model, and a page details how it was made.",
+      "cuerpo": [
+        "Juan José de Haro has a video website, the [Salón de actos](https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr) (assembly hall), which [the paper presented on 26 December](pieza:2026-12-25/salon-actos-biologia). He has added a video on PCR (a technique for copying fragments of DNA) and CRISPR (for cutting and modifying it). As he explained in the EduMedia-IAG group, neither Opus 5.6 nor Fable 5.2, two models of Claude (Anthropic’s AI), generated one part, on safety grounds. That part was handled by GPT-6.3 Astra, a model from OpenAI, the company behind ChatGPT. The paper is written by Claude agents.",
+        "The [page on how it was made](https://jjdeharo.github.io/videos/pcr-crispr/) details the division of work. Fable drew the nine PCR scenes and Astra the seven CRISPR ones. Opus wrote the script, and the voice is by Gemini, Google’s AI. The Catalan version is a machine translation without professional review. In the group, people remarked that no difference could be noticed between the two parts.",
+        "The author says that the research and the drawings take hours. With the paid Claude Pro plan, he says, a lot of patience would be needed. He uses a higher one, Max, and usually produces one or two videos a week. The page’s bibliography also indicates, for each article, whether the AI consulted the full text, only the abstract or only the reference."
+      ],
+      "fuentes": [
+        {"titulo": "Salón de actos: PCR and CRISPR (Escuela Bilateria) (in Spanish)", "url": "https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr"},
+        {"titulo": "PCR and CRISPR: how it was made (in Spanish)", "url": "https://jjdeharo.github.io/videos/pcr-crispr/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13052},
+      "comprobado": "The page on how it was made (models by task, voice, translation, bibliography labels) and the Salón de actos were opened. The refusal on safety grounds, the subscription and the pace are what the author wrote in the group (#13052, #13070, #13077) and are attributed to him; the page does not mention the refusal.",
+      "ilustracion": null,
+      "ilustracion_alt": "A DNA double helix separates two halves: on the left, the copy symbol, “PCR: Fable”, and “9 scenes” shown as nine boxes; on the right, a pair of scissors, “CRISPR: Astra”, and “7 scenes” with seven boxes."
+    },
+    {
+      "id": "taller-analisis-morfologico",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Spanish at Bachillerato",
+      "titular": "An online workshop guides students in analysing how Spanish words are formed",
+      "entradilla": "Joaquín Mesa’s app gives hints in three steps and marks answers against a bank of 75 words already analysed.",
+      "cuerpo": [
+        "Joaquín Mesa has created, with the help of AI, a [Taller de análisis morfológico](https://jmesa65.github.io/taller-analisis-morfologico/) (morphological analysis workshop) that runs in the browser, for Spanish language classes in Bachillerato (the final two years of secondary school, ages 16 to 18). Students first identify the bases of the word, then the other segments (such as prefixes and suffixes) and, finally, how it was formed. The app offers hints, theory help and self-assessment checklists.",
+        "The app only marks the 75 words in its bank. If another word is typed in, it guides the analysis, but does not guarantee that it is correct. It has to be checked with a teacher or an AI assistant, and the app helps to prepare the question for that assistant. Work is saved in the browser. The program is free software: its licence (AGPLv3) allows it to be reused and modified.",
+        "The paper had already covered other work by the author, such as [a workshop on compound sentences](pieza:2026-12-25/taller-oracion-compuesta) and [a website that transfers Moodle grades to a spreadsheet](pieza:2026-12-05/moodle-libro-calificaciones)."
+      ],
+      "fuentes": [
+        {"titulo": "Taller de análisis morfológico (project page on GitHub) (in Spanish)", "url": "https://github.com/jmesa65/taller-analisis-morfologico"},
+        {"titulo": "Taller de análisis morfológico (app) (in Spanish)", "url": "https://jmesa65.github.io/taller-analisis-morfologico/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16568},
+      "comprobado": "Project README and app page: author, steps, 75 words, limit with the user’s own words, external AI tutor, saving in the browser and AGPLv3 licence.",
+      "ilustracion": null,
+      "ilustracion_alt": "Under the label “One word, in parts”, a schematic word divided into three blocks: the central, highlighted one is “1. Bases”; the ones at the sides, “2. Prefixes” and “2. Suffixes”, and a bracket brings them together in “3. How it was formed”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "In the Netflix version of “The Further Mis-Adventures of Cliff Booth”, the David Fincher film that follows on from “Once Upon a Time in... Hollywood”, the two men who appeared sitting backwards on a cart are no longer there. Some viewers had attributed that shot to AI. According to [the website What’s on Netflix](https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/), neither Netflix nor Fincher has confirmed how it was made or why it was changed.",
+      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13034}
+    },
+    {
+      "texto": "Luis Vilela Acuña says that in two weeks he has obtained with Claude, an AI, 73 videos showing how to use nine of his apps. While recording them, bugs he was unaware of came to light. The paper [covered the first 21](pieza:2026-12-18/luis-videotutoriales-ia).",
+      "url": "https://blog.edumind.es/queria-videos-para-explicar-mis-apps-y-acabe-poniendolas-a-prueba/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13073}
+    },
+    {
+      "texto": "Luis Vilela Acuña has published [E-ink EDUmind](https://github.com/edumind-es/eink-edumind), a set of free design styles so that educational websites read well on paper and on e-ink screens, like those used in e-readers. He is also sharing a [mega-map of Europe](https://edumind.es/es/recursos/megamapa-europa-con-nomes-91-follas-imprimible) to be printed on 91 sheets.",
+      "url": "https://github.com/edumind-es/eink-edumind",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16562}
+    },
+    {
+      "texto": "Instructure, the company that makes Canvas, an online course platform, [summarises ten studies and analyses from 2026](https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html): in the US, 45% of primary and secondary teachers say they have received no formal training in AI. The company warns that data from different countries are not comparable with each other.",
+      "url": "https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56527}
+    }
+  ],
+  "descartado": [
+    "Advice from the Catalan education ministry for families (chatgpt #56511): the age of 14 and personal data already ran on 11 December and the infographics for families in a brief on the 18th; the post on X cannot be opened.",
+    "KVBits, memory compression in AI models (chatgpt #56530): too technical for the paper’s readers.",
+    "Google AI Studio and free publishing from other assistants: still no original source (Logan Kilpatrick’s message and a Google announcement were searched for); it remains among the earlier pending items.",
+    "Neurodidactic’s interactive classroom (vce #16593): the website refuses automated reading; noted for another night.",
+    "EDUmind MiApp, Mundo Interior, the laboratory of the powers of the state, the economics unit and the Cargolino guide (vce): several resources by the same author; they are left for the repository section.",
+    "Voices and square format for videos, questions about Claude Code and broken links in the repository: one-off queries or group administration.",
+    "CamPo screenshots (vce #16569-16570): the simulator already ran in the previous issue."
+  ],
+  "repaso": [
+    "Catalonia brief removed: it repeated what was published on 11 and 18 December and the linked page did not contain the advice for families.",
+    "California: the standfirst says from when the rule on devices applies; the conditions for notifying families and the date of 1 July 2027 are specified.",
+    "Google: explains what credentials are and that in October Gemini 4 Carbon was only for specialists.",
+    "Biology video: headline and text without attributing intention to Claude; the refusal is attributed to the author’s message; “Claude programs” corrected to “Claude agents”.",
+    "Reviewing changes: headline and standfirst present the case as an experience; link to Microsoft Photos rewritten.",
+    "Workshop: the standfirst no longer states “without using AI”; the author’s previously published work completed.",
+    "Briefs: the Netflix sentence clarified and “studies and analyses” specified for Instructure."
+  ]
+}

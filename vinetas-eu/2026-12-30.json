@@ -1,0 +1,85 @@
+{
+ "fecha": "2026-12-30",
+ "elegida": {
+  "n": 1,
+  "pieza": "ano",
+  "idea": "Taldeetako 5 247 kideetatik 392k idatzi dute; Algoritmori, beti erantzuten duenez, ez zaio buruan sartzen irakurri eta isilik egon daitekeenik.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Urte amaiera: irakasle-taldeen zenbakiak.",
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Hiru taldeetan 5 247 kide daude. Aurten 392k idatzi dute.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Eta gainerakoek zer egiten dute?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Irakurri. Eta isilik.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Hori egin daiteke?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}

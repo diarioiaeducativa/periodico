@@ -1,0 +1,93 @@
+{
+ "fecha": "2026-12-30",
+ "elegida": {
+  "n": 1,
+  "pieza": "ano",
+  "idea": "De los 5.247 miembros de los grupos han escrito 392; a Algoritmo, que siempre responde, no le cabe que se pueda leer y callar.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Fin de año: las cifras de los grupos de docentes.",
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "neutral",
+      "postura": "senalar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "En los tres grupos hay 5.247 miembros. Este año han escrito 392.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "neutral",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Y los demás qué hacen?",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "Leen. Y callan.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "videollamada",
+     "tiza": {
+      "expresion": "riendo",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "sorprendido",
+      "postura": "cabeza",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "¿Eso se puede hacer?",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "motivo": "La 1 es la que más gracia tiene (8) y la que mejor cierra el año: parte de dos cifras exactas del material (5.247 miembros, 392 personas que han escrito) y el remate, corto e inesperado, se ríe de la IA, incapaz de quedarse sin contestar, y no de quien lee sin escribir. Se entiende sin haber leído nada. La 4 («Se llama verano», 7,5) es la segunda: clara y con cifras exactas, pero el giro se ve venir desde que se dice «julio». La 2 (7) tiene un buen remate, pero su primer bocadillo es largo y abstracto. La 3 (6,5) se apoya en un juego de palabras con «cambiar la cara» y se explica en la última viñeta. La 5 (6) hace que Tiza conteste su propia pregunta y acaba más amarga que graciosa. Ninguna incumple las prohibiciones y los datos de las cinco están en el material del año.",
+ "retoques": "Texto: el primer bocadillo ya no repite «cifras», que está en el rótulo, y queda más corto (de 69 a 64 caracteres); «¿Y todos los demás qué hacen?» pasa a «¿Y los demás qué hacen?» y «Leen. Y no dicen nada.» a «Leen. Y callan.», para que el remate llegue antes. El remate no se toca. Rótulo: está, sitúa la escena sin adelantar el chiste y tiene 49 caracteres; se deja. Escenario: videollamada, libre y útil para el chiste (el mosaico de caras calladas, una con la cámara apagada). Caras: Tiza deja «contento», de las más repetidas, y hace agotado (fin de año, sin usar), neutral y riendo (sin usar); Algoritmo ya no está sorprendido dos veces: neutral al dar las cifras, preocupado y, solo en el remate, sorprendido. Posturas: Algoritmo cambia «pensar» (repetida) por «arriba» y acaba con las manos a la cabeza, que no había usado; Tiza empieza con los brazos cruzados en vez de «abajo». Molde: remata Algoritmo, como el 29, pero el chasco se lo lleva él y Tiza acaba riendo, no harta; los dos últimos remates no eran del mismo personaje. Sin objeto. Ningún bocadillo pasa de 90 caracteres.",
+ "puntuaciones": [
+  {"n": 1, "gracia": 8, "claridad": 9, "remate": 8.5, "prohibiciones": true, "cabe": true, "nota": "Cifras exactas del material. El chiste va contra la IA que no sabe callar, no contra quien lee sin escribir."},
+  {"n": 2, "gracia": 7, "claridad": 6.5, "remate": 7.5, "prohibiciones": true, "cabe": true, "nota": "Buen remate («Pásamelo a lápiz»), pero el planteamiento, de 86 caracteres, es abstracto y cuesta."},
+  {"n": 3, "gracia": 6.5, "claridad": 7, "remate": 6, "prohibiciones": true, "cabe": true, "nota": "Dato del balance de EduMedia-IAG, correcto. Descansa en el doble sentido de «cambiar la cara» y el último bocadillo lo subraya."},
+  {"n": 4, "gracia": 7.5, "claridad": 9, "remate": 7.5, "prohibiciones": true, "cabe": true, "nota": "Cifras exactas (marzo 2.153, julio 721). Remate limpio pero previsible; la segunda viñeta solo alarga."},
+  {"n": 5, "gracia": 6, "claridad": 7, "remate": 6, "prohibiciones": true, "cabe": true, "nota": "Dato del balance de Vibe Coding Educativo, correcto. Tiza responde a su propia pregunta y el final es más amargo que gracioso; roza el tópico de la IA que lo hace todo."}
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-12-30",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "california-leyes-ia-escuela",
+      "seccion": "novedades",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Legeak Kalifornian",
+      "titular": "Kaliforniak eskola publikoko langileak pertsonak izatea eskatzen du, ez AA bat",
+      "entradilla": "Beste bi legek haurrak babesten dituzte: 2027-28 ikasturtetik aurrera, eskolak ezin izango ditu txikienak behartu gailuak etxera eramatera, eta konpainiarako txatbotek segurtasun-kontrolak bete beharko dituzte.",
+      "cuerpo": [
+        "Kaliforniak teknologiari eta adingabeei buruzko hainbat lege estreinatuko ditu 2027an, [KPBS kate publikoaren](https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use) arabera. Lehenak, AB 2148 legeak, ezartzen du eskola publikoko irakasleek, gainerako langileek eta kontratistek pertsonak izan behar dutela. KPBSk aipatutako Stanfordeko Unibertsitateko aditu baten ustez, oraingoz lege horrek gutxi aldatzen du ikastetxeen funtzionamendua, baina etorkizunerako oinarria jartzen du.",
+        "Bigarrenak, SB 1128 legeak, debekatzen du Haur Hezkuntzako ikasleak behartzea ikastetxeko ordenagailuak edo beste gailu batzuk etxera eramatera. 2027-28 ikasturtetik aurrera aplikatuko da, eta salbuespenak onartzen ditu, hala nola larrialdiak edo banakako hezkuntza-planak.",
+        "Hirugarrenak, [Adam legea](https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law) izenez ezagunak (SB 1119 legea), konpainiarako txatbotei eragiten die, hau da, lagun batek bezala hitz egiteko pentsatutako programei. Haien enpresek adingabeentzako arriskuak ebaluatu beharko dituzte txatbot berri bat edo asko aldatutako bat merkaturatu aurretik, eta laguntza eskaini krisi-egoeretan. Familiei ere abisatu beharko diete adingabe batek berehala bere buruari min egiteko mehatxu sinesgarria badago, edo egin duela baldin badakite. KPBSren arabera, ebaluatzeko eta abisatzeko betebeharrak 2027ko uztailaren 1ean hasiko dira. Arauak Adam Raine-ren izena darama: 2025ean bere buruaz beste egin zuen nerabe bat, gai horretaz txatbot batekin hitz egin ondoren.",
+        "Kaliforniako legeak dira, eta ez dira Espainian aplikatzen."
+      ],
+      "fuentes": [
+        {"titulo": "New state laws establish guardrails on K-12 student AI and technology use (KPBS, 2026ko abenduaren 29a) (ingelesez)", "url": "https://www.kpbs.org/news/education/2026/12/29/new-state-laws-establish-guardrails-on-k-12-student-ai-and-technology-use"},
+        {"titulo": "Governor Newsom Signs Adam's Law (Steve Padilla senatariaren oharra, 2026ko irailaren 10a) (ingelesez)", "url": "https://sd18.senate.ca.gov/news/governor-newsom-signs-adams-law"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56524},
+      "comprobado": "KPBS leído entero: AB 2148, SB 1128 (curso 2027-28, excepciones) y SB 1119 (obligaciones desde el 1 de julio). Nota oficial del senador Padilla (coautor) leída: evaluación de riesgos antes del lanzamiento, ayuda en crisis y condiciones del aviso a las familias. El texto de las leyes no se abrió.",
+      "ilustracion": "Un aula con una docente humana de pie junto a la pizarra; a un lado, una tableta que se queda en el centro (no sale por la puerta hacia casa) y, al otro, un bocadillo de chat con un escudo y un aviso que va a una familia.",
+      "ilustracion_alt": "«Kaliforniako legeak» izenburuaren azpian, hiru eszena: pertsona bat arbel baten aurrean, «Giza langileak»; tableta bat etxe batekin gezi etenez lotuta, «Haurrak: ez derrigor», eta txat-burbuila bat ezkutu batekin, «Txatbot kontrolatuak»."
+    },
+    {
+      "id": "google-codigo-gemini-copiado",
+      "seccion": "novedades",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Segurtasuna Google-n",
+      "titular": "Google-k jakinarazi du erasotzaile batek Gemini 4ko bi ereduren kodea kopiatu duela",
+      "entradilla": "Abenduaren 24ko eta 25eko intrusioak probetarako ingurune isolatu bati eragin zion. Enpresak ez du ikusten erabiltzaileen edo bezeroen datuak atzitu direnaren zantzurik.",
+      "cuerpo": [
+        "Google-k abenduaren 29an [bere blogean](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) azaldu zuenez, norbait hodeiko probetarako ingurune batean sartu zen, non Gemini-ren, enpresaren AAren, ereduak zeuden. Erasotzaileak langile baten kredentzialekin, hau da, sartzeko erabiltzen zituen datuekin, lotutako segurtasun-akats bat baliatu zuen. Hala, [Gemini 4 Hydrogen](pieza:2026-11-15/gemini4-hydrogen-orchestrator) eta [urrian adituek bakarrik erabiltzen zuten Gemini 4 Carbon](pieza:2026-10-28/gemini4carbon) ereduen bertsioen kodea kopiatu zuen. Google-k orain dio bi ereduak oso zabalduta daudela eskuragarri.",
+        "Enpresak dio dagoeneko blokeatu duela sarbidea. Ez du ikusten ereduak manipulatu direnaren edo barruko norbaitek parte hartu duenaren zantzurik. Bezeroen, erabiltzaileen edo entrenamenduko datuak atzitu direnaren zantzurik ere ez du ikusten. Eta ez du ikusi beste eredu batzuetara iritsi direnaren seinalerik, oraindik argitaratu ez dituenak barne. Haren produktuak normaltasunez dabiltza.",
+        "Google segurtasun-indarrekin lanean ari da erantzulea identifikatzeko. Komunikatuak ez du zehazten ereduen zer zati dagoen kopiatutako kodean."
+      ],
+      "fuentes": [
+        {"titulo": "Unauthorized exfiltration from a testing environment (Google-ren bloga, 2026ko abenduaren 29a) (ingelesez)", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56519},
+      "comprobado": "Texto completo del blog de Google: fechas, credencial de un empleado, modelos, alcance y policía. Pieza del diario sobre Gemini 4 Carbon revisada con el buscador.",
+      "ilustracion": null,
+      "ilustracion_alt": "Giltza batek, «Kredentziala», lauki batera ematen du, «Proba-ingurunea», bi kode-fitxategirekin, «Gemini 4 ereduak»; handik gezi bat ateratzen da bata bestearen gainean dauden bi orritara, «Kode kopiatua»."
+    },
+    {
+      "id": "revisar-cambios-ia-sin-contexto",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "AArekin egindako aplikazioak",
+      "titular": "AArekin txat berri batean berrikustean, probek antzematen ez zuten akats bat azaleratu zen",
+      "entradilla": "Vibe Coding Educativo taldean azaldu zen nola jakin zuten AAri eskatutako aldaketa batek ondo zebilen zerbait hondatu zuela.",
+      "cuerpo": [
+        "AArekin programatzean, gerta daiteke aldaketa batek aplikazioaren beste zati bat hondatzea. Vibe Coding Educativo taldean bi esperientzia desberdin partekatu ziren. Batean, azken hilabeteetako ereduekin ez da halakorik ikusi. Bestean, duela gutxi gertatu zen ohar-aplikazio batean: iturri berri bat gordetzean, aplikazioak ontzat ematen zuen ordurako aldatuta zegoen arau bat. Proba automatikoak, programak egin behar duena egiten duen bere kasa egiaztatzen dutenak, ondo ateratzen ziren.",
+        "AA eredu berak aurkitu zuen akatsa elkarrizketa berri batean, aurretik hitz egindakoa ikusi gabe. Aldaketa eta bete beharrekoen zerrenda jaso zituen, eta bere kabuz egiaztatu zuen. Azalpen hau eman zen: AA berak egin zuen aldaketa eta berak idatzi zituen probak, eta horregatik ematen zuten ontzat probek berak ontzat ematen zuena.",
+        "Taldean proposatu zen berrikusten duen AAri beste bi gauza eskatzea. Lehena, begiratzea aldaketak eskatu ez zen zerbait ukitzen duen. Bigarrena, egiaztatu ezin duen puntu oro huts egindakotzat jotzea. Hala ere, zerrendak dagoeneko ezagutzen diren arriskuak bakarrik jasotzen ditu, eta azkenean aplikazioa erabili egin behar da. Egunkariak abenduaren 29an argitaratu zuen [Microsoft Argazkiak aplikazioaren taldeak aldaketa bakoitza berrikusle automatikoen esku uzten duela](pieza:2026-12-28/microsoft-fotos-agentes)."
+      ],
+      "fuentes": [
+        {"titulo": "Elkarrizketa Vibe Coding Educativo taldean (2026ko abenduaren 30a) (gaztelaniaz)", "url": "https://t.me/vceduca/16579"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16579},
+      "comprobado": "Hilo completo leído con contexto (vce 16579-16589). Son experiencias de miembros del grupo, contadas como tales y sin nombres.",
+      "ilustracion": null,
+      "ilustracion_alt": "Kode-fitxategi bat, «Aldaketa», bi bidetatik berrikusten da: «Txat berean», markatutako zerrenda batera iristen da, «Probak gaindituta»; «Txat berrian», intsektu bat agertzen da, errore informatikoaren ikurra, «Akatsa aurkituta»."
+    },
+    {
+      "id": "video-pcr-crispr-dos-modelos",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Hezkuntza-bideoak AArekin",
+      "titular": "Claude-ren bi ereduk ez zuten biologia-bideo baten zati bat sortu, egilearen arabera",
+      "entradilla": "Juan José de Haro-k DNA kopiatzeko eta aldatzeko bi teknika azaltzen ditu bideoan. Marrazkiak Claude eta OpenAI-ren eredu baten artean banatu ziren, eta orri batek zehazten du nola egin zen.",
+      "cuerpo": [
+        "Juan José de Haro-k bideoen webgune bat du, [areto nagusia](https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr), [egunkariak abenduaren 26an aurkeztu zuena](pieza:2026-12-25/salon-actos-biologia). Bideo bat gehitu du PCRri (DNA zatiak kopiatzeko teknika bat) eta CRISPRi (DNA moztu eta aldatzeko) buruz. EduMedia-IAG taldean azaldu zuenez, ez Opus 5.6k ez Fable 5.2k, Claude-ren (Anthropic-en AA) bi ereduk, ez zuten zati bat sortu, segurtasun-arrazoiak direla eta. Zati hori GPT-6.3 Astrak egin zuen, OpenAI-ren (ChatGPTren enpresaren) eredu batek. Egunkari hau Claude-ren agenteek idazten dute.",
+        "[Nola egin zen azaltzen duen orriak](https://jjdeharo.github.io/videos/pcr-crispr/) banaketa zehazten du. Fablek PCRren bederatzi eszenak marraztu zituen, eta Astrak CRISPRen zazpiak. Opusek gidoia idatzi zuen, eta ahotsa Gemini-rena da, Google-ren AArena. Katalanezko bertsioa itzulpen automatikoa da, berrikuspen profesionalik gabea. Taldean esan zen ez zela alderik nabaritzen bi zatien artean.",
+        "Egileak kontatzen du ikerketak eta marrazkiek orduak eskatzen dituztela. Claude Pro ordainpeko planarekin, dioenez, pazientzia handia beharko litzateke. Berak goragoko bat erabiltzen du, Max, eta astean bideo bat edo bi ateratzen ditu normalean. Gainera, orriko bibliografiak artikulu bakoitzean adierazten du AAk testu osoa, laburpena bakarrik edo erreferentzia bakarrik kontsultatu duen."
+      ],
+      "fuentes": [
+        {"titulo": "Areto nagusia: PCR eta CRISPR (Escuela Bilateria) (gaztelaniaz)", "url": "https://jjdeharo.github.io/es/salon/#genetica/pcr-crispr"},
+        {"titulo": "PCR y CRISPR: cómo se ha hecho (gaztelaniaz)", "url": "https://jjdeharo.github.io/videos/pcr-crispr/"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13052},
+      "comprobado": "Página de cómo se hizo (modelos por tarea, voz, traducción, etiquetas de la bibliografía) y salón de actos abiertos. El rechazo por seguridad, la suscripción y el ritmo son lo que el autor escribió en el grupo (#13052, #13070, #13077) y se le atribuyen; la página no menciona el rechazo.",
+      "ilustracion": null,
+      "ilustracion_alt": "DNAren helize bikoitz batek bi erdi bereizten ditu: ezkerrean, kopiatzeko ikurra, «PCR: Fable», eta «9 eszena», bederatzi laukitxorekin irudikatuak; eskuinean, guraize batzuk, «CRISPR: Astra», eta «7 eszena», zazpi laukitxorekin."
+    },
+    {
+      "id": "taller-analisis-morfologico",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Hizkuntza Batxilergoan",
+      "titular": "Lineako tailer batek hitz-eraketaren analisia gidatzen du Batxilergoan",
+      "entradilla": "Joaquín Mesa-ren aplikazioak pistak ematen ditu hiru urratsetan, eta erantzunak zuzentzen ditu aurrez aztertutako 75 hitzen banku batekin.",
+      "cuerpo": [
+        "Joaquín Mesa-k, AAren laguntzaz, nabigatzailean dabilen [morfologia-analisiaren tailer](https://jmesa65.github.io/taller-analisis-morfologico/) bat sortu du. Ikasleek lehenik hitzaren oinarriak identifikatzen dituzte, gero gainerako segmentuak (aurrizkiak eta atzizkiak, esaterako) eta, azkenik, nola osatu den. Aplikazioak pistak, laguntza teorikoa eta autoebaluaziorako zerrendak eskaintzen ditu.",
+        "Aplikazioak bere bankuko 75 hitzak bakarrik zuzentzen ditu. Beste hitz bat idatziz gero, analisia gidatzen du, baina ez du ziurtatzen zuzena denik. Irakasleekin edo AA laguntzaile batekin erkatu behar da, eta aplikazioak laguntzaile horri egingo zaion galdera prestatzen laguntzen du. Lana nabigatzailean gordetzen da. Programa librea da: haren lizentziak (AGPLv3) berrerabiltzeko eta aldatzeko aukera ematen du.",
+        "Egunkariak jada argitaratu zituen egilearen beste lan batzuk, hala nola [perpaus elkartuari buruzko tailer bat](pieza:2026-12-25/taller-oracion-compuesta) eta [Moodle-ko notak kalkulu-orri batera pasatzen dituen webgune bat](pieza:2026-12-05/moodle-libro-calificaciones)."
+      ],
+      "fuentes": [
+        {"titulo": "Taller de análisis morfológico (proiektuaren orria GitHuben) (gaztelaniaz)", "url": "https://github.com/jmesa65/taller-analisis-morfologico"},
+        {"titulo": "Taller de análisis morfológico (aplikazioa) (gaztelaniaz)", "url": "https://jmesa65.github.io/taller-analisis-morfologico/"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16568},
+      "comprobado": "README del proyecto y página de la aplicación: autor, pasos, 75 palabras, límite con palabras propias, tutor de IA externo, guardado en el navegador y licencia AGPLv3.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Hitz bat, zatika» izenburuaren azpian, hiru bloketan zatitutako hitz eskematiko bat: erdikoa, nabarmendua, «1. Oinarriak» da; alboetakoak, «2. Aurrizkiak» eta «2. Atzizkiak», eta giltza batek biltzen ditu «3. Nola osatu den» atalean."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "«The Further Mis-Adventures of Cliff Booth» David Fincher-en filma «Once Upon a Time in... Hollywood» filmaren jarraipena da. Netflix-eko bertsioan jada ez dira agertzen gurdi batean atzekoz aurrera eserita zeuden bi gizonak. Ikusleen zati batek AAri egotzi zion plano hori. [What's on Netflix webgunearen](https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/) arabera, ez Netflix-ek ez Fincher-ek ez dute baieztatu nola egin zen, ezta zergatik aldatu den ere.",
+      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13034}
+    },
+    {
+      "texto": "Luis Vilela Acuña-k kontatzen du bi astetan 73 bideo lortu dituela Claude-rekin, AA batekin, bere aplikazioetako bederatzi erabiltzen irakasteko. Grabatzean, ezagutzen ez zituen akatsak agertu ziren. Egunkariak [lehen 21ak jaso zituen](pieza:2026-12-18/luis-videotutoriales-ia).",
+      "url": "https://blog.edumind.es/queria-videos-para-explicar-mis-apps-y-acabe-poniendolas-a-prueba/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13073}
+    },
+    {
+      "texto": "Luis Vilela Acuña-k [E-ink EDUmind](https://github.com/edumind-es/eink-edumind) argitaratu du: hezkuntza-webguneak paperean eta tinta elektronikozko pantailetan (liburu elektronikoek erabiltzen dituztenak, adibidez) ondo irakurtzeko diseinu-estilo libre batzuk. [Europako mega-mapa](https://edumind.es/es/recursos/megamapa-europa-con-nomes-91-follas-imprimible) bat ere partekatu du, 91 orritan inprimatzeko.",
+      "url": "https://github.com/edumind-es/eink-edumind",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16562}
+    },
+    {
+      "texto": "Instructure enpresak, lineako ikastaroen Canvas plataforma egiten duenak, [2026ko hamar azterlan eta analisi laburbildu ditu](https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html): AEBn, Lehen eta Bigarren Hezkuntzako irakasleen % 45ek diote ez dutela AAri buruzko prestakuntza formalik jaso. Enpresak ohartarazten du herrialde desberdinetako datuak ezin direla elkarren artean alderatu.",
+      "url": "https://www.prnewswire.com/news-releases/instructures-year-end-global-research-report-reveals-contrasting-views-on-ais-role-in-education-302975065.html",
+      "grupo": "chatgpt",
+      "mensaje": {"grupo": "chatgpt", "id": 56527}
+    }
+  ],
+  "hay_edicion": true
+}
