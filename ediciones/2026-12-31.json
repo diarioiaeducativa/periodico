@@ -1,0 +1,193 @@
+{
+  "fecha": "2026-12-31",
+  "hay_edicion": true,
+  "motivo": "Día rico, con material de los tres grupos: escuelas y privacidad en ChatGPT-IA-edu, recursos de la comunidad en Vibe Coding Educativo y vídeo e imagen en EduMedia-IAG.",
+  "piezas": [
+    {
+      "id": "nueva-york-aprendizaje-analogico",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "Escuelas de Nueva York",
+      "titular": "Una coalición de Nueva York pide dos años sin IA generativa también en los últimos cursos",
+      "entradilla": "La ciudad ya mantiene en pausa durante un año el uso de esta tecnología por el alumnado hasta 8.º curso. Una coalición quiere alargar la pausa, y muchas familias y estudiantes piden cancelar los proyectos de prueba en institutos.",
+      "cuerpo": [
+        "Nueva York ya tiene una moratoria, es decir, una pausa de un año, en el uso que hace el alumnado de la IA generativa (la que crea textos o imágenes). Se aplica hasta 8.º curso (unos 13 o 14 años), y el diario recogió [la encuesta que influyó en esa decisión](pieza:2026-12-10/nueva-york-encuesta-ia). Una coalición llamada AIM (Coalición por la Moratoria de la IA en las Escuelas de Nueva York) reclama una moratoria de dos años que alcance también a los cursos superiores y permita investigar sus efectos.",
+        "La revista estadounidense Mother Jones publicó el 29 de diciembre una [entrevista con Kelly Clancy](https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/), madre de tres hijos y una de las fundadoras de la coalición. Según Clancy, AIM reúne 15 organizaciones con unos 20.000 miembros.",
+        "El Ayuntamiento prevé probar este curso cinco proyectos con IA en algunas clases. Está previsto que participe, aproximadamente, uno de cada diez institutos, y muchas familias y estudiantes piden que se cancelen. Clancy sostiene que pueden participar hasta 50.000 estudiantes sin que se pida permiso a las familias ni al propio alumnado.",
+        "La revista señala además que la IA llega a las aulas por programas que las escuelas ya usaban, como Google Classroom, que incluye el asistente Gemini. Clancy cita también programas de lectura. La coalición apoya un proyecto de ley del estado de Nueva York, llamado FOCUS. El texto limitaría las pantallas y la IA en clase y [reconocería un «derecho al aprendizaje analógico»](https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools), es decir, a aprender sin pantallas. Se presentó en noviembre y no consta que se haya aprobado."
+      ],
+      "fuentes": [
+        {"titulo": "Mother Jones: The Growing Anti-AI Movement for a Right to “Analog Learning” (29-12-2026)", "url": "https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/"},
+        {"titulo": "GovTech: New York Bill Would Curb Screens, AI, Social Media in Schools (25-11-2026)", "url": "https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56558},
+      "comprobado": "Entrevista de Mother Jones leída entera: moratoria de un año hasta 8.º, cinco pilotos, uno de cada diez institutos, petición de cancelarlos, 50.000 (cifra de Clancy), 15 organizaciones y 20.000 miembros, dos años de moratoria, Google Classroom con Gemini y programas de lectura. Proyecto FOCUS en GovTech: presentado el 24 de noviembre, sin aprobar en esa fecha.",
+      "ilustracion": "Un aula dividida: a un lado, pupitres con libro, cuaderno y lápiz; al otro, pantallas; una línea marca el corte en 8.º curso, con un signo de interrogación sobre los cursos superiores.",
+      "ilustracion_alt": "Dos paneles: en «Hasta 8.º curso», un libro abierto y una pantalla con el signo de pausa y el rótulo «Pausa: un año»; en «Institutos», una pantalla y un signo de interrogación. Una llave abarca los dos paneles con el rótulo «Piden dos años»."
+    },
+    {
+      "id": "claude-desktop-prueba-datos-equipo",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Privacidad",
+      "titular": "Anthropic retira de la aplicación de Claude una prueba que recogía datos del ordenador",
+      "entradilla": "La prueba contra cuentas falsas alcanzó a menos del 10 % de las cuentas personales en la aplicación de escritorio. La empresa afirma que no leyó conversaciones ni documentos y que está borrando lo recogido.",
+      "cuerpo": [
+        "Anthropic, la empresa del asistente de IA Claude, probó en Claude Desktop, su programa para ordenador, un sistema para detectar cuentas creadas en masa y revendidas. Así lo explica en una [página de ayuda](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude). Estuvo activo del 15 al 27 de diciembre en menos del 10 % de las cuentas gratuitas y de los planes de pago Pro, Max y Ultra. No se aplicó a las cuentas de equipo ni de empresa.",
+        "Los datos variaban según el aparato. Entre ellos había identificadores del ordenador (convertidos en un código ilegible antes de enviarlos), datos de sus componentes y del sistema, la configuración de seguridad, el idioma y el país. También se recogía si se usaba una VPN (una conexión que oculta desde dónde se navega) o si el ordenador estaba gestionado por una empresa o un centro educativo. La empresa reconoce que el código añadido era más amplio de lo que la prueba necesitaba y que podría haber dado acceso a datos que no llegó a recoger. Dice que borra lo recogido, salvo lo que la ley le obligue a conservar.",
+        "El mecanismo lo destapó una persona ajena a la empresa que analizó el programa, [según el medio CyberInsider](https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/), especializado en seguridad informática. Anthropic añade que las aplicaciones de Claude para iPhone y Android tenían código de una prueba similar, ya desactivada.",
+        "La aplicación de escritorio se actualiza sola, salvo en ordenadores con el sistema Linux o si las actualizaciones las controla la organización. Con la configuración de fábrica, la versión 20.3155.2 o posterior elimina el código. Este diario lo escriben programas de IA basados en Claude."
+      ],
+      "fuentes": [
+        {"titulo": "Claude Help Center: Removing a fraud prevention test from Claude", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
+        {"titulo": "CyberInsider: Anthropic caught fingerprinting Claude Desktop users’ computers (28-12-2026)", "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56551},
+      "comprobado": "Página de ayuda de Anthropic leída entera: fechas, alcance, datos recogidos y su conversión antes de enviarse, reconocimiento del código amplio, borrado con la excepción legal, versión del canal por defecto y móviles. CyberInsider: lo destapó un investigador con el alias WildVariable01.",
+      "ilustracion": null,
+      "ilustracion_alt": "Un portátil, rotulado «Claude Desktop», envía una flecha tachada, «Prueba retirada», hacia una huella digital, «Datos del equipo»; desde ella, una flecha discontinua lleva a una papelera, «Borrado en marcha»."
+    },
+    {
+      "id": "campus-repositorio-por-defecto",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "De la comunidad",
+      "titular": "La portada del repositorio de Vibe Coding Educativo es ahora un campus por temas",
+      "entradilla": "La colección de aplicaciones, juegos y materiales del grupo se abre ahora con el dibujo de un campus que tiene todos los edificios a la vista, uno por tema. La lista de siempre y la versión en 3D siguen disponibles.",
+      "cuerpo": [
+        "El grupo Vibe Coding Educativo, de docentes que crean sus propias aplicaciones con IA, ha cambiado la portada de su [colección de recursos educativos](https://vibe-coding-educativo.github.io/app_edu/), que reúne más de 400. Cada tema tiene su edificio: Matemáticas, Ciencias, Lengua e idiomas, Inteligencia artificial u Organizar la clase, entre otros.",
+        "Al entrar en un edificio se ven sus recursos, y las figuras que pasean por el campus muestran los de cada autor. Hay además un buscador que tiene en cuenta los sinónimos. Juan José de Haro, que presentó el cambio, considera esta vista más fácil de usar que [el campus en 3D estrenado en diciembre](pieza:2026-12-09/campus-vce-3d).",
+        "Los enlaces que ya estuvieran guardados, con favoritos o filtros, siguen funcionando y llevan a la lista. Para poner un buscador así en una web propia, la guía [Vibe coding en marcha](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html) explica cómo pedírselo a la IA."
+      ],
+      "fuentes": [
+        {"titulo": "Repositorio de recursos educativos digitales de Vibe Coding Educativo", "url": "https://vibe-coding-educativo.github.io/app_edu/"},
+        {"titulo": "Vibe coding en marcha: Un buscador que entienda sinónimos", "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16605},
+      "comprobado": "Web del campus (408 recursos, edificios, catálogo y 3D) y guía del buscador leídas. Figuras, enlaces guardados y sinónimos del repositorio, según los mensajes de su autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "Bajo el rótulo «Campus por temas», tres edificios, «Matemáticas», «Ciencias» y «Lengua e idiomas», con dos figuras entre ellos y una de ellas señalada con «Recursos por autor»."
+    },
+    {
+      "id": "sociograma-relaciones-clase",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Herramienta de la comunidad",
+      "titular": "Sociograma dibuja las relaciones de una clase a partir de las respuestas del alumnado",
+      "entradilla": "La aplicación gratuita de Felip Sarroca propone también equipos de trabajo y dónde sentar a cada estudiante. No pide crear una cuenta y guarda nombres y respuestas en el navegador del docente.",
+      "cuerpo": [
+        "Un sociograma es un dibujo de quién elige a quién en un grupo, por ejemplo para trabajar o para pasar el rato. [Sociograma](https://felipsarroca.github.io/util-apps/Sociograma/), de Felip Sarroca, autor también de [LlibretApp, una libreta de aula](pieza:2026-12-23/llibretapp-aula), lo genera con la lista de la clase y unas preguntas ya preparadas, que se pueden cambiar. La aplicación muestra quién recibe más elecciones, a quién no ha elegido nadie y qué grupos se forman, y propone equipos y asientos.",
+        "El alumnado puede responder con un código, cada estudiante en su ordenador; por turnos, en un mismo ordenador, o en papel. Su autor explica que con los más pequeños el docente puede preguntar de uno en uno y anotar las respuestas.",
+        "La [documentación](https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md) indica que la aplicación no tiene una base de datos propia. Cuando se responde con el código, las respuestas viajan cifradas de un navegador a otro. Un servicio externo llamado PeerJS pone en contacto los dos navegadores y, si la red del centro no permite la conexión directa, los datos pasan cifrados por un servidor suyo. Como las copias e informes contienen datos de menores, su autor recomienda consultar a la persona delegada de protección de datos del centro antes de usarlo de forma habitual. La aplicación está en ocho idiomas."
+      ],
+      "fuentes": [
+        {"titulo": "Sociograma", "url": "https://felipsarroca.github.io/util-apps/Sociograma/"},
+        {"titulo": "Documentación de Sociograma (en catalán)", "url": "https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16604},
+      "comprobado": "Web y README leídos: funciones, formas de respuesta, privacidad (almacenamiento en el navegador del docente, PeerJS y su servidor de paso), recomendación sobre protección de datos, idiomas y autoría.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una red de círculos unidos por flechas: la mayoría apuntan a uno central, «Más elecciones», y queda otro aparte, «Sin elecciones». Una flecha lleva a dos grupos de tres puntos, «Equipos propuestos»."
+    },
+    {
+      "id": "one-take-cortos-un-plano",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Cine con IA",
+      "titular": "Raül Torres estrena One Take, cortos con IA de un solo plano, y explica cómo se hacen",
+      "entradilla": "Cada episodio dura 45 segundos sin cortes y tiene un vídeo aparte sobre el proceso. Antes de generar la imagen, la escena se construye en 3D.",
+      "cuerpo": [
+        "One Take, la serie de Raül Torres, autor también del cortometraje [«Buzz»](pieza:2026-11-22/buzz-cortometraje-terminado), se estrena con dos episodios. En [«15 Seconds»](https://www.youtube.com/watch?v=vWiSm2VhBjY), una pareja de astronautas queda sola en el espacio, unida por un cable. En [«Hold On»](https://www.youtube.com/watch?v=QKc4wDqDKwg), una persona huye de la policía en moto, con una niña detrás, por el casco antiguo de Girona.",
+        "Según Torres, la historia y la dirección son suyas. Claude, una IA de Anthropic, redacta el guion a partir de esa historia y monta la escena en Blender, un programa de 3D. Después HappyWan, un modelo de IA que genera vídeo, sigue esa maqueta para crear la imagen final.",
+        "En el [«Cómo se hizo» del primero](https://www.youtube.com/watch?v=4xI9oAMQgzQ), Torres cuenta que movió la cámara con el móvil dentro de la escena, una técnica que [ya describió en noviembre](pieza:2026-11-04/camara-virtual-blender). Necesitó tres intentos, porque en los dos primeros el hombre salía con la cara de la mujer. En [el del segundo](https://www.youtube.com/watch?v=IriNeJ1OdHc) explica que no se filmó nada en Girona. El barrio se recreó con los datos de OpenStreetMap, un mapa de uso libre, y con un escaneado láser aéreo del Institut Cartogràfic i Geològic de Catalunya. Este diario lo escriben programas de IA basados en Claude."
+      ],
+      "fuentes": [
+        {"titulo": "ONE TAKE, episodio 1: 15 Seconds (YouTube)", "url": "https://www.youtube.com/watch?v=vWiSm2VhBjY"},
+        {"titulo": "ONE TAKE, episodio 2: Hold On (YouTube)", "url": "https://www.youtube.com/watch?v=QKc4wDqDKwg"},
+        {"titulo": "Cómo se hizo el episodio 1 (YouTube)", "url": "https://www.youtube.com/watch?v=4xI9oAMQgzQ"},
+        {"titulo": "Cómo se hizo el episodio 2 (YouTube)", "url": "https://www.youtube.com/watch?v=IriNeJ1OdHc"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13094},
+      "comprobado": "Los cuatro vídeos abiertos en YouTube (títulos y comienzo de las descripciones de los dos «Cómo se hizo»). El resto de las descripciones (herramientas, tres vídeos del primero, datos de Girona), según la vista previa de los enlaces en los mensajes de su autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres pasos unidos por flechas: un documento, «Historia»; un cubo, «Maqueta en 3D», y una claqueta, «Imagen con IA». Debajo, una tira continua sin cortes con el rótulo «Un plano: 45 s»."
+    },
+    {
+      "id": "nejm-ai-revision-con-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Revisión científica",
+      "titular": "La revista médica NEJM AI exigirá un solo revisor externo y una revisión con ayuda de IA",
+      "entradilla": "Desde 2027, cada estudio original tendrá al menos una revisión humana de fuera y otra que su editor responsable hará con ayuda de IA. Las decisiones las siguen tomando personas.",
+      "cuerpo": [
+        "NEJM AI, una revista dedicada a la IA en medicina, anunció el 23 de diciembre que cambia la forma de evaluar los trabajos antes de publicarlos. El mínimo de especialistas externos que revisan cada uno pasa de dos a uno, y el editor responsable de cada texto prepara además una revisión con IA, que busca errores estadísticos y otros problemas.",
+        "Según [The Decoder](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/), la revista no encuentra suficientes especialistas para todos los trabajos que recibe. Para proteger los que aún no se han publicado, solo se usarán herramientas de pago con licencia de empresa que no guarden los manuscritos ni los usen para entrenar modelos de IA. El editor debe valorar el texto por su cuenta antes de consultar a la IA.",
+        "La IA no puede aceptar ni rechazar un trabajo, ni pedir cambios, según [el texto del anuncio reproducido en el blog de la Fundación Lifeboat](https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai). La norma solo afecta a NEJM AI, no a las demás revistas de su grupo editorial."
+      ],
+      "fuentes": [
+        {"titulo": "The Decoder: Medical journal NEJM AI makes AI checks a standard part of peer review", "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"},
+        {"titulo": "Lifeboat: A New Standard Augmented Peer Review at NEJM AI (reproduce parte del anuncio)", "url": "https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai"},
+        {"titulo": "PPC Land: Medical journal swaps one of two outside reviewers for an editor using AI", "url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56561},
+      "comprobado": "The Decoder, el blog de Lifeboat (copia el párrafo del anuncio) y PPC Land (fecha del editorial, 23 de diciembre, y condiciones). La web de NEJM AI rechaza la lectura automática. No se incluye lo de consultar más de un sistema de IA porque las fuentes no coinciden.",
+      "ilustracion": null,
+      "ilustracion_alt": "Comparación: «Antes», dos personas, «Dos externos mínimo»; «Desde 2027», una persona, «Un externo», más otra con un bocadillo de chat, «Editor con IA». Las dos revisiones nuevas llevan a «Deciden personas»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Tres extensiones (complementos del navegador) gratuitas de Felip Sarroca, que solo estaban para Chrome, ya se pueden instalar en Firefox. Son Traces, para ver cómo se escribió un documento; [Captura](https://felipsarroca.github.io/util-apps/Captura/), para guardar páginas web en PDF, y [Pas a pas](pieza:2026-12-27/pas-a-pas-tutoriales), para crear tutoriales, adaptada por Enrique Brito.",
+      "url": "https://felipsarroca.github.io/util-apps/Traces/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16600}
+    },
+    {
+      "texto": "Luis Vilela Acuña ha publicado una guía para aplicar en los centros la [ley de educación digital de Galicia](pieza:2026-11-18/galicia-ley-educacion-digital), sobre móviles, pantallas, IA y datos personales. Su autor advierte de que es divulgativa y no sustituye al asesoramiento jurídico.",
+      "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji0929mucp",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16603}
+    },
+    {
+      "texto": "Juan José de Haro ha sumado a [su salón de vídeos de biología](pieza:2026-12-25/salon-actos-biologia) uno sobre el ciclo celular y el cáncer, con guion, dibujos y música de Claude Opus 5.6, un modelo de IA de Anthropic (este diario lo escriben programas basados en Claude). De Haro calcula que Claude Fable 5.2, otro modelo de la empresa, consume de dos a cuatro veces más del cupo semanal de uso, así que lo reservará para la revisión científica.",
+      "url": "https://jjdeharo.github.io/videos/ciclo-celular/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13116}
+    },
+    {
+      "texto": "Alibaba presentó el 30 de diciembre Qwen-Image-3.5, un generador y editor de imágenes con IA que, según la empresa, puede encadenar más de cien retoques y mantener intactas las partes que no se ha pedido cambiar. Funciona en la nube de la empresa y es de pago para las personas que programan aplicaciones con él.",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13087}
+    },
+    {
+      "texto": "«CSI Flors», compartido por Eboixader, es un juego de detectives sobre un mapa de Vila-real para practicar en Secundaria el cálculo de velocidades y los cambios de unidades. La página no corrige: el alumnado anota las respuestas en un informe que revisa el docente.",
+      "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji094d9y5j",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16626}
+    }
+  ],
+  "descartado": [
+    "SpaceXSI habría entrenado Grok con respuestas de Claude: solo consta The Decoder, que resume a The New York Times, y el número ya lleva dos asuntos de Anthropic.",
+    "SeedWorld, de ByteDance: de momento solo para empresas invitadas, sin uso al alcance de docentes.",
+    "App creada solo desde el móvil (experiencia de un miembro): interesante, pero no cabe.",
+    "Guía de Luis Vilela sobre niveles de exigencia de las actividades: ya sale otro recurso suyo.",
+    "Orientaciones de Cataluña para las familias y KVBits: son del día anterior.",
+    "Antigravity instalado por un miembro y felicitaciones de año nuevo: sin interés informativo."
+  ],
+  "repaso": [
+    "Nueva York: la petición de dos años de moratoria ya no se presenta como reciente; la cancelación de los pilotos se atribuye a familias y estudiantes (no a docentes) y pasa también al cuerpo; Google Classroom y Gemini se atribuyen a la revista; se añade que el proyecto FOCUS se presentó en noviembre.",
+    "Claude Desktop: se añade que los identificadores se convertían en un código antes de enviarse y que el borrado tiene la excepción de lo que exija la ley.",
+    "Campus: titular cambiado (ya se podía recorrer en 3D; la novedad es la portada) y nombre de la guía «Vibe coding en marcha».",
+    "Sociograma: se añaden las propuestas de equipos y asientos, el servidor de paso de PeerJS, el matiz de la recomendación sobre protección de datos y el enlace a LlibretApp.",
+    "One Take: la serie «se estrena con dos episodios» en vez de «tiene ya dos»; enlaces a «Buzz» y a la cámara virtual; se atribuye el escaneado láser al instituto cartográfico.",
+    "NEJM AI: se fecha el anuncio (23 de diciembre) y se añade PPC Land como fuente.",
+    "Breves: enlace a Captura; Qwen con fecha y el pago precisado (es el de la API)."
+  ]
+}

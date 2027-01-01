@@ -1,0 +1,427 @@
+{
+ "fecha": "2026-12-31",
+ "candidatas": [
+  {
+   "pieza": "nueva-york-aprendizaje-analogico",
+   "idea": "Un proyecto de ley de Nueva York propone un «derecho al aprendizaje analógico»; Algoritmo no sabe con qué se aprende sin pantallas y Tiza, que es una tiza, responde: «Conmigo.»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el aula, con una noticia de Nueva York.",
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Allí un proyecto de ley propone un «derecho al aprendizaje analógico».",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Y eso qué es?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Aprender sin pantallas. No me preguntes con qué.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "aula",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Conmigo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "sociograma-relaciones-clase",
+   "idea": "La aplicación que dibuja quién elige a quién en una clase le parece muy útil a Tiza, hasta que Algoritmo propone probarla con el claustro: «Mejor no saberlo.»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la sala del claustro, antes de la reunión.",
+      "escenario": "claustro",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Esta aplicación dibuja quién elige a quién en una clase. Y propone asientos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Útil para formar los equipos de trabajo.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿La probamos con el claustro de profesores?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Mejor no saberlo.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "one-take-cortos-un-plano",
+   "idea": "Algoritmo se admira de los cortos con IA de un solo plano, que necesitaron tres intentos; Tiza hace seis planos de una hora al día, con un solo intento: «No dejan repetir.»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "Junto a la fotocopiadora, hablando de cine con IA.",
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Cortos con IA de un solo plano, sin cortes. El primero necesitó tres intentos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Yo hago seis al día, de una hora y sin cortes.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y cuántos intentos te dan?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "cabeza",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Uno. No dejan repetir.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "claude-desktop-prueba-datos-equipo",
+   "idea": "La aplicación de IA que probó a recoger datos de los ordenadores quedó al descubierto porque alguien de fuera examinó el programa por dentro: «O sea, la registraron a ella.»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con una noticia sobre privacidad.",
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Una aplicación de IA probó a recoger datos del ordenador de sus usuarios.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "harto",
+       "postura": "cruzar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Buscaba cuentas falsas. La empresa ya ha retirado la prueba.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Y cómo se supo?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "riendo",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Alguien de fuera examinó el programa por dentro.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "O sea, la registraron a ella.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "nejm-ai-revision-con-ia",
+   "idea": "Algoritmo presume de que una revista médica usará IA para revisar estudios, pero la IA no podrá aceptar, rechazar ni pedir cambios: «Revisora en prácticas, entonces.»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, entre revistas científicas.",
+      "escenario": "biblioteca",
+      "objeto": "libro",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Una revista médica usará IA para revisar los estudios antes de publicarlos.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "objeto": "libro",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "neutral",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Y la IA podrá aceptarlos o rechazarlos?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "No. Ni pedir cambios. Solo busca errores.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "objeto": "libro",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "harto",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Revisora en prácticas, entonces.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

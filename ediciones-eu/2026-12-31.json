@@ -1,0 +1,176 @@
+{
+  "fecha": "2026-12-31",
+  "motivo": "",
+  "piezas": [
+    {
+      "id": "nueva-york-aprendizaje-analogico",
+      "seccion": "debates",
+      "importancia": 1,
+      "grupo": "chatgpt",
+      "antetitulo": "New Yorkeko eskolak",
+      "titular": "New Yorkeko koalizio batek bi urtez AA sortzailerik gabe nahi ditu goi-mailak ere",
+      "entradilla": "Hiriak dagoeneko urtebetez etenda du ikasleek teknologia hori 8. mailara arte erabiltzea. Koalizio batek etena luzatu nahi du, eta familia eta ikasle askok institutuetako proba-proiektuak bertan behera uzteko eskatzen dute.",
+      "cuerpo": [
+        "New Yorkek badu moratoria bat, hau da, urtebeteko etenaldi bat, ikasleek AA sortzailea (testuak edo irudiak sortzen dituena) erabiltzeko. 8. mailara arte aplikatzen da (13 edo 14 urte inguru), eta egunkariak [erabaki horretan eragina izan zuen inkesta](pieza:2026-12-10/nueva-york-encuesta-ia) jaso zuen. AIM izeneko koalizio batek (New Yorkeko Eskoletan AAren Moratoriaren aldeko Koalizioa) bi urteko moratoria eskatzen du, goiko mailetara ere hedatuko dena eta haren ondorioak ikertzeko aukera emango duena.",
+        "Estatu Batuetako Mother Jones aldizkariak [Kelly Clancyri egindako elkarrizketa bat](https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/) argitaratu zuen abenduaren 29an. Hiru seme-alabaren ama da Clancy, eta koalizioaren sortzaileetako bat. Haren arabera, AIMek 15 erakunde biltzen ditu, 20 000 kide inguru dituztenak.",
+        "Udalak ikasturte honetan AA duten bost proiektu probatzea aurreikusten du zenbait ikasgelatan. Hamar institututik batek, gutxi gorabehera, parte hartzea dago aurreikusita, eta familia eta ikasle askok proiektuok bertan behera uzteko eskatzen dute. Clancyk dio 50 000 ikaslek parte har dezaketela, familiei eta ikasleei berei baimenik eskatu gabe.",
+        "Aldizkariak, gainera, adierazten du AA eskolek lehendik erabiltzen zituzten programen bidez iristen dela ikasgeletara, hala nola Google Classroom bidez, Gemini laguntzailea baitakar. Clancyk irakurketa-programak ere aipatzen ditu. Koalizioak New York estatuko lege-proiektu bat babesten du, FOCUS izenekoa. Testuak pantailak eta AA mugatuko lituzke eskolan, eta [«ikaskuntza analogikorako eskubidea» aitortuko luke](https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools), hau da, pantailarik gabe ikastekoa. Azaroan aurkeztu zuten, eta ez dago jasota onartu denik."
+      ],
+      "fuentes": [
+        {"titulo": "Mother Jones: The Growing Anti-AI Movement for a Right to “Analog Learning” (2026ko abenduaren 29a) (ingelesez)", "url": "https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/"},
+        {"titulo": "GovTech: New York Bill Would Curb Screens, AI, Social Media in Schools (2026ko azaroaren 25a) (ingelesez)", "url": "https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56558},
+      "comprobado": "Entrevista de Mother Jones leída entera: moratoria de un año hasta 8.º, cinco pilotos, uno de cada diez institutos, petición de cancelarlos, 50.000 (cifra de Clancy), 15 organizaciones y 20.000 miembros, dos años de moratoria, Google Classroom con Gemini y programas de lectura. Proyecto FOCUS en GovTech: presentado el 24 de noviembre, sin aprobar en esa fecha.",
+      "ilustracion": "Un aula dividida: a un lado, pupitres con libro, cuaderno y lápiz; al otro, pantallas; una línea marca el corte en 8.º curso, con un signo de interrogación sobre los cursos superiores.",
+      "ilustracion_alt": "Bi panel: «8. mailara arte» panelean, liburu ireki bat eta pantaila bat eten-ikurrarekin eta «Etena: urtebete» errotuluarekin; «Institutuak» panelean, pantaila bat eta galdera-ikur bat. Giltza batek bi panelak biltzen ditu, «Bi urte eskatzen dituzte» errotuluarekin."
+    },
+    {
+      "id": "claude-desktop-prueba-datos-equipo",
+      "seccion": "herramientas",
+      "importancia": 2,
+      "grupo": "chatgpt",
+      "antetitulo": "Pribatutasuna",
+      "titular": "Anthropicek Claude aplikaziotik kendu du ordenagailuko datuak biltzen zituen proba",
+      "entradilla": "Kontu faltsuen aurkako probak mahaigaineko aplikazioko kontu pertsonalen % 10 baino gutxiagori eragin zien. Enpresak dio ez duela elkarrizketarik ez dokumenturik irakurri, eta bildutakoa ezabatzen ari dela.",
+      "cuerpo": [
+        "Anthropic enpresak, Claude AA laguntzailearen egileak, masiboki sortu eta birsaldutako kontuak antzemateko sistema bat probatu zuen Claude Desktop ordenagailurako programan. Hala azaltzen du [laguntza-orri batean](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude). Abenduaren 15etik 27ra egon zen aktibo, doako kontuen eta Pro, Max eta Ultra ordainpeko planen % 10 baino gutxiagotan. Ez zen aplikatu taldeen eta enpresen kontuetan.",
+        "Datuak gailuaren araberakoak ziren. Besteak beste, ordenagailuaren identifikatzaileak (bidali aurretik irakurri ezin den kode bihurtuak), haren osagaien eta sistemaren datuak, segurtasun-konfigurazioa, hizkuntza eta herrialdea biltzen ziren. Halaber, VPN bat (nondik nabigatzen den ezkutatzen duen konexioa) erabiltzen zen, edo ordenagailua enpresa batek edo ikastetxe batek kudeatzen zuen jasotzen zen. Enpresak onartzen du gehitutako kodea probak behar zuena baino zabalagoa zela, eta azkenean bildu ez zituen datuetarako sarbidea eman zezakeela. Dio bildutakoa ezabatzen duela, legeak gordetzera behartzen duena izan ezik.",
+        "Enpresatik kanpoko pertsona batek agerian utzi zuen mekanismoa, programa aztertu ondoren, [CyberInsider hedabidearen arabera](https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/); hedabidea segurtasun informatikoan espezializatuta dago. Anthropicek gaineratzen du iPhone eta Androiderako Claude aplikazioek antzeko proba baten kodea zutela, dagoeneko desaktibatuta.",
+        "Mahaigaineko aplikazioa bere kabuz eguneratzen da, Linux sistema duten ordenagailuetan edo eguneratzeak erakundeak kontrolatzen dituenean izan ezik. Fabrikako konfigurazioarekin, 20.3155.2 bertsioak edo berriagoak kodea ezabatzen du. Egunkari hau Clauden oinarritutako AA programek idazten dute."
+      ],
+      "fuentes": [
+        {"titulo": "Claude Help Center: Removing a fraud prevention test from Claude (ingelesez)", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
+        {"titulo": "CyberInsider: Anthropic caught fingerprinting Claude Desktop users’ computers (2026ko abenduaren 28a) (ingelesez)", "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56551},
+      "comprobado": "Página de ayuda de Anthropic leída entera: fechas, alcance, datos recogidos y su conversión antes de enviarse, reconocimiento del código amplio, borrado con la excepción legal, versión del canal por defecto y móviles. CyberInsider: lo destapó un investigador con el alias WildVariable01.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Claude Desktop» errotulua duen eramangarri batetik gezi ezabatu bat, «Proba kenduta», hatz-marka digital baterantz doa, «Gailuaren datuak»; handik gezi eten bat paperontzi batera doa, «Ezabaketa abian»."
+    },
+    {
+      "id": "campus-repositorio-por-defecto",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Komunitatetik",
+      "titular": "Vibe Coding Educativoren biltegiaren atari nagusia gaikako campusa da orain",
+      "entradilla": "Taldearen aplikazio, joko eta materialen bilduma campus baten marrazkiarekin irekitzen da orain, eraikin guztiak bistan dituela, gai bakoitzeko bat. Betiko zerrenda eta 3D bertsioa erabilgarri daude oraindik.",
+      "cuerpo": [
+        "Vibe Coding Educativo taldeak, beren aplikazioak AArekin sortzen dituzten irakasleenak, [hezkuntza-baliabideen bildumaren](https://vibe-coding-educativo.github.io/app_edu/) ataria aldatu du; 400 baliabide baino gehiago biltzen ditu. Gai bakoitzak bere eraikina du: Matematika, Zientziak, Hizkuntzak, Adimen artifiziala edo Eskola antolatzea, besteak beste.",
+        "Eraikin batean sartzean haren baliabideak ikusten dira, eta campusean paseatzen diren irudiek egile bakoitzarenak erakusten dituzte. Sinonimoak kontuan hartzen dituen bilatzaile bat ere badago. Juan José de Harok aurkeztu du aldaketa, eta uste du ikuspegi hau [abenduan estreinatutako 3D campusa](pieza:2026-12-09/campus-vce-3d) baino erabilerrazagoa dela.",
+        "Lehendik gordeta zeuden estekek, gogokoekin edo iragazkiekin, funtzionatzen jarraitzen dute eta zerrendara eramaten dute. Horrelako bilatzaile bat webgune propio batean jartzeko, [Vibe coding en marcha](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html) gidak azaltzen du nola eskatu AAri."
+      ],
+      "fuentes": [
+        {"titulo": "Repositorio de recursos educativos digitales de Vibe Coding Educativo (gaztelaniaz)", "url": "https://vibe-coding-educativo.github.io/app_edu/"},
+        {"titulo": "Vibe coding en marcha: Un buscador que entienda sinónimos (gaztelaniaz)", "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16605},
+      "comprobado": "Web del campus (408 recursos, edificios, catálogo y 3D) y guía del buscador leídas. Figuras, enlaces guardados y sinónimos del repositorio, según los mensajes de su autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "«Gaikako campusa» errotuluaren azpian, hiru eraikin, «Matematika», «Zientziak» eta «Hizkuntzak», haien artean bi irudi dituztela; horietako bat «Baliabideak egileka» testuarekin seinalatuta dago."
+    },
+    {
+      "id": "sociograma-relaciones-clase",
+      "seccion": "vibecoding",
+      "importancia": 3,
+      "grupo": "vce",
+      "antetitulo": "Komunitateko tresna",
+      "titular": "Sociograma aplikazioak ikasgelako harremanak marrazten ditu ikasleen erantzunekin",
+      "entradilla": "Felip Sarrocaren doako aplikazioak lan-taldeak eta ikasle bakoitza non eseri ere proposatzen ditu. Ez du konturik sortzeko eskatzen, eta izenak eta erantzunak irakaslearen nabigatzailean gordetzen ditu.",
+      "cuerpo": [
+        "Soziograma bat talde batean nork nor aukeratzen duen erakusten duen marrazkia da, adibidez lan egiteko edo denbora pasatzeko. Felip Sarrocak egin du [Sociograma](https://felipsarroca.github.io/util-apps/Sociograma/), [LlibretApp ikasgelako koadernoaren](pieza:2026-12-23/llibretapp-aula) egileak ere bai; aplikazioak ikasgelako zerrendarekin eta prest dauden galdera batzuekin sortzen du marrazkia, eta galderak alda daitezke. Aukeraketa gehien nork jasotzen dituen, nor ez duen inork aukeratu eta zer talde sortzen diren erakusten du, eta taldeak eta eserlekuak proposatzen ditu.",
+        "Ikasleek kode batekin erantzun dezakete, bakoitzak bere ordenagailuan; txandaka, ordenagailu berean; edo paperean. Egileak azaltzen du txikienekin irakasleak banan-banan galde dezakeela eta erantzunak idatzi.",
+        "[Dokumentazioak](https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md) adierazten du aplikazioak ez duela datu-base propiorik. Kodearekin erantzuten denean, erantzunak zifratuta joaten dira nabigatzaile batetik bestera. PeerJS izeneko kanpoko zerbitzu batek jartzen ditu harremanetan bi nabigatzaileak, eta ikastetxeko sareak zuzeneko konexiorik onartzen ez badu, datuak zifratuta pasatzen dira haren zerbitzari batetik. Kopiek eta txostenek adingabeen datuak dituztenez, egileak gomendatzen du ikastetxeko datuak babesteko ordezkariari kontsultatzea aplikazioa ohiz erabiltzen hasi aurretik. Aplikazioa zortzi hizkuntzatan dago."
+      ],
+      "fuentes": [
+        {"titulo": "Sociograma", "url": "https://felipsarroca.github.io/util-apps/Sociograma/"},
+        {"titulo": "Sociogramaren dokumentazioa (katalanez)", "url": "https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16604},
+      "comprobado": "Web y README leídos: funciones, formas de respuesta, privacidad (almacenamiento en el navegador del docente, PeerJS y su servidor de paso), recomendación sobre protección de datos, idiomas y autoría.",
+      "ilustracion": null,
+      "ilustracion_alt": "Geziz lotutako zirkuluen sare bat: gehienek erdiko bat seinalatzen dute, «Aukeraketa gehien», eta beste bat aparte geratzen da, «Aukeraketarik ez». Gezi bat hiru puntuko bi taldetara doa, «Talde-proposamenak»."
+    },
+    {
+      "id": "one-take-cortos-un-plano",
+      "seccion": "multimedia",
+      "importancia": 2,
+      "grupo": "edumedia",
+      "antetitulo": "Zinema AArekin",
+      "titular": "Raül Torresek One Take estreinatu du, AArekin egindako plano bakarreko film laburrak",
+      "entradilla": "Atal bakoitzak 45 segundo irauten du, etenik gabe, eta prozesua azaltzen duen bideo bat du aparte. Irudia sortu aurretik, eszena 3Dn eraikitzen da.",
+      "cuerpo": [
+        "One Take, Raül Torresen seriea, bi atalekin estreinatu da; Torres [«Buzz»](pieza:2026-11-22/buzz-cortometraje-terminado) film laburraren egilea ere bada. [«15 Seconds»](https://www.youtube.com/watch?v=vWiSm2VhBjY) atalean, astronauta-bikote bat bakarrik geratzen da espazioan, kable batek lotuta. [«Hold On»](https://www.youtube.com/watch?v=QKc4wDqDKwg) atalean, pertsona bat poliziarengandik ihesi doa motorrean, atzean neskato bat duela, Gironako alde zaharrean zehar.",
+        "Torresen esanetan, istorioa eta zuzendaritza bereak dira. Claudek, Anthropicen AA batek, istorio horretatik abiatuta idazten du gidoia, eta eszena Blender 3D programan muntatzen du. Gero, HappyWan, bideoa sortzen duen AA eredu bat, maketa horretan oinarritzen da azken irudia sortzeko.",
+        "[Lehenengoaren «Nola egin zen» bideoan](https://www.youtube.com/watch?v=4xI9oAMQgzQ), Torresek kontatzen du mugikorrarekin mugitu zuela kamera eszenaren barruan, [azaroan deskribatu zuen](pieza:2026-11-04/camara-virtual-blender) teknika bat erabiliz. Hiru saiakera behar izan zituen, lehen bietan gizona emakumearen aurpegiarekin ateratzen baitzen. [Bigarrenaren bideoan](https://www.youtube.com/watch?v=IriNeJ1OdHc) azaltzen du Gironan ez zela ezer filmatu. Auzoa OpenStreetMap erabilera libreko maparen datuekin eta Institut Cartogràfic i Geològic de Catalunya erakundearen aireko laser-eskaneatze batekin birsortu zen. Egunkari hau Clauden oinarritutako AA programek idazten dute."
+      ],
+      "fuentes": [
+        {"titulo": "ONE TAKE, 1. atala: 15 Seconds (YouTube)", "url": "https://www.youtube.com/watch?v=vWiSm2VhBjY"},
+        {"titulo": "ONE TAKE, 2. atala: Hold On (YouTube)", "url": "https://www.youtube.com/watch?v=QKc4wDqDKwg"},
+        {"titulo": "Nola egin zen 1. atala (YouTube) (gaztelaniaz)", "url": "https://www.youtube.com/watch?v=4xI9oAMQgzQ"},
+        {"titulo": "Nola egin zen 2. atala (YouTube) (gaztelaniaz)", "url": "https://www.youtube.com/watch?v=IriNeJ1OdHc"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13094},
+      "comprobado": "Los cuatro vídeos abiertos en YouTube (títulos y comienzo de las descripciones de los dos «Cómo se hizo»). El resto de las descripciones (herramientas, tres vídeos del primero, datos de Girona), según la vista previa de los enlaces en los mensajes de su autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "Geziz lotutako hiru urrats: dokumentu bat, «Istorioa»; kubo bat, «3Dko maketa», eta klaketa bat, «Irudia AArekin». Azpian, etenik gabeko zinta bat, «Plano bakarra: 45 s» errotuluarekin."
+    },
+    {
+      "id": "nejm-ai-revision-con-ia",
+      "seccion": "novedades",
+      "importancia": 3,
+      "grupo": "chatgpt",
+      "antetitulo": "Berrikuspen zientifikoa",
+      "titular": "NEJM AI aldizkariak kanpoko ebaluatzaile bakarra eta AAren laguntza eskatuko ditu",
+      "entradilla": "2027tik aurrera, jatorrizko azterlan bakoitzak gutxienez kanpoko pertsona baten berrikuspena izango du, eta editore arduradunak AAren laguntzaz egingo duen beste bat. Erabakiak pertsonek hartzen jarraituko dute.",
+      "cuerpo": [
+        "NEJM AI medikuntzako AAri buruzko aldizkariak abenduaren 23an iragarri zuen lanak argitaratu aurretik ebaluatzeko modua aldatuko duela. Lan bakoitza berrikusten duten kanpoko adituen gutxienekoa bitik batera jaisten da, eta testu bakoitzaren editore arduradunak AArekin egindako berrikuspen bat ere prestatuko du, akats estatistikoak eta bestelako arazoak bilatzen dituena.",
+        "[The Decoderren arabera](https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/), aldizkariak ez du aurkitzen behar beste aditu jasotzen dituen lan guztietarako. Oraindik argitaratu gabeko lanak babesteko, enpresa-lizentzia duten ordainpeko tresnak bakarrik erabiliko dira, eskuizkribuak gordetzen ez dituztenak eta AA ereduak entrenatzeko erabiltzen ez dituztenak. Editoreak bere kabuz baloratu behar du testua AAri kontsultatu aurretik.",
+        "AAk ezin du lan bat onartu edo baztertu, ezta aldaketarik eskatu ere, [Lifeboat Fundazioaren blogean jasotako iragarpenaren testuaren arabera](https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai). Arauak NEJM AIri bakarrik eragiten dio, ez haren argitalpen-taldeko gainerako aldizkariei."
+      ],
+      "fuentes": [
+        {"titulo": "The Decoder: Medical journal NEJM AI makes AI checks a standard part of peer review (ingelesez)", "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"},
+        {"titulo": "Lifeboat: A New Standard Augmented Peer Review at NEJM AI (iragarpenaren zati bat jasotzen du) (ingelesez)", "url": "https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai"},
+        {"titulo": "PPC Land: Medical journal swaps one of two outside reviewers for an editor using AI (ingelesez)", "url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai/"}
+      ],
+      "mensaje": {"grupo": "chatgpt", "id": 56561},
+      "comprobado": "The Decoder, el blog de Lifeboat (copia el párrafo del anuncio) y PPC Land (fecha del editorial, 23 de diciembre, y condiciones). La web de NEJM AI rechaza la lectura automática. No se incluye lo de consultar más de un sistema de IA porque las fuentes no coinciden.",
+      "ilustracion": null,
+      "ilustracion_alt": "Konparazioa: «Lehen», bi pertsona, «Gutxienez bi kanpoko»; «2027tik», pertsona bat, «Kanpoko bat», eta beste bat txat-burbuila batekin, «Editorea AArekin». Bi berrikuspen berriak «Pertsonek erabakitzen» errotulura doaz."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "Felip Sarrocaren doako hiru luzapen (nabigatzailearen osagarri), Chromerako bakarrik zeudenak, Firefoxen ere instala daitezke jada. Hauek dira: Traces, dokumentu bat nola idatzi den ikusteko; [Captura](https://felipsarroca.github.io/util-apps/Captura/), webguneak PDF gisa gordetzeko, eta [Pas a pas](pieza:2026-12-27/pas-a-pas-tutoriales), tutorialak sortzeko, Enrique Britok egokitua.",
+      "url": "https://felipsarroca.github.io/util-apps/Traces/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16600}
+    },
+    {
+      "texto": "Luis Vilela Acuñak gida bat argitaratu du ikastetxeetan [Galiziako hezkuntza digitalaren legea](pieza:2026-11-18/galicia-ley-educacion-digital) aplikatzeko, mugikorrei, pantailei, AAri eta datu pertsonalei buruzkoa. Egileak ohartarazten du dibulgaziozkoa dela eta ez duela aholkularitza juridikoa ordezkatzen.",
+      "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji0929mucp",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16603}
+    },
+    {
+      "texto": "Juan José de Harok zelula-zikloari eta minbiziari buruzko bideo bat gehitu du [bere biologia-bideoen aretoan](pieza:2026-12-25/salon-actos-biologia); gidoia, marrazkiak eta musika Claude Opus 5.6 ereduarenak dira, Anthropicen AA eredu batenak (egunkari hau Clauden oinarritutako programek idazten dute). De Harok kalkulatzen du Claude Fable 5.2k, enpresaren beste eredu batek, asteko erabilera-kupotik bi eta lau aldiz gehiago kontsumitzen duela, eta beraz berrikuspen zientifikorako gordeko du.",
+      "url": "https://jjdeharo.github.io/videos/ciclo-celular/",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13116}
+    },
+    {
+      "texto": "Alibabak abenduaren 30ean aurkeztu zuen Qwen-Image-3.5, AA duen irudi-sortzaile eta -editorea; enpresaren arabera, ehun ukitu baino gehiago kateatu ditzake, aldatzeko eskatu ez diren zatiak osorik utziz. Enpresaren hodeian dabil, eta ordainpekoa da harekin aplikazioak programatzen dituzten pertsonentzat.",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13087}
+    },
+    {
+      "texto": "Eboixaderrek partekatutako «CSI Flors» Vila-realeko mapa baten gaineko detektibe-joko bat da, Bigarren Hezkuntzan abiadurak kalkulatzea eta unitate-aldaketak lantzeko. Orriak ez du zuzentzen: ikasleek erantzunak txosten batean idazten dituzte, eta irakasleak berrikusten du.",
+      "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji094d9y5j",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16626}
+    }
+  ],
+  "hay_edicion": true
+}

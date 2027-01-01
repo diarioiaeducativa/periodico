@@ -1,0 +1,139 @@
+{
+ "fecha": "2026-12-31",
+ "elegida": {
+  "n": 1,
+  "pieza": "nueva-york-aprendizaje-analogico",
+  "idea": "Un proyecto de ley de Nueva York propone un «derecho al aprendizaje analógico»; Algoritmo no sabe con qué se aprende sin pantallas y Tiza, que es una tiza, responde: «Conmigo.» El escenario es el aula porque la noticia trata de lo que pasa en las clases.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "En el aula, con una noticia de Nueva York.",
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "sorprendido",
+      "postura": "pensar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "pensativo",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Allí un proyecto de ley propone un «derecho al aprendizaje analógico».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "tiza",
+       "texto": "¿Y eso qué es?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "harto",
+      "postura": "cruzar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "preocupado",
+      "postura": "encoger",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Aprender sin pantallas. No me preguntes con qué.",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "aula",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "jarras",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "avergonzado",
+      "postura": "abajo",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Conmigo.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "Es el remate más corto y el único que solo pueden hacer estos dos personajes: la respuesta a «¿con qué se aprende sin pantallas?» es la propia Tiza, y una palabra basta. Se entiende sin leer la noticia, no se ríe de nadie y el dato (el proyecto de ley que reconocería un «derecho al aprendizaje analógico») está en la pieza. Gracia de 8: no ha hecho falta rehacerlo. Además cambia el molde: remata Tiza, tras dos números con la última frase de Algoritmo, y el chasco se lo lleva él. Las candidatas 2 y 3 son buenas y quedan cerca; la 4 y la 5 tienen el remate más flojo.",
+ "retoques": "Texto sin cambios: los tres bocadillos ya están en su medida (70, 48 y 8 caracteres; el primero no se alarga) y el rótulo cumple (42 caracteres, sitúa sin adelantar el chiste). Escenario aula: libre y es donde ocurre la noticia; su pizarra de pared acompaña el remate. Caras: Tiza llevaba «pensativo» y «neutral», las más repetidas de los números anteriores; pasa a «sorprendido» en la primera viñeta (pregunta qué es eso) y a «harto» en la segunda (brazos cruzados, esperando a que Algoritmo caiga), que prepara mejor el «Conmigo». Algoritmo repetía «preocupado» en las dos primeras: en la primera, al dar la noticia, queda «pensativo», y la preocupación llega en la segunda, cuando no sabe con qué. Posturas sin tocar: «pensar» y «jarras» de Tiza y «abajo» y «encoger» de Algoritmo no habían salido o apenas; acaba Algoritmo «avergonzado», la cara que no había salido.",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "nueva-york-aprendizaje-analogico",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 9,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Remate de una palabra que sale del personaje. La pregunta de Tiza en la primera viñeta es un poco de trámite, pero la segunda («No me preguntes con qué») lo prepara bien. Dato fiel a la pieza."
+  },
+  {
+   "n": 2,
+   "pieza": "sociograma-relaciones-clase",
+   "gracia": 7,
+   "claridad": 8,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Todo docente lo reconoce y la ironía es sobre uno mismo, no contra nadie. El remate se ve venir desde la pregunta de Algoritmo, y el primer bocadillo va cargado. Datos fieles (elecciones, asientos, equipos)."
+  },
+  {
+   "n": 3,
+   "pieza": "one-take-cortos-un-plano",
+   "gracia": 7,
+   "claridad": 6,
+   "remate": 7,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Buena idea (la clase como plano único sin repetición), pero «Yo hago seis al día» pide un segundo para entender que habla de clases, y el remate dice dos veces lo mismo («Uno. No dejan repetir»). Los tres intentos están en la pieza."
+  },
+  {
+   "n": 4,
+   "pieza": "claude-desktop-prueba-datos-equipo",
+   "gracia": 5,
+   "claridad": 6,
+   "remate": 5,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "No nombra a la empresa y los datos son fieles, pero son tres viñetas de exposición para un remate que se apoya en el doble sentido de «registrar» y en un «ella» que cuesta situar. Con tanto texto, poco premio."
+  },
+  {
+   "n": 5,
+   "pieza": "nejm-ai-revision-con-ia",
+   "gracia": 6,
+   "claridad": 7,
+   "remate": 6,
+   "respeta_prohibiciones": true,
+   "cabe": true,
+   "comentario": "Correcta y fiel a la pieza (la IA no acepta, rechaza ni pide cambios), pero «Revisora en prácticas» es una etiqueta ingeniosa más que un giro, y el tema queda lejos del aula."
+  }
+ ]
+}
