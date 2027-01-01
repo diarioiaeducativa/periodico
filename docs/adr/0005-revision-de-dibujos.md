@@ -100,3 +100,11 @@ fondo de EduMedia, que el reparador devolvió a mano.
 Validación (24-11-2026), en una copia con `ediciones/2099-01-05.json` y su dibujo: la ronda genera la página aparte,
 el programa da el dibujo por bueno en los dos temas y deja las capturas, la carpeta se borra al acabar, el
 `generar.py` normal sigue sin ninguna página de 2099 y, apuntando la variable a `sitio/`, el generador se niega.
+
+## Ampliación del 01-01-2027: qué dibujos mira el revisor y el color en la descripción
+
+- El revisor apuntó cinco veces en diciembre que `es.json` traía un dibujo y la carpeta, capturas de varios. Son de otra
+  tanda del mismo día (el número, «Hace un año», la Biblioteca). Su encargo dice ahora que revise solo los de `es.json`.
+- El encargo del ilustrador llama «azul» a las clases `a`, `fa` y `fz`, pero salen del color de la sección. En diciembre,
+  26 de las 31 descripciones de «Hace un año» (`ilustracion_alt`) decían «azul» y el trazo sale marrón. El encargo pide
+  ahora no nombrar ese color y decir «destacado». Las descripciones ya publicadas no se han cambiado.

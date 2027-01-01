@@ -6,7 +6,8 @@ Dibuja una ilustración SVG para cada pieza de las ediciones de
 `ediciones/*.json`. Guarda cada una en `ilustraciones/<fecha>-<id>.svg` y añade a la pieza
 (en el mismo JSON) el campo `"ilustracion_alt"`: una frase que describa el dibujo para
 quien no lo ve y que diga, tal cual, el texto de todos sus rótulos (un lector de pantalla lee
-esa frase, no los rótulos del dibujo). No cambies nada más de los JSON.
+esa frase, no los rótulos del dibujo). No digas que algo va «en azul»: lo que abajo se llama azul (`a`, `fa`, `fz`)
+sale del color de la sección, marrón en «Hace un año». Di «destacado». No cambies nada más de los JSON.
 
 ## Qué tiene que ser
 
