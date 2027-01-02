@@ -1,0 +1,422 @@
+{
+ "fecha": "2027-01-01",
+ "candidatas": [
+  {
+   "pieza": "firebase-limite-cuentas-aula",
+   "idea": "La aplicación admite cien cuentas nuevas por hora desde la conexión del centro y la estrenan ciento veinte a la vez; la solución de Algoritmo: «¿Y si veinte llegan tarde?»",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el despacho, cuadrando el estreno de la aplicación.",
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Admite cien cuentas nuevas por hora desde la conexión del centro. ¡Cien!",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "preocupado",
+       "postura": "jarras",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El lunes la estrenan cuatro grupos de treinta a la misma hora.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Ciento veinte...",
+        "tipo": "piensa"
+       }
+      ]
+     },
+     {
+      "escenario": "despacho",
+      "objeto": "portatil",
+      "tiza": {
+       "expresion": "enfadado",
+       "postura": "cabeza",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "¿Y si veinte llegan tarde?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "one-take-ano-nuevo",
+   "idea": "Un corto de una sola toma, sin cortes, sin poder repetir y en una montaña rusa: a Tiza le suena, son sus viernes a última hora.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la fotocopiadora, viendo un corto hecho con IA.",
+      "escenario": "fotocopiadora",
+      "objeto": "movil",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Cuarenta y cinco segundos en una sola toma, sin cortes. No se puede repetir nada.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "objeto": "movil",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Y pasa en una montaña rusa: sube, baja y no hay manera de parar.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Me suena.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "fotocopiadora",
+      "objeto": "movil",
+      "lleva": "algoritmo",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "sorprendido",
+       "postura": "sostener",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Mis viernes a última hora.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-3",
+   "idea": "El navegador suele bloquear el sonido hasta que alguien pulsa un botón; a Tiza le interesa saber si Algoritmo trae uno igual.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En la biblioteca, probando una aplicación con voz.",
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "preocupado",
+       "postura": "encoger",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "He grabado todas las instrucciones y la tableta no dice ni una.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "sorprendido",
+       "postura": "arriba",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "enfadado",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "El navegador suele bloquear el sonido hasta que alguien pulsa un botón.",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "¿Calla hasta que se lo piden?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "biblioteca",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "avergonzado",
+       "postura": "abajo",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "¿Tú no tienes ese botón?",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "breve-2",
+   "idea": "Con una aplicación de 316 ejercicios de sintaxis delante, Tiza le da a analizar «Mañana corrijo los exámenes» y Algoritmo encuentra un complemento circunstancial de ficción.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "De noche, en casa, con los exámenes sin corregir.",
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "agotado",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "arriba",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Mira: una aplicación con 316 ejercicios de sintaxis. ¿Probamos uno?",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "Analiza esta: «Mañana corrijo los exámenes».",
+        "tipo": "habla"
+       },
+       {
+        "quien": "algoritmo",
+        "texto": "Sujeto omitido: tú. Verbo: «corrijo».",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "casa_noche",
+      "objeto": "examenes",
+      "tiza": {
+       "expresion": "avergonzado",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "«Mañana»: complemento circunstancial de ficción.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  },
+  {
+   "pieza": "juegos-mol-tiro-plano-inclinado",
+   "idea": "Un juego de física investiga por qué una caja bajó sola por una rampa; Tiza tiene en el claustro un caso más difícil: el acta que se aprobó sola.",
+   "guion": {
+    "vinetas": [
+     {
+      "cartela": "En el claustro, antes de empezar la reunión.",
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "abajo",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "contento",
+       "postura": "senalar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Un juego de física: hay que investigar por qué una caja bajó sola por una rampa.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "pensativo",
+       "postura": "pensar",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "orgulloso",
+       "postura": "cruzar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "algoritmo",
+        "texto": "Será la pendiente y el poco rozamiento. ¿Algún caso más?",
+        "tipo": "habla"
+       },
+       {
+        "quien": "tiza",
+        "texto": "Uno. Lleva años abierto.",
+        "tipo": "habla"
+       }
+      ]
+     },
+     {
+      "escenario": "claustro",
+      "tiza": {
+       "expresion": "neutral",
+       "postura": "encoger",
+       "lugar": "izquierda",
+       "mira": "derecha"
+      },
+      "algoritmo": {
+       "expresion": "cargando",
+       "postura": "pensar",
+       "lugar": "derecha",
+       "mira": "izquierda"
+      },
+      "bocadillos": [
+       {
+        "quien": "tiza",
+        "texto": "El acta que se aprobó sola.",
+        "tipo": "habla"
+       }
+      ]
+     }
+    ]
+   },
+   "cabe": true
+  }
+ ]
+}

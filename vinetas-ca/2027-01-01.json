@@ -1,0 +1,90 @@
+{
+ "fecha": "2027-01-01",
+ "elegida": {
+  "n": 4,
+  "pieza": "breve-2",
+  "idea": "Con una aplicación de 316 ejercicios de sintaxis delante, Tiza le da a analizar «Mañana corrijo los exámenes» y Algoritmo encuentra un complemento circunstancial de ficción.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De nit, a casa, amb els exàmens per corregir.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Mira: una aplicació amb 316 exercicis de sintaxi. En provem un?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Analitza aquesta: «Demà corregeixo els exàmens».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Subjecte el·líptic: «jo». Verb: «corregeixo».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "«Demà»: complement circumstancial de ficció.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "",
+ "traduccion": "automàtica amb IA"
+}

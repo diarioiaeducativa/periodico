@@ -1,0 +1,108 @@
+{
+  "fecha": "2027-01-01",
+  "hay_edicion": true,
+  "motivo": "A quiet New Year’s Day: the usable material comes from Vibe Coding Educativo and EduMedia-IAG. In ChatGPT-IA-edu there was only a thank-you and a link to a La Vanguardia article that could not be read.",
+  "piezas": [
+    {
+      "id": "firebase-limite-cuentas-aula",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Apps in class",
+      "titular": "A Firebase app can stop creating accounts if several classes start using it at once",
+      "entradilla": "Firebase, a Google service for building apps, allows 100 new accounts an hour from the same internet connection, anonymous ones included. In a school, many devices share that connection.",
+      "cuerpo": [
+        "Some apps made by teachers use [Firebase](https://firebase.google.com/), a Google service that, among other things, stores data and manages the accounts of the people who sign in. Its [table of limits](https://firebase.google.com/docs/auth/limits) sets a maximum of 100 new accounts an hour from each IP address, the number that identifies an internet connection.",
+        "The limit covers anonymous accounts, the ones an app creates without students having to register, as [the guide to anonymous sign-in](https://firebase.google.com/docs/auth/web/anonymous-auth) explains. In a school it is common for a whole class to go online from the same address. The sum was raised in the Vibe Coding Educativo group: a class of 30 fits easily, but four classes starting to use the app within the same hour already add up to 120 people. When the app is tried out at home, the problem does not show up.",
+        "Google lets developers schedule a temporary increase in the limit from the page where Firebase is managed. It is worth checking before an activity involving several classes."
+      ],
+      "fuentes": [
+        {"titulo": "Firebase: Authentication limits", "url": "https://firebase.google.com/docs/auth/limits"},
+        {"titulo": "Firebase: anonymous authentication", "url": "https://firebase.google.com/docs/auth/web/anonymous-auth"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16636},
+      "comprobado": "Table of limits (updated on 18 December 2026): 100 new accounts an hour per IP address, with the option of scheduling a temporary increase in the console. The guide to anonymous sign-in says the per-IP limit counts new anonymous and email sign-ups. That the school shares an address, and the sum for four classes, come from the group message.",
+      "ilustracion": "Varios grupos de tabletas de un centro que pasan por una sola puerta con el rótulo “Una conexión”, y un contador “100 cuentas por hora” que se llena; detrás, un grupo se queda esperando.",
+      "ilustracion_alt": "“4 groups of 30”, each with three dots, converge on a router labelled “One connection”. On the other side, ten dots go into a box, “100 accounts per hour”, and two are left outside: “No account”."
+    },
+    {
+      "id": "juegos-mol-tiro-plano-inclinado",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Physics and chemistry",
+      "titular": "Three new games offer practice with the mole, projectile motion and inclined planes",
+      "entradilla": "Ernesto Boixader created them for ESO (compulsory secondary education, ages 12 to 16) and Bachillerato (the final two years of secondary school, ages 16 to 18). Students get in with a code from their teacher, without typing their name.",
+      "cuerpo": [
+        "In [La botica de Avogadro](https://eboixader-del.github.io/visualizadormol/) (Avogadro’s pharmacy), customers ask for moles, atoms or molecules, and players have to work out the grams and put them on a balance. In the [Desafío de tiro parabólico](https://eboixader-del.github.io/tiroparabolico/) (projectile motion challenge), students calculate the speed or the angle, and an animated player shoots at the basket using those figures. [CSI Flors: La caja que bajó sola](https://eboixader.github.io/planoinclinado/) (the box that slid down on its own) turns the inclined plane and friction into the investigation of a fictional case in a museum.",
+        "All three can generate a report in PDF. Boixader is also the author of [a periodic table in comic form](pieza:2026-11-26/comic-elements-v-2-aprendiendo-la-estruc), of [an app for writing assessment reports](pieza:2026-11-22/informes-a-viva-voz) and of another CSI Flors game, about speeds, which the paper covered on 1 January. He has also shared a [Sala de Juegos Educativos](https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84) (educational games room) with thirteen revision games for groups, such as word searches or hangman. According to its entry, they open in Gemini, Google’s AI assistant, or in Websim, a website for creating apps with AI."
+      ],
+      "fuentes": [
+        {"titulo": "La botica de Avogadro (in Spanish)", "url": "https://eboixader-del.github.io/visualizadormol/"},
+        {"titulo": "Desafío de tiro parabólico (in Spanish)", "url": "https://eboixader-del.github.io/tiroparabolico/"},
+        {"titulo": "CSI Flors: La caja que bajó sola (in Spanish)", "url": "https://eboixader.github.io/planoinclinado/"},
+        {"titulo": "Sala de Juegos Educativos (entry in the Vibe Coding Educativo repository) (in Spanish)", "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16641},
+      "comprobado": "All three apps opened: entry with the teacher’s code, no name, and signed “Ernesto Boixader”. Repository entries for all three (features and levels) and for the games room (thirteen games) opened. The PDF report is confirmed on the pages and entries; that the games in the room open in Gemini or Websim, in the message reproduced in its entry.",
+      "ilustracion": null,
+      "ilustracion_alt": "Three scenes: “Mole”, some particles on a laboratory balance; “Projectile motion”, a player throws a ball that traces an arc towards the basket; and “Inclined plane”, a box sliding down a ramp."
+    },
+    {
+      "id": "one-take-ano-nuevo",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Film-making with AI",
+      "titular": "The One Take series adds a New Year episode on a rollercoaster",
+      "entradilla": "Raül Torres sees in 2027 with the fourth instalment of his AI-made short films, accompanied by a video on how it was made.",
+      "cuerpo": [
+        "[“New Year, New Us”](https://www.youtube.com/watch?v=RdsrFGWN-Is) is the fourth episode of [One Take, the series by Raül Torres that the paper presented on 1 January](pieza:2026-12-31/one-take-cortos-un-plano). The story takes place on a 1 January, when two friends go to an amusement park together.",
+        "According to the description of the [making-of video](https://www.youtube.com/watch?v=26_WLOVUUp8), the episode is a sequence shot, that is, a single take with no cuts. It lasts 45 seconds, was generated in one go and takes place on a rollercoaster."
+      ],
+      "fuentes": [
+        {"titulo": "ONE TAKE, episode 4: New Year, New Us (YouTube)", "url": "https://www.youtube.com/watch?v=RdsrFGWN-Is"},
+        {"titulo": "The making of episode 4 (YouTube) (in Spanish)", "url": "https://www.youtube.com/watch?v=26_WLOVUUp8"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13121},
+      "comprobado": "Titles of the two videos on YouTube, author and start of the description of the making-of video (45 seconds, sequence shot, generated in one go, rollercoaster). The 1 January setting, the two friends and the amusement park, according to the author’s message.",
+      "ilustracion": null,
+      "ilustracion_alt": "A rollercoaster car with two people at the top of a “Rollercoaster” with a loop, and some “New Year” sparkles. Below, a camera and a continuous arrow: “A single take”, “45 seconds”."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "[Sociograma](pieza:2026-12-31/sociograma-relaciones-clase), Felip Sarroca’s app about the relationships in a class, now lets students answer even if teacher and students are connected to different internet networks. If necessary, the answers travel encrypted through a relay server run by the company Metered, with a limited free monthly allowance; its author has not yet tried it in class.",
+      "url": "https://felipsarroca.github.io/util-apps/Sociograma/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16635}
+    },
+    {
+      "texto": "SintaxIA, an app shared in Vibe Coding Educativo, offers 316 Spanish syntax exercises in 14 modules. According to its presentation in the group, every answer comes with an explanation; the website does not say who the author is.",
+      "url": "https://rucejuan.github.io/SintaxIA/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16653}
+    },
+    {
+      "texto": "Recording the audio is not enough to make the [spoken instructions in a children’s app](pieza:2026-12-29/voz-instrucciones-app-infantil) play by themselves on a tablet: browsers [usually block sound](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) until the person taps or presses something. It is advisable to have the first audio clip start when a button is pressed.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13120}
+    }
+  ],
+  "descartado": [
+    "La Vanguardia article on AI consciousness (ChatGPT-IA-edu, #56585): the website does not allow automated reading and the search only turned up the headline; there was no discussion in the group.",
+    "Weekly round-up of new additions to the repository (VCE, #16643): a list of resources, with nothing new of its own.",
+    "Thank-you for the repository’s new campus (#56584): already published.",
+    "Google AI Studio post about publishing apps from other agents (pending item t261229-1): searched for again, no official source.",
+    "Neurodidactic’s interactive classroom (pending item t261230-1): the website refuses automated reading and no further attempt was made."
+  ],
+  "repaso": [
+    "Firebase: headline made more precise (the limit affects those starting to use the app, “if several classes start using it”).",
+    "Games: added what had already been published about Boixader (assessment reports and the CSI Flors game about speeds), and the statement that the games room opens in Gemini or Websim is attributed to its entry.",
+    "Sociograma: added that Metered’s relay server has a limited free monthly allowance.",
+    "SintaxIA: “modules”, as on the website; the explanations are attributed to the presentation in the group, and it is stated that the website does not say who the author is.",
+    "Audio on tablets: it follows on from the article about voice in a children’s app, which is now linked.",
+    "One Take: no changes."
+  ]
+}

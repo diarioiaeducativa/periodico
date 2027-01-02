@@ -1,0 +1,89 @@
+{
+ "fecha": "2027-01-01",
+ "elegida": {
+  "n": 4,
+  "pieza": "breve-2",
+  "idea": "Cunha aplicación de 316 exercicios de sintaxe diante, Xiz pídelle que analice «Mañá corrixo os exames» e Algoritmo atopa un complemento circunstancial de ficción.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noite, na casa, cos exames sen corrixir.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Mira: unha aplicación con 316 exercicios de sintaxe. Probamos un?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Analiza esta: «Mañá corrixo os exames».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Suxeito omitido: «eu». Verbo: «corrixo».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "«Mañá»: complemento circunstancial de ficción.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "automática con IA"
+}

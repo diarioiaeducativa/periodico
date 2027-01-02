@@ -1,0 +1,142 @@
+{
+ "fecha": "2027-01-01",
+ "elegida": {
+  "n": 4,
+  "pieza": "breve-2",
+  "idea": "Con una aplicación de 316 ejercicios de sintaxis delante, Tiza le da a analizar «Mañana corrijo los exámenes» y Algoritmo encuentra un complemento circunstancial de ficción.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "De noche, en casa, con los exámenes sin corregir.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Mira: una aplicación con 316 ejercicios de sintaxis. ¿Probamos uno?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Analiza esta: «Mañana corrijo los exámenes».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Sujeto omitido: «yo». Verbo: «corrijo».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "«Mañana»: complemento circunstancial de ficción.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "motivo": "Es la de remate más corto y más inesperado: el giro está en una sola palabra («ficción») y lo entiende cualquier docente sin haber leído la breve. El chasco se lo lleva Tiza, pillada en su propio aplazamiento, no la IA ni nadie de fuera: no es el molde gastado de Algoritmo literal y Tiza harta. El único dato de la noticia (316 ejercicios de sintaxis) es exacto y no nombra la aplicación ni a nadie. Gracia 8: no necesita afinado a fondo. La 1 (Firebase) y la 3 (el botón) quedan cerca, con 7: la 1 necesita dos viñetas de cifras para llegar al remate, y la 3 acaba igual que la de ayer (remata Tiza, Algoritmo avergonzado).",
+ "retoques": "Texto: en la viñeta 2, Algoritmo decía «Sujeto omitido: tú», y el sujeto omitido de «corrijo» es «yo»: un error de sintaxis en un chiste de sintaxis lo habría visto todo el profesorado de Lengua; ahora, «Sujeto omitido: «yo»» (no se alarga el primer bocadillo de la viñeta, que es el de Tiza). Dibujo: en la viñeta 3, Algoritmo pasa de «senalar» (de sus posturas más repetidas en los tres números anteriores) a «cruzar», que no había usado: el dictamen del analista, con los brazos cruzados. Escenario casa_noche, libre; objeto «examenes», que no ha salido y es el centro del chiste. Caras: Tiza acaba avergonzada, que no ha usado en los tres números; el «orgulloso» de Tiza en la viñeta 2 se queda, porque es la que se pasa de lista. Rótulo correcto: está, sitúa (dónde y de qué va) sin adelantar el chiste y tiene 49 caracteres. Ningún bocadillo pasa de 90 caracteres (el más largo, 68).",
+ "puntuaciones": [
+  {
+   "n": 1,
+   "pieza": "firebase-limite-cuentas-aula",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "Buen remate («¿Y si veinte llegan tarde?»), corto y de aula, y las cifras son las de la noticia (100 por hora, cuatro grupos de 30). Pero las dos primeras viñetas son aritmética y Algoritmo piensa «Ciento veinte...», que le hace la cuenta a quien lee. Molde gastado: Algoritmo remata y Tiza acaba enfadada."
+  },
+  {
+   "n": 2,
+   "pieza": "one-take-ano-nuevo",
+   "gracia": 6.5,
+   "claridad": 7.5,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "La comparación con el viernes a última hora se reconoce, pero «Me suena» avisa del remate una viñeta antes y la tercera solo lo confirma. «No hay manera de parar» es adorno, no dato de la noticia. Primer bocadillo largo (81 caracteres)."
+  },
+  {
+   "n": 3,
+   "pieza": "breve-3",
+   "gracia": 7,
+   "claridad": 7,
+   "remate": 7.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "«¿Tú no tienes ese botón?» funciona y apunta a la tecnología. Pero «¿Calla hasta que se lo piden?» ya enseña el chiste en la viñeta 2, y acaba exactamente como la de ayer: última frase de Tiza y Algoritmo avergonzado."
+  },
+  {
+   "n": 4,
+   "pieza": "breve-2",
+   "gracia": 8,
+   "claridad": 8,
+   "remate": 8.5,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "El mejor remate: una palabra cambia el análisis sintáctico en un retrato de quien aplaza las correcciones. Se ríe de lo que nos pasa, con cariño y sin culpar. Corregido el «tú» por «yo» en el sujeto omitido."
+  },
+  {
+   "n": 5,
+   "pieza": "juegos-mol-tiro-plano-inclinado",
+   "gracia": 6,
+   "claridad": 6.5,
+   "remate": 6,
+   "prohibiciones": true,
+   "cabe": true,
+   "nota": "El paralelismo caja que baja sola / acta que se aprueba sola es correcto pero previsible, y «Lleva años abierto» promete más de lo que da la tercera viñeta. El primer bocadillo (80 caracteres) explica el juego entero. No se ríe del autor ni del juego."
+  }
+ ]
+}

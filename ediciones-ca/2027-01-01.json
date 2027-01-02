@@ -1,0 +1,93 @@
+{
+  "fecha": "2027-01-01",
+  "motivo": "Dia d'Any Nou, tranquil: el que es pot aprofitar surt de Vibe Coding Educativo i EduMedia-IAG. A ChatGPT-IA-edu només hi va haver un agraïment i un enllaç a un article de La Vanguardia que no es va poder llegir.",
+  "piezas": [
+    {
+      "id": "firebase-limite-cuentas-aula",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Aplicacions a classe",
+      "titular": "Una aplicació amb Firebase pot deixar de crear comptes si l'estrenen diverses classes",
+      "entradilla": "Firebase, un servei de Google per crear aplicacions, admet 100 comptes nous per hora des d'una mateixa connexió a internet, també els anònims. En un centre educatiu, molts aparells comparteixen aquesta connexió.",
+      "cuerpo": [
+        "Algunes aplicacions fetes per docents fan servir [Firebase](https://firebase.google.com/), un servei de Google que, entre altres coses, desa dades i gestiona els comptes de les persones que hi entren. La seva [taula de límits](https://firebase.google.com/docs/auth/limits) fixa un màxim de 100 comptes nous per hora des de cada adreça IP, el número que identifica una connexió a internet.",
+        "El límit afecta els comptes anònims, els que l'aplicació crea sense que l'alumnat es registri, com explica [la guia d'accés anònim](https://firebase.google.com/docs/auth/web/anonymous-auth?hl=es-419). En un centre és habitual que tota la classe surti a internet amb la mateixa adreça. Al grup Vibe Coding Educativo es va plantejar el càlcul: una classe de 30 hi cap de sobres, però quatre classes que estrenin l'aplicació durant la mateixa hora ja sumen 120 persones. En provar-la a casa, el problema no apareix.",
+        "Google permet programar un augment temporal del límit des de la pàgina on s'administra Firebase. Convé revisar-lo abans d'una activitat amb diversos grups."
+      ],
+      "fuentes": [
+        {"titulo": "Firebase: límits d'Authentication (en anglès)", "url": "https://firebase.google.com/docs/auth/limits"},
+        {"titulo": "Firebase: autenticació anònima (en castellà)", "url": "https://firebase.google.com/docs/auth/web/anonymous-auth?hl=es-419"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16636},
+      "comprobado": "Tabla de límites (actualizada el 18 de diciembre de 2026): 100 cuentas nuevas por hora y dirección IP, con posibilidad de programar un aumento temporal en la consola. La guía de acceso anónimo dice que el límite por dirección IP cuenta los registros nuevos anónimos y con correo. Que el centro comparta dirección y el cálculo de cuatro grupos son del mensaje del grupo.",
+      "ilustracion": "Varios grupos de tabletas de un centro que pasan por una sola puerta con el rótulo «Una conexión», y un contador «100 cuentas por hora» que se llena; detrás, un grupo se queda esperando.",
+      "ilustracion_alt": "«4 grups de 30», cadascun amb tres punts, conflueixen en un encaminador amb el rètol «Una connexió». A l'altre costat, deu punts entren en un requadre, «100 comptes per hora», i dos en queden fora: «Sense compte»."
+    },
+    {
+      "id": "juegos-mol-tiro-plano-inclinado",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Física i Química",
+      "titular": "Tres jocs nous permeten practicar el mol, el tir parabòlic i el pla inclinat",
+      "entradilla": "Els ha creat Ernesto Boixader per a secundària i batxillerat. L'alumnat hi entra amb un codi que li dona el seu docent, sense escriure-hi el nom.",
+      "cuerpo": [
+        "A [La botica de Avogadro](https://eboixader-del.github.io/visualizadormol/), els clients demanen mols, àtoms o molècules i cal calcular-ne els grams i posar-los en una balança. Al [Desafío de tiro parabólico](https://eboixader-del.github.io/tiroparabolico/), l'alumnat calcula la velocitat o l'angle i un jugador animat llança a cistella amb aquests números. [CSI Flors: La caja que bajó sola](https://eboixader.github.io/planoinclinado/) converteix el pla inclinat i el fregament en la investigació d'un cas fictici en un museu.",
+        "Tots tres permeten generar un informe en PDF. Boixader és autor també d'[una taula periòdica en còmics](pieza:2026-11-26/comic-elements-v-2-aprendiendo-la-estruc), d'[una aplicació per redactar informes d'avaluació](pieza:2026-11-22/informes-a-viva-voz) i d'un altre joc de CSI Flors, sobre velocitats, que el diari va recollir l'1 de gener. A més, ha compartit una [Sala de Juegos Educativos](https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84) amb tretze jocs de repàs en grup, com la sopa de lletres o el penjat. Segons la seva fitxa, s'obren a Gemini, l'assistent d'IA de Google, o a Websim, un web per crear aplicacions amb IA."
+      ],
+      "fuentes": [
+        {"titulo": "La botica de Avogadro (en castellà)", "url": "https://eboixader-del.github.io/visualizadormol/"},
+        {"titulo": "Desafío de tiro parabólico (en castellà)", "url": "https://eboixader-del.github.io/tiroparabolico/"},
+        {"titulo": "CSI Flors: La caja que bajó sola (en castellà)", "url": "https://eboixader.github.io/planoinclinado/"},
+        {"titulo": "Sala de Juegos Educativos (fitxa al repositori de Vibe Coding Educativo) (en castellà)", "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16641},
+      "comprobado": "Abiertas las tres aplicaciones: entrada con el código del docente, sin nombre, y firma «Ernesto Boixader». Abiertas las fichas del repositorio de las tres (funciones y niveles) y la de la Sala (trece juegos). El informe en PDF, en las páginas y fichas; que los juegos de la Sala se abren en Gemini o Websim, en el mensaje que reproduce su ficha.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres escenes: «Mol», unes partícules sobre una balança de laboratori; «Tir parabòlic», un jugador llança una pilota que descriu un arc cap a la cistella; i «Pla inclinat», una caixa que baixa per una rampa."
+    },
+    {
+      "id": "one-take-ano-nuevo",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Cinema amb IA",
+      "titular": "La sèrie One Take suma un episodi d'Any Nou en una muntanya russa",
+      "entradilla": "Raül Torres felicita el 2027 amb el quart capítol dels seus curts fets amb IA, acompanyat d'un vídeo sobre com es va fer.",
+      "cuerpo": [
+        "[«New Year, New Us»](https://www.youtube.com/watch?v=RdsrFGWN-Is) és el quart episodi de [One Take, la sèrie de Raül Torres que el diari va presentar l'1 de gener](pieza:2026-12-31/one-take-cortos-un-plano). La història passa un 1 de gener, quan dues amigues van juntes a un parc d'atraccions.",
+        "Segons la presentació del vídeo [«Com es va fer»](https://www.youtube.com/watch?v=26_WLOVUUp8), l'episodi és un pla seqüència, és a dir, una sola presa sense talls. Dura 45 segons, es va generar d'una vegada i transcorre en una muntanya russa."
+      ],
+      "fuentes": [
+        {"titulo": "ONE TAKE, episodi 4: New Year, New Us (YouTube)", "url": "https://www.youtube.com/watch?v=RdsrFGWN-Is"},
+        {"titulo": "Com es va fer l'episodi 4 (YouTube) (en castellà)", "url": "https://www.youtube.com/watch?v=26_WLOVUUp8"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13121},
+      "comprobado": "Títulos de los dos vídeos en YouTube, autor y comienzo de la descripción del «Cómo se hizo» (45 segundos, plano secuencia, generado de una vez, montaña rusa). El 1 de enero, las dos amigas y el parque de atracciones, según el mensaje del autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una vagoneta amb dues persones dalt d'una «Muntanya russa» amb un ris, i uns centelleigs d'«Any Nou». A sota, una càmera i una fletxa contínua: «Una sola presa», «45 segons»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "[Sociograma](pieza:2026-12-31/sociograma-relaciones-clase), l'aplicació de Felip Sarroca sobre les relacions d'una classe, ja permet respondre encara que docent i alumnat estiguin connectats a xarxes d'internet diferents. Si cal, les respostes passen xifrades per un ordinador intermedi de l'empresa Metered, amb una quota gratuïta mensual limitada; el seu autor encara no ho ha provat a classe.",
+      "url": "https://felipsarroca.github.io/util-apps/Sociograma/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16635}
+    },
+    {
+      "texto": "SintaxIA, una aplicació compartida a Vibe Coding Educativo, ofereix 316 exercicis de sintaxi del castellà en 14 mòduls. Segons la seva presentació al grup, cada resposta porta una explicació; el web no indica qui n'és l'autor.",
+      "url": "https://rucejuan.github.io/SintaxIA/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16653}
+    },
+    {
+      "texto": "Enregistrar els àudios no n'hi ha prou perquè les [instruccions parlades d'una aplicació infantil](pieza:2026-12-29/voz-instrucciones-app-infantil) sonin soles en una tauleta: els navegadors [solen bloquejar el so](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) fins que la persona toca o prem alguna cosa. Convé que el primer àudio arrenqui en prémer un botó.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13120}
+    }
+  ],
+  "hay_edicion": true
+}

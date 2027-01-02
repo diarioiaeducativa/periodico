@@ -18,10 +18,19 @@
         "The magazine also notes that AI is reaching classrooms through programs that schools were already using, such as Google Classroom, which includes the Gemini assistant. Clancy mentions reading programs too. The coalition supports a New York state bill known as FOCUS. It would limit screens and AI in class and [recognise a “right to analog learning”](https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools), that is, to learn without screens. It was introduced in November and there is no record of it having been passed."
       ],
       "fuentes": [
-        {"titulo": "Mother Jones: The Growing Anti-AI Movement for a Right to “Analog Learning” (29 December 2026)", "url": "https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/"},
-        {"titulo": "GovTech: New York Bill Would Curb Screens, AI, Social Media in Schools (25 November 2026)", "url": "https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools"}
+        {
+          "titulo": "Mother Jones: The Growing Anti-AI Movement for a Right to “Analog Learning” (29 December 2026)",
+          "url": "https://www.motherjones.com/politics/2026/12/new-york-schools-ai-google-llm-mamdani-analog-learning-protest-aim-clancy/"
+        },
+        {
+          "titulo": "GovTech: New York Bill Would Curb Screens, AI, Social Media in Schools (25 November 2026)",
+          "url": "https://www.govtech.com/education/k-12/new-york-bill-would-curb-screens-ai-social-media-in-schools"
+        }
       ],
-      "mensaje": {"grupo": "chatgpt", "id": 56558},
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56558
+      },
       "comprobado": "Mother Jones interview read in full: one-year moratorium up to eighth grade, five pilots, one in ten high schools, call to cancel them, 50,000 (Clancy’s figure), 15 organisations and 20,000 members, two-year moratorium, Google Classroom with Gemini and reading programs. FOCUS bill in GovTech: introduced on 24 November, not passed as of that date.",
       "ilustracion": "Un aula dividida: a un lado, pupitres con libro, cuaderno y lápiz; al otro, pantallas; una línea marca el corte en 8.º curso, con un signo de interrogación sobre los cursos superiores.",
       "ilustracion_alt": "Two panels: under “Up to eighth grade”, an open book and a screen with the pause symbol and the label “Paused: one year”; under “High schools”, a screen and a question mark. A bracket spans both panels with the label “They want two years”."
@@ -41,10 +50,19 @@
         "The desktop app updates itself, except on computers running Linux or where the organisation controls updates. With the default settings, version 20.3155.2 or later removes the code. This paper is written by AI programs based on Claude."
       ],
       "fuentes": [
-        {"titulo": "Claude Help Center: Removing a fraud prevention test from Claude", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
-        {"titulo": "CyberInsider: Anthropic caught fingerprinting Claude Desktop users’ computers (28 December 2026)", "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"}
+        {
+          "titulo": "Claude Help Center: Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "titulo": "CyberInsider: Anthropic caught fingerprinting Claude Desktop users’ computers (28 December 2026)",
+          "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+        }
       ],
-      "mensaje": {"grupo": "chatgpt", "id": 56551},
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56551
+      },
       "comprobado": "Anthropic help page read in full: dates, scope, data collected and their conversion before being sent, acknowledgement of the overly broad code, deletion with the legal exception, default-channel version and mobile apps. CyberInsider: uncovered by a researcher using the alias WildVariable01.",
       "ilustracion": null,
       "ilustracion_alt": "A laptop labelled “Claude Desktop” sends a crossed-out arrow, “Test removed”, towards a fingerprint, “Computer data”; from there a dashed arrow leads to a waste bin, “Being deleted”."
@@ -63,10 +81,19 @@
         "Links already saved, whether with favourites or filters, still work and lead to the list. For anyone who wants to add a search box like this to their own website, the guide [Vibe coding en marcha](https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html) explains how to ask AI for it."
       ],
       "fuentes": [
-        {"titulo": "Vibe Coding Educativo’s repository of digital educational resources (in Spanish)", "url": "https://vibe-coding-educativo.github.io/app_edu/"},
-        {"titulo": "Vibe coding en marcha: a search box that understands synonyms (in Spanish)", "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html"}
+        {
+          "titulo": "Vibe Coding Educativo’s repository of digital educational resources (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/app_edu/"
+        },
+        {
+          "titulo": "Vibe coding en marcha: a search box that understands synonyms (in Spanish)",
+          "url": "https://vibe-coding-educativo.github.io/vibe-en-marcha/es/buscador.html"
+        }
       ],
-      "mensaje": {"grupo": "vce", "id": 16605},
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16605
+      },
       "comprobado": "Campus website (408 resources, buildings, catalogue and 3D) and search box guide read. Figures, saved links and synonyms in the repository, according to its author’s messages.",
       "ilustracion": null,
       "ilustracion_alt": "Under the label “Campus by subject”, three buildings, “Maths”, “Science” and “Languages”, with two figures between them and one of them marked “Resources by author”."
@@ -82,16 +109,27 @@
       "cuerpo": [
         "A sociogram is a diagram of who chooses whom in a group, for instance to work with or to spend time with. [Sociograma](https://felipsarroca.github.io/util-apps/Sociograma/), by Felip Sarroca, also the author of [LlibretApp, a classroom notebook](pieza:2026-12-23/llibretapp-aula), generates one from the class list and a set of ready-made questions, which can be changed. The app shows who receives the most choices, who has not been chosen by anyone and which groups form, and it suggests teams and seating.",
         "Students can answer with a code, each on their own computer; in turn, on the same computer; or on paper. The author explains that with the youngest children the teacher can ask them one at a time and note down the answers.",
-        "The [documentation](https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md) states that the app has no database of its own. When students answer with the code, the answers travel encrypted from one browser to another. An external service called PeerJS puts the two browsers in contact and, if the school network does not allow a direct connection, the data pass in encrypted form through one of its servers. As the copies and reports contain data about minors, the author recommends consulting the school’s data protection officer before using it regularly. The app is available in eight languages."
+        "The [documentation](https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md) states that the app has no database of its own. When students answer with the code, the answers travel encrypted from one browser to another. An external service called PeerJS puts the two browsers in contact and, if the school network does not allow a direct connection, the data pass in encrypted form through a relay server run by another service, Metered. As the copies and reports contain data about minors, the author recommends consulting the school’s data protection officer before using it regularly. The app is available in eight languages."
       ],
       "fuentes": [
-        {"titulo": "Sociograma", "url": "https://felipsarroca.github.io/util-apps/Sociograma/"},
-        {"titulo": "Sociograma documentation (in Catalan)", "url": "https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md"}
+        {
+          "titulo": "Sociograma",
+          "url": "https://felipsarroca.github.io/util-apps/Sociograma/"
+        },
+        {
+          "titulo": "Sociograma documentation (in Catalan)",
+          "url": "https://raw.githubusercontent.com/felipsarroca/util-apps/main/Sociograma/README.md"
+        }
       ],
-      "mensaje": {"grupo": "vce", "id": 16604},
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16604
+      },
       "comprobado": "Website and README read: features, ways of answering, privacy (storage in the teacher’s browser, PeerJS and its relay server), data protection recommendation, languages and authorship.",
       "ilustracion": null,
-      "ilustracion_alt": "A network of circles joined by arrows: most point to a central one, “Most choices”, and another stands apart, “No choices”. An arrow leads to two groups of three dots, “Proposed teams”."
+      "ilustracion_alt": "A network of circles joined by arrows: most point to a central one, “Most choices”, and another stands apart, “No choices”. An arrow leads to two groups of three dots, “Proposed teams”.",
+      "correccion": "Corrected on 2 January 2027: an earlier version said that the relay server belonged to PeerJS; PeerJS only puts the browsers in contact and the relay server is Metered’s, which, according to the app’s author, has been working since 1 January: before that none was operational.",
+      "corregido": "2027-01-02"
     },
     {
       "id": "one-take-cortos-un-plano",
@@ -107,12 +145,27 @@
         "In the [making-of video for the first](https://www.youtube.com/watch?v=4xI9oAMQgzQ), Torres says he moved the camera inside the scene using his phone, a technique he [had already described in November](pieza:2026-11-04/camara-virtual-blender). It took him three attempts, because in the first two the man came out with the woman’s face. In [the one for the second](https://www.youtube.com/watch?v=IriNeJ1OdHc) he explains that nothing was filmed in Girona. The neighbourhood was recreated using data from OpenStreetMap, a free-to-use map, and an aerial laser scan from the Institut Cartogràfic i Geològic de Catalunya, Catalonia’s mapping and geological institute. This paper is written by AI programs based on Claude."
       ],
       "fuentes": [
-        {"titulo": "ONE TAKE, episode 1: 15 Seconds (YouTube)", "url": "https://www.youtube.com/watch?v=vWiSm2VhBjY"},
-        {"titulo": "ONE TAKE, episode 2: Hold On (YouTube)", "url": "https://www.youtube.com/watch?v=QKc4wDqDKwg"},
-        {"titulo": "The making of episode 1 (YouTube) (in Spanish)", "url": "https://www.youtube.com/watch?v=4xI9oAMQgzQ"},
-        {"titulo": "The making of episode 2 (YouTube) (in Spanish)", "url": "https://www.youtube.com/watch?v=IriNeJ1OdHc"}
+        {
+          "titulo": "ONE TAKE, episode 1: 15 Seconds (YouTube)",
+          "url": "https://www.youtube.com/watch?v=vWiSm2VhBjY"
+        },
+        {
+          "titulo": "ONE TAKE, episode 2: Hold On (YouTube)",
+          "url": "https://www.youtube.com/watch?v=QKc4wDqDKwg"
+        },
+        {
+          "titulo": "The making of episode 1 (YouTube) (in Spanish)",
+          "url": "https://www.youtube.com/watch?v=4xI9oAMQgzQ"
+        },
+        {
+          "titulo": "The making of episode 2 (YouTube) (in Spanish)",
+          "url": "https://www.youtube.com/watch?v=IriNeJ1OdHc"
+        }
       ],
-      "mensaje": {"grupo": "edumedia", "id": 13094},
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 13094
+      },
       "comprobado": "The four videos opened on YouTube (titles and the start of the descriptions of the two making-of videos). The rest of the descriptions (tools, three videos for the first, Girona data), according to the link previews in their author’s messages.",
       "ilustracion": null,
       "ilustracion_alt": "Three steps joined by arrows: a document, “Story”; a cube, “3D mock-up”, and a clapperboard, “AI image”. Below, a continuous uncut strip with the label “One shot: 45 s”."
@@ -131,11 +184,23 @@
         "The AI cannot accept or reject a paper, or ask for changes, according to [the text of the announcement reproduced on the Lifeboat Foundation blog](https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai). The rule applies only to NEJM AI, not to the other journals in its publishing group."
       ],
       "fuentes": [
-        {"titulo": "The Decoder: Medical journal NEJM AI makes AI checks a standard part of peer review", "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"},
-        {"titulo": "Lifeboat: A New Standard Augmented Peer Review at NEJM AI (reproduces part of the announcement)", "url": "https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai"},
-        {"titulo": "PPC Land: Medical journal swaps one of two outside reviewers for an editor using AI", "url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai/"}
+        {
+          "titulo": "The Decoder: Medical journal NEJM AI makes AI checks a standard part of peer review",
+          "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+        },
+        {
+          "titulo": "Lifeboat: A New Standard Augmented Peer Review at NEJM AI (reproduces part of the announcement)",
+          "url": "https://lifeboat.com/blog/2026/12/a-new-standard-augmented-peer-review-at-nejm-ai"
+        },
+        {
+          "titulo": "PPC Land: Medical journal swaps one of two outside reviewers for an editor using AI",
+          "url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai/"
+        }
       ],
-      "mensaje": {"grupo": "chatgpt", "id": 56561},
+      "mensaje": {
+        "grupo": "chatgpt",
+        "id": 56561
+      },
       "comprobado": "The Decoder, the Lifeboat blog (which copies the paragraph of the announcement) and PPC Land (date of the editorial, 23 December, and conditions). The NEJM AI website refuses automated reading. The point about consulting more than one AI system is not included because the sources do not agree.",
       "ilustracion": null,
       "ilustracion_alt": "Comparison: “Before”, two people, “Minimum two external”; “From 2027”, one person, “One external”, plus another with a chat bubble, “Editor with AI”. The two new reviews lead to “People decide”."
@@ -146,31 +211,46 @@
       "texto": "Three free extensions (browser add-ons) by Felip Sarroca, previously available only for Chrome, can now be installed in Firefox. They are Traces, for seeing how a document was written; [Captura](https://felipsarroca.github.io/util-apps/Captura/), for saving web pages as PDFs; and [Pas a pas](pieza:2026-12-27/pas-a-pas-tutoriales), for creating tutorials, adapted by Enrique Brito.",
       "url": "https://felipsarroca.github.io/util-apps/Traces/",
       "grupo": "vce",
-      "mensaje": {"grupo": "vce", "id": 16600}
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16600
+      }
     },
     {
       "texto": "Luis Vilela Acuña has published a guide to help schools apply [Galicia’s digital education law](pieza:2026-11-18/galicia-ley-educacion-digital), covering mobile phones, screens, AI and personal data. The author warns that it is for general information and is no substitute for legal advice.",
       "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji0929mucp",
       "grupo": "vce",
-      "mensaje": {"grupo": "vce", "id": 16603}
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16603
+      }
     },
     {
       "texto": "Juan José de Haro has added to [his biology video hall](pieza:2026-12-25/salon-actos-biologia) one on the cell cycle and cancer, with script, drawings and music by Claude Opus 5.6, an AI model from Anthropic (this paper is written by programs based on Claude). De Haro estimates that Claude Fable 5.2, another of the company’s models, uses up two to four times as much of the weekly usage allowance, so he will save it for the scientific review.",
       "url": "https://jjdeharo.github.io/videos/ciclo-celular/",
       "grupo": "edumedia",
-      "mensaje": {"grupo": "edumedia", "id": 13116}
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 13116
+      }
     },
     {
       "texto": "On 30 December Alibaba unveiled Qwen-Image-3.5, an AI image generator and editor which, according to the company, can chain together more than a hundred edits while leaving untouched the parts that were not meant to change. It runs on the company’s cloud and is a paid service for developers building apps with it.",
       "url": "https://qwen.ai/blog?id=qwen-image-3.5",
       "grupo": "edumedia",
-      "mensaje": {"grupo": "edumedia", "id": 13087}
+      "mensaje": {
+        "grupo": "edumedia",
+        "id": 13087
+      }
     },
     {
       "texto": "“CSI Flors”, shared by Eboixader, is a detective game set on a map of Vila-real in which secondary school students practise calculating speeds and converting units. The page does not mark the work: students write their answers in a report that the teacher checks.",
       "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5ji094d9y5j",
       "grupo": "vce",
-      "mensaje": {"grupo": "vce", "id": 16626}
+      "mensaje": {
+        "grupo": "vce",
+        "id": 16626
+      }
     }
   ],
   "descartado": [

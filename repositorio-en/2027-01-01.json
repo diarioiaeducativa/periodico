@@ -1,0 +1,45 @@
+{
+  "fecha": "2027-01-01",
+  "piezas": [
+    {
+      "id": "iaguar-implementacion-automatizada-de-gu",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "From the repository's back catalogue",
+      "titular": "IAGuar suggests who should cover each class when a teacher is absent",
+      "entradilla": "Dani García's app keeps the absence log and shares out cover duties using a points system. Each school sets up its own copy in Google Drive.",
+      "cuerpo": [
+        "[IAGuar](https://elprofedelabata.es/iaguar/), short for Implementación Automatizada de Guardias (automated implementation of cover duties), is a web app for organising cover for absent teachers in a school. It was created by Dani García, who signs as El profe de la bata. When an absence is recorded, it suggests teachers who are available according to the timetable and the time slot, and applies points and priorities to share out cover duties fairly.",
+        "It has two profiles. The manager profile, with a username and password, is used to administer absences and assignments. Teachers sign in with a PIN to check the absence log and record the cover they provide. Version 1.3.0, the latest offered on the page, also lets them clock in for each cover duty, a record that awards no points and does not affect how duties are shared out. The previous version added recurring duties, such as library supervision.",
+        "This is not a service where signing up is enough. The page offers the code, built with Google Apps Script (Google's tool for programming on top of its applications), and explains step by step how to copy it and publish it as a web app with a Google account; the data are stored in a spreadsheet. During installation, broad permissions have to be granted: to view, edit, create and delete all Drive files and spreadsheets, and to send email on the account's behalf, for PIN reminders. Access can be limited to users of the school's Google Workspace.",
+        "The page's privacy policy warns that, where real data are used, the data controller is the school, or the person or organisation that administers the copy, which must comply with data protection law. The app's author states that they have no access to the data. The website includes three video tutorials, on the initial set-up and the two profiles, and releases the app under a CC BY-NC-SA 4.0 licence.",
+        "For playground duty rotas, the paper has already covered [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), another app from the community."
+      ],
+      "recursos": [
+        {
+          "id": "iaguar-implementacion-automatizada-de-gu",
+          "titulo": "IAGuar - Implementación Automatizada de Guardias",
+          "autoria": "El profe de la bata",
+          "url": "https://elprofedelabata.es/iaguar/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://elprofedelabata.es/iaguar/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg",
+          "captura_alt": "IAGuar page on the El profe de la bata website, with a drawing of a jaguar under a tower, the name of the app, two paragraphs describing it and the top of a welcome screen.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "IAGuar, on El profe de la bata (in Spanish)", "url": "https://elprofedelabata.es/iaguar/"},
+        {"titulo": "Introduction in Vibe Coding Educativo (in Spanish)", "url": "https://t.me/vceduca/7674/11256"}
+      ],
+      "comprobado": "Repaso: captura vista con Read; https://elprofedelabata.es/iaguar/ abierta con leer_web (descripción, funciones, dos perfiles, pasos de instalación, permisos, versiones hasta la 1.3.0, tres videotutoriales, política de privacidad y pie con “Dani García” y CC BY-NC-SA 4.0). Mensajes vce:11256 y 11257 vistos con contexto_mensaje y buscar_mensajes (el 11256 llega recortado al final). Enlace a Gestor de Patis comprobado en publicado.txt. No se ha instalado ni probado la aplicación: las funciones son las que describe la página."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Permisos de la instalación: “gestionar” pasa a “ver, modificar, crear y borrar”, como dice la página.",
+    "Se explica qué es Google Apps Script y “implementarlo” pasa a “publicarlo”."
+  ]
+}

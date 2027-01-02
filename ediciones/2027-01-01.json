@@ -1,0 +1,108 @@
+{
+  "fecha": "2027-01-01",
+  "hay_edicion": true,
+  "motivo": "Día de Año Nuevo, tranquilo: lo aprovechable sale de Vibe Coding Educativo y EduMedia-IAG. En ChatGPT-IA-edu solo hubo un agradecimiento y un enlace a un artículo de La Vanguardia que no se pudo leer.",
+  "piezas": [
+    {
+      "id": "firebase-limite-cuentas-aula",
+      "seccion": "vibecoding",
+      "importancia": 1,
+      "grupo": "vce",
+      "antetitulo": "Aplicaciones en clase",
+      "titular": "Una aplicación con Firebase puede dejar de crear cuentas si la estrenan varias clases",
+      "entradilla": "Firebase, un servicio de Google para crear aplicaciones, admite 100 cuentas nuevas por hora desde una misma conexión a internet, también las anónimas. En un centro educativo, muchos aparatos comparten esa conexión.",
+      "cuerpo": [
+        "Algunas aplicaciones hechas por docentes usan [Firebase](https://firebase.google.com/), un servicio de Google que, entre otras cosas, guarda datos y gestiona las cuentas de las personas que entran. Su [tabla de límites](https://firebase.google.com/docs/auth/limits) fija un máximo de 100 cuentas nuevas por hora desde cada dirección IP, el número que identifica una conexión a internet.",
+        "El límite alcanza a las cuentas anónimas, las que la aplicación crea sin que el alumnado se registre, como explica [la guía de acceso anónimo](https://firebase.google.com/docs/auth/web/anonymous-auth?hl=es-419). En un centro es habitual que toda la clase salga a internet con la misma dirección. En el grupo Vibe Coding Educativo se planteó el cálculo: una clase de 30 cabe de sobra, pero cuatro clases que estrenen la aplicación en la misma hora ya suman 120 personas. Al probarla en casa, el problema no aparece.",
+        "Google permite programar un aumento temporal del límite desde la página en la que se administra Firebase. Conviene revisarlo antes de una actividad con varios grupos."
+      ],
+      "fuentes": [
+        {"titulo": "Firebase: límites de Authentication", "url": "https://firebase.google.com/docs/auth/limits"},
+        {"titulo": "Firebase: autenticación anónima", "url": "https://firebase.google.com/docs/auth/web/anonymous-auth?hl=es-419"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16636},
+      "comprobado": "Tabla de límites (actualizada el 18 de diciembre de 2026): 100 cuentas nuevas por hora y dirección IP, con posibilidad de programar un aumento temporal en la consola. La guía de acceso anónimo dice que el límite por dirección IP cuenta los registros nuevos anónimos y con correo. Que el centro comparta dirección y el cálculo de cuatro grupos son del mensaje del grupo.",
+      "ilustracion": "Varios grupos de tabletas de un centro que pasan por una sola puerta con el rótulo «Una conexión», y un contador «100 cuentas por hora» que se llena; detrás, un grupo se queda esperando.",
+      "ilustracion_alt": "«4 grupos de 30», cada uno con tres puntos, confluyen en un enrutador con el rótulo «Una conexión». Al otro lado, diez puntos entran en un recuadro, «100 cuentas por hora», y dos quedan fuera: «Sin cuenta»."
+    },
+    {
+      "id": "juegos-mol-tiro-plano-inclinado",
+      "seccion": "vibecoding",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Física y Química",
+      "titular": "Tres juegos nuevos permiten practicar el mol, el tiro parabólico y el plano inclinado",
+      "entradilla": "Los ha creado Ernesto Boixader para Secundaria y Bachillerato. El alumnado entra con un código que le da su docente, sin escribir su nombre.",
+      "cuerpo": [
+        "En [La botica de Avogadro](https://eboixader-del.github.io/visualizadormol/), los clientes piden moles, átomos o moléculas y hay que calcular los gramos y ponerlos en una balanza. En el [Desafío de tiro parabólico](https://eboixader-del.github.io/tiroparabolico/), el alumnado calcula la velocidad o el ángulo y un jugador animado lanza a canasta con esos números. [CSI Flors: La caja que bajó sola](https://eboixader.github.io/planoinclinado/) convierte el plano inclinado y el rozamiento en la investigación de un caso ficticio en un museo.",
+        "Los tres permiten generar un informe en PDF. Boixader es autor también de [una tabla periódica en cómics](pieza:2026-11-26/comic-elements-v-2-aprendiendo-la-estruc), de [una aplicación para redactar informes de evaluación](pieza:2026-11-22/informes-a-viva-voz) y de otro juego de CSI Flors, sobre velocidades, que el diario recogió el 1 de enero. Además, ha compartido una [Sala de Juegos Educativos](https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84) con trece juegos de repaso en grupo, como la sopa de letras o el ahorcado. Según su ficha, se abren en Gemini, el asistente de IA de Google, o en Websim, una web para crear aplicaciones con IA."
+      ],
+      "fuentes": [
+        {"titulo": "La botica de Avogadro", "url": "https://eboixader-del.github.io/visualizadormol/"},
+        {"titulo": "Desafío de tiro parabólico", "url": "https://eboixader-del.github.io/tiroparabolico/"},
+        {"titulo": "CSI Flors: La caja que bajó sola", "url": "https://eboixader.github.io/planoinclinado/"},
+        {"titulo": "Sala de Juegos Educativos (ficha en el repositorio de Vibe Coding Educativo)", "url": "https://vibe-coding-educativo.github.io/app_edu/?solo=5jl5fwbgt84"}
+      ],
+      "mensaje": {"grupo": "vce", "id": 16641},
+      "comprobado": "Abiertas las tres aplicaciones: entrada con el código del docente, sin nombre, y firma «Ernesto Boixader». Abiertas las fichas del repositorio de las tres (funciones y niveles) y la de la Sala (trece juegos). El informe en PDF, en las páginas y fichas; que los juegos de la Sala se abren en Gemini o Websim, en el mensaje que reproduce su ficha.",
+      "ilustracion": null,
+      "ilustracion_alt": "Tres escenas: «Mol», unas partículas sobre una balanza de laboratorio; «Tiro parabólico», un jugador lanza un balón que describe un arco hacia la canasta; y «Plano inclinado», una caja que baja por una rampa."
+    },
+    {
+      "id": "one-take-ano-nuevo",
+      "seccion": "multimedia",
+      "importancia": 3,
+      "grupo": "edumedia",
+      "antetitulo": "Cine con IA",
+      "titular": "La serie One Take suma un episodio de Año Nuevo en una montaña rusa",
+      "entradilla": "Raül Torres felicita 2027 con el cuarto capítulo de sus cortos hechos con IA, acompañado de un vídeo sobre cómo se hizo.",
+      "cuerpo": [
+        "[«New Year, New Us»](https://www.youtube.com/watch?v=RdsrFGWN-Is) es el cuarto episodio de [One Take, la serie de Raül Torres que el diario presentó el 1 de enero](pieza:2026-12-31/one-take-cortos-un-plano). La historia sucede un 1 de enero, cuando dos amigas van juntas a un parque de atracciones.",
+        "Según la presentación del vídeo [«Cómo se hizo»](https://www.youtube.com/watch?v=26_WLOVUUp8), el episodio es un plano secuencia, es decir, una sola toma sin cortes. Dura 45 segundos, se generó de una vez y transcurre en una montaña rusa."
+      ],
+      "fuentes": [
+        {"titulo": "ONE TAKE, episodio 4: New Year, New Us (YouTube)", "url": "https://www.youtube.com/watch?v=RdsrFGWN-Is"},
+        {"titulo": "Cómo se hizo el episodio 4 (YouTube)", "url": "https://www.youtube.com/watch?v=26_WLOVUUp8"}
+      ],
+      "mensaje": {"grupo": "edumedia", "id": 13121},
+      "comprobado": "Títulos de los dos vídeos en YouTube, autor y comienzo de la descripción del «Cómo se hizo» (45 segundos, plano secuencia, generado de una vez, montaña rusa). El 1 de enero, las dos amigas y el parque de atracciones, según el mensaje del autor.",
+      "ilustracion": null,
+      "ilustracion_alt": "Una vagoneta con dos personas en lo alto de una «Montaña rusa» con un rizo, y unos destellos de «Año Nuevo». Debajo, una cámara y una flecha continua: «Una sola toma», «45 segundos»."
+    }
+  ],
+  "breves": [
+    {
+      "texto": "[Sociograma](pieza:2026-12-31/sociograma-relaciones-clase), la aplicación de Felip Sarroca sobre las relaciones de una clase, ya permite responder aunque docente y alumnado estén conectados a redes de internet distintas. Si hace falta, las respuestas pasan cifradas por un ordenador intermedio de la empresa Metered, con un cupo gratuito mensual limitado; su autor todavía no lo ha probado en clase.",
+      "url": "https://felipsarroca.github.io/util-apps/Sociograma/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16635}
+    },
+    {
+      "texto": "SintaxIA, una aplicación compartida en Vibe Coding Educativo, ofrece 316 ejercicios de sintaxis del español en 14 módulos. Según su presentación en el grupo, cada respuesta lleva una explicación; la web no indica quién es su autor.",
+      "url": "https://rucejuan.github.io/SintaxIA/",
+      "grupo": "vce",
+      "mensaje": {"grupo": "vce", "id": 16653}
+    },
+    {
+      "texto": "Grabar los audios no basta para que las [instrucciones habladas de una aplicación infantil](pieza:2026-12-29/voz-instrucciones-app-infantil) suenen solas en una tableta: los navegadores [suelen bloquear el sonido](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay) hasta que la persona toca o pulsa algo. Conviene que el primer audio arranque al pulsar un botón.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+      "grupo": "edumedia",
+      "mensaje": {"grupo": "edumedia", "id": 13120}
+    }
+  ],
+  "descartado": [
+    "Artículo de La Vanguardia sobre la conciencia de la IA (ChatGPT-IA-edu, #56585): la web no admite lectura automática y la búsqueda solo dio el titular; en el grupo no hubo debate.",
+    "Resumen semanal de novedades del repositorio (VCE, #16643): lista de recursos, sin novedad propia.",
+    "Agradecimiento por el nuevo campus del repositorio (#56584): ya publicado.",
+    "Publicación de Google AI Studio sobre publicar aplicaciones de otros agentes (pendiente t261229-1): buscado de nuevo, sin fuente oficial.",
+    "Aula interactiva de Neurodidactic (pendiente t261230-1): la web rechaza la lectura automática y no se insistió."
+  ],
+  "repaso": [
+    "Firebase: titular precisado (el límite afecta a quien estrena la aplicación, «si la estrenan varias clases»).",
+    "Juegos: se completa lo ya publicado de Boixader (informes de evaluación y el CSI Flors de velocidades) y se atribuye a la ficha que la Sala se abre en Gemini o Websim.",
+    "Sociograma: se añade que el servidor de paso de Metered tiene un cupo gratuito mensual limitado.",
+    "SintaxIA: «módulos», como en la web; las explicaciones se atribuyen a la presentación en el grupo y se dice que la web no indica quién es su autor.",
+    "Audio en tabletas: es continuación de la pieza sobre la voz en una aplicación infantil, que ahora se enlaza.",
+    "One Take: sin cambios."
+  ]
+}

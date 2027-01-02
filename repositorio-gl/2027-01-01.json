@@ -1,0 +1,45 @@
+{
+  "fecha": "2027-01-01",
+  "piezas": [
+    {
+      "id": "iaguar-implementacion-automatizada-de-gu",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Do fondo do repositorio",
+      "titular": "IAGuar propón quen cobre cada garda cando falta un docente",
+      "entradilla": "A aplicación de Dani García leva o parte de ausencias e reparte as substitucións cun sistema de puntos. Cada centro monta a súa propia copia en Google Drive.",
+      "cuerpo": [
+        "[IAGuar](https://elprofedelabata.es/iaguar/), siglas de Implementación Automatizada de Guardias, é unha aplicación web para organizar as substitucións nun centro educativo. Creouna Dani García, que asina como El profe de la bata. Ao rexistrar unha ausencia, propón profesorado dispoñible segundo o horario e a franxa horaria, e aplica puntos e prioridades para repartir as gardas de forma equitativa.",
+        "Ten dous perfís. O de xestor, con usuario e contrasinal, serve para administrar ausencias e asignacións. O profesorado entra cun PIN para consultar o parte de faltas e rexistrar as substitucións. A versión 1.3.0, a última que ofrece a páxina, permite ademais fichar a presenza en cada garda, un rexistro que non dá puntos nin altera a repartición. A anterior engadiu as gardas recorrentes, como a de biblioteca.",
+        "Non é un servizo no que abonde con darse de alta. A páxina ofrece o código, feito con Google Apps Script (a ferramenta de Google para programar sobre as súas aplicacións), e explica paso a paso como copialo e publicalo como aplicación web cunha conta de Google; os datos gárdanse nunha folla de cálculo. Durante a instalación cómpre conceder permisos amplos: ver, modificar, crear e borrar todos os ficheiros de Drive e as follas de cálculo, e enviar correo en nome da conta, para os recordatorios do PIN. O acceso pode limitarse ás persoas usuarias do Google Workspace do centro.",
+        "A política de privacidade da páxina advirte de que, con datos reais, o responsable do seu tratamento é o centro ou a persoa ou entidade que administre a copia, que debe cumprir a normativa de protección de datos. O seu autor declara que non ten acceso a eles. A web inclúe tres videotitoriais, sobre a configuración inicial e os dous perfís, e publica a aplicación con licenza CC BY-NC-SA 4.0.",
+        "Para as quendas de patio, o diario xa publicou [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), outra aplicación da comunidade."
+      ],
+      "recursos": [
+        {
+          "id": "iaguar-implementacion-automatizada-de-gu",
+          "titulo": "IAGuar - Implementación Automatizada de Guardias",
+          "autoria": "El profe de la bata",
+          "url": "https://elprofedelabata.es/iaguar/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://elprofedelabata.es/iaguar/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg",
+          "captura_alt": "Páxina de IAGuar na web El profe de la bata, co debuxo dun xaguar baixo unha torre, o nome da aplicación, dous parágrafos que a describen e o comezo dunha pantalla de benvida.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "IAGuar, en El profe de la bata (en castelán)", "url": "https://elprofedelabata.es/iaguar/"},
+        {"titulo": "Presentación en Vibe Coding Educativo (en castelán)", "url": "https://t.me/vceduca/7674/11256"}
+      ],
+      "comprobado": "Repaso: captura vista con Read; https://elprofedelabata.es/iaguar/ abierta con leer_web (descripción, funciones, dos perfiles, pasos de instalación, permisos, versiones hasta la 1.3.0, tres videotutoriales, política de privacidad y pie con «Dani García» y CC BY-NC-SA 4.0). Mensajes vce:11256 y 11257 vistos con contexto_mensaje y buscar_mensajes (el 11256 llega recortado al final). Enlace a Gestor de Patis comprobado en publicado.txt. No se ha instalado ni probado la aplicación: las funciones son las que describe la página."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Permisos de la instalación: «gestionar» pasa a «ver, modificar, crear y borrar», como dice la página.",
+    "Se explica qué es Google Apps Script y «implementarlo» pasa a «publicarlo»."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "fecha": "2027-01-01",
+  "piezas": [
+    {
+      "id": "iaguar-implementacion-automatizada-de-gu",
+      "seccion": "vibecoding",
+      "repositorio": "fondo",
+      "importancia": 2,
+      "grupo": "vce",
+      "antetitulo": "Biltegiaren fondotik",
+      "titular": "IAGuarrek proposatzen du nork hartu zaintza bakoitza irakasle bat falta denean",
+      "entradilla": "Dani Garcíaren aplikazioak hutsegiteen partea eramaten du, eta ordezkapenak puntu-sistema baten bidez banatzen ditu. Ikastetxe bakoitzak bere kopia muntatzen du Google Drive-n.",
+      "cuerpo": [
+        "[IAGuar](https://elprofedelabata.es/iaguar/), «Implementación Automatizada de Guardias» (zaintzen ezarpen automatizatua) izenaren siglak, ikastetxe bateko ordezkapenak antolatzeko web aplikazio bat da. Dani Garcíak sortu du, eta El profe de la bata izenez sinatzen du. Hutsegite bat erregistratzean, ordutegiaren eta ordu-tartearen arabera libre dauden irakasleak proposatzen ditu, eta puntuak eta lehentasunak aplikatzen ditu zaintzak modu orekatuan banatzeko.",
+        "Bi profil ditu. Kudeatzailearena, erabiltzaile-izenarekin eta pasahitzarekin, hutsegiteak eta esleipenak administratzeko da. Irakasleak PIN batekin sartzen dira, hutsegiteen partea kontsultatzeko eta egindako ordezkapenak erregistratzeko. 1.3.0 bertsioak, orriak eskaintzen duen azkenak, zaintza bakoitzean bertan egotea fitxatzeko aukera ere ematen du; erregistro horrek ez du punturik ematen, eta ez du banaketa aldatzen. Aurreko bertsioak zaintza errepikariak gehitu zituen, liburutegikoa kasu.",
+        "Ez da izena ematea nahikoa den zerbitzu bat. Orriak kodea eskaintzen du, Google Apps Script-ekin egina (Googleren aplikazioen gainean programatzeko tresna), eta urratsez urrats azaltzen du nola kopiatu eta web aplikazio gisa argitaratu Google kontu batekin; datuak kalkulu-orri batean gordetzen dira. Instalazioan baimen zabalak eman behar dira: Drive-ko fitxategi eta kalkulu-orri guztiak ikustea, aldatzea, sortzea eta ezabatzea, eta kontuaren izenean posta bidaltzea, PINaren gogorarazpenetarako. Sarbidea ikastetxeko Google Workspace-ko erabiltzaileetara muga daiteke.",
+        "Orriaren pribatutasun-politikak ohartarazten du, benetako datuak erabiliz gero, haien tratamenduaren arduraduna ikastetxea edo kopia administratzen duen pertsona edo erakundea dela, eta datuak babesteko araudia bete behar duela. Egileak adierazten du ez duela datu horietarako sarbiderik. Webguneak hiru bideotutorial ditu, hasierako konfigurazioari eta bi profilei buruzkoak, eta aplikazioa CC BY-NC-SA 4.0 lizentziarekin argitaratzen du.",
+        "Jolasorduetako txandetarako, egunkariak lehendik argitaratua du [Gestor de Patis](pieza:2026-11-30/gestor-de-patis-herramienta-de-organizac), komunitateko beste aplikazio bat."
+      ],
+      "recursos": [
+        {
+          "id": "iaguar-implementacion-automatizada-de-gu",
+          "titulo": "IAGuar - Implementación Automatizada de Guardias",
+          "autoria": "El profe de la bata",
+          "url": "https://elprofedelabata.es/iaguar/",
+          "ficha": "https://vibe-coding-educativo.github.io/app_edu/?ids=https://elprofedelabata.es/iaguar/",
+          "licencia": "CC BY-NC-SA 4.0",
+          "captura": "2027-01-01-iaguar-implementacion-automatizada-de-gu.jpg",
+          "captura_alt": "IAGuarren orria El profe de la bata webgunean: dorre baten azpian jaguar baten marrazkia, aplikazioaren izena, hura deskribatzen duten bi paragrafo eta ongietorri-pantaila baten hasiera.",
+          "texto": []
+        }
+      ],
+      "fuentes": [
+        {"titulo": "IAGuar, El profe de la bata webgunean (gaztelaniaz)", "url": "https://elprofedelabata.es/iaguar/"},
+        {"titulo": "Aurkezpena Vibe Coding Educativo taldean (gaztelaniaz)", "url": "https://t.me/vceduca/7674/11256"}
+      ],
+      "comprobado": "Repaso: captura vista con Read; https://elprofedelabata.es/iaguar/ abierta con leer_web (descripción, funciones, dos perfiles, pasos de instalación, permisos, versiones hasta la 1.3.0, tres videotutoriales, política de privacidad y pie con «Dani García» y CC BY-NC-SA 4.0). Mensajes vce:11256 y 11257 vistos con contexto_mensaje y buscar_mensajes (el 11256 llega recortado al final). Enlace a Gestor de Patis comprobado en publicado.txt. No se ha instalado ni probado la aplicación: las funciones son las que describe la página."
+    }
+  ],
+  "descartado": [],
+  "repaso": [
+    "Permisos de la instalación: «gestionar» pasa a «ver, modificar, crear y borrar», como dice la página.",
+    "Se explica qué es Google Apps Script y «implementarlo» pasa a «publicarlo»."
+  ]
+}

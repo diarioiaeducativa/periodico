@@ -1,0 +1,89 @@
+{
+ "fecha": "2027-01-01",
+ "elegida": {
+  "n": 4,
+  "pieza": "breve-2",
+  "idea": "316 sintaxi-ariketa dituen aplikazio bat aurrean dutela, Klarionek «Bihar zuzenduko ditut azterketak» analizatzeko ematen dio Algoritmori, eta Algoritmok fikziozko zirkunstantzia-osagarri bat aurkitzen du.",
+  "guion": {
+   "vinetas": [
+    {
+     "cartela": "Gauez, etxean, azterketak zuzendu gabe.",
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "agotado",
+      "postura": "abajo",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "contento",
+      "postura": "arriba",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "Begira: 316 sintaxi-ariketa dituen aplikazio bat. Bat probatuko dugu?",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "orgulloso",
+      "postura": "senalar",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "cargando",
+      "postura": "pensar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "tiza",
+       "texto": "Analizatu hau: «Bihar zuzenduko ditut azterketak».",
+       "tipo": "habla"
+      },
+      {
+       "quien": "algoritmo",
+       "texto": "Subjektu isildua: «nik». Aditza: «zuzenduko ditut».",
+       "tipo": "habla"
+      }
+     ]
+    },
+    {
+     "escenario": "casa_noche",
+     "objeto": "examenes",
+     "tiza": {
+      "expresion": "avergonzado",
+      "postura": "encoger",
+      "lugar": "izquierda",
+      "mira": "derecha"
+     },
+     "algoritmo": {
+      "expresion": "orgulloso",
+      "postura": "cruzar",
+      "lugar": "derecha",
+      "mira": "izquierda"
+     },
+     "bocadillos": [
+      {
+       "quien": "algoritmo",
+       "texto": "«Bihar»: fikziozko zirkunstantzia-osagarria.",
+       "tipo": "habla"
+      }
+     ]
+    }
+   ]
+  },
+  "cabe": true
+ },
+ "traduccion": "itzulpen automatikoa AArekin"
+}
